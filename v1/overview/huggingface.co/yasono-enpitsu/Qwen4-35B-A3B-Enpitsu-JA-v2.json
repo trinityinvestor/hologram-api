@@ -4,7 +4,7 @@
   "revision": "8d3e591871a866b123e29fdc0c7623aef7ced79f",
   "manifest": "blake3:50ac93b9b22062e7c5c601f549ba9586523cea20850012d12a065f64e6644a18",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-v2",
     "readme": "file:README.md@sha256:3ed3494170b7fccbb16dbe28616a85652950149938e7419b3b600764b354bbdd"
@@ -68,16 +68,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-10",
+      "value": "2026-12-17",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 22,
+      "value": 62,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 23799,
+      "value": 85942,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

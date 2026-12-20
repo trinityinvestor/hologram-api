@@ -4,7 +4,7 @@
   "revision": "73a2a42211ab6672f238b03364d241b9ee3658d6",
   "manifest": "blake3:35bc914652612181f8b84b60718e04def7d71711a8315a92ff8811d4f4a4c53c",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF",
     "readme": "file:README.md@sha256:1f31fc43fb3d2319f8b8f382b59d28483bbe1099dd976e8e04581c62745255ab"
@@ -78,12 +78,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 7,
+      "value": 26,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 46504,
+      "value": 126778,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

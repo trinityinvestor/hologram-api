@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/SmolSwarm-9B-i1-GGUF",
+  "revision": "6795e233f60e64c2b0396790957a8298c975968e",
+  "manifest": "blake3:288ab918da5491b2419dbd68daf0a60cdbb868dc491b455f2e8f920a06156b1c",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/SmolSwarm-9B-i1-GGUF",
+    "readme": "file:README.md@sha256:5ea8b1cca85922e9939cc008d4f4c3ffc587129bfad6f83f65360a2a5fa2c685"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:5ea8b1cca85922e9939cc008d4f4c3ffc587129bfad6f83f65360a2a5fa2c685"
+  },
+  "glance": {
+    "parameters": {
+      "value": 8953803264,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "HuggingFaceSwarms/SmolSwarm-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4297,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "datasets": {
+    "value": [
+      "HuggingFaceSwarms/FineSwarms-Math"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

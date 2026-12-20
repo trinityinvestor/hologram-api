@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-  "revision": "2f2d818a542e31d00203291df69713c8fbbf11bf",
-  "manifest": "blake3:0b2f83dff275cb3ee067c18e141cf22a96b564594fa20de57354f976071cb59e",
+  "revision": "ed6648bec6218743a833b54606b4ab8a6fce0d87",
+  "manifest": "blake3:2325a0df384c05d7a80931c08511e2bc10c1c0e89df7f8da4a4dfa3b44a2c4e5",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-    "readme": "file:README.md@sha256:d4029655bcf7219032becb83f85d8af1dff304d8599f9bc0211de0c6fffb5d3f"
+    "readme": "file:README.md@sha256:ae5d366899e9174024f9b78300ffc4f7a44f48a643d85b92ed10cad4bef5e2b2"
   },
   "summary": {
     "value": "Authors: Meta Superintelligence Labs Model Release Date: December 2026 License: Apache 2.0",
-    "source": "file:README.md@sha256:d4029655bcf7219032becb83f85d8af1dff304d8599f9bc0211de0c6fffb5d3f"
+    "source": "file:README.md@sha256:ae5d366899e9174024f9b78300ffc4f7a44f48a643d85b92ed10cad4bef5e2b2"
   },
   "glance": {
     "task": {
@@ -82,12 +82,30 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 181,
+      "value": 389,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 134024,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "drafter": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "drafter": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {
@@ -110,9 +128,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 3,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "apathy-exe/Muse-Glimmer-1-5-30B",
+        "rsteele65/Muse-Glimmer-1-5-30B"
       ]
     },
     "source": "api:spaces"

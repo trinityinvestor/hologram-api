@@ -1,0 +1,120 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "alibayram/magibu-melez",
+  "revision": "587d9192988f16b2af7bb6802f402b3ef3da0371",
+  "addressed": false,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/alibayram/magibu-melez",
+    "readme": "file:README.md@sha256:c089c1790cd8733d63d589b003faef84e68e7d6e8b01211cbfbb4e5e3b54a1ca"
+  },
+  "summary": {
+    "value": "MagibuMelez is a Turkish-first chat model built in Türkiye. It reads text and images, calls tools, and can think before it answers.",
+    "source": "file:README.md@sha256:c089c1790cd8733d63d589b003faef84e68e7d6e8b01211cbfbb4e5e3b54a1ca"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 34294245932,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Magibu Melez",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "magibu_melez",
+      "source": "api:config.model_type"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "tr",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-08",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 154,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "alibayram/turkce-model-karsilastirma",
+        "tamerkanak/magibu-melez"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

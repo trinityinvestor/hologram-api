@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "PatriotOSS/Patriot-Nemotron-Cascade-3-30B-A3B-GGUF",
+  "revision": "c256a5e07f13a3f3776199382609fc952f1addb5",
+  "manifest": "blake3:aac8fe423c85003883fcd317ea1ba0d9ec60002bb1fe63846d2ede2192ca78d3",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/PatriotOSS/Patriot-Nemotron-Cascade-3-30B-A3B-GGUF",
+    "readme": "file:README.md@sha256:ce5024bfd03f34c51b37e8ae919d0572ad2447d7a903f99e1fb280747bd81669"
+  },
+  "summary": {
+    "value": "NVIDIA's nvidia/Nemotron-Labs-Cascade-3-30B-A3B is a 52-layer hybrid Mamba-2 + MoE + Attention model (23 Mamba-2 + 23 MoE with 128 routed experts / top-6 / relu2 + only 6 attention layers, 1M configured context) whose core matrix widths are not divisible by 256:",
+    "source": "file:README.md@sha256:ce5024bfd03f34c51b37e8ae919d0572ad2447d7a903f99e1fb280747bd81669"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 31577940288,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemotron H MoE",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemotron_h_moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

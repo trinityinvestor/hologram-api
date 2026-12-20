@@ -2,7 +2,7 @@
   "name": "Xylolabs/ERNIE-5.5-Flash-Preview-GGUF",
   "manifest": "blake3:854a6d232961a8d709e80143c96fd35f6ac12fc5b2bcebc5383a4b478aa10d3f",
   "revision": "3fdcfceefcc17669db84d3b4de319a7165e19692",
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,9 +21,9 @@
       "page": "https://modelscope.cn/models/Xylolabs/ERNIE-5.5-Flash-Preview-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/ERNIE-5.5-Flash-Preview-GGUF/resolve/master/",
       "files": 41,
-      "identical": 31,
+      "identical": 28,
       "weights": 32,
-      "weights_identical": 27,
+      "weights_identical": 26,
       "missing": [
         ".gitattributes",
         "BENCHMARKS.md",
@@ -34,7 +34,10 @@
         "ERNIE-5.5-Flash-Preview-MXFP4-BF16-00005-of-00005.gguf",
         "MANIFEST",
         "NOTICE",
-        "README.md"
+        "README.md",
+        "accuracy-by-size.csv",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

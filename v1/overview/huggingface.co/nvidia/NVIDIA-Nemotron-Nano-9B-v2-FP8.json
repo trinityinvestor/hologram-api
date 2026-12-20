@@ -1,0 +1,197 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8",
+  "revision": "8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0",
+  "manifest": "blake3:e2b4fb99af8378b4a14e510ed8a1eb4ab645d96a2a4ba7bc9be43f5691fe66e1",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8",
+    "readme": "file:README.md@sha256:4cdf0f8c7f37c7d6993b3f857ae6997e55663fce8170eb4b8274d6ed198f7689",
+    "config": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1"
+  },
+  "summary": {
+    "value": "NVIDIA-Nemotron-Nano-9B-v2-FP8 is a quantized version of NVIDIA-Nemotron-Nano-9B-v2 and is a large language model (LLM) trained from scratch by NVIDIA, and designed as a unified model for both reasoning and non-reasoning tasks.",
+    "source": "file:README.md@sha256:4cdf0f8c7f37c7d6993b3f857ae6997e55663fce8170eb4b8274d6ed198f7689"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8888227432,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Nemotron H",
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#model_type"
+    },
+    "architecture_id": {
+      "value": "nemotron_h",
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP8 84%, BF16 16%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "ja"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-Nano-9B-v2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-09-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-01-08",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 9,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1944971,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 56,
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4480,
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#hidden_size"
+    },
+    "heads": {
+      "value": 40,
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 131072,
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#vocab_size"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2504.03624",
+        "title": "Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models",
+        "first_author": "NVIDIA",
+        "authors": 200,
+        "year": "2025"
+      },
+      {
+        "id": "2508.14444",
+        "title": "NVIDIA Nemotron Nano 2: An Accurate and Efficient Hybrid Mamba-Transformer Reasoning Model",
+        "first_author": "NVIDIA",
+        "authors": 211,
+        "year": "2025"
+      },
+      {
+        "id": "2412.02595",
+        "title": "Nemotron-CC: Transforming Common Crawl into a Refined Long-Horizon Pretraining Dataset",
+        "first_author": "Dan Su",
+        "authors": 9,
+        "year": "2024"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "nvidia/Nemotron-Post-Training-Dataset-v1",
+      "nvidia/Nemotron-Post-Training-Dataset-v2",
+      "nvidia/Nemotron-Pretraining-Dataset-sample",
+      "nvidia/Nemotron-CC-v2",
+      "nvidia/Nemotron-CC-Math-v1",
+      "nvidia/Nemotron-Pretraining-SFT-v1"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

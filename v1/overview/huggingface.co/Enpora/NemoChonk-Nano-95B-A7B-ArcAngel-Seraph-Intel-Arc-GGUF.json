@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Enpora/NemoChonk-Nano-95B-A7B-ArcAngel-Seraph-Intel-Arc-GGUF",
+  "revision": "c729dd08e5215589b284df5633e4d1449ba33aae",
+  "manifest": "blake3:d445b412562f9b6fb346b08d7ba3c5157bb7f4cb62363d05e58a6769ba615a14",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Enpora/NemoChonk-Nano-95B-A7B-ArcAngel-Seraph-Intel-Arc-GGUF",
+    "readme": "file:README.md@sha256:7e0544b46c1bbe2eb7c1f04e8d7213012ee003fb8696a89f5ba92d12fa09ecfa"
+  },
+  "summary": {
+    "value": "ArcAngel Seraph is a single-file, mixed-precision coding model for Intel Arc GPUs and the ArcAngel inference engine.",
+    "source": "file:README.md@sha256:7e0544b46c1bbe2eb7c1f04e8d7213012ee003fb8696a89f5ba92d12fa09ecfa"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "arcangel",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AtomicChat/NemoChonk-Nano-95B-A7B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

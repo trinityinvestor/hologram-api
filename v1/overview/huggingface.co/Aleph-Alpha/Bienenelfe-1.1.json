@@ -4,7 +4,7 @@
   "revision": "bedf8f6910453e42025b63ce207366ecd13b8609",
   "manifest": "blake3:04ae3d8e5e9c8b49245dad9feb85024c64910c4332af6944b1362b26db88ab36",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-1.1",
     "readme": "file:README.md@sha256:65f56d7613b9ae6880b34e6576869155d49fe4df1f55ab369e9d41dfea755e9a",
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-03",
+      "value": "2026-12-18",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 185,
+      "value": 189,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6711,
+      "value": 10811,
       "source": "api:downloadsAllTime"
     }
   },
@@ -190,7 +190,7 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 15,
+        "Quantized": 19,
         "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
@@ -198,7 +198,7 @@
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 15,
+        "quantized": 19,
         "finetune": 4
       },
       "source": "api:childrenModelCount"
@@ -232,10 +232,9 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 1,
       "top": [
-        "quantid/huggingface-official-benchmark-leaderboards",
-        "VIDraft/ai-media"
+        "quantid/huggingface-official-benchmark-leaderboards"
       ]
     },
     "source": "api:spaces"

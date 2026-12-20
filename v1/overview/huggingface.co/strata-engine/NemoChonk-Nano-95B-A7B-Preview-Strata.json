@@ -1,0 +1,67 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
+  "revision": "d0bfcb0caf0f74feb6537c84bc82a1efff98fb36",
+  "manifest": "blake3:2ca1bcc7fc2e67d259c1813205510597f737c1c926d0d24c47d83d9534199e06",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
+    "readme": "file:README.md@sha256:654678e984de78e8a28a2237045f922c2113826d2336484a99ba21acdd609acc"
+  },
+  "summary": {
+    "value": "Model files for Strata, a free and open-source engine that runs large AI models on your own computer. These are two packs of Mistral's NemoChonk Nano preview (mistralai/NemoChonk-Nano-95B-A7B-Preview): 95.2B parameters, of which 6.7B are active for each token.",
+    "source": "file:README.md@sha256:654678e984de78e8a28a2237045f922c2113826d2336484a99ba21acdd609acc"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 36,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

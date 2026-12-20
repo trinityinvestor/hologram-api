@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF",
-  "revision": "029f1a227f64ac2ca7ea9f83a5372e7c0fbf1c71",
-  "manifest": "blake3:b2336c5e272b9141a26de3c1cb0905680fa25654831cbef998c6e445c5be5764",
+  "revision": "e74a73f399dfdd0e0c3d4223dfedf2ba6eb0043d",
+  "manifest": "blake3:4a35a12e59b71643003f3477235e1ec24a0b2794c479dfa95f82c23925a2f98b",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF",
     "readme": "file:README.md@sha256:53ad44759e9aa2ae3b3e71300163803eb83d73e976d36c6b8c865a7406346cb5"
@@ -29,6 +29,26 @@
         "text"
       ],
       "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 55518065792,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
     },
     "library": {
       "value": "gguf",

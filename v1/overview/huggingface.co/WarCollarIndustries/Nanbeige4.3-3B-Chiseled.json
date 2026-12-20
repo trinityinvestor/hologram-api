@@ -1,0 +1,158 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "WarCollarIndustries/Nanbeige4.3-3B-Chiseled",
+  "revision": "3dac7ece33bef560674f55c87060eb9a02af9a08",
+  "manifest": "blake3:f84e2e2f62eb125e313adcb7ce16d5852481d5a4003719e896df2f89227f7fc0",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/WarCollarIndustries/Nanbeige4.3-3B-Chiseled",
+    "readme": "file:README.md@sha256:f70f207d727a5d2d47b44e11b87dae70baf9cda0c150216747ed4481f4c845ff",
+    "config": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41"
+  },
+  "summary": {
+    "value": "In this release, we improve upon Nanbeige4.3-3B, a model already on the Pareto frontier for its size. With just 4.17B total parameters, it scored 15 on the Artificial Analysis Intelligence Index, leading all open-weight models under 20B parameters at the time of evaluation.",
+    "source": "file:README.md@sha256:f70f207d727a5d2d47b44e11b87dae70baf9cda0c150216747ed4481f4c845ff"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4169800704,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Nanbeige",
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#model_type"
+    },
+    "architecture_id": {
+      "value": "nanbeige",
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#model_type"
+    },
+    "context": {
+      "value": 524288,
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Nanbeige/Nanbeige4.3-3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 153,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 22,
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 3072,
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#hidden_size"
+    },
+    "heads": {
+      "value": 48,
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 166144,
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#vocab_size"
+    },
+    "context": {
+      "value": 524288,
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 120000000,
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:30665268065f28ddd9cb3cab09397f3fd1bbf0e2db2d165ca7758e55247e4c41#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

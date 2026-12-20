@@ -1,0 +1,57 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "rdg0409/ideogram-4.6-dev-skin-texture-lora",
+  "revision": "8949ffd476bdd3505fb8014133c69f8498117bde",
+  "manifest": "blake3:02a97d492a7ab326fed19cc74409eb9bf8cf28d59cf2c8e37ff03ed530a5ca0f",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/rdg0409/ideogram-4.6-dev-skin-texture-lora",
+    "readme": "file:README.md@sha256:82d9497a85bf180cc1f745ac66dd98d90a1c8ed016328b95c604ae63a9189a00"
+  },
+  "summary": {
+    "value": "Ideogram 4.6 Dev is solid, but skin almost always comes out way too smooth and plastic by default. I trained this LoRA using Google Nano Banana 3 as the teacher model to pull its real skin texture, pores, and natural lighting into fast local 12-step gens.",
+    "source": "file:README.md@sha256:82d9497a85bf180cc1f745ac66dd98d90a1c8ed016328b95c604ae63a9189a00"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-14",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-15",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

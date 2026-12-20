@@ -1,13 +1,13 @@
 {
   "format": "hologram.overview/v1",
   "name": "ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-  "revision": "48991d10ec5bf9742ac5f36964b3109b393728db",
-  "manifest": "blake3:ff46d86e139078da1b1a3d9d50d7f9e1117dafde53e17346d98f755610d175ea",
+  "revision": "f3fb9c7ea5b4f026692ac12c81666e7692a6ed2b",
+  "manifest": "blake3:d1a847f0747c98735e3fa401ab99175b6582f8a6e87794641c98a922554b371c",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-    "readme": "file:README.md@sha256:5872d060cb1408b24b2c8b1bdf1b9b57cca6ad31b2a786170cb3a27797356c00"
+    "readme": "file:README.md@sha256:b5d37c7fd372d92805443ac6c87e9118627f3a063e1f24fae9786d04a0368747"
   },
   "summary": {
     "value": "NemoChonk-Nano-95B-A7B-Preview-GGUF is a 95.2B Nemochonk model for vision language by ggml-org, released Dec 2026.",
@@ -72,16 +72,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-18",
+      "value": "2026-12-19",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 18,
+      "value": 22,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 17814,
+      "value": 281267,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

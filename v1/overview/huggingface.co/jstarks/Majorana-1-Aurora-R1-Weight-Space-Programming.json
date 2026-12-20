@@ -1,0 +1,139 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming",
+  "revision": "69518f43c8bfc522496966c0b1e453db6f3bf215",
+  "manifest": "blake3:49313b97deba16d078c299e458d7e6e29210e15fc261a5895f1f9d75133e8ce9",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming",
+    "readme": "file:README.md@sha256:ca0693ff176e129e79cd9e197d72f5711598dfa9c5e33943f68a095c5723c784",
+    "config": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2"
+  },
+  "summary": {
+    "value": "Standalone baked hybrid GGUF (Majorana-1-Aurora-WSP-v3.gguf, 5.8873 GiB, ZERO --lora) combining SyzygyResearch/Majorana-1 (1.716 bpw Trellis MoE), austin-starks/Aurora-R1 (attention LoRA merged at optimal scale = 0.75), and Pass-3 Two-Stage Effort-Isolated Weight-Space Programming (wspv3stricteff09.gguf @ 7.5 on…",
+    "source": "file:README.md@sha256:ca0693ff176e129e79cd9e197d72f5711598dfa9c5e33943f68a095c5723c784"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 3555288180,
+      "source": "api:gguf.total"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "trellis",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "SyzygyResearch/Majorana-1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2304,
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#hidden_size"
+    },
+    "heads": {
+      "value": 24,
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 201024,
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#vocab_size"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#num_experts_per_tok"
+    },
+    "quantization": {
+      "value": "modelopt",
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "inkling2_vision",
+      "source": "file:config.json@sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2#vision_config"
+    }
+  }
+}

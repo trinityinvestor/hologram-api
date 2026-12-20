@@ -1,0 +1,88 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "DataifyResearch/Minimax-h3_Singularity_V3",
+  "revision": "84f681f33ae00fe194b508392da926555b502e95",
+  "manifest": "blake3:b2cc179852c3e5daf2d11e6c2304c035d285ab35d4fa0e970e808f076f75712a",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/DataifyResearch/Minimax-h3_Singularity_V3",
+    "readme": "file:README.md@sha256:c1a90d0bb12c717810dd80c23b2a653f5f078070ec0b58b7a86a9d668c23a0da"
+  },
+  "summary": {
+    "value": "A video generation model continuously trained and merged on top of MiniMax-H3, with a focus on dynamic motion, cinematic visual quality, multi-reference generation, and audio-reference compatibility.",
+    "source": "file:README.md@sha256:c1a90d0bb12c717810dd80c23b2a653f5f078070ec0b58b7a86a9d668c23a0da"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 64,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1,
+        "Quantized": 1,
+        "Fine tuned": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1,
+        "quantized": 1,
+        "finetune": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "mmd18/minimax-h3-int4"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

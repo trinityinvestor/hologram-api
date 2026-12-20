@@ -1,0 +1,139 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mfielding92/UD-2.0-Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF",
+  "revision": "6df8b35719f2e3e14af42e196085d893a8e5a1e2",
+  "manifest": "blake3:4691e15d524bbc56f47ede98f289bffb37b19d79cf0f3427474884712b70834a",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mfielding92/UD-2.0-Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF",
+    "readme": "file:README.md@sha256:9e32313343de5f4365933aec67c1710d8ea57877b8056a286948f186b8378c2b"
+  },
+  "summary": {
+    "value": "Files appear here as they finish quantizing. See the file list below.",
+    "source": "file:README.md@sha256:9e32313343de5f4365933aec67c1710d8ea57877b8056a286948f186b8378c2b"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 34660610688,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen35moe",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "hesamation/Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-04-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-05-16",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 7,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 551412,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "MMLU-Pro",
+        "task": "exact_match, custom-extract, limited sample",
+        "value": 75.71,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "datasets": {
+    "value": [
+      "nohurry/Opus-4.6-Reasoning-3000x-filtered",
+      "Jackrong/Qwen3.5-reasoning-700x",
+      "Roman1111111/claude-opus-4.6-10000x"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

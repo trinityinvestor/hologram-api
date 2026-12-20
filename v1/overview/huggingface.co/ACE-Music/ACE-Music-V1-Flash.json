@@ -4,7 +4,7 @@
   "revision": "24af681c6be59f85cca8213a898de2e0b854ea04",
   "manifest": "blake3:c15c3d303b879818c0d775816d8da8d9ddeb56d2949f967bb6e11a9f30c2cad7",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/ACE-Music/ACE-Music-V1-Flash",
     "readme": "file:README.md@sha256:412cf5000017ae1e731eee94428d598c454703f3c3a7c5fd73aede232f69877e",
@@ -95,33 +95,35 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 388,
+      "value": 1231,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1251,
+      "value": 10868,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 8,
-        "Fine tuned": 4
+        "Adapter": 2,
+        "Quantized": 13,
+        "Fine tuned": 18
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 8,
-        "finetune": 4
+        "adapter": 2,
+        "quantized": 13,
+        "finetune": 18
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 7,
+      "count": 16,
       "top": [
         "ACE-Music/ACE-Music-V1-Flash",
         "directedbykobyperez/ACE-Music-V1-Flash-Create",

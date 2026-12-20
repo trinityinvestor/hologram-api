@@ -1,0 +1,98 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Mungert/Skywork-SWE-32B-GGUF",
+  "revision": "c33923a37d4a433b49c49732e3d41ae7b4baa4f0",
+  "manifest": "blake3:ac2bc0337563bfe78efca48749abd635de1f0b6a30f8996cde6d4a5866e9fcae",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Mungert/Skywork-SWE-32B-GGUF",
+    "readme": "file:README.md@sha256:c845ff8fc6e98b922d97a2a4bd9b8d3c34c5e18c6eb1097f50c35109156bd9a2"
+  },
+  "summary": {
+    "value": "I've been experimenting with a new quantization approach that selectively elevates the precision of key layers beyond what the default IMatrix configuration provides.",
+    "source": "file:README.md@sha256:c845ff8fc6e98b922d97a2a4bd9b8d3c34c5e18c6eb1097f50c35109156bd9a2"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 32763876352,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 32768,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen2.5-Coder-32B-Instruct"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-06-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-09-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 5,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 48461,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

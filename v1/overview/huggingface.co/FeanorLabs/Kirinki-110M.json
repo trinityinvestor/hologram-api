@@ -1,0 +1,228 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "FeanorLabs/Kirinki-110M",
+  "revision": "53cffce9c6a4825ea5e9a99f9ad7b4d951f12012",
+  "manifest": "blake3:cd2bda422d2989f971d785aa7eff34f5c1b2f9a3471220c6ea9b812563c7e4b8",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/FeanorLabs/Kirinki-110M",
+    "readme": "file:README.md@sha256:26e35c0795d5a5cef36caa26d5148eec0de6bf13a10e79a02ff9ced478363d25",
+    "config": "file:config.json@sha256:61fcbf3d1e40815ea19f05d433c2cd6c9e31db5b365b089e328c144128d8bb09"
+  },
+  "summary": {
+    "value": "A 74.2 MB on-device English dictation stack for Apple Silicon, iOS keyboard extensions, and cross-platform ONNX.",
+    "source": "file:README.md@sha256:26e35c0795d5a5cef36caa26d5148eec0de6bf13a10e79a02ff9ced478363d25"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Fastconformer Tdt Ctc",
+      "source": "file:config.json@sha256:61fcbf3d1e40815ea19f05d433c2cd6c9e31db5b365b089e328c144128d8bb09#model_type"
+    },
+    "architecture_id": {
+      "value": "fastconformer_tdt_ctc",
+      "source": "file:config.json@sha256:61fcbf3d1e40815ea19f05d433c2cd6c9e31db5b365b089e328c144128d8bb09#model_type"
+    },
+    "library": {
+      "value": "coreml",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-4.0",
+        "name": "CC BY 4.0",
+        "commercial": "yes",
+        "note": "Attribution required"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "google/electra-small-discriminator"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 27,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "LibriSpeech (test-clean)",
+        "task": "WER (Open ASR norm)",
+        "value": 2.54,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "LibriSpeech (test-other)",
+        "task": "WER (Open ASR norm)",
+        "value": 5.41,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "SPGISpeech (test)",
+        "task": "WER (Open ASR norm)",
+        "value": 2.61,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "VoxPopuli (AA-Cleaned)",
+        "task": "WER (Open ASR norm)",
+        "value": 3.89,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "TED-LIUM v3 (test)",
+        "task": "WER (Open ASR norm)",
+        "value": 3.97,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Voice Arena Monsoon (en-IN)",
+        "task": "WER (Open ASR norm)",
+        "value": 5.97,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "GigaSpeech (Cleaned)",
+        "task": "WER (Open ASR norm)",
+        "value": 9.49,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Earnings22-Cleaned-AA-chunked",
+        "task": "WER (Open ASR norm)",
+        "value": 10.13,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "AMI Meeting Corpus (Cleaned)",
+        "task": "WER (Open ASR norm)",
+        "value": 12.97,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "URGENT 2024 (Clean)",
+        "task": "WER (Open ASR norm)",
+        "value": 7.07,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "URGENT 2024 (Noisy)",
+        "task": "WER (Open ASR norm)",
+        "value": 15.7,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "DisfluencySpeech (cleaned transcript_c, Kirinki-110M + Edit-14M)",
+        "task": "WER (Open ASR norm)",
+        "value": 8.93,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "DisfluencySpeech (cleaned transcript_c, Kirinki-110M + Edit-14M)",
+        "task": "WER (filler-preserving)",
+        "value": 10.08,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "VoiceArena Dictation (intended_text, Kirinki-110M + Edit-14M + ITN v2)",
+        "task": "WER (Open ASR norm)",
+        "value": 7.88,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "VoiceArena Dictation (intended_text, Kirinki-110M + Edit-14M + ITN v2)",
+        "task": "WER (ITN-normalized)",
+        "value": 8.69,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "VoiceArena Dictation (intended_text, Kirinki-110M + Edit-14M + ITN v2)",
+        "task": "WER (Basic)",
+        "value": 8.91,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "VoiceArena Entity ASR (7 English accents, + ITN v2)",
+        "task": "WER (Open ASR norm)",
+        "value": 19.62,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "VoiceArena Entity ASR (7 English accents, + ITN v2)",
+        "task": "WER (Basic)",
+        "value": 22.4,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  },
+  "datasets": {
+    "value": [
+      "openslr/librispeech_asr",
+      "hf-audio/esb-datasets-test-only-sorted",
+      "amaai-lab/DisfluencySpeech",
+      "VoiceArena/Dictation_Dataset",
+      "VoiceArena/Entity_ASR_Dataset"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

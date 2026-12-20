@@ -4,7 +4,7 @@
   "revision": "d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d",
   "manifest": "blake3:a141e819ae182a30d156f00854b7820e89596be4de9b3872c0a116138fbe8879",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Hy4",
     "readme": "file:README.md@sha256:e9a9ecee3a12b3b0d52f91a2438f116857e2f9bc646d6cfc436f89eed791383d",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 196,
+      "value": 203,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11386,
+      "value": 15436,
       "source": "api:downloadsAllTime"
     }
   },
@@ -385,14 +385,14 @@
     "children": {
       "value": {
         "Quantized": 16,
-        "Fine tuned": 7
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 16,
-        "finetune": 7
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
     }
@@ -410,11 +410,6 @@
       "value": [
         {
           "provider": "deepinfra",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
-          "provider": "together",
           "status": "live",
           "task": "conversational"
         }
@@ -446,8 +441,8 @@
       "count": 4,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "quantid/huggingface-official-benchmark-leaderboards",
-        "zoom-ai/hle-leaderboard"
+        "quantid/measurement-lab",
+        "quantid/huggingface-official-benchmark-leaderboards"
       ]
     },
     "source": "api:spaces"

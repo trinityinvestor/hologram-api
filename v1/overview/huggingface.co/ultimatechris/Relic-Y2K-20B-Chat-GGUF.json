@@ -1,0 +1,98 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ultimatechris/Relic-Y2K-20B-Chat-GGUF",
+  "revision": "dca3d2a45d69cef671fa5227f47ca6b200228dc1",
+  "manifest": "blake3:229d432ce6de0d0e1352fc9ce51d52c6bf0e6a750c7f723e0dab806d8c5c98c7",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ultimatechris/Relic-Y2K-20B-Chat-GGUF",
+    "readme": "file:README.md@sha256:90c1b7f3ca7b5ac6dea2cc2f33af487f5c73aa90bc2eeaea4b21c480441ce888"
+  },
+  "summary": {
+    "value": "GGUF quantizations of GeneralReasoning/Relic-Y2K-20B-Chat for llama.cpp-compatible runtimes, made with an importance matrix. This repository contains quantized derivatives of the base model.",
+    "source": "file:README.md@sha256:90c1b7f3ca7b5ac6dea2cc2f33af487f5c73aa90bc2eeaea4b21c480441ce888"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 20356438400,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Aion",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "aion",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "GeneralReasoning/Relic-Y2K-20B-Chat"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

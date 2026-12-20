@@ -4,7 +4,7 @@
   "revision": "dcd3fd83fb181622fbc606fbb1709901982a62c2",
   "manifest": "blake3:b4e20071eceac91ab36652ee26ca489decdb9192197f7baaed034e8cee239861",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/XiaomiMiMo/MiMo-V2.6-Flash-RL",
     "readme": "file:README.md@sha256:132596ea76492320f5283756015e3f696f289b87fcf38e4b71602a8c901b0557",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 602,
+      "value": 601,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 188524,
+      "value": 199097,
       "source": "api:downloadsAllTime"
     }
   },
@@ -240,7 +240,7 @@
     "children": {
       "value": {
         "Adapter": 2,
-        "Quantized": 43,
+        "Quantized": 44,
         "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
@@ -248,7 +248,7 @@
     "children_raw": {
       "value": {
         "adapter": 2,
-        "quantized": 43,
+        "quantized": 44,
         "finetune": 5
       },
       "source": "api:childrenModelCount"
@@ -262,6 +262,11 @@
     "providers": {
       "value": [
         {
+          "provider": "deepinfra",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
           "provider": "featherless-ai",
           "status": "live",
           "task": "conversational"
@@ -272,10 +277,10 @@
   },
   "spaces": {
     "value": {
-      "count": 5,
+      "count": 6,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "donaldJJ/llm-vram-calculator",
+        "kdcyberdude/dejaweb",
         "quaedra/best-local-llm-for-your-gpu"
       ]
     },

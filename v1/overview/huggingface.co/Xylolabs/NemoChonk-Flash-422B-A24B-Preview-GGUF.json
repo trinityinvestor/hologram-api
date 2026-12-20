@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF",
+  "revision": "6f2fe695bd807a00a1459a2858bb93d19f4b13ce",
+  "manifest": "blake3:293e8635502e763651e27593f551746452010223cfd0b48ad44a95e237d77cf1",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF",
+    "readme": "file:README.md@sha256:5d4d30c3d98b0fd9924f650586bbc6b1cd7cace13b2fbb5fc9d0db96a97428cf"
+  },
+  "summary": {
+    "value": "Calibrated GGUF quantizations of mistralai/NemoChonk-Flash-422B-A24B-Preview (9f04c09b04). Routed MoE experts span native MXFP4MOE down to imatrix-calibrated IQ1S, while attention, SSM, latent projections, and embeddings stay at Q80 to Q5K.",
+    "source": "file:README.md@sha256:5d4d30c3d98b0fd9924f650586bbc6b1cd7cace13b2fbb5fc9d0db96a97428cf"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 422234747987,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 13968,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

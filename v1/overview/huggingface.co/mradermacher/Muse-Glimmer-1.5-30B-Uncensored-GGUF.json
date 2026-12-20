@@ -1,0 +1,88 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "revision": "831d5a415b1d4e1b1acf63562dca64a862c85149",
+  "manifest": "blake3:73c0e7f4e64d9b28d553a7873344385ec06ae5e51d6cf676c9884896a83797fc",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:be1242147a84cdaa67a765f546ae48d63ff95a47efc29fdad43c06c212b954d7"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:be1242147a84cdaa67a765f546ae48d63ff95a47efc29fdad43c06c212b954d7"
+  },
+  "glance": {
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

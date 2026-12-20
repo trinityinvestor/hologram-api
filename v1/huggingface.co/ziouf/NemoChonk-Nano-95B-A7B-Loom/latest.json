@@ -1,0 +1,99 @@
+{
+ "name": "ziouf/NemoChonk-Nano-95B-A7B-Loom",
+ "substrate": "huggingface.co",
+ "revision": "2312c0a8d07666aa67877d9f3306090225e73284",
+ "manifest": "blake3:aa8f4abb68ea02f78af2efc479f1238a726533b423f701ae9b1bb939c20d0c80",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1800,
+   "hub_etag": "gitsha1:4f92bce5c8ba647944803521b8842b096178efbb",
+   "address": "sha256:8c68740bdcadda55c3fb5bf7063c7318305ffa3ddf8092a9421373e43af91234",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 17954,
+   "hub_etag": "gitsha1:1764a5dbda907ca5f8c7c224291d17f40260767c",
+   "address": "sha256:60db1bc546c7e9818d2d6f51f6f24f3659e22e9ebb413e3157eef491a4c86900",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/README.md"
+  },
+  {
+   "path": "config.json",
+   "size": 141,
+   "hub_etag": "gitsha1:b848844eb503d32fdaaedae520460110f8bb3f22",
+   "address": "sha256:895a179b6b0100645ce33b4b07f89951cb4187c42bf6e8341ecd9dad54605a40",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/config.json"
+  },
+  {
+   "path": "llm_config.json",
+   "size": 5031,
+   "hub_etag": "gitsha1:19c419f537f847c20163008bcb4a782ebe9d53ea",
+   "address": "sha256:bf8953335379cf7fb3625abffd157e4cae6b8ba959334ac077472127a28a3418",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/llm_config.json"
+  },
+  {
+   "path": "model.json",
+   "size": 1395,
+   "hub_etag": "gitsha1:b282c97aa4c0c821da1c757b431ebb6486f62e59",
+   "address": "sha256:a261fc8d6994284a27707ae1aacfb79bcc11f7e4f996d004d93ffb71129dc725",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/model.json"
+  },
+  {
+   "path": "model.json.lock",
+   "size": 1089,
+   "hub_etag": "gitsha1:ab01c8cf1b63bbfea89f801d99f7ace0f7831808",
+   "address": "sha256:e3ed5298364210211f337b08bcd0e2b76bfa333aa021d894cb9506e73404bd32",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/model.json.lock"
+  },
+  {
+   "path": "program/control.loom",
+   "size": 171081,
+   "hub_etag": "gitsha1:48af8968c6bcaaa9ffc9a0cd848df277dbe76818",
+   "address": "sha256:a1cdd34cc1b1f1502321cae54585be05c3df95150f6e999493b195191afd34f9",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/program/control.loom"
+  },
+  {
+   "path": "program/llm.loom",
+   "size": 1999125,
+   "hub_etag": "gitsha1:f4411424369abb8203b14f6d40a2db405ffd9714",
+   "address": "sha256:c89f37e9f6f20f19b5339f021b132d3dbd1703e2b986c046a15d96724bfe36b8",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/program/llm.loom"
+  },
+  {
+   "path": "program/prepare.loom",
+   "size": 7799,
+   "hub_etag": "gitsha1:f4c0f934713073530d77a2f7f979b3a977b2d446",
+   "address": "sha256:7c44e99eb88e0bb6ec74f713d4aad89bda8c973539c27c52b921cfc4fee36bb8",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/program/prepare.loom"
+  },
+  {
+   "path": "program/service.loom",
+   "size": 26042,
+   "hub_etag": "gitsha1:24cf506712889e45d158aebd81d548f897e0b24c",
+   "address": "sha256:5dcd083b26d98f39b3215f9f47b9acfaa08e62df406718cdb92aa0684323f7db",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/program/service.loom"
+  },
+  {
+   "path": "program/storage.loom",
+   "size": 9143,
+   "hub_etag": "gitsha1:f6580bece61a34723e341afaa03764fbf9a39615",
+   "address": "sha256:a6b3b96857e8ec0960522f788164a539d0b5910a5c90fa213e236f6876875a1f",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/program/storage.loom"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 16026891,
+   "address": "sha256:87c014f8b9e45026dc00b09c9765487defa525d9e6b5447f879dc041c70a23f7",
+   "weights": true,
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/tokenizer.json"
+  },
+  {
+   "path": "weights.loom",
+   "size": 121,
+   "hub_etag": "gitsha1:59ee69a146256d1d4dd71f4ad33301ffcee8b0be",
+   "address": "sha256:fb3c96e131283f9f78f45b2fff79bd3b2e86f292e012f1f37d752e15edafc916",
+   "url": "https://huggingface.co/ziouf/NemoChonk-Nano-95B-A7B-Loom/resolve/2312c0a8d07666aa67877d9f3306090225e73284/weights.loom"
+  }
+ ]
+}

@@ -1,9 +1,9 @@
 {
   "format": "hologram.overview/v1",
   "name": "meta-models/Muse-Spark-Open-816B-A42B",
-  "revision": "4c0e167c8b7a18e1dd5ca76763ecb5d53c6a9601",
+  "revision": "a604fa753b672b5dca3304d8648cf756120e29db",
   "addressed": false,
-  "generated": "2026-11-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/meta-models/Muse-Spark-Open-816B-A42B",
     "readme": "file:README.md@sha256:f885ad11e611e04d2d59dbcbaecfe77bacd7603e6af9c0e8c6a4649ebe115fca"
@@ -72,20 +72,92 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-10",
+      "value": "2026-11-18",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 752,
+      "value": 779,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 14663,
+      "value": 26775,
       "source": "api:downloadsAllTime"
     }
   },
   "benchmarks": {
     "value": [
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "overall",
+        "value": 45.43,
+        "date": "2026-11-18",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "finance_agent",
+        "value": 60.66,
+        "date": "2026-11-18",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "emb",
+        "value": 61.98,
+        "date": "2026-11-18",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "terminal_bench_4",
+        "value": 6.57,
+        "date": "2026-11-18",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "vibe_code_bench",
+        "value": 50.46,
+        "date": "2026-11-18",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "code_migration",
+        "value": 25.05,
+        "date": "2026-11-18",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "legal_research",
+        "value": 38.46,
+        "date": "2026-11-18",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "legal_agent_benchmark",
+        "value": 25,
+        "date": "2026-11-18",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "tax_agent_bench",
+        "value": 26.32,
+        "date": "2026-11-18",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
       {
         "dataset": "facebook/mmi",
         "task": "mmi-value",
@@ -199,15 +271,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 26,
-        "Fine tuned": 10
+        "Quantized": 29,
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 26,
-        "finetune": 10
+        "quantized": 29,
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
     }
@@ -227,6 +299,16 @@
           "provider": "baseten",
           "status": "live",
           "task": "conversational"
+        },
+        {
+          "provider": "fireworks-ai",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "nebius",
+          "status": "live",
+          "task": "conversational"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -236,9 +318,9 @@
     "value": {
       "count": 11,
       "top": [
-        "hsinjululu/huggingface-official-benchmark-leaderboards",
-        "quantid/huggingface-official-benchmark-leaderboards",
-        "quantid/measurement-lab"
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "quantid/measurement-lab",
+        "quantid/huggingface-official-benchmark-leaderboards"
       ]
     },
     "source": "api:spaces"

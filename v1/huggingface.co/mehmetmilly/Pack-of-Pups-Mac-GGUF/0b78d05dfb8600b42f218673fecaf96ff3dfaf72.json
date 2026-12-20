@@ -1,0 +1,92 @@
+{
+ "name": "mehmetmilly/Pack-of-Pups-Mac-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "0b78d05dfb8600b42f218673fecaf96ff3dfaf72",
+ "manifest": "blake3:303897bf58372d3d89fa82a2428c601896caf523f5d11077c8ec3d182143b9ae",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1635,
+   "hub_etag": "gitsha1:594fd4b14c3347a2260be2059351456c55a2781c",
+   "address": "sha256:700d002cd357431c5c7c61fbd9abcb699215b7feb1b1fc5ea5482ba73dfd6861",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 9362,
+   "hub_etag": "gitsha1:23a854c90cd393d473a601eed60491ac7dfd5ebc",
+   "address": "sha256:7fec37ed20ba61157bdc914d45fa99bf9cecf641312bf4ee5a9b8cb6fc381112",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 176,
+   "hub_etag": "gitsha1:24406e376571390e2fb6b64000774af1e4bc738c",
+   "address": "sha256:36411ce2548b71b8e3f97cdd7a032079ba54bb33330666a1bd6a83e78f9f03fb",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/SHA256SUMS"
+  },
+  {
+   "path": "bin/pups",
+   "size": 9869,
+   "hub_etag": "gitsha1:f17ba066efa9217289665f57d273ff844bf5ee7b",
+   "address": "sha256:a9b178a5e6ec2ace882988ce2735375efbacb2925948c7b89d62d43b90ddc03c",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/bin/pups"
+  },
+  {
+   "path": "bin/pupsd.py",
+   "size": 11905,
+   "hub_etag": "gitsha1:90030367b881d5d3a42eef97f1ac7cc1296b270d",
+   "address": "sha256:dbde8efa55b9d3855aa5c0278edf4c1640d2ca8e7409145ffbf883d7b3b48515",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/bin/pupsd.py"
+  },
+  {
+   "path": "bin/xmltools.py",
+   "size": 4596,
+   "hub_etag": "gitsha1:cd9b08426601554371f13384143902735b775472",
+   "address": "sha256:9dbd2fba21abf5afa148cedf2e2075db86b78c9053fd6847c7cc286050572839",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/bin/xmltools.py"
+  },
+  {
+   "path": "pack-of-pups-PTQ1_S.gguf",
+   "size": 17131740704,
+   "address": "sha256:865b3c0ac8fb2b0a9d6ad0333a6bac8d2e1aab586f259145505bef232973badd",
+   "weights": true,
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/pack-of-pups-PTQ1_S.gguf"
+  },
+  {
+   "path": "pups-uncensor.gguf",
+   "size": 321376,
+   "address": "sha256:465067a851021f4a5934a57d62d481f8306c94120943a3e696342afbce43c899",
+   "weights": true,
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/pups-uncensor.gguf"
+  },
+  {
+   "path": "runtime/mac-metal-neon-ptq1s.patch",
+   "size": 25406,
+   "hub_etag": "gitsha1:aa729894c727eec2fd853031d7968f3f94f87888",
+   "address": "sha256:b1841c0356bbce672f252a6baf63eae3a32d4374d02f1b61b44dd5c13f4541ca",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/runtime/mac-metal-neon-ptq1s.patch"
+  },
+  {
+   "path": "runtime/prism-llama-cpp-commit.txt",
+   "size": 41,
+   "hub_etag": "gitsha1:a738ece746f74123fd63074311e7d071b4042245",
+   "address": "sha256:71e51a2d5e1d05fa36e5f0a46ce7ec6e2f3a1e4fa06da22c5d32f0679558a2dc",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/runtime/prism-llama-cpp-commit.txt"
+  },
+  {
+   "path": "runtime/uncensor-ablation.patch",
+   "size": 1982,
+   "hub_etag": "gitsha1:915ee83fa06eadd6117dd012dcf5c2273b2a7001",
+   "address": "sha256:af1193d38a6f777c562f68e54ca123662cf9f2c362db151ec9b8c86d8de1bbbf",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/runtime/uncensor-ablation.patch"
+  },
+  {
+   "path": "setup.sh",
+   "size": 3503,
+   "hub_etag": "gitsha1:1c0224c67b16b380ab32e1817259370035cf7ae0",
+   "address": "sha256:492c1fd744e9977fec3ffe92ad8e5bc603dba9b65cedd308a6c351f2ed561921",
+   "url": "https://huggingface.co/mehmetmilly/Pack-of-Pups-Mac-GGUF/resolve/0b78d05dfb8600b42f218673fecaf96ff3dfaf72/setup.sh"
+  }
+ ]
+}

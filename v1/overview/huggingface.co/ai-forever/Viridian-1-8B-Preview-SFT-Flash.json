@@ -1,0 +1,127 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ai-forever/Viridian-1-8B-Preview-SFT-Flash",
+  "revision": "9923e2a00e5a252c8a81f480c9fca2e8ad2b2f30",
+  "manifest": "blake3:34c965b1722e2f718620bb144248d45d2a3d0623166140f346d161d5baa1cf6c",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ai-forever/Viridian-1-8B-Preview-SFT-Flash",
+    "readme": "file:README.md@sha256:2c77e130656ee64485bbfe909f5406328ff1527d380c32e565e2c7304fbef0f7",
+    "config": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1"
+  },
+  "summary": {
+    "value": "Viridian-1-8B (Preview) is a hybrid decoder-only language model designed for fast, efficient inference and long-context processing. It has 8 billion main-model parameters and a 250-million-parameter multi-token prediction (MTP) head for speculative decoding.",
+    "source": "file:README.md@sha256:2c77e130656ee64485bbfe909f5406328ff1527d380c32e565e2c7304fbef0f7"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8351287882,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Viridian Flash",
+      "source": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1#model_type"
+    },
+    "architecture_id": {
+      "value": "viridian_flash",
+      "source": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1#model_type"
+    },
+    "context": {
+      "value": 65536,
+      "source": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "ru"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-14",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-14",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 210,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1#hidden_size"
+    },
+    "heads": {
+      "value": 24,
+      "source": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1#num_attention_heads"
+    },
+    "vocab": {
+      "value": 128256,
+      "source": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1#vocab_size"
+    },
+    "context": {
+      "value": 65536,
+      "source": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:5f255e02448b05f9e178c28c0ed2660d38092f6f8653d1b0608c2124a8cc1fe1#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

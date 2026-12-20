@@ -4,7 +4,7 @@
   "revision": "006f5dcd1393c3add266de40994ba96225e9689d",
   "manifest": "blake3:88cbd3e92371a5f5bcd26ed717b1797f85e96fa59d51f0afbe4ba4d4e702f43e",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct",
     "readme": "file:README.md@sha256:99d1333b680f191e0e6a722d7d634e96c0540c287b9a89f735c208fd42ebb7ac",
@@ -96,7 +96,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4860409,
+      "value": 4882815,
       "source": "api:downloadsAllTime"
     }
   },
@@ -137,19 +137,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 464,
+        "Adapter": 468,
         "Merged": 14,
-        "Quantized": 126,
-        "Fine tuned": 612
+        "Quantized": 129,
+        "drafter": 1,
+        "Fine tuned": 611
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 464,
+        "adapter": 468,
         "merge": 14,
-        "quantized": 126,
-        "finetune": 612
+        "quantized": 129,
+        "drafter": 1,
+        "finetune": 611
       },
       "source": "api:childrenModelCount"
     }
@@ -168,9 +170,9 @@
     "value": {
       "count": 100,
       "top": [
+        "s3raphim/nigeria-aviation-triage",
         "KwabsHug/GameConfigIdea",
-        "krishpotanwar/worldpolicy-v6",
-        "abhinavgautam01/gpu-budget-negotiation-arena"
+        "krishpotanwar/worldpolicy-v6"
       ]
     },
     "source": "api:spaces"

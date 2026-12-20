@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "KarlKinda/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-  "revision": "b0a9078fb3a9086f8aad50c5535ea54dd0e72591",
-  "manifest": "blake3:51c6251c26d347aa8cb592c3076fc58b135264a0cb7738a849d66bd59655546e",
+  "revision": "d583b6ecf6822f6ab81ed575095d8e175e7168e1",
+  "manifest": "blake3:cebbd78f870209a497c91bc51f4314e10004cf06d10dd0736f95dafdcf14502c",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/KarlKinda/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:0a246a84d97d4297e4e3a10163eccaa02f078708ab2ef285d4e077c452836bd1"
+    "readme": "file:README.md@sha256:35c191b6c57ed37abb69d69b047d48cd384cd6623bd472bd58a8d18b59e0519b"
   },
   "summary": {
-    "value": "Q80 GGUF conversion of OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored (directional ablation of meta-models/Muse-Glimmer-1.5-30B), converted with llama.cpp converthftogguf.py.",
-    "source": "file:README.md@sha256:0a246a84d97d4297e4e3a10163eccaa02f078708ab2ef285d4e077c452836bd1"
+    "value": "GGUF quantizations (Q4KM, Q6K, Q80) of OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored (directional ablation of meta-models/Muse-Glimmer-1.5-30B), converted with llama.cpp converthftogguf.py. Q4KM and Q6K were quantized directly from BF16 with llama-quantize (without an imatrix).",
+    "source": "file:README.md@sha256:35c191b6c57ed37abb69d69b047d48cd384cd6623bd472bd58a8d18b59e0519b"
   },
   "glance": {
     "task": {
@@ -78,7 +78,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-19",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
@@ -86,7 +86,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 5153,
       "source": "api:downloadsAllTime"
     }
   }

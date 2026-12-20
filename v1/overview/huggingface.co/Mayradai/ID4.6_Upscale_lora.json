@@ -1,0 +1,66 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Mayradai/ID4.6_Upscale_lora",
+  "revision": "77b2282c12e0a1102a1b9784c17119142e34b9a1",
+  "manifest": "blake3:2fc0c726242ddba36a8f69e66aaf795552b57822d3c78df4330a2a90f7a95266",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Mayradai/ID4.6_Upscale_lora",
+    "readme": "file:README.md@sha256:4981078ed12f7fad113c83fad66bb8170b6d5087db1bc5caf5cf2655ce8a73c8"
+  },
+  "summary": {
+    "value": "An edit LoRA for Ideogram 4.6 dev that restores small, blurry, noisy or JPEG-damaged web images into clean, sharp, high-resolution images. It removes compression blocks and smear and redraws edges, hair, fur, eyes, lashes and scales, while keeping the content and colours of the input.",
+    "source": "file:README.md@sha256:4981078ed12f7fad113c83fad66bb8170b6d5087db1bc5caf5cf2655ce8a73c8"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "ideogram-ai/Ideogram-4.6-dev"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 25,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "meta-models/Muse-Glimmer-1.5-30B-ExecuTorch",
+  "revision": "e290bb1556dce9ffc4d90b19ee819ea3b5ad89f9",
+  "manifest": "blake3:3b176ca45c655250a2128dbd974c9dee0f9d751428757d70b3a92737d1d964a1",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-1.5-30B-ExecuTorch",
+    "readme": "file:README.md@sha256:02125bdb65b03b44a54e13ea9f56318cb1453aa9fc4e8a1c39363ccfc4d4df73"
+  },
+  "summary": {
+    "value": "muse-inference automatically selects and downloads the appropriate checkpoint for your hardware. See the package README for installation, serving, and client examples.",
+    "source": "file:README.md@sha256:02125bdb65b03b44a54e13ea9f56318cb1453aa9fc4e8a1c39363ccfc4d4df73"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-10",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 17050,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

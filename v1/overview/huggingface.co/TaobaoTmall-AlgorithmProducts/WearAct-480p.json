@@ -4,7 +4,7 @@
   "revision": "d2548274eb0c05e4fd96fc7572f617a56b3de994",
   "manifest": "blake3:79d60732d21a833f57adb74f93a9095606bf49d0dd7de5a036b83adaea2f6759",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/TaobaoTmall-AlgorithmProducts/WearAct-480p",
     "readme": "file:README.md@sha256:1547ea2576dff746b337603dcbca02ca35e0ef5a3bd303ec2a878067cc3397cd",
@@ -77,12 +77,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 27,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 195,
+      "value": 481,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

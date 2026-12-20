@@ -4,7 +4,7 @@
   "revision": "c251b63131951406d0febb6c307eba453ef234eb",
   "manifest": "blake3:a0c1556f8aab772f78c7fd13686766c93a07e54f3cfdd818b6e95c7cb85e1404",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/sensenova/SenseNova-Realita-V1.0",
     "readme": "file:README.md@sha256:6fa5b105a4b9d4eba190452cbced371924ed2a848e3dbce04c6a2c830092eeb8"
@@ -47,19 +47,35 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 76,
+      "value": 296,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 164,
+      "value": 732,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 3,
       "top": [
-        "Dagolux2/SenseNova-Realita-demo"
+        "hugging-apps/sensenova-sensenova-realita-v1-0",
+        "Dagolux2/SenseNova-Realita-demo",
+        "WeReCooking/Vidu-S3-SenseNova-Realita-webgpu"
       ]
     },
     "source": "api:spaces"

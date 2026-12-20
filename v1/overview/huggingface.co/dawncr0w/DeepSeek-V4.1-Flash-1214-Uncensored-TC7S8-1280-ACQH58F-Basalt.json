@@ -1,0 +1,97 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dawncr0w/DeepSeek-V4.1-Flash-1214-Uncensored-TC7S8-1280-ACQH58F-Basalt",
+  "revision": "e54dc9ad466c208d15299f9790a68bb57715e047",
+  "manifest": "blake3:7a2a4b5d196160e7199aa5769bb714a254268d1421737102dd5472917e42c78a",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dawncr0w/DeepSeek-V4.1-Flash-1214-Uncensored-TC7S8-1280-ACQH58F-Basalt",
+    "readme": "file:README.md@sha256:9b101532912ab4f7f5b22619499c6a343dd0f94430196e4c4b3b734a45aa47eb"
+  },
+  "summary": {
+    "value": "A 120.57 GB image and text Basalt build of OpenUncensored’s 1214 release. It keeps all 15,360 routed expert identities and trades feed-forward width and precision for less storage and traffic between SSD, RAM and GPU.",
+    "source": "file:README.md@sha256:9b101532912ab4f7f5b22619499c6a343dd0f94430196e4c4b3b734a45aa47eb"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 485268480,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "CLIP",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "clip",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "multilingual",
+        "ko",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4280,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

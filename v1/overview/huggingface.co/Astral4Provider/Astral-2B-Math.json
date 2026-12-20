@@ -1,0 +1,114 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Astral4Provider/Astral-2B-Math",
+  "revision": "765a13e39e7a296c3095eeca49f9d15e18ccbad8",
+  "manifest": "blake3:74520349e45c2624786876b89fbdfe04994386bc9c0559ff37adbd13784fac69",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Astral4Provider/Astral-2B-Math",
+    "readme": "file:README.md@sha256:e0972391ae941ed47d1fb9e628bf9383b5cef35be72a078fcdc00438e0ebf86a",
+    "config": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003"
+  },
+  "summary": {
+    "value": "I got tired of standard instruct models overthinking every single prompt. You ask the base Qwen model \"what is 8x8\" and it writes a 200-token essay debating the nature of multiplication before giving you 64.",
+    "source": "file:README.md@sha256:e0972391ae941ed47d1fb9e628bf9383b5cef35be72a078fcdc00438e0ebf86a"
+  },
+  "glance": {
+    "parameters": {
+      "value": 1942653248,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#max_position_embeddings"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ru",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/Qwen3.5-4B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-11",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-15",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1411,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#hidden_size"
+    },
+    "heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003#vision_config"
+    }
+  }
+}

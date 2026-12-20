@@ -4,7 +4,7 @@
   "revision": "08c8657f02291e11b6f6b63e0e16014f8e748518",
   "manifest": "blake3:9103abccd40b96473ac9b89c8174b6dab00ab04010d88d9f41d16af665af5ed7",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "readme": "file:README.md@sha256:b72b796e4f4c739eca5d0ad360a7679b39118ca7eb64891f7151a527b292c42a",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 5836,
+      "value": 6103,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 912931,
+      "value": 1025858,
       "source": "api:downloadsAllTime"
     }
   },
@@ -474,19 +474,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 23,
-        "Merged": 6,
-        "Quantized": 288,
-        "Fine tuned": 133
+        "Adapter": 27,
+        "Merged": 8,
+        "Quantized": 298,
+        "drafter": 4,
+        "Fine tuned": 126
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 23,
-        "merge": 6,
-        "quantized": 288,
-        "finetune": 133
+        "adapter": 27,
+        "merge": 8,
+        "quantized": 298,
+        "drafter": 4,
+        "finetune": 126
       },
       "source": "api:childrenModelCount"
     }
@@ -500,6 +502,11 @@
       "value": [
         {
           "provider": "baseten",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "cloudflare",
           "status": "live",
           "task": "conversational"
         },
@@ -520,11 +527,6 @@
         },
         {
           "provider": "digitalocean",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
-          "provider": "featherless-ai",
           "status": "live",
           "task": "conversational"
         },
@@ -557,11 +559,6 @@
           "provider": "reka",
           "status": "live",
           "task": "conversational"
-        },
-        {
-          "provider": "together",
-          "status": "live",
-          "task": "conversational"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -569,11 +566,11 @@
   },
   "spaces": {
     "value": {
-      "count": 94,
+      "count": 100,
       "top": [
-        "fastgpu/vram-and-gpu-cost-calculator",
         "VIDraft/AI-Model-Market",
-        "huggingface/inference-providers-setup"
+        "lion-ai/MedClipstral",
+        "fastgpu/vram-and-gpu-cost-calculator"
       ]
     },
     "source": "api:spaces"

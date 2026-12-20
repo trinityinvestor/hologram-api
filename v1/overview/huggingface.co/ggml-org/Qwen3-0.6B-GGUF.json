@@ -1,0 +1,102 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ggml-org/Qwen3-0.6B-GGUF",
+  "revision": "afe8ad3577aa22500b3cd1c880f153b3b0e1cae8",
+  "manifest": "blake3:7d8154cfd02ce01093b5ae1bffad4d6ab42b22e87d9d06b7498d44eb53b9b5c3",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ggml-org/Qwen3-0.6B-GGUF",
+    "readme": "file:README.md@sha256:f5c4763420b919dae90259601230e421bd2b4931a1c7f223735f404106bd2897"
+  },
+  "summary": {
+    "value": "Qwen3-0.6B-GGUF is a 752M Qwen 3 model for text generation by ggml-org, released Apr 2025, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 751632384,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen3-0.6B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-04-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-12",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 24,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 750484,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

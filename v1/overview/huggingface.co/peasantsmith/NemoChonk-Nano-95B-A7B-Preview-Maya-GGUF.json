@@ -1,0 +1,91 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "peasantsmith/NemoChonk-Nano-95B-A7B-Preview-Maya-GGUF",
+  "revision": "89cb2ae0efe74029f0112f2d41bcd91a1a1f5025",
+  "manifest": "blake3:7e46d58da92f621c77c3aabe68f0101e632a886242689220d0bba1d89f86f462",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/peasantsmith/NemoChonk-Nano-95B-A7B-Preview-Maya-GGUF",
+    "readme": "file:README.md@sha256:bb87a9c690db8d8f2beac50f2b3f43662ed023d35950b6e8d274702ac6c6c0f8"
+  },
+  "summary": {
+    "value": "GGUF files of mistralai/NemoChonk-Nano-95B-A7B-Preview, made for Project Maya from Mistral's own release: 95.2B parameters (6.7B active), 1M-token context, text and pictures, with the model's built-in MTP drafting.",
+    "source": "file:README.md@sha256:bb87a9c690db8d8f2beac50f2b3f43662ed023d35950b6e8d274702ac6c6c0f8"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 98533535455,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 79422,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

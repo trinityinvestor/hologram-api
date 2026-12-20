@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "allenai/Olmo-Research-Preview-72B-A4B-Base",
+  "revision": "0dc6c0fd965dec19d996107cff2d6e23f0b28acf",
+  "addressed": false,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/allenai/Olmo-Research-Preview-72B-A4B-Base",
+    "readme": "file:README.md@sha256:56291701c4f65e212f826e6efc3244af6f185d2a06bd47514ba50876161c2391"
+  },
+  "summary": {
+    "value": "This repository holds the research preview of our next Olmo model, as a pre-trained base model. We offer the weights free of charge for non-commercial research until the model's open release in early 2027.",
+    "source": "file:README.md@sha256:56291701c4f65e212f826e6efc3244af6f185d2a06bd47514ba50876161c2391"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 72580476736,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Olmo3moe",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "olmo3moe",
+      "source": "api:config.model_type"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "vllm",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-15",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

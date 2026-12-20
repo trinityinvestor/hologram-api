@@ -4,7 +4,7 @@
   "revision": "8af4eab0f09d09d81cfcaaa5b6e6b85be3ee128a",
   "manifest": "blake3:30b7e8e2e1dd4fac62428e20c5fcab60624eef0bd7e9a1d31c6351889504f4ff",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/bartowski/MiniCPM5-15B-A2.5B-GGUF",
     "readme": "file:README.md@sha256:a6f55431e709da339b14f6596addcb4fbb53cff82bea2d2e27fef770390ed0d9"
@@ -84,12 +84,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 37,
+      "value": 46,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 56068,
+      "value": 87748,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "datasets": {

@@ -3,7 +3,7 @@
   "name": "google/embeddinggemma-biomed",
   "revision": "a25d1dc4e8aa30d1c18f0dec5562e8fdeb08ef56",
   "addressed": false,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/embeddinggemma-biomed",
     "readme": "file:README.md@sha256:0b06bb42c2f1fd7693211ce6806281861a0cc52ca70892b65868c21c41a5e601"
@@ -84,17 +84,18 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 146,
+      "value": 193,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 407,
+      "value": 1133,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Quantized": 5,
         "Fine tuned": 1
       },
@@ -102,6 +103,7 @@
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "quantized": 5,
         "finetune": 1
       },
@@ -120,11 +122,11 @@
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 4,
       "top": [
         "VIDraft/AI-Model-Market",
         "google/embeddinggemma-biomed-path-demo",
-        "google/embeddinggemma-biomed-cxr-classification"
+        "MTEB-BR/leaderboard"
       ]
     },
     "source": "api:spaces"

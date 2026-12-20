@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "wesjos/Anima-SexyFeet-Lora",
+  "revision": "5819d7ee357e57f1ea0bb4b87a030f756a01ccfa",
+  "manifest": "blake3:751d0d4875221ebefc47567f5c3f627318265883ae0730feadbd264a9d7a467e",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/wesjos/Anima-SexyFeet-Lora",
+    "readme": "file:README.md@sha256:0bc16e1c0c6f13a1bf0f12be3654874738acd5f0cad43dc53b57e7e15987c1b9"
+  },
+  "summary": {
+    "value": "Foot-focused composition LoRA for the Anima model family (CircleStone Labs + Comfy Org) .",
+    "source": "file:README.md@sha256:0bc16e1c0c6f13a1bf0f12be3654874738acd5f0cad43dc53b57e7e15987c1b9"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "circlestone-labs/Anima"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 223,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

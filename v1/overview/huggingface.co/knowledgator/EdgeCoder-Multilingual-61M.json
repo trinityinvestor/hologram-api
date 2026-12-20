@@ -4,7 +4,7 @@
   "revision": "d2b4066c768e16b763c0693f6ad474c520ce64e3",
   "manifest": "blake3:d147a59d51b51be1c2aaa8a56954c217ed9cf072ec6b093a22f003afd35dd1f8",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/knowledgator/EdgeCoder-Multilingual-61M",
     "readme": "file:README.md@sha256:e86e28a704290b88b4a7101fa44e59f8f910f209e3629556aadd95b05aa6a6a3",
@@ -129,11 +129,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 43,
+      "value": 48,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4417,
+      "value": 4773,
       "source": "api:downloadsAllTime"
     }
   },
@@ -183,6 +183,16 @@
     "processor": {
       "value": "AutoTokenizer",
       "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "feature-extraction"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
     }
   },
   "papers": {
@@ -199,8 +209,9 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "fastgpu/vram-and-gpu-cost-calculator",
         "knowledgator/reading-between-tokens"
       ]
     },

@@ -1,25 +1,26 @@
 {
   "format": "hologram.overview/v1",
   "name": "freakyskittle/DeepSeek-V4.1-Flash-1214-DERISKED-GGUF",
-  "revision": "aa774f3d9ac533ee98855c963d0b2dc43d1b0b42",
-  "manifest": "blake3:1aff9657dad1ad5532509d2723d105b8ed26e52e10b8fd9dc0a5e761897e4886",
+  "revision": "59826072b7838eb48154cea46568777a0d984677",
+  "manifest": "blake3:c32a085fe763830e28ca87fdd9093190c298b9925d71e870760a5fd8f76c78ec",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/freakyskittle/DeepSeek-V4.1-Flash-1214-DERISKED-GGUF",
-    "readme": "file:README.md@sha256:f040fe82b371b6be46a00bc1737733ac9288b326490af41814af55b10a771a2e"
+    "readme": "file:README.md@sha256:40fa3519f305cf8dc7f3db4444d1624854c93d4a26accbfacc473721b541893e"
   },
   "summary": {
-    "value": "GGUF build of Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8 (revision aa41973) for llama.cpp. Includes the vision projector (mmproj) and the DSpark MTP speculative draft head as separate files.",
-    "source": "file:README.md@sha256:f040fe82b371b6be46a00bc1737733ac9288b326490af41814af55b10a771a2e"
+    "value": "llama.cpp GGUF Ladder of Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8 (revision aa41973, deepseek41 MoE) · 8 Rungs (448.18 GB → 298.13 GB) · Bit-Exact MXFP4 Flagship · 26/26 DERISK attnoutputb Tensors Kept · mmproj-F16 Vision Projector + 3-Stage DSpark MTP Speculative Draft",
+    "source": "file:README.md@sha256:40fa3519f305cf8dc7f3db4444d1624854c93d4a26accbfacc473721b541893e"
   },
   "glance": {
     "task": {
-      "value": "Text generation",
+      "value": "Vision language",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
+        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -51,7 +52,7 @@
       "source": "api:safetensors|gguf"
     },
     "library": {
-      "value": "gguf",
+      "value": "llama.cpp",
       "source": "api:library_name"
     },
     "license": {
@@ -83,15 +84,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-19",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 0,
+      "value": 1,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13434,
+      "value": 24025,
       "source": "api:downloadsAllTime"
     }
   }

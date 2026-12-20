@@ -2,7 +2,7 @@
   "name": "Xylolabs/Sico-GUI-0.8B-GGUF",
   "manifest": "blake3:1c7251b89f575115788737cc0bf46ddf9721f37c8c88aab10da92f4662319e8b",
   "revision": "9630ff667b1bd9c5f33a56e74ac263b3c75d2db1",
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,13 +21,15 @@
       "page": "https://modelscope.cn/models/Xylolabs/Sico-GUI-0.8B-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/Sico-GUI-0.8B-GGUF/resolve/master/",
       "files": 17,
-      "identical": 14,
+      "identical": 12,
       "weights": 10,
       "weights_identical": 10,
       "missing": [
         ".gitattributes",
         "MANIFEST",
-        "README.md"
+        "README.md",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

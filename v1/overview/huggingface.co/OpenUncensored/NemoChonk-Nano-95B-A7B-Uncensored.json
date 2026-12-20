@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
-  "revision": "541ca7db5c66d9a4576f6f4afaf0ed1a1a5997c7",
-  "manifest": "blake3:28950d27b491936e75cbaa1206e81519e9d661328697a544b7075a9e567166cc",
+  "revision": "a9a8737274d631c15ac299a433ce5ef3253b661c",
+  "manifest": "blake3:3c6954cdc8532691e0c6e5a13c0044aac4d14dd5bd137e18722b5b680a129858",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
-    "readme": "file:README.md@sha256:fcff369b103e9e999cb440dc7bbdaef2119be41c970714fff5ee788a70344542"
+    "readme": "file:README.md@sha256:ba315b470c9e4ccf88dc43ac6726b5c047439ea2488983bab0a9d63dfb199c00"
   },
   "summary": {
     "value": "mistralai/NemoChonk-Nano-95B-A7B-Preview (Mistral 5 Nano Preview: 95.2B total, 6.7B active, 1M context, text and image input, MXFP4 experts) with its refusals removed by directional ablation, on its release day.",
-    "source": "file:README.md@sha256:fcff369b103e9e999cb440dc7bbdaef2119be41c970714fff5ee788a70344542"
+    "source": "file:README.md@sha256:ba315b470c9e4ccf88dc43ac6726b5c047439ea2488983bab0a9d63dfb199c00"
   },
   "glance": {
     "task": {
@@ -69,15 +69,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-19",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 78,
+      "value": 91,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 464,
+      "value": 1412,
       "source": "api:downloadsAllTime"
     }
   },
@@ -85,14 +85,16 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 20
+        "Quantized": 23,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 20
+        "quantized": 23,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

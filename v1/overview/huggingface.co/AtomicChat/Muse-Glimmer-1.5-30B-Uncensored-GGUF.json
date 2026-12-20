@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-  "revision": "bf8fdd74c85fb5203b6e015733f1a7621be8ac7d",
-  "manifest": "blake3:26b1f90e7b9b39f3111a8cbef78af6fc505d7689106d09828871a3a8543eb87d",
+  "revision": "8ef2a4b676103e8541a885c86f28203a9b0e49d4",
+  "manifest": "blake3:014dac43a2c7091c9b46c4b0d0bc621fa2e16b6558cb21e8be0765d617d11447",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:442bbafac3db1971e48f530ae09522e17e24112014c6aec51f795d38fba87403"
+    "readme": "file:README.md@sha256:bbf23a5a001c1c80f8623a0d7dbbf62173358b95c5dcdfba2835d16a528384c5"
   },
   "summary": {
-    "value": "First experimental build. The refusal-direction edit is baked into every quantized file below, at the same quant levels as the standard release; the low-bit IQ files and Q2K use the same importance matrix as the standard files.",
-    "source": "file:README.md@sha256:442bbafac3db1971e48f530ae09522e17e24112014c6aec51f795d38fba87403"
+    "value": "Updated build (19 December 2026). The refusal direction is now taken at residual row 32 from English harmful and harmless prompts and applied identically to every writer at strength 1.1; the first build used per-layer directions at strength 1.0 and still refused at reasoning effort xhigh (Atomic Chat’s Extra High).",
+    "source": "file:README.md@sha256:bbf23a5a001c1c80f8623a0d7dbbf62173358b95c5dcdfba2835d16a528384c5"
   },
   "glance": {
     "task": {
@@ -82,12 +82,35 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 117,
+      "value": 380,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 58407,
       "source": "api:downloadsAllTime"
     }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

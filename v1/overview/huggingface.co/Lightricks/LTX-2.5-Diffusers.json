@@ -1,16 +1,16 @@
 {
   "format": "hologram.overview/v1",
   "name": "Lightricks/LTX-2.5-Diffusers",
-  "revision": "4791a1100e0cf97f7ed5c55c12dd71dce13f9dd3",
+  "revision": "6c8059af7e66620e0c6bab3237cd591e2fdf61b7",
   "addressed": false,
-  "generated": "2026-11-04",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/Lightricks/LTX-2.5-Diffusers",
-    "readme": "file:README.md@sha256:093a3550e07cd6b8fa437f34b7f7ccf83d7e7e3109d58f9573ece7f40bfe4acb"
+    "readme": "file:README.md@sha256:c2d21780f400ad06132b413d09769e3a5709f926af908df0984ec95834a50733"
   },
   "summary": {
     "value": "LTX-2.5 is an open world model with open weights, built for local execution and fine-tuning. Its established use is generating synchronized, high-fidelity video and audio from text, image, and video inputs; applicability to emerging domains such as robotics and physical AI is developing.",
-    "source": "file:README.md@sha256:093a3550e07cd6b8fa437f34b7f7ccf83d7e7e3109d58f9573ece7f40bfe4acb"
+    "source": "file:README.md@sha256:c2d21780f400ad06132b413d09769e3a5709f926af908df0984ec95834a50733"
   },
   "glance": {
     "task": {
@@ -71,28 +71,32 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-10-22",
+      "value": "2026-11-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 125,
+      "value": 206,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 167100,
+      "value": 239257,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 3
+        "Adapter": 1,
+        "Quantized": 3,
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 3
+        "adapter": 1,
+        "quantized": 3,
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
@@ -114,8 +118,8 @@
       "count": 100,
       "top": [
         "Lightricks/LTX-2.5",
-        "fastgpu/vram-and-gpu-cost-calculator",
-        "WepeNerd/ltx-ripple-demo"
+        "WepeNerd/ltx-ripple-demo",
+        "Upsampler/ltx-2-5"
       ]
     },
     "source": "api:spaces"

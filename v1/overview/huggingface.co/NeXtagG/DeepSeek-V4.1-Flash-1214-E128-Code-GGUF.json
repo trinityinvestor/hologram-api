@@ -1,0 +1,88 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "NeXtagG/DeepSeek-V4.1-Flash-1214-E128-Code-GGUF",
+  "revision": "3bd7f81641db884899237143448b410a44e7d647",
+  "manifest": "blake3:09aab22ba3c78d0c7bfe23482ccee88834d71d8044e61ed3d530fa3f86b72dec",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/NeXtagG/DeepSeek-V4.1-Flash-1214-E128-Code-GGUF",
+    "readme": "file:README.md@sha256:d0abd71b505d28cc4bdfa2d4be0b155bf1967a7da0aee458753bc06c782c31e0"
+  },
+  "summary": {
+    "value": "DeepSeek-V4.1-Flash-1214 in Unsloth's UD-IQ1M GGUF with the routed experts cut from 384 to 128 per layer.",
+    "source": "file:README.md@sha256:d0abd71b505d28cc4bdfa2d4be0b155bf1967a7da0aee458753bc06c782c31e0"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 386054328944,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 41",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek41",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

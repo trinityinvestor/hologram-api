@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Plebestrian/Swift-Qwen4-35B-A3B-abliterated-GSQ-RCO-D8H-GGUF",
-  "revision": "4ff7732f4c3266938ef07c122728fbac573c7328",
-  "manifest": "blake3:52d645f44996f2ff25f27ad35f977a8386c98a8da070650457ee72086bd5eee5",
+  "revision": "ed45163fece59efee3cd7b1149217932bce7b262",
+  "manifest": "blake3:cae51f05204384ab7d59d1af3d47e1aebeb759794897e7a5047797ee77a1ab29",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/Plebestrian/Swift-Qwen4-35B-A3B-abliterated-GSQ-RCO-D8H-GGUF",
-    "readme": "file:README.md@sha256:4f9e210d288cd841eb10bc4853413b3cae58049052373e2754e9fb3d4b11d897"
+    "readme": "file:README.md@sha256:738c614360c4226f822b6159516a7d6aaf40754449b1dd1b04afd1dcb9852620"
   },
   "summary": {
     "value": "This is SC117's abliterated Swift GSQ-RCO IQ3S with its dense layers, output head and MTP layer replaced by Q80. Those Q80 tensors carry the same abliteration, applied to the original BF16 weights.",
-    "source": "file:README.md@sha256:4f9e210d288cd841eb10bc4853413b3cae58049052373e2754e9fb3d4b11d897"
+    "source": "file:README.md@sha256:738c614360c4226f822b6159516a7d6aaf40754449b1dd1b04afd1dcb9852620"
   },
   "glance": {
     "parameters": {
@@ -55,7 +55,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-17",
+      "value": "2026-12-19",
       "source": "api:lastModified"
     },
     "likes": {
@@ -63,7 +63,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 1678,
       "source": "api:downloadsAllTime"
     }
   }

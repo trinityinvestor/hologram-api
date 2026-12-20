@@ -1,0 +1,260 @@
+{
+ "name": "jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming",
+ "substrate": "huggingface.co",
+ "revision": "69518f43c8bfc522496966c0b1e453db6f3bf215",
+ "manifest": "blake3:49313b97deba16d078c299e458d7e6e29210e15fc261a5895f1f9d75133e8ce9",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1917,
+   "hub_etag": "gitsha1:9caf5622e833af13a88787fc6c66061d72e58b3a",
+   "address": "sha256:97d178f3a79ebd5c1d5042fc02329fa0a9e3e4c0633196726d95a7903bc6b0f6",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/.gitattributes"
+  },
+  {
+   "path": "Inkling-2-Mini-DSpark.gguf",
+   "size": 749371936,
+   "address": "sha256:8f3d411614a980281825f9c648f025a2a28e9138e397d347c10aa7c028ab636e",
+   "weights": true,
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/Inkling-2-Mini-DSpark.gguf"
+  },
+  {
+   "path": "Majorana-1-Aurora-WSP-v3.gguf",
+   "size": 6321417440,
+   "address": "sha256:a09304bd2c0abbb3ead7910f12b5a2cc1f2f192697fe21088b9c3699ff82bc06",
+   "weights": true,
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/Majorana-1-Aurora-WSP-v3.gguf"
+  },
+  {
+   "path": "README.md",
+   "size": 7722,
+   "hub_etag": "gitsha1:8dba777c0d6f8fe8adef7283108ada046d5e1dff",
+   "address": "sha256:ca0693ff176e129e79cd9e197d72f5711598dfa9c5e33943f68a095c5723c784",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/README.md"
+  },
+  {
+   "path": "adapters/wsp_quant_bfcl.gguf",
+   "size": 12200000,
+   "address": "sha256:18a557e01985da541b2ccf6b34a26e453bc5655c2ff358fdeee1844838dbc56a",
+   "weights": true,
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/adapters/wsp_quant_bfcl.gguf"
+  },
+  {
+   "path": "adapters/wsp_v2_surgical.gguf",
+   "size": 8946752,
+   "address": "sha256:3b1e4f2dc87c6229a80b501904884793c688281caf4b348e5176058fafedc925",
+   "weights": true,
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/adapters/wsp_v2_surgical.gguf"
+  },
+  {
+   "path": "adapters/wsp_v3_effort_iso.gguf",
+   "size": 9760064,
+   "address": "sha256:f6d8e98e0e91e8bf32e3b8cef84248a6ab6da79b7f32effa8892cf41856bd03f",
+   "weights": true,
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/adapters/wsp_v3_effort_iso.gguf"
+  },
+  {
+   "path": "adapters/wsp_v3_strict_eff09.gguf",
+   "size": 9760064,
+   "address": "sha256:3c9f56e487e7e95cfaf08dde98858c4fecc2a5f3cd88a4186a54b6f3bb590796",
+   "weights": true,
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/adapters/wsp_v3_strict_eff09.gguf"
+  },
+  {
+   "path": "benchmarks/audit_majorana1_aurora.json",
+   "size": 8824,
+   "hub_etag": "gitsha1:e4cb65e680ee852fb3675ad54dacb543728353fd",
+   "address": "sha256:5554f54506374776e6ae3bc89493c6f7944a16ffcd4780e554495a9e4444d1af",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/audit_majorana1_aurora.json"
+  },
+  {
+   "path": "benchmarks/audit_majorana1_aurora_wsp.json",
+   "size": 8735,
+   "hub_etag": "gitsha1:5dcb49c0dce5e4c63a6a3324c9d2db386cd9d3ff",
+   "address": "sha256:2a127d23208e68dd7bb28e4dafc9544bfb91ad11a56a2f7719343513d674dd82",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/audit_majorana1_aurora_wsp.json"
+  },
+  {
+   "path": "benchmarks/audit_majorana1_aurora_wsp_q2k.json",
+   "size": 3416,
+   "hub_etag": "gitsha1:06dfa289354670383a8699439b377b354828c2ab",
+   "address": "sha256:fd00a9f6c227207823d8048dc2e56dbacfc7720c7b88991c962e70cae067d14b",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/audit_majorana1_aurora_wsp_q2k.json"
+  },
+  {
+   "path": "benchmarks/audit_majorana1_aurora_wsp_v2.json",
+   "size": 8353,
+   "hub_etag": "gitsha1:49f2c3022bf37d777ffe466f3bd6363cebd5d53f",
+   "address": "sha256:d50db6468e1d8d40528099f5ef2e6d66f3bc024737750bc3433b9082c8e05241",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/audit_majorana1_aurora_wsp_v2.json"
+  },
+  {
+   "path": "benchmarks/audit_majorana1_aurora_wsp_v3.json",
+   "size": 8359,
+   "hub_etag": "gitsha1:4ae8b0919b9b37cf2a8dc72b1d2035711f3696d2",
+   "address": "sha256:faae5fbdba1335c83ab2f7691e359410ed2de8b5390a8c51f2f758c969084015",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/audit_majorana1_aurora_wsp_v3.json"
+  },
+  {
+   "path": "benchmarks/audit_majorana1_stock.json",
+   "size": 9155,
+   "hub_etag": "gitsha1:a7336f7e2af6f4343a08e34e250a3ab27a3e2875",
+   "address": "sha256:acd13a3db3de74dfa2c3319987c6e4f2ca71bb289295ff3303bd8dc0cc0c7153",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/audit_majorana1_stock.json"
+  },
+  {
+   "path": "benchmarks/aurora_scale_sweep.json",
+   "size": 2070,
+   "hub_etag": "gitsha1:be3c1ca1757c1d40e21d671597936b4a36eca945",
+   "address": "sha256:959d1993385d6efacb787f64f56c2d6fbb1ed372a2753669a2ef61027c9af3e2",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/aurora_scale_sweep.json"
+  },
+  {
+   "path": "benchmarks/majorana_site_atlas.json",
+   "size": 62005,
+   "hub_etag": "gitsha1:03812c0c5fe82ab815a6b6d71264e089bbd3afb3",
+   "address": "sha256:f1dee3fe9674c91081b95ba6cb69486ae6743b0b1ff52ebba536cc153b71b51f",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/majorana_site_atlas.json"
+  },
+  {
+   "path": "benchmarks/pareto_sweep_v3.json",
+   "size": 3845,
+   "hub_etag": "gitsha1:d7b51030800f1e31a719484612edc5f0939947ee",
+   "address": "sha256:cc71ad3005efff2ac82022df2cce4df80458fa77481ca8fd7de7d3940556d6d4",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/pareto_sweep_v3.json"
+  },
+  {
+   "path": "benchmarks/standalone_parity_v3.json",
+   "size": 1621,
+   "hub_etag": "gitsha1:6e18ad22ffece230d669d3151eb2a73e34415771",
+   "address": "sha256:30f1ca2a60710eb058961a264359adccfdf91a8f4fe6050c5b7f07d66bccc8fb",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/standalone_parity_v3.json"
+  },
+  {
+   "path": "benchmarks/wsp_v3_orthogonality.json",
+   "size": 1217,
+   "hub_etag": "gitsha1:86338cc18c74887bb505c860c8902a398b527a5d",
+   "address": "sha256:12d18f725ffad2e61937d2d26225013a479b98b297942e971f51b7c59a587ebf",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/benchmarks/wsp_v3_orthogonality.json"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 6868,
+   "hub_etag": "gitsha1:cae99e08917fe3d9ff21551a7c9a835981c69032",
+   "address": "sha256:53a9035f3255945704b5857657cfb00c1165090c0641c4f782a0cbf268cc16dc",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 2722,
+   "hub_etag": "gitsha1:e6c170c3fb666c50e3b509493b6b7a8f948b7d15",
+   "address": "sha256:a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 98,
+   "hub_etag": "gitsha1:1b5d49d129001d2be58c2f254bfae3221eab6d96",
+   "address": "sha256:a08737c07a65a8fdf69f7cf086576210e5aad4b241437090b26d7b0c4f7905f7",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/generation_config.json"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 123,
+   "hub_etag": "gitsha1:a7b8d08a2249d549b170b7841ac38d275adb99a3",
+   "address": "sha256:91d81dd1709498febb0a71027fbc62805400d23d26c9fb617dbcd90d2a5b8f32",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/requirements.txt"
+  },
+  {
+   "path": "scripts/audit_majorana_arm.py",
+   "size": 30246,
+   "hub_etag": "gitsha1:8bf23df22b82892e23cf95350b912c4442f266ef",
+   "address": "sha256:c89098ba3a508b0b546f608f0baf4501a91f0efdcae03fd02011b83cb9546a74",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/audit_majorana_arm.py"
+  },
+  {
+   "path": "scripts/build_majorana_hybrid.py",
+   "size": 15310,
+   "hub_etag": "gitsha1:523199ffbdaceffeac6118c8e065d9e9558ca19c",
+   "address": "sha256:d26ed77eadbee80458fe5f8c5421858ca725fffa8208dc5fe4d2d15d699e3351",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/build_majorana_hybrid.py"
+  },
+  {
+   "path": "scripts/build_majorana_wsp_v3.py",
+   "size": 10001,
+   "hub_etag": "gitsha1:a480726b1592f2f2957127957e2223e655be36d5",
+   "address": "sha256:7a5aff4e50a1df0d488a1c7fe9c269e27153b8a0cb14c2a4831b1d799b3f86d7",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/build_majorana_wsp_v3.py"
+  },
+  {
+   "path": "scripts/capture_majorana_receptors_v3.py",
+   "size": 22264,
+   "hub_etag": "gitsha1:1d60a9b9f94fe87e901ba836547418ecb75460f3",
+   "address": "sha256:7b38e6197758b14ad6019b886cb2b0ff5f9ff2aa118af941d52201bcb68cb648",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/capture_majorana_receptors_v3.py"
+  },
+  {
+   "path": "scripts/export_standard_gguf.py",
+   "size": 12366,
+   "hub_etag": "gitsha1:2134d485599a58ee6bf86647b199b3b24bdb6df5",
+   "address": "sha256:ac00b0bd8d995d57820c965249df8e2f359504d5b16eade0b1f14bc74a86be3f",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/export_standard_gguf.py"
+  },
+  {
+   "path": "scripts/majorana_common.py",
+   "size": 7474,
+   "hub_etag": "gitsha1:214343c861dc2eaf4f203eb2a6d2c9b84bfb739a",
+   "address": "sha256:ce56844d401abba574506b775484b5fcd992c27f674c6600915f3a877434e7cc",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/majorana_common.py"
+  },
+  {
+   "path": "scripts/majorana_decode_utils.py",
+   "size": 5539,
+   "hub_etag": "gitsha1:cf74038ff43801d3438fc99deba74c66a3e4e177",
+   "address": "sha256:2afd8147295bbf883a4513af6a626d34096db928a791070cea3626516d29f167",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/majorana_decode_utils.py"
+  },
+  {
+   "path": "scripts/sweep_aurora_scale.py",
+   "size": 9094,
+   "hub_etag": "gitsha1:21f798c85f715d7268956fe349f744aa8457eb76",
+   "address": "sha256:6fc127f7ef869c54673960904ffa81ae72d74c2aa7bd01a9eee153f92fb45458",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/sweep_aurora_scale.py"
+  },
+  {
+   "path": "scripts/sweep_majorana_pareto_v3.py",
+   "size": 9977,
+   "hub_etag": "gitsha1:fc0712119c5dbe92e5a52bf229c053db0500ab78",
+   "address": "sha256:dc77124eb5d1267906ce190aa209b091e8b1104847cadd6aa8fcf94e47cc32d4",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/sweep_majorana_pareto_v3.py"
+  },
+  {
+   "path": "scripts/upload_majorana_aurora_to_hf.py",
+   "size": 22384,
+   "hub_etag": "gitsha1:dd26c56c4e0f564cd069b736acec620ae9bb29fe",
+   "address": "sha256:06f4e85f3f8982e5726527a5d08813de27f3feb7dd14703704b2c184e8067ade",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/upload_majorana_aurora_to_hf.py"
+  },
+  {
+   "path": "scripts/verify_standalone_parity.py",
+   "size": 5053,
+   "hub_etag": "gitsha1:1ef6dcf1bf97125d634eb0f03fde68233683a568",
+   "address": "sha256:aa49e94015d345270a5fa265437232c85d663660b5be86a161302dd20a0e5a31",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/scripts/verify_standalone_parity.py"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 529,
+   "hub_etag": "gitsha1:e4fe9735b528be1c630eb832d655fc8c4c2c309f",
+   "address": "sha256:c16f44b3594563d82743ddb0417a2be1bfe3e2000dfad2da4b8f32554593e1a0",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/special_tokens_map.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 13235,
+   "hub_etag": "gitsha1:abf8fb60451e6c33d2cfa3c4dfab9f8c1e7516aa",
+   "address": "sha256:bf09342d285139fd37ce10c70878af1d52cb390e9901e10248654293a80ee636",
+   "url": "https://huggingface.co/jstarks/Majorana-1-Aurora-R1-Weight-Space-Programming/resolve/69518f43c8bfc522496966c0b1e453db6f3bf215/tokenizer_config.json"
+  }
+ ]
+}

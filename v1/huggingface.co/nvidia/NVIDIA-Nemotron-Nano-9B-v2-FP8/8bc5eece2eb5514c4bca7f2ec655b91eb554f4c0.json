@@ -1,0 +1,267 @@
+{
+ "name": "nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8",
+ "substrate": "huggingface.co",
+ "revision": "8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0",
+ "manifest": "blake3:e2b4fb99af8378b4a14e510ed8a1eb4ab645d96a2a4ba7bc9be43f5691fe66e1",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1570,
+   "hub_etag": "gitsha1:52373fe24473b1aa44333d318f578ae6bf04b49b",
+   "address": "sha256:34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 47090,
+   "hub_etag": "gitsha1:91f060928faa04a52ab1159176302291d7cdb75b",
+   "address": "sha256:4cdf0f8c7f37c7d6993b3f857ae6997e55663fce8170eb4b8274d6ed198f7689",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/README.md"
+  },
+  {
+   "path": "bias.md",
+   "size": 2277,
+   "hub_etag": "gitsha1:d0cd503b450369f98b4a7a52144352fe2408bba5",
+   "address": "sha256:b05b89b2fb9a19c0fc11574fc9a419bf67934396e8180c116a76c21c2db00e32",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/bias.md"
+  },
+  {
+   "path": "config.json",
+   "size": 1592,
+   "hub_etag": "gitsha1:45cece0020cb2169ccc5e468efc37a870f0aa10a",
+   "address": "sha256:fd99da9f62cb950ebd3766c29fd27a09f2543af915ce0b55b9b18e787519fcd1",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/config.json"
+  },
+  {
+   "path": "configuration_nemotron_h.py",
+   "size": 12176,
+   "hub_etag": "gitsha1:2b5c451b4a36e39ed50ed9a73026d4fc655d47d2",
+   "address": "sha256:18186204622431c336a7c2813a80f0d37937dde962b8aebddf24caf5bffa03f7",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/configuration_nemotron_h.py"
+  },
+  {
+   "path": "explainability.md",
+   "size": 2635,
+   "hub_etag": "gitsha1:08fb95eee0b193110d723308b2707096afb1450c",
+   "address": "sha256:86c80984e2fd6d02d8618909f63ff7efc166d2c6be6cb1a91125b950aea642e4",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/explainability.md"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 158,
+   "hub_etag": "gitsha1:5b46e661e3d33c20107e61c43d6c91fa1f1a225a",
+   "address": "sha256:dc3497ad1a44de1dd3956dc21b5fa527888f4e99d36f8dcebcdeb8b83f5969d9",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/generation_config.json"
+  },
+  {
+   "path": "hf_quant_config.json",
+   "size": 2298,
+   "hub_etag": "gitsha1:73a3fad938e3d98767717d31e8aa01d67864c30c",
+   "address": "sha256:3de0866ff58ba5f0b90dd1fc4fa4a9439886261d18fd799910c0dfc20f49eb4a",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/hf_quant_config.json"
+  },
+  {
+   "path": "model-00001-of-00010.json",
+   "size": 10556,
+   "hub_etag": "gitsha1:e0bc1453ecd7801b26e9983e628c703fa8c10330",
+   "address": "sha256:4c58bfc9b813041432295b89a7d8106274b002befcbe650b2d7ce54b4582f65f",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00001-of-00010.json"
+  },
+  {
+   "path": "model-00001-of-00010.safetensors",
+   "size": 3936657352,
+   "address": "sha256:372cf29ea70cc082e6981518a576161db835800d5333590258d9f008a13965f4",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00001-of-00010.safetensors"
+  },
+  {
+   "path": "model-00002-of-00010.json",
+   "size": 23103,
+   "hub_etag": "gitsha1:70da23e574717757141eb83f1e57d8b5a946ef85",
+   "address": "sha256:0747b49ae4fb639e8c5ee6227a1411f1fe70df3657a8e4bcf6c819a82976b600",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00002-of-00010.json"
+  },
+  {
+   "path": "model-00002-of-00010.safetensors",
+   "size": 3998312472,
+   "address": "sha256:a99c4d759dd69943155847dc22aed5561e26d49647026c1ccb75044d79a3b220",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00002-of-00010.safetensors"
+  },
+  {
+   "path": "model-00003-of-00010.json",
+   "size": 14084,
+   "hub_etag": "gitsha1:2df17f968a9ff13dcc082fe19e27c30966038220",
+   "address": "sha256:9e3434df1b3efe1716df62b45e19ce618a3bbf4359e9bb1b3cca35bd3c2f719c",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00003-of-00010.json"
+  },
+  {
+   "path": "model-00003-of-00010.safetensors",
+   "size": 2350123904,
+   "address": "sha256:5475758e3b7ee6eb60d9f7e077864b431507a75d47042b94287f74356be2ab22",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00003-of-00010.safetensors"
+  },
+  {
+   "path": "model-00004-of-00010.json",
+   "size": 73,
+   "hub_etag": "gitsha1:35d41539914701bee76061efaea8676496aa77cd",
+   "address": "sha256:b71b4aaac906028ddb774624422c2c41154e905c02b44568722a36a3bc6417f0",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00004-of-00010.json"
+  },
+  {
+   "path": "model-00004-of-00010.safetensors",
+   "size": 40,
+   "address": "sha256:60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00004-of-00010.safetensors"
+  },
+  {
+   "path": "model-00005-of-00010.json",
+   "size": 73,
+   "hub_etag": "gitsha1:35d41539914701bee76061efaea8676496aa77cd",
+   "address": "sha256:b71b4aaac906028ddb774624422c2c41154e905c02b44568722a36a3bc6417f0",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00005-of-00010.json"
+  },
+  {
+   "path": "model-00005-of-00010.safetensors",
+   "size": 40,
+   "address": "sha256:60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00005-of-00010.safetensors"
+  },
+  {
+   "path": "model-00006-of-00010.json",
+   "size": 73,
+   "hub_etag": "gitsha1:35d41539914701bee76061efaea8676496aa77cd",
+   "address": "sha256:b71b4aaac906028ddb774624422c2c41154e905c02b44568722a36a3bc6417f0",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00006-of-00010.json"
+  },
+  {
+   "path": "model-00006-of-00010.safetensors",
+   "size": 40,
+   "address": "sha256:60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00006-of-00010.safetensors"
+  },
+  {
+   "path": "model-00007-of-00010.json",
+   "size": 73,
+   "hub_etag": "gitsha1:35d41539914701bee76061efaea8676496aa77cd",
+   "address": "sha256:b71b4aaac906028ddb774624422c2c41154e905c02b44568722a36a3bc6417f0",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00007-of-00010.json"
+  },
+  {
+   "path": "model-00007-of-00010.safetensors",
+   "size": 40,
+   "address": "sha256:60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00007-of-00010.safetensors"
+  },
+  {
+   "path": "model-00008-of-00010.json",
+   "size": 73,
+   "hub_etag": "gitsha1:35d41539914701bee76061efaea8676496aa77cd",
+   "address": "sha256:b71b4aaac906028ddb774624422c2c41154e905c02b44568722a36a3bc6417f0",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00008-of-00010.json"
+  },
+  {
+   "path": "model-00008-of-00010.safetensors",
+   "size": 40,
+   "address": "sha256:60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00008-of-00010.safetensors"
+  },
+  {
+   "path": "model-00009-of-00010.json",
+   "size": 73,
+   "hub_etag": "gitsha1:35d41539914701bee76061efaea8676496aa77cd",
+   "address": "sha256:b71b4aaac906028ddb774624422c2c41154e905c02b44568722a36a3bc6417f0",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00009-of-00010.json"
+  },
+  {
+   "path": "model-00009-of-00010.safetensors",
+   "size": 40,
+   "address": "sha256:60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00009-of-00010.safetensors"
+  },
+  {
+   "path": "model-00010-of-00010.json",
+   "size": 73,
+   "hub_etag": "gitsha1:35d41539914701bee76061efaea8676496aa77cd",
+   "address": "sha256:b71b4aaac906028ddb774624422c2c41154e905c02b44568722a36a3bc6417f0",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00010-of-00010.json"
+  },
+  {
+   "path": "model-00010-of-00010.safetensors",
+   "size": 40,
+   "address": "sha256:60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model-00010-of-00010.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 47572,
+   "hub_etag": "gitsha1:089f7c940ddb89cf0edc29d6e3f3666664706c39",
+   "address": "sha256:515db11b599c937027c4a92530737fa1d7b18d53205fe8ca52ab88ce6bf84ace",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/model.safetensors.index.json"
+  },
+  {
+   "path": "modeling_nemotron_h.py",
+   "size": 78798,
+   "hub_etag": "gitsha1:e0e8bade6d66d0659d851b23bd79e90de93e6b3c",
+   "address": "sha256:2331c34d6f99d233fd55cc79f689c229c93074eb74cefd539e3774f5a316a351",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/modeling_nemotron_h.py"
+  },
+  {
+   "path": "nemotron_toolcall_parser_no_streaming.py",
+   "size": 3723,
+   "hub_etag": "gitsha1:3d2fb8f5d0e38bbcf2f024e7734b0f4abd12bb96",
+   "address": "sha256:5dda26a379b7de9b98c628ff615c2c97803923541de46b226fb880d26a93fe9f",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/nemotron_toolcall_parser_no_streaming.py"
+  },
+  {
+   "path": "nemotron_toolcall_parser_streaming.py",
+   "size": 21296,
+   "hub_etag": "gitsha1:3f3188829d00fdb595130a4bac4f181362a51623",
+   "address": "sha256:33846c2fbeadef906a35ee85e83175afb2f9953bbe65da1d3450c447d5241554",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/nemotron_toolcall_parser_streaming.py"
+  },
+  {
+   "path": "privacy.md",
+   "size": 2297,
+   "hub_etag": "gitsha1:6c70ca8315dc47b6d81e1d85f9fba9855cfc225a",
+   "address": "sha256:e579636ac2435e6fa0dae07dfade4f728f0547fa6ea3cecb1035bba7a17c1bb6",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/privacy.md"
+  },
+  {
+   "path": "safety.md",
+   "size": 2119,
+   "hub_etag": "gitsha1:63cf147e4f9379dd2fa3e265b896994d9d0f57ec",
+   "address": "sha256:3470de9e93bfc7a958ab0cc440f99d0b6eb6331bf857747fd18d6674021a97fd",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/safety.md"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 422,
+   "hub_etag": "gitsha1:48f887e5f25bd8bbef22fcada4a251ee67042aa4",
+   "address": "sha256:2a4d2e7403546286e5d75f5b6b3c197490be67fb1e2118e5c60ad5c26e6668b1",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/special_tokens_map.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 17078330,
+   "address": "sha256:3277c00fe5fb3963b3cb7c07b7f183722d2af4d775a4aea7cfb3684d7cccbc2f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 181327,
+   "hub_etag": "gitsha1:b85dc770e1b67cb21781d15aca5577ddf2aee31b",
+   "address": "sha256:f424a7be664368d5f9d775e8f89cfb023a9a826ad4e1a8be5fb0421a32f4c679",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-FP8/resolve/8bc5eece2eb5514c4bca7f2ec655b91eb554f4c0/tokenizer_config.json"
+  }
+ ]
+}

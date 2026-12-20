@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "harness-hub/Qwen4-35B-A3B-pi-adapted-GGUF",
+  "revision": "116267717257bdf6e771d005fe033cba0e4fcf7b",
+  "manifest": "blake3:b1256f73755af48dbf259d7b3305ae647c971997b15cc53a66d37d92b457092c",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/harness-hub/Qwen4-35B-A3B-pi-adapted-GGUF",
+    "readme": "file:README.md@sha256:11fec8db369cd938e72ef4d922986d9b85e7dc87009660764e6da4b5e0d49fc2"
+  },
+  "summary": {
+    "value": "The GGUF version of harness-hub/Qwen4-35B-A3B-pi-adapted, a LoRA adapter trained with reinforcement learning inside pi on Qwen/Qwen4-35B-A3B, merged into the base weights for llama.cpp. One file works at every reasoning effort: low, high and xhigh.",
+    "source": "file:README.md@sha256:11fec8db369cd938e72ef4d922986d9b85e7dc87009660764e6da4b5e0d49fc2"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 6881280,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "harness-hub/Qwen4-35B-A3B-pi-adapted"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1308,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "trl-lib/trl-recipes"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "68377bdc18a2ffec8a0533fef03b1c513a4dd49d",
   "manifest": "blake3:6e5596f103178f0790d6c3de295caa6d3409d405d259ee47dffc35f19cdea33a",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/byt5-small",
     "readme": "file:README.md@sha256:6daea4f59e1a86e7db0a44c488651130cfd39c3b92cf63eead46db865bdabaed",
@@ -156,7 +156,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 31588630,
+      "value": 31605918,
       "source": "api:downloadsAllTime"
     }
   },
@@ -186,16 +186,16 @@
     "children": {
       "value": {
         "Adapter": 10,
-        "Quantized": 12,
-        "Fine tuned": 354
+        "Quantized": 15,
+        "Fine tuned": 357
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 10,
-        "quantized": 12,
-        "finetune": 354
+        "quantized": 15,
+        "finetune": 357
       },
       "source": "api:childrenModelCount"
     }
@@ -237,7 +237,7 @@
   },
   "spaces": {
     "value": {
-      "count": 39,
+      "count": 41,
       "top": [
         "AIGText/GlyphControl",
         "yhavinga/dutch-tokenizer-arena",

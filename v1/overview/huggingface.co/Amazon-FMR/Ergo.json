@@ -4,7 +4,7 @@
   "revision": "6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
   "manifest": "blake3:a69a6cec27368bdd5340755cda903b841d95520429a4af7016637a29bca020d1",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/Amazon-FMR/Ergo",
     "readme": "file:README.md@sha256:0e247a6b066f34a3b5372bd020c21df321e1582943f6bc4e479ae3a403eb130d",
@@ -98,11 +98,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 3073,
+      "value": 3353,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 48112,
+      "value": 73533,
       "source": "api:downloadsAllTime"
     }
   },
@@ -287,16 +287,16 @@
     "children": {
       "value": {
         "Adapter": 3,
-        "Quantized": 35,
-        "Fine tuned": 21
+        "Quantized": 39,
+        "Fine tuned": 23
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 3,
-        "quantized": 35,
-        "finetune": 21
+        "quantized": 39,
+        "finetune": 23
       },
       "source": "api:childrenModelCount"
     }
@@ -318,11 +318,6 @@
           "task": "conversational"
         },
         {
-          "provider": "featherless-ai",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
           "provider": "reka",
           "status": "live",
           "task": "conversational"
@@ -335,8 +330,8 @@
     "value": {
       "count": 12,
       "top": [
-        "fastgpu/vram-and-gpu-cost-calculator",
         "VIDraft/AI-Model-Market",
+        "fastgpu/vram-and-gpu-cost-calculator",
         "Metric-AI/ArmBench-LLM"
       ]
     },

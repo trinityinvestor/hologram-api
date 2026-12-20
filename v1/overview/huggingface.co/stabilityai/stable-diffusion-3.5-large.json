@@ -1,16 +1,16 @@
 {
   "format": "hologram.overview/v1",
   "name": "stabilityai/stable-diffusion-3.5-large",
-  "revision": "ceddf0a7fdf2064ea28e2213e3b84e4afa170a0f",
+  "revision": "371acb7e6e7999a3f8b9e17e4582105f3633a0ef",
   "addressed": false,
-  "generated": "2026-11-28",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/stabilityai/stable-diffusion-3.5-large",
-    "readme": "file:README.md@sha256:619cc1bd60df78aad1485c2c9dd53999b024ada1b9d5b484bce493594ed3c483"
+    "readme": "file:README.md@sha256:a088cbd8d1dce9a5e9036743f1d3585e521ba7b071acadf91ab21a8c91e3acac"
   },
   "summary": {
     "value": "Stable Diffusion 3.5 Large is a Multimodal Diffusion Transformer (MMDiT) text-to-image model that features improved performance in image quality, typography, complex prompt understanding, and resource-efficiency.",
-    "source": "file:README.md@sha256:619cc1bd60df78aad1485c2c9dd53999b024ada1b9d5b484bce493594ed3c483"
+    "source": "file:README.md@sha256:a088cbd8d1dce9a5e9036743f1d3585e521ba7b071acadf91ab21a8c91e3acac"
   },
   "glance": {
     "task": {
@@ -63,34 +63,34 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2024-10-22",
+      "value": "2026-12-10",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 4267,
+      "value": 3959,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2680105,
+      "value": 2701112,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 405,
+        "Adapter": 406,
         "Merged": 4,
         "Quantized": 12,
-        "Fine tuned": 43
+        "Fine tuned": 44
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 405,
+        "adapter": 406,
         "merge": 4,
         "quantized": 12,
-        "finetune": 43
+        "finetune": 44
       },
       "source": "api:childrenModelCount"
     }
@@ -99,7 +99,7 @@
     "providers": {
       "value": [
         {
-          "provider": "replicate",
+          "provider": "fal-ai",
           "status": "live",
           "task": "text-to-image"
         }
@@ -124,8 +124,8 @@
       "count": 100,
       "top": [
         "Lakonik/pi-H3",
-        "Dekonstruktio/Fluxus",
-        "Fyodtidtxixgoc/h3fast"
+        "gabrielpor/pi-H3ROS",
+        "baka999/pi-H3"
       ]
     },
     "source": "api:spaces"

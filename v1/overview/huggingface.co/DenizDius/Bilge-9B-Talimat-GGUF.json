@@ -1,0 +1,110 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "DenizDius/Bilge-9B-Talimat-GGUF",
+  "revision": "b06c16a4132bde0f6ac1590ce9cfa961065c9555",
+  "manifest": "blake3:db522602874b85a815dc5d4f01230db225a04f4b8b5ccc41ee18b0e9c10f612c",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/DenizDius/Bilge-9B-Talimat-GGUF",
+    "readme": "file:README.md@sha256:4ffb70c540f7cd0ee0e4acf3fc6e6ba987c9a9d1b1e037f495a533fce55d919d"
+  },
+  "summary": {
+    "value": "Bu depo, Bilge-9B-base üzerine kurulmuş, Türkçe öncelikli bir sohbet ve talimat (instruct) modeli olan Bilge-9B-Talimat'ın GGUF dosyalarını içerir. Nicemleme Türkçe bir önem matrisi (imatrix) ile yapılmıştır; her nicemleme BF16'ya karşı ölçülmüştür ve dosyalar Ollama ile LM Studio'da doğrudan açılır.",
+    "source": "file:README.md@sha256:4ffb70c540f7cd0ee0e4acf3fc6e6ba987c9a9d1b1e037f495a533fce55d919d"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9031693312,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "tr",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "BILGEM-AI/Bilge-9B-base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-13",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6190,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "AlicanKiraz0/Turkce-Atlas-Instruct",
+      "MarulAI/Marul-SFT-TR",
+      "serhatkagans/turkish-chat-sft-v4",
+      "cisimcik/turkish-chat-max-25k",
+      "allenai/tulu-3-sft-mixture",
+      "HuggingFaceTB/smoltalk2",
+      "barandinho/turkish-reasoning-distilled-sft",
+      "ituperceptron/turkish-math-186k"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

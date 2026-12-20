@@ -4,7 +4,7 @@
   "revision": "c708407f9d2b4df658f2543d9132b62bb7221df4",
   "manifest": "blake3:41c5e1614c2582d4e9136df2463560ac44becfe0fa4d92794497205545da60ec",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/SoMarkAI/OXR-1.0",
     "readme": "file:README.md@sha256:a3241e175099ea57a4491be25cce8e965945889e41ed25c3c01911fd17a2236f",
@@ -48,11 +48,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 187,
+      "value": 189,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8040,
+      "value": 8478,
       "source": "api:downloadsAllTime"
     }
   },
@@ -156,6 +156,54 @@
         "verified": false
       },
       {
+        "dataset": "PaddlePaddle/Real5-OmniDocBench",
+        "task": "overall",
+        "value": 86.59,
+        "date": "2026-12-15T10:19:52.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench"
+      },
+      {
+        "dataset": "PaddlePaddle/Real5-OmniDocBench",
+        "task": "scanning",
+        "value": 93.35,
+        "date": "2026-12-15T10:19:52.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench"
+      },
+      {
+        "dataset": "PaddlePaddle/Real5-OmniDocBench",
+        "task": "warping",
+        "value": 85.45,
+        "date": "2026-12-15T10:19:52.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench"
+      },
+      {
+        "dataset": "PaddlePaddle/Real5-OmniDocBench",
+        "task": "screen_photography",
+        "value": 87.01,
+        "date": "2026-12-15T10:19:52.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench"
+      },
+      {
+        "dataset": "PaddlePaddle/Real5-OmniDocBench",
+        "task": "illumination",
+        "value": 90.45,
+        "date": "2026-12-15T10:19:52.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench"
+      },
+      {
+        "dataset": "PaddlePaddle/Real5-OmniDocBench",
+        "task": "skew",
+        "value": 76.71,
+        "date": "2026-12-15T10:19:52.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench"
+      },
+      {
         "dataset": "datalab-to/omni_parse_bench",
         "task": "headline_v1",
         "value": 84.81,
@@ -198,14 +246,14 @@
     "children": {
       "value": {
         "Quantized": 4,
-        "Fine tuned": 4
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 4,
-        "finetune": 4
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
@@ -214,8 +262,8 @@
     "value": {
       "count": 6,
       "top": [
-        "quantid/huggingface-official-benchmark-leaderboards",
         "quantid/measurement-lab",
+        "quantid/huggingface-official-benchmark-leaderboards",
         "hsinjululu/huggingface-official-benchmark-leaderboards"
       ]
     },

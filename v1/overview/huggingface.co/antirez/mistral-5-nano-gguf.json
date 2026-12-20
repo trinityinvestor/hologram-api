@@ -1,0 +1,87 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "antirez/mistral-5-nano-gguf",
+  "revision": "f945e289c70ea361978573377000f3b740b55923",
+  "manifest": "blake3:28480ce8b58748745562a49d7b4de6aee4d10d61365b7061c4f6d05a579c12ee",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/antirez/mistral-5-nano-gguf",
+    "readme": "file:README.md@sha256:ed2bc5c7f1c70d99f44efb9b4c386b6199b0e8bdfb45717d1518e497cba43f79"
+  },
+  "summary": {
+    "value": "These are conversions of NemoChonk-Nano-95B-A7B-Preview for DwarfStar. Each file contains the language model, its MTP predictor and the matching BF16 image encoder.",
+    "source": "file:README.md@sha256:ed2bc5c7f1c70d99f44efb9b4c386b6199b0e8bdfb45717d1518e497cba43f79"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 98492739295,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Mistral 5",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "mistral5",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 9059,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ecogpt/dualdet-v3-9b",
+  "revision": "6dcbd4103af63df7f14a3d9e655ee3a311fdf222",
+  "manifest": "blake3:8899afa05a3e507241dd98d0d9f6cd2d7b223563f6e5235685dde1367a0ed3b6",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ecogpt/dualdet-v3-9b",
+    "readme": "file:README.md@sha256:45f3646ad6b6065f00a4ee2ec992ef5104e4348c305c8e7aa72f4b19f91038de"
+  },
+  "summary": {
+    "value": "DualDet-v3-9B is a 9B dense (9B total / 9B active backbone) multi-head AI-text detector fine-tuned from Qwen/Qwen3.5-9B-Base (Apache-2.0) by Karsten Palmer (@karsten-ml) for EcoGPT.",
+    "source": "file:README.md@sha256:45f3646ad6b6065f00a4ee2ec992ef5104e4348c305c8e7aa72f4b19f91038de"
+  },
+  "glance": {
+    "task": {
+      "value": "Text classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Qwen/Qwen3.5-9B-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 22,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Merged": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "merge": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/dualdet-v3-9b"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

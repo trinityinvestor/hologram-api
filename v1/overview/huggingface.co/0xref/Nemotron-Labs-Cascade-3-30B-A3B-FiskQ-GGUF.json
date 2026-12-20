@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF",
+  "revision": "133f1a41ba61bbb1cbda9b83c60eee3c2a082bbd",
+  "manifest": "blake3:6fef1c3310ed495561ea9385dd7c289bee9a6aff60add9692beea0d846fb8b71",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF",
+    "readme": "file:README.md@sha256:671b736803e93f6abc89594665c16793535fb08ddf9f8ab47258424354d51d6a"
+  },
+  "summary": {
+    "value": "FiskQ (Fisher-Knapsack Quantization) V11+ stock-GGUF release for nvidia/Nemotron-Labs-Cascade-3-30B-A3B (31.6B total / 3B active hybrid Mamba-2 + MoE + NoPE Attention).",
+    "source": "file:README.md@sha256:671b736803e93f6abc89594665c16793535fb08ddf9f8ab47258424354d51d6a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 31577940288,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemotron H MoE",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemotron_h_moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

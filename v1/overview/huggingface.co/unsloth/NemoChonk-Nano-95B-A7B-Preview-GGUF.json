@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-  "revision": "165c61b8bdc765783d26dd2f4b9f93697c8f1b2a",
-  "manifest": "blake3:e429d379d0f4eb389694c58aedb2a6d7a5851afdd041de602dc79f729f437d25",
+  "revision": "230bd63684ec5070de38c6feecec8ce2767de429",
+  "manifest": "blake3:431a953ead416323d7497a4db1ad58e89e5ed9ff39406e3c46fcd85aa7c44ae1",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-    "readme": "file:README.md@sha256:9fe62fe427e802c8ec2bec27b2a8483fa669ddc158423898c7ddff4b945c3d92"
+    "readme": "file:README.md@sha256:a40351d5d332178c615e02d19de08f0203945e2766550616a433c417a32125b6"
   },
   "summary": {
     "value": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.",
-    "source": "file:README.md@sha256:9fe62fe427e802c8ec2bec27b2a8483fa669ddc158423898c7ddff4b945c3d92"
+    "source": "file:README.md@sha256:a40351d5d332178c615e02d19de08f0203945e2766550616a433c417a32125b6"
   },
   "glance": {
     "parameters": {
@@ -113,24 +113,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 198,
+      "value": 293,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 480233,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 1
+        "Adapter": 1,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 1
+        "adapter": 1,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }

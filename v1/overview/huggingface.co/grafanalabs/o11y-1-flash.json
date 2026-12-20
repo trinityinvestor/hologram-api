@@ -4,7 +4,7 @@
   "revision": "fa9d1604b16a9f6bbbca0604132d75925a3a186c",
   "manifest": "blake3:acb8e13fb34b15c66225d3a39eb83cddc7cfb37a722108a88ed5fce8322dd814",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/grafanalabs/o11y-1-flash",
     "readme": "file:README.md@sha256:0a6bbd38c72da9e1d370fda8d3a97e615ea416a0c5ff0df6cb5c7c4f45f333f9",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 24,
+      "value": 47,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 108,
+      "value": 699,
       "source": "api:downloadsAllTime"
     }
   },
@@ -132,13 +132,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 5
+        "Quantized": 10,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 5
+        "quantized": 10,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

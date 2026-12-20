@@ -1,18 +1,18 @@
 {
   "name": "Maincode/Matilda-Quokka-1-40B-GGUF",
-  "manifest": "blake3:ece9a3720fb0d7b6d4f548947d9daa7687fa1b8663d0831152a5e36d039c0643",
-  "revision": "a27738fa65078b80bf9552382112de9618192afa",
-  "checked": "2026-12-19",
+  "manifest": "blake3:3ce76573f758fa289c5eacaf1b6b1dbea02188b71097fbd1095c7e358dfc0544",
+  "revision": "8a41c348536515879b00948fb1b3367a90ad74bb",
+  "checked": "2026-12-20",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Maincode/Matilda-Quokka-1-40B-GGUF",
       "page": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B-GGUF",
-      "files": 10,
-      "identical": 10,
-      "weights": 5,
-      "weights_identical": 5
+      "files": 15,
+      "identical": 15,
+      "weights": 10,
+      "weights_identical": 10
     },
     {
       "kind": "modelscope.cn",
@@ -20,15 +20,19 @@
       "repo": "Maincode/Matilda-Quokka-1-40B-GGUF",
       "page": "https://modelscope.cn/models/Maincode/Matilda-Quokka-1-40B-GGUF",
       "resolve": "https://modelscope.cn/models/Maincode/Matilda-Quokka-1-40B-GGUF/resolve/master/",
-      "files": 10,
-      "identical": 6,
-      "weights": 5,
+      "files": 15,
+      "identical": 7,
+      "weights": 10,
       "weights_identical": 4,
       "missing": [
         ".gitattributes",
-        "Matilda-Quokka-1-40B-mmproj-F16.gguf",
-        "README.md",
-        "llama.cpp/0001-quokka-architecture.patch"
+        "Matilda-Quokka-1-40B-IQ2_M.gguf",
+        "Matilda-Quokka-1-40B-IQ3_XXS.gguf",
+        "Matilda-Quokka-1-40B-IQ4_XS.gguf",
+        "Matilda-Quokka-1-40B-Q3_K_M.gguf",
+        "Matilda-Quokka-1-40B-Q4_K_M.gguf",
+        "Matilda-Quokka-1-40B-Q4_K_S.gguf",
+        "README.md"
       ]
     }
   ]

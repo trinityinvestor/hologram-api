@@ -4,7 +4,7 @@
   "revision": "7ffa9a043d54d1be65afb281eddf0ffbe629385b",
   "manifest": "blake3:612922215a19a7e9d5de894bb92730758df3a5538bf9a0ee6cd44482cae8438f",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/openai/privacy-filter",
     "readme": "file:README.md@sha256:48318ff48819858192dbb59f106dd709c3017e447bcc540807df66840a03a695",
@@ -85,11 +85,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1849,
+      "value": 1859,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2343827,
+      "value": 2374439,
       "source": "api:downloadsAllTime"
     }
   },
@@ -136,7 +136,7 @@
       "value": {
         "Adapter": 3,
         "Quantized": 11,
-        "Fine tuned": 58
+        "Fine tuned": 59
       },
       "source": "api:childrenModelCount"
     },
@@ -144,7 +144,7 @@
       "value": {
         "adapter": 3,
         "quantized": 11,
-        "finetune": 58
+        "finetune": 59
       },
       "source": "api:childrenModelCount"
     }
@@ -163,9 +163,9 @@
     "value": {
       "count": 44,
       "top": [
-        "newmean-ai/pii-leaderboard",
-        "kalyan-ks/PII-Zero-Benchmark",
-        "openai/privacy-filter"
+        "openai/privacy-filter",
+        "webml-community/privacy-filter-webgpu",
+        "ysharma/OPF-Image-Anonymizer"
       ]
     },
     "source": "api:spaces"

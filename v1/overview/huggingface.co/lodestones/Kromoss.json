@@ -4,7 +4,7 @@
   "revision": "6aa0ae3503a073dc1b23d506a188972cc3cb8972",
   "manifest": "blake3:bd20a4ae14215e37f233e6beb5fa3776b67d7dba79c22c12aba93042b1d24cf6",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/lodestones/Kromoss",
     "readme": "file:README.md@sha256:d66e41e146fc2e140a815368cce648685761bb9edc6d36c611175d60fbccc603"
@@ -79,35 +79,37 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 467,
+      "value": 475,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 115971,
+      "value": 126463,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Merged": 2,
         "Quantized": 3,
-        "Fine tuned": 3
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "merge": 2,
         "quantized": 3,
-        "finetune": 3
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 8,
+      "count": 9,
       "top": [
         "Tas112/moss-sft-kromoss",
         "hugging-apps/kromoss",

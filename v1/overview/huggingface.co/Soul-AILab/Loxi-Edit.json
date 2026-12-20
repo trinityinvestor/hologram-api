@@ -1,0 +1,95 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Soul-AILab/Loxi-Edit",
+  "revision": "e1b108f9da487a4a7cc8cf5b11abf4964e7c7825",
+  "manifest": "blake3:85a39c6b8228cff142001c9a9064f56e2aceb3fa5605f034046f18090c6d9c8a",
+  "addressed": true,
+  "generated": "2026-12-20",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Soul-AILab/Loxi-Edit",
+    "readme": "file:README.md@sha256:afa211d3fe4df7a35331caac635103364621c12d8fe888fc812f121433a5cf7c"
+  },
+  "summary": {
+    "value": "Dingcheng Zhen&#42;✉ · Qian Qiao&#42; · Bo Hu&#42; · Tan Yu&#42; · Xinsheng Wang✉",
+    "source": "file:README.md@sha256:afa211d3fe4df7a35331caac635103364621c12d8fe888fc812f121433a5cf7c"
+  },
+  "glance": {
+    "task": {
+      "value": "video-to-video",
+      "source": "api:pipeline_tag"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Wan-AI/Wan2.1-T2V-1.3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-07",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 21,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.12697",
+        "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+        "first_author": "Dingcheng Zhen",
+        "authors": 5,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/loxi-edit"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

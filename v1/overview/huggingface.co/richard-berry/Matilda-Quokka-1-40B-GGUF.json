@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "richard-berry/Matilda-Quokka-1-40B-GGUF",
-  "revision": "c2324281ac962a3e6119cc4812b53aafdac98b9e",
-  "manifest": "blake3:1478348920950ce66edfc080be2c0f9550d2efe00112e3e709b84da0e9e48f72",
+  "revision": "0f2ebf6dccf5cc8272b29bfd61f7b77f9515a08d",
+  "manifest": "blake3:d3f1e9babbf61c7edb9ffe8aaf766a1f0f4dd0ae1684da90bbb053d295018683",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "provenance": {
     "api": "https://huggingface.co/api/models/richard-berry/Matilda-Quokka-1-40B-GGUF",
     "readme": "file:README.md@sha256:ef58e040d1f8504ce8f8d60ca065d8f5f2da7bcbcb3b8bcc7de8d961a5517614"
@@ -14,6 +14,26 @@
     "source": "file:README.md@sha256:ef58e040d1f8504ce8f8d60ca065d8f5f2da7bcbcb3b8bcc7de8d961a5517614"
   },
   "glance": {
+    "parameters": {
+      "value": 39098816256,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Quokka",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "quokka",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
     "license": {
       "value": {
         "id": "apache-2.0",
@@ -37,7 +57,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-18",
+      "value": "2026-12-19",
       "source": "api:lastModified"
     },
     "likes": {
