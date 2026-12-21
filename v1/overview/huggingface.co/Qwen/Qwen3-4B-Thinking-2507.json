@@ -4,7 +4,7 @@
   "revision": "768f209d9ea81521153ed38c47d515654e938aea",
   "manifest": "blake3:468e6a876f8a7e207bf457c3cf29fc92eb966cfd8cd0a138343ddf2e3017cafb",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-4B-Thinking-2507",
     "readme": "file:README.md@sha256:6a608c737decd22569edf9609499d142021a65e942999890704a880bc804d163",
@@ -81,7 +81,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8471330,
+      "value": 8521280,
       "source": "api:downloadsAllTime"
     }
   },
@@ -151,19 +151,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 79,
+        "Adapter": 80,
         "Merged": 28,
-        "Quantized": 156,
-        "Fine tuned": 286
+        "Quantized": 162,
+        "Fine tuned": 287
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 79,
+        "adapter": 80,
         "merge": 28,
-        "quantized": 156,
-        "finetune": 286
+        "quantized": 162,
+        "finetune": 287
       },
       "source": "api:childrenModelCount"
     }
@@ -192,11 +192,11 @@
   },
   "spaces": {
     "value": {
-      "count": 66,
+      "count": 69,
       "top": [
+        "quaedra/best-local-llm-for-your-gpu",
         "tomg-group-umd/lm-watermarking",
-        "dqy08/InfoLens1",
-        "prithivMLmods/NAVA-Text-to-Video"
+        "dqy08/InfoLens1"
       ]
     },
     "source": "api:spaces"

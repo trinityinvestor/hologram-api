@@ -4,7 +4,7 @@
   "revision": "5eb144179a02acc5e5ba31e748d22b0cf3e303b0",
   "manifest": "blake3:8faff7eab3880187ceaef1c50571d037f83089b97dc9beaeea658ac86e0b98a2",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-ASR-0.6B",
     "readme": "file:README.md@sha256:5058416891bc47a2051557765997e8c42f8eb78a0e33c3e775bd17d4b0ba4d50",
@@ -69,11 +69,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 405,
+      "value": 410,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 10184456,
+      "value": 10237764,
       "source": "api:downloadsAllTime"
     }
   },
@@ -165,17 +165,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 10,
-        "Quantized": 116,
-        "Fine tuned": 125
+        "Adapter": 12,
+        "Quantized": 122,
+        "drafter": 2,
+        "Fine tuned": 133
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 10,
-        "quantized": 116,
-        "finetune": 125
+        "adapter": 12,
+        "quantized": 122,
+        "drafter": 2,
+        "finetune": 133
       },
       "source": "api:childrenModelCount"
     }
@@ -211,11 +213,11 @@
   },
   "spaces": {
     "value": {
-      "count": 40,
+      "count": 39,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "elmresearchcenter/open_universal_arabic_asr_leaderboard",
-        "msalhab96/open_universal_arabic_asr_leaderboard_all"
+        "hlevring/Qwen3-ASR",
+        "elmresearchcenter/open_universal_arabic_asr_leaderboard"
       ]
     },
     "source": "api:spaces"

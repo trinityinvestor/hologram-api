@@ -1,0 +1,158 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED",
+  "revision": "c6984a50ec99d2e5b8f0de56842b9ac90f1d4abf",
+  "manifest": "blake3:34df4160c2e5436babac94f4e10967d24d02abc3f40529e7d40b909e5111a6f9",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED",
+    "readme": "file:README.md@sha256:1380f2e92752a067ea4197d2975747b5a9fb236f45df09f254e8ae0ecfcf7fd4",
+    "config": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a"
+  },
+  "summary": {
+    "value": "An OBLITERATED (capability-preserving directional refusal removal + native to=self reasoning & tool-calling LoRA polish) release of meta-models/Muse-Glimmer-1.5-30B, distributed in standard merged BF16 safetensors (56 GB, 13 shards), Q80 GGUF (29.6 GB), and imatrix-guided Q4KM GGUF (17.3 GB, Q6K output head &…",
+    "source": "file:README.md@sha256:1380f2e92752a067ea4197d2975747b5a9fb236f45df09f254e8ae0ecfcf7fd4"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 29776626688,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#model_type"
+    },
+    "architecture_id": {
+      "value": "muse_glimmer",
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 44,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 23457,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 52,
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 6656,
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 202048,
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "muse_glimmer_vision",
+      "source": "file:config.json@sha256:e1938bb8698d770fd1e95a13ce80749efaf920d5a4da1ddeb2c37f17bac8172a#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

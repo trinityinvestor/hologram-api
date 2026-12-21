@@ -1,0 +1,84 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OSMIA/OSM-IA-Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO",
+  "revision": "e6834125981870c1894e4a67ba72d9154bd72489",
+  "manifest": "blake3:3dd5da7d3510aa142b2c054276e6e55da227e04cef12b5b57cd93292816ae0d6",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OSMIA/OSM-IA-Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO",
+    "readme": "file:README.md@sha256:fa886ea2bdce066436bf3d98ecf7bd3589c6606361acf37b3981b52b7c15f1c5"
+  },
+  "summary": {
+    "value": "We ran both Q5KM variants on the same 300 questions. Each score counts correct final answers on the indicated subset.",
+    "source": "file:README.md@sha256:fa886ea2bdce066436bf3d98ecf7bd3589c6606361acf37b3981b52b7c15f1c5"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 20480458752,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 223,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

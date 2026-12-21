@@ -4,7 +4,7 @@
   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
   "manifest": "blake3:022819d71430fe54cd6e5e2c3bb28746fe24d0a1e7d5c79f0fcf66e29112c629",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507",
     "readme": "file:README.md@sha256:8e3dd0c3b5b11897cc71092ccfe517bb7a9783479baa3665aad73c8d1a2041cd",
@@ -77,11 +77,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1090,
+      "value": 1107,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 83937063,
+      "value": 84310290,
       "source": "api:downloadsAllTime"
     }
   },
@@ -143,19 +143,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 5990,
+        "Adapter": 6066,
         "Merged": 42,
-        "Quantized": 451,
-        "Fine tuned": 2982
+        "Quantized": 476,
+        "drafter": 144,
+        "Fine tuned": 2873
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 5990,
+        "adapter": 6066,
         "merge": 42,
-        "quantized": 451,
-        "finetune": 2982
+        "quantized": 476,
+        "drafter": 144,
+        "finetune": 2873
       },
       "source": "api:childrenModelCount"
     }
@@ -186,9 +188,9 @@
     "value": {
       "count": 100,
       "top": [
-        "Efficient-Large-Model/SANA-Video-2.5",
         "VIDraft/AI-Model-Market",
-        "jalesfeva/qwen3-gsm8k-wc"
+        "Efficient-Large-Model/SANA-Video-2.5",
+        "embedl/hfviewer"
       ]
     },
     "source": "api:spaces"

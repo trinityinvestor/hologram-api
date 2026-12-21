@@ -1,0 +1,145 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Simplepotat/NemoChonk-Nano-95B-A7B-Preview-Derisked-GGUF",
+  "revision": "1187f1eb354e5d1e852b6ff2c922eed2fd9b29f1",
+  "manifest": "blake3:b5ef4d5ec6876d76d4038da89228061e2e1a30cab181c2a86446bfc86ef83c86",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Simplepotat/NemoChonk-Nano-95B-A7B-Preview-Derisked-GGUF",
+    "readme": "file:README.md@sha256:f32938aa5a637e79d8c1c18f7dfae5f114ce235dd6d7396ce999d53aad740990"
+  },
+  "summary": {
+    "value": "UD-Q4KXL and UD-Q8KXL quants of Blackfrost-Research/NemoChonk-Nano-95B-A7B-Preview-Derisked for use with llama.cpp, created using the same tensor recipes, importance matrix, and chat template as unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF.",
+    "source": "file:README.md@sha256:f32938aa5a637e79d8c1c18f7dfae5f114ce235dd6d7396ce999d53aad740990"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "pt",
+        "it",
+        "ja",
+        "ko",
+        "ru",
+        "zh",
+        "ar",
+        "fa",
+        "id",
+        "ms",
+        "ne",
+        "pl",
+        "ro",
+        "sr",
+        "sv",
+        "tr",
+        "uk",
+        "vi",
+        "hi",
+        "bn",
+        "bg",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "et",
+        "fi",
+        "el",
+        "hu",
+        "ga",
+        "lv",
+        "lt",
+        "mt",
+        "sk",
+        "sl",
+        "th",
+        "he",
+        "ta",
+        "te",
+        "kn",
+        "ml",
+        "mr",
+        "gu",
+        "ur",
+        "or"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Blackfrost-Research/NemoChonk-Nano-95B-A7B-Preview-Derisked"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 733,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
   "manifest": "blake3:2f14bb17827b20749e3e4884df3e3b7c995b739f519304d1d618d4a8802444a1",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.5-2B",
     "readme": "file:README.md@sha256:c0e83a849c776e6fa843d011f023132d942a0f0140d903205bf1c363adad2275",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 522,
+      "value": 534,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 27213979,
+      "value": 27810540,
       "source": "api:downloadsAllTime"
     }
   },
@@ -359,19 +359,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 522,
-        "Merged": 5,
-        "Quantized": 413,
-        "Fine tuned": 951
+        "Adapter": 805,
+        "Merged": 6,
+        "Quantized": 440,
+        "drafter": 5,
+        "Fine tuned": 1013
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 522,
-        "merge": 5,
-        "quantized": 413,
-        "finetune": 951
+        "adapter": 805,
+        "merge": 6,
+        "quantized": 440,
+        "drafter": 5,
+        "finetune": 1013
       },
       "source": "api:childrenModelCount"
     }
@@ -390,9 +392,9 @@
     "value": {
       "count": 100,
       "top": [
-        "trl-lib/trl-recipes",
         "pliny-the-prompter/obliteratus",
-        "RioShiina/ImageGen"
+        "VIDraft/AI-Model-Market",
+        "trl-lib/trl-recipes"
       ]
     },
     "source": "api:spaces"

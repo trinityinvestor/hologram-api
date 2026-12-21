@@ -1,0 +1,73 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
+  "revision": "9f56485e736b8e870e18080de768a59cece2dfae",
+  "manifest": "blake3:385ecab32fc4bd183d4e973bfbf3adc533c9c5896e6c002cf193d07adbe8aae4",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
+    "readme": "file:README.md@sha256:595805555400f45b8377d9f160eb62a126db93f2ccc7ce8d436c78548cd0c3b0"
+  },
+  "summary": {
+    "value": "One .basalt file for Basalt. Experts are the SC117 abliterated IQ3S GGUF, packed with the official Basalt MTP, vision, and profile sections.",
+    "source": "file:README.md@sha256:595805555400f45b8377d9f160eb62a126db93f2ccc7ce8d436c78548cd0c3b0"
+  },
+  "glance": {
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.8-Flash-Next"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-10-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 20,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 497311,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2604.18556",
+        "title": "GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling",
+        "first_author": "Alireza Dadgarnia",
+        "authors": 6,
+        "year": "2026"
+      },
+      {
+        "id": "2605.00649",
+        "title": "Model Compression with Exact Budget Constraints via Riemannian Manifolds",
+        "first_author": "Michael Helcig",
+        "authors": 2,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

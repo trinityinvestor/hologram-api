@@ -4,7 +4,7 @@
   "revision": "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
   "manifest": "blake3:7890ce9a03a8ec5b60cceb14fdb374356c24bd5b482101c10c7bdbb67cfa213c",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-30B-A3B-Instruct-2507",
     "readme": "file:README.md@sha256:5d25d4b43cdfaf83e3d71df8f3436703ab26d92c07305053be667f577a49bb9e",
@@ -85,11 +85,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 847,
+      "value": 849,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 19582020,
+      "value": 19715610,
       "source": "api:downloadsAllTime"
     }
   },
@@ -151,19 +151,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 89,
+        "Adapter": 90,
         "Merged": 12,
-        "Quantized": 154,
-        "Fine tuned": 129
+        "Quantized": 159,
+        "drafter": 2,
+        "Fine tuned": 132
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 89,
+        "adapter": 90,
         "merge": 12,
-        "quantized": 154,
-        "finetune": 129
+        "quantized": 159,
+        "drafter": 2,
+        "finetune": 132
       },
       "source": "api:childrenModelCount"
     }
@@ -233,8 +235,8 @@
       "count": 100,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "singularity-layer/MARC-writeup",
-        "Alibaba-NLP/Tongyi-DeepResearch"
+        "quaedra/best-local-llm-for-your-gpu",
+        "ohthatjeff/plansmall"
       ]
     },
     "source": "api:spaces"

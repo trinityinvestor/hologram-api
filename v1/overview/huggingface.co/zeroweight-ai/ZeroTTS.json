@@ -4,7 +4,7 @@
   "revision": "c2bfbd67dc648cac455077333f7cf5c18a2e3bb4",
   "manifest": "blake3:d2f1b9c7efd1222bcb138bc6c772d011af088536fd9fe52bf30446288b9325bf",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/zeroweight-ai/ZeroTTS",
     "readme": "file:README.md@sha256:8a8422e8f47fa15f0009ea77e6b125ae7c233e45ae97a500bc63d37098f80a0e",
@@ -59,11 +59,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 56,
+      "value": 58,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 19740,
+      "value": 21286,
       "source": "api:downloadsAllTime"
     }
   },
@@ -146,6 +146,20 @@
     ],
     "source": "api:cardData.model-index"
   },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
   "papers": {
     "value": [
       {
@@ -162,7 +176,7 @@
     "value": {
       "count": 5,
       "top": [
-        "hugging-apps/zerotts-vietnamese-demo",
+        "zeroweight-ai/zerotts-vietnamese-demo",
         "LJKJHI/zerotts-vietnamese-demo",
         "tranvanhung203/edge-tts-api"
       ]

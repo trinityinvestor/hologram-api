@@ -4,7 +4,7 @@
   "revision": "2dc98e2afe4face0e4ce40972a915c45368bd34a",
   "manifest": "blake3:dd45384c5c0a40c3cf61eda8b57a98c3219a19afa507c18e925e817101756e98",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
     "readme": "file:README.md@sha256:cade76c064eda90d4f53e12614f45816ae6cfe43dacc8a9410abcc2fc7a17e59",
@@ -95,11 +95,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 431,
+      "value": 432,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8545782,
+      "value": 8695592,
       "source": "api:downloadsAllTime"
     }
   },
@@ -272,16 +272,16 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 170,
-        "Quantized": 55,
+        "Adapter": 171,
+        "Quantized": 57,
         "Fine tuned": 21
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 170,
-        "quantized": 55,
+        "adapter": 171,
+        "quantized": 57,
         "finetune": 21
       },
       "source": "api:childrenModelCount"
@@ -327,9 +327,9 @@
     "value": {
       "count": 13,
       "top": [
+        "zlaabsi/crypto-frontier",
         "hadadxyz/ai",
-        "FINAL-Bench/all-bench-leaderboard",
-        "yuan111556/ai"
+        "FINAL-Bench/all-bench-leaderboard"
       ]
     },
     "source": "api:spaces"

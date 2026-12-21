@@ -4,7 +4,7 @@
   "revision": "7e3e67edbbed1bf9888184d9df282b700a323964",
   "manifest": "blake3:cb9df8f7760b88ab5c26126f9d98824d38636143cf5349786969e5577c64d4c8",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/HuggingFaceTB/SmolVLM-256M-Instruct",
     "readme": "file:README.md@sha256:0b687c656b2587d84cb85003825746f8b3a08497dff4ed51b54b1090719fa512",
@@ -93,11 +93,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 429,
+      "value": 430,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8627657,
+      "value": 8689327,
       "source": "api:downloadsAllTime"
     }
   },
@@ -142,17 +142,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 41,
+        "Adapter": 42,
         "Quantized": 25,
-        "Fine tuned": 71
+        "Fine tuned": 74
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 41,
+        "adapter": 42,
         "quantized": 25,
-        "finetune": 71
+        "finetune": 74
       },
       "source": "api:childrenModelCount"
     }
@@ -188,11 +188,11 @@
   },
   "spaces": {
     "value": {
-      "count": 83,
+      "count": 87,
       "top": [
         "HuggingFaceTB/SmolVLM-256M-Instruct-WebGPU",
-        "KrishBakshi/latent-lens-explained",
-        "HuggingFaceTB/SmolVLM-256M-Demo"
+        "HuggingFaceTB/SmolVLM-256M-Demo",
+        "AlekseyCalvin/SLM_Bistro"
       ]
     },
     "source": "api:spaces"

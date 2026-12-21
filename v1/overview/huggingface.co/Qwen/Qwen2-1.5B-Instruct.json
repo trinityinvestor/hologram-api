@@ -4,7 +4,7 @@
   "revision": "ba1cf1846d7df0a0591d6c00649f57e798519da8",
   "manifest": "blake3:c42b7d4b7d06654b97f392193ff17835f5a9822d3146e70daa309da34e5b1f60",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen2-1.5B-Instruct",
     "readme": "file:README.md@sha256:878dfb7257065abb7e4555d26bd5eb4198e7df4de84e718f2bfffd3b806bd39f",
@@ -87,7 +87,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 32045340,
+      "value": 32060155,
       "source": "api:downloadsAllTime"
     }
   },
@@ -141,19 +141,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 959,
+        "Adapter": 956,
         "Merged": 1,
         "Quantized": 75,
-        "Fine tuned": 127
+        "Fine tuned": 126
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 959,
+        "adapter": 956,
         "merge": 1,
         "quantized": 75,
-        "finetune": 127
+        "finetune": 126
       },
       "source": "api:childrenModelCount"
     }
@@ -172,9 +172,9 @@
     "value": {
       "count": 100,
       "top": [
+        "haodongli/DVD",
         "hugging-apps/ardy",
-        "gen6scp/sana-zero",
-        "haodongli/DVD"
+        "gen6scp/sana-zero"
       ]
     },
     "source": "api:spaces"

@@ -4,7 +4,7 @@
   "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
   "manifest": "blake3:e71500fec2062e638644ff554e1bf484802a79becfd40289921c5c272582a696",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-TTS-12Hz-1.7B-Base",
     "readme": "file:README.md@sha256:621b7e88f1867bc03d817176fc1f7f55f4b5a70654b2a07fdcda1e169efb024b",
@@ -53,28 +53,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 635,
+      "value": 658,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 29545403,
+      "value": 30771918,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 17,
-        "Quantized": 43,
-        "Fine tuned": 72
+        "Adapter": 18,
+        "Quantized": 45,
+        "Fine tuned": 78
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 17,
-        "quantized": 43,
-        "finetune": 72
+        "adapter": 18,
+        "quantized": 45,
+        "finetune": 78
       },
       "source": "api:childrenModelCount"
     }
@@ -96,8 +96,8 @@
       "count": 100,
       "top": [
         "Qwen/Qwen3-TTS",
-        "theGratefulQuad/Qwen3-TTS",
-        "artificialguybr/video-dubbing"
+        "embedl/hfviewer",
+        "stokemctoke/Voice-Clone-Lab"
       ]
     },
     "source": "api:spaces"

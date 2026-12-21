@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
-  "revision": "b31f078146a93c8c025dfa0b77c4d338a48213d7",
-  "manifest": "blake3:8a9abf34f7474b1e85cc06bc49ef655cdee7f7304add24756a1caf790adb68f9",
+  "revision": "5093f1dbff9177153c31a9397dd4b1e3267afac0",
+  "manifest": "blake3:771d2c397d9d9239b3ce21f823dd800e148a57348d85b8c1298aee54b90844b6",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
-    "readme": "file:README.md@sha256:675207ae5d11dddaf6e148bc8e715bfe8972114f1a2ad469cd4bac638b61eef9",
+    "readme": "file:README.md@sha256:44d43695e4dc3277f76aa1f34e797135e68eb7b1882ff3bb74de6767d1c4c41f",
     "config": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
   },
   "summary": {
     "value": "DeepSeek-V4.1-Flash-1214-Obliterated is a native mixed-precision (F8E4M3 + I8-packed MXFP4 + BF16, 476 GB across 48 shards) refusal-direction ablated release of DeepSeek-V4.1-Flash-1214, built directly on the research, methodology, and codebase of Elder Plinius (Pliny the Liberator) and OBLITERATUS — combining…",
-    "source": "file:README.md@sha256:675207ae5d11dddaf6e148bc8e715bfe8972114f1a2ad469cd4bac638b61eef9"
+    "source": "file:README.md@sha256:44d43695e4dc3277f76aa1f34e797135e68eb7b1882ff3bb74de6767d1c4c41f"
   },
   "glance": {
     "task": {
@@ -90,15 +90,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-15",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 50,
+      "value": 99,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13,
+      "value": 2187,
       "source": "api:downloadsAllTime"
     }
   },
@@ -151,5 +151,28 @@
       "value": "deepseek_v41_vision",
       "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#vision_config"
     }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

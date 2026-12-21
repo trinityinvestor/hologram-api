@@ -4,7 +4,7 @@
   "revision": "d89b6fad3cf5384848b783dc480f9685f49d008c",
   "manifest": "blake3:3477a795b04ead19c85c9e388e8e31cf9f4f96d0080db03706043c5f96cb65a6",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/fnet-base",
     "readme": "file:README.md@sha256:5396a8d1c8526b6709387fc2817e7240909ebae2277612eb4dba2422ae5d6d4d",
@@ -59,7 +59,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 64186420,
+      "value": 64332080,
       "source": "api:downloadsAllTime"
     }
   },
@@ -84,13 +84,13 @@
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 6
+        "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 6
+        "finetune": 7
       },
       "source": "api:childrenModelCount"
     }
@@ -125,9 +125,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "krishna34-aimlcurious/Word-prediction"
+        "krishna34-aimlcurious/Word-prediction",
+        "ahihi08/nli-arch-benchmark-demo"
       ]
     },
     "source": "api:spaces"

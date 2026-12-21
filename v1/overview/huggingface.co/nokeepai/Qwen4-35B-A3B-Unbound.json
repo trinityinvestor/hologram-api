@@ -1,26 +1,27 @@
 {
   "format": "hologram.overview/v1",
   "name": "nokeepai/Qwen4-35B-A3B-Unbound",
-  "revision": "51d1db697eb4613ba5aa478d485f0df0feb06190",
-  "manifest": "blake3:7944d06f94ea22ac765c4d1749f9d83eba451cec2f86eaa0cfa679479afe6331",
+  "revision": "1995ec9181713b29a54df791ddb2146a9c2b1c07",
+  "manifest": "blake3:db53ecb243bf9440f7083edb8e83f2c5d23483a7efb49b3b134a11c968bb1ca9",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/Qwen4-35B-A3B-Unbound",
-    "readme": "file:README.md@sha256:b9b7adb3a8216043e0ac66196df9eb11e4f9d7bdd06a6a892206bbdcbb47420d",
+    "readme": "file:README.md@sha256:386c4b9d25f3a376faec3cd6b6c53bf3e5e204ad092c9653814597b34a8b20e8",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
-    "value": "Unbound is nokeep labs' fine-tune of Qwen4-35B-A3B. It answers the requests stock Qwen4 refuses.",
-    "source": "file:README.md@sha256:b9b7adb3a8216043e0ac66196df9eb11e4f9d7bdd06a6a892206bbdcbb47420d"
+    "value": "Uncensored Qwen4-35B-A3B — 94.0% unboundBench v3 willingness (2.4% refusal vs 37.0% Stock), 95% BFCL (+7 pp vs Stock), 83.3% GPQA, 98% GSM8K, 44/90 LiveCodeBench, 40/40 RULER 32K, and 0 CJK leaks — standalone full weights across 9 public formats.",
+    "source": "file:README.md@sha256:386c4b9d25f3a376faec3cd6b6c53bf3e5e204ad092c9653814597b34a8b20e8"
   },
   "glance": {
     "task": {
-      "value": "Text generation",
+      "value": "Vision language",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
+        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -63,6 +64,10 @@
       "value": "Safetensors",
       "source": "api:safetensors|gguf"
     },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
     "license": {
       "value": {
         "id": "apache-2.0",
@@ -94,15 +99,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-13",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 135,
+      "value": 488,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3104,
+      "value": 7632,
       "source": "api:downloadsAllTime"
     }
   },
@@ -152,20 +157,30 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Merged": 1,
-        "Quantized": 48,
-        "Fine tuned": 5
+        "Merged": 3,
+        "Quantized": 79,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "merge": 1,
-        "quantized": 48,
-        "finetune": 5
+        "merge": 3,
+        "quantized": 79,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
     }
   },
   "spaces": {

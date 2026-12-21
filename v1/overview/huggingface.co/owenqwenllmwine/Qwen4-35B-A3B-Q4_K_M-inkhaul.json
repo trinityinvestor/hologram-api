@@ -1,0 +1,72 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "owenqwenllmwine/Qwen4-35B-A3B-Q4_K_M-inkhaul",
+  "revision": "2cb494a008aa0b237135a6f3cc24310307c7be79",
+  "manifest": "blake3:2820b2ac503fa297b39be534d93215f898606af3e4747745c4d562536b30dcb7",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/owenqwenllmwine/Qwen4-35B-A3B-Q4_K_M-inkhaul",
+    "readme": "file:README.md@sha256:ceb1aa72e2696e0e5b6b26d0da0e24830bd596781bd78a691947f6d0ef7ec3ec"
+  },
+  "summary": {
+    "value": "Files copied unchanged from ggml-org/Qwen4-35B-A3B-GGUF at revision 3491e7cd686ae33d406931faf76db98fc6cb9c06. This repo holds only the files of one deployment, so a Runpod cached model downloads nothing else.",
+    "source": "file:README.md@sha256:ceb1aa72e2696e0e5b6b26d0da0e24830bd596781bd78a691947f6d0ef7ec3ec"
+  },
+  "glance": {
+    "parameters": {
+      "value": 55518065792,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ggml-org/Qwen4-35B-A3B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 233,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

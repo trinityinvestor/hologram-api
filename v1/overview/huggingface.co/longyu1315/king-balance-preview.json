@@ -1,0 +1,80 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "longyu1315/king-balance-preview",
+  "revision": "877ee9be0a0e734f426af04c012942f57e3fcbbf",
+  "manifest": "blake3:13c579df953c57dfd3b7f46bf2e0fc066126f52534d870df3023f0aa886d0fde",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/longyu1315/king-balance-preview",
+    "readme": "file:README.md@sha256:d805eef69afa2bec6cbf530e0c5e24820642b9c46623d221e2be326b1a8458bc",
+    "config": "file:config.json@sha256:5b421ab6ad6abcdfa6ca82b9025d7fb8e2492f9b3cc0650544e4cea8ea639c6c"
+  },
+  "summary": {
+    "value": "We are pleased to announce two preview music generation models—king-balance-preview (this repo) and king-diverse-preview. We introduce a new post-training method that improves stylistic alignment and production quality while preserving the diversity of the base model.",
+    "source": "file:README.md@sha256:d805eef69afa2bec6cbf530e0c5e24820642b9c46623d221e2be326b1a8458bc"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to audio",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "ace-music",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "ACE-Music/ACE-Music-V1-Flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-16",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 124,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "longyu1315/king-preview-showcase"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

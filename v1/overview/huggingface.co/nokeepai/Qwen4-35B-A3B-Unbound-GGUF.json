@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-  "revision": "5602bf05badf05ff423cefbda65ce652deeab713",
-  "manifest": "blake3:73bf5c901c0f4f5a8d7041fb4bc7fba7bfb5f244b4633c409b26874859a99728",
+  "revision": "b2ee9424ddd4a7fba9860d5cf76ce3efad6fba6a",
+  "manifest": "blake3:6071fcc6d4f8efdfe5eb5cad720ace4a765957808c95fa884e47b4ce9b2a1805",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-    "readme": "file:README.md@sha256:b546234633049cc50e848596fc66531fa0e7a8fd70ae464ed1a7b9276158889c"
+    "readme": "file:README.md@sha256:5745c7f269e25f91ef9201e8427c57b6fdca932c6f7142f9d5385bcf9203954d"
   },
   "summary": {
-    "value": "Start with Q4KM for llama.cpp. Download both files in that folder (37.31 GB total).",
-    "source": "file:README.md@sha256:b546234633049cc50e848596fc66531fa0e7a8fd70ae464ed1a7b9276158889c"
+    "value": "20 verified GGUF quants (Q80 to IQ2M, 13 Base + 7 -Paired fused gate/up) calibrated with a fresh v2.0 importance matrix (2,528 tensors), plus MTP, vision mmproj, and 6 swappable PLE engrams.",
+    "source": "file:README.md@sha256:5745c7f269e25f91ef9201e8427c57b6fdca932c6f7142f9d5385bcf9203954d"
   },
   "glance": {
     "task": {
@@ -51,10 +51,6 @@
       "value": "GGUF",
       "source": "api:safetensors|gguf"
     },
-    "library": {
-      "value": "gguf",
-      "source": "api:library_name"
-    },
     "license": {
       "value": {
         "id": "apache-2.0",
@@ -63,6 +59,14 @@
         "note": "Permissive, with patent grant"
       },
       "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
     },
     "base": {
       "value": {
@@ -78,28 +82,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-13",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 448,
+      "value": 787,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1042437,
+      "value": 2825337,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 1
+        "Adapter": 1,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1
+        "adapter": 1,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

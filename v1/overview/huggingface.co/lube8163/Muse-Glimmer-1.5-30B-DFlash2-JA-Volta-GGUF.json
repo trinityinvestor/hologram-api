@@ -1,0 +1,84 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "lube8163/Muse-Glimmer-1.5-30B-DFlash2-JA-Volta-GGUF",
+  "revision": "b88af9bb0806cc2e0ff0c226f6d27a04789dea55",
+  "manifest": "blake3:eedbe14cbefb71d8561f1bdeb517be1a0eb30971db3dc74aa1aa6f53b10bd0cf",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/lube8163/Muse-Glimmer-1.5-30B-DFlash2-JA-Volta-GGUF",
+    "readme": "file:README.md@sha256:7d7163e68fa215bfa481b6bc917bb9a83b9c51ef0774eeee79a74742d8177ac4"
+  },
+  "summary": {
+    "value": "This repository contains a draft model only. It proposes tokens for an unmodified Meta target.",
+    "source": "file:README.md@sha256:7d7163e68fa215bfa481b6bc917bb9a83b9c51ef0774eeee79a74742d8177ac4"
+  },
+  "glance": {
+    "parameters": {
+      "value": 3046534400,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dflash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dflash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 348,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "llm-jp/magpie-sft-v1.0"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
   "manifest": "blake3:73ceede1ab832d0f06926f3419dd7226e307aa9e8c52ab8fb7fb255da0ea6388",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/facebook/dinov2-small",
     "readme": "file:README.md@sha256:4c20dca454a8e5c670e8de5c7e6040f512aeca5438516f7623eedc4e3b00599c",
@@ -61,11 +61,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 93,
+      "value": 95,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 65665124,
+      "value": 66226674,
       "source": "api:downloadsAllTime"
     }
   },
@@ -86,17 +86,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 4,
-        "Quantized": 24,
-        "Fine tuned": 47
+        "Adapter": 5,
+        "Quantized": 27,
+        "Fine tuned": 63
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 4,
-        "quantized": 24,
-        "finetune": 47
+        "adapter": 5,
+        "quantized": 27,
+        "finetune": 63
       },
       "source": "api:childrenModelCount"
     }
@@ -127,9 +127,9 @@
     "value": {
       "count": 100,
       "top": [
-        "basduy05/autocvat-cracktheegg",
         "embedl/hfviewer",
-        "baulab/SliderSpace"
+        "baulab/SliderSpace",
+        "Viglong/Orient-Anything"
       ]
     },
     "source": "api:spaces"

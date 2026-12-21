@@ -4,7 +4,7 @@
   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
   "manifest": "blake3:f2123875a86409d29423302f12a4dd841f6d5ea729aaf5e4fee4efb526d553f2",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B",
     "readme": "file:README.md@sha256:c34d9b7e5a267ad3fdd13227a253686bc90844ff4744a2a6a86c7c905e3d06f3",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1326,
+      "value": 1331,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 108559897,
+      "value": 109643512,
       "source": "api:downloadsAllTime"
     }
   },
@@ -131,19 +131,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 34,
+        "Adapter": 36,
         "Merged": 1,
-        "Quantized": 293,
-        "Fine tuned": 383
+        "Quantized": 295,
+        "Fine tuned": 387
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 34,
+        "adapter": 36,
         "merge": 1,
-        "quantized": 293,
-        "finetune": 383
+        "quantized": 295,
+        "finetune": 387
       },
       "source": "api:childrenModelCount"
     }
@@ -185,7 +185,7 @@
       "count": 100,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "hakari-bench/leaderboard",
+        "MTEB-BR/leaderboard",
         "embedl/hfviewer"
       ]
     },

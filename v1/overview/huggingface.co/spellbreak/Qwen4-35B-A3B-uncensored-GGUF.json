@@ -1,0 +1,112 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
+  "revision": "78ee65098cb95e2d150def04d6f16ec98f467e79",
+  "manifest": "blake3:13709076e6356329ec646ca7acbaaae381f1e1b463196dd8b633beac5a7e2eb7",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
+    "readme": "file:README.md@sha256:353468515e18dd84eccb4248d2d85872dbc178431d97c0141037b496f8dcbe12"
+  },
+  "summary": {
+    "value": "Mainline llama.cpp (b12986, qwen4exp) GGUF quantizations of spellbreak/Qwen4-35B-A3B-uncensored, calibrated with a 200-chunk imatrix (eaddario/imatrix-calibration, PPL 14.77), plus the BF16 vision projector (mmproj-BF16.gguf) and standalone MTP speculative drafters (mtp-.gguf).",
+    "source": "file:README.md@sha256:353468515e18dd84eccb4248d2d85872dbc178431d97c0141037b496f8dcbe12"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 49,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1041847,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Cxrlee/Qwen4-35B-A3B"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

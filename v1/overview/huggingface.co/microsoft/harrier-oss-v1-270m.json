@@ -4,7 +4,7 @@
   "revision": "31de22b673913c7d658c0f03f792d77c2dcf8ebd",
   "manifest": "blake3:1ee1a9d14b2b0db44eb815c5572ab2307dace6f77b0343e7c82b26194972f4ee",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/microsoft/harrier-oss-v1-270m",
     "readme": "file:README.md@sha256:edc971d78365f166175c33bcd62e2e8173ccdac86dbe7761ace5e83f00d0e164",
@@ -176,11 +176,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 208,
+      "value": 209,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1993230,
+      "value": 2034176,
       "source": "api:downloadsAllTime"
     }
   },
@@ -219,7 +219,7 @@
       "value": {
         "Merged": 1,
         "Quantized": 22,
-        "Fine tuned": 27
+        "Fine tuned": 29
       },
       "source": "api:childrenModelCount"
     },
@@ -227,7 +227,7 @@
       "value": {
         "merge": 1,
         "quantized": 22,
-        "finetune": 27
+        "finetune": 29
       },
       "source": "api:childrenModelCount"
     }
@@ -254,11 +254,11 @@
   },
   "spaces": {
     "value": {
-      "count": 9,
+      "count": 8,
       "top": [
-        "fastgpu/vram-and-gpu-cost-calculator",
+        "MTEB-BR/leaderboard",
         "hakari-bench/leaderboard",
-        "MTEB-BR/leaderboard"
+        "amryassin/embedding-bench"
       ]
     },
     "source": "api:spaces"

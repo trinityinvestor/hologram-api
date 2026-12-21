@@ -1,0 +1,143 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ant-intl/Shield-Jev-1.0-9B",
+  "revision": "232a42a6887b8dd87d6e796d53e44ad62149e3c0",
+  "manifest": "blake3:77baba1ddf8d41ab1b132fcad2986389f3948b6b7cc79ce3b28fe777000a1b80",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ant-intl/Shield-Jev-1.0-9B",
+    "readme": "file:README.md@sha256:d175f471b3314d92b4cb555851479ebe6a94638c9f5630c1d5cb4891e756eb6c",
+    "config": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab"
+  },
+  "summary": {
+    "value": "Shield-Jev 1.0 brings calibrated decision scoring to twelve enterprise governance, risk management, and compliance (GRC) domains.",
+    "source": "file:README.md@sha256:d175f471b3314d92b4cb555851479ebe6a94638c9f5630c1d5cb4891e756eb6c"
+  },
+  "glance": {
+    "parameters": {
+      "value": 9409813744,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "baselabs/elephant-1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-14",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 42,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 105,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5_vision",
+      "source": "file:config.json@sha256:f26324589d15932e2742dbb13dbc7c561865ce4f80990af3b7dff05efe4dadab#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.21442",
+        "title": "Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model",
+        "first_author": "Kangzhi Zhang",
+        "authors": 12,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "JingzheZhu/grc_bench"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

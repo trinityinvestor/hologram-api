@@ -4,7 +4,7 @@
   "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
   "manifest": "blake3:8f2c89349a6fa4f03f72125bbe8d2d244ce723dfd492fb531d5530d81a4384fe",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/openai/gpt-oss-120b",
     "readme": "file:README.md@sha256:92b0408cf5dce04e4c5e4e5f2be0361da710d3650baefd7d7519badd1c687919",
@@ -85,11 +85,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 5500,
+      "value": 5535,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 64187712,
+      "value": 64494559,
       "source": "api:downloadsAllTime"
     }
   },
@@ -376,19 +376,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 325,
+        "Adapter": 328,
         "Merged": 1,
-        "Quantized": 154,
-        "Fine tuned": 129
+        "Quantized": 160,
+        "drafter": 1,
+        "Fine tuned": 131
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 325,
+        "adapter": 328,
         "merge": 1,
-        "quantized": 154,
-        "finetune": 129
+        "quantized": 160,
+        "drafter": 1,
+        "finetune": 131
       },
       "source": "api:childrenModelCount"
     }
@@ -448,11 +450,6 @@
           "provider": "primeintellect",
           "status": "live",
           "task": "conversational"
-        },
-        {
-          "provider": "together",
-          "status": "live",
-          "task": "conversational"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -474,9 +471,9 @@
     "value": {
       "count": 100,
       "top": [
-        "fastgpu/vram-and-gpu-cost-calculator",
         "VIDraft/AI-Model-Market",
-        "intikhabahmadshah/Smart-Tender-FIDIC-Analyzer"
+        "ibm-granite/programmatic-inference",
+        "HuggingFaceSwarms/scaling-swarms"
       ]
     },
     "source": "api:spaces"

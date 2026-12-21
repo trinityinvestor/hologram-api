@@ -4,7 +4,7 @@
   "revision": "75e0b4be04f60ec59a75f475837eced720f823b6",
   "manifest": "blake3:914a2d1ced59928c6e4f932a5932047d48de4a216d41d1f8c6b77b484efe8709",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen-Image",
     "readme": "file:README.md@sha256:c70f9851b364e5d6209305d6f07e065086126132ecc24805c652de45d3d92ca8"
@@ -71,30 +71,30 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2698,
+      "value": 2709,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3972421,
+      "value": 4087309,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 503,
+        "Adapter": 502,
         "Merged": 1,
-        "Quantized": 43,
-        "Fine tuned": 106
+        "Quantized": 44,
+        "Fine tuned": 108
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 503,
+        "adapter": 502,
         "merge": 1,
-        "quantized": 43,
-        "finetune": 106
+        "quantized": 44,
+        "finetune": 108
       },
       "source": "api:childrenModelCount"
     }
@@ -104,6 +104,11 @@
       "value": [
         {
           "provider": "fal-ai",
+          "status": "live",
+          "task": "text-to-image"
+        },
+        {
+          "provider": "replicate",
           "status": "live",
           "task": "text-to-image"
         },
@@ -133,8 +138,8 @@
       "count": 100,
       "top": [
         "Lakonik/pi-H3",
-        "RioShiina/ImageGen",
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "gabrielpor/pi-H3ROS",
+        "baka999/pi-H3"
       ]
     },
     "source": "api:spaces"

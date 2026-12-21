@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Maincode/Matilda-Quokka-1-40B-GGUF",
-  "revision": "8a41c348536515879b00948fb1b3367a90ad74bb",
-  "manifest": "blake3:3ce76573f758fa289c5eacaf1b6b1dbea02188b71097fbd1095c7e358dfc0544",
+  "revision": "52585dabb736c08cb7d9ade85cd61af6dae17cd3",
+  "manifest": "blake3:05e0b20f9ae14a5434c1e6bb82b763fdc77c4b9d235324748d45cda3629d1130",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Maincode/Matilda-Quokka-1-40B-GGUF",
-    "readme": "file:README.md@sha256:45233ea7c169b778ee75afae0268cab6f8a22ea86e2345574440111914179e25"
+    "readme": "file:README.md@sha256:15fe6872f102388cfde1c16024dd1444d15774ed995d0a9832e079c37f3621e1"
   },
   "summary": {
     "value": "GGUF quantisations of Maincode/Matilda-Quokka-1-40B, a 40B reasoning model that takes text and images as input and answers in text, for llama.cpp. The image tower comes as a separate projector file (mmproj) that works with every quantisation.",
-    "source": "file:README.md@sha256:45233ea7c169b778ee75afae0268cab6f8a22ea86e2345574440111914179e25"
+    "source": "file:README.md@sha256:15fe6872f102388cfde1c16024dd1444d15774ed995d0a9832e079c37f3621e1"
   },
   "glance": {
     "task": {
@@ -32,7 +32,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 39098816256,
+      "value": 39523515648,
       "source": "api:gguf.total"
     },
     "architecture": {
@@ -78,15 +78,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 10,
+      "value": 14,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 9788,
+      "value": 16072,
       "source": "api:downloadsAllTime"
     }
   }

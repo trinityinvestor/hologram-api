@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Maincode/Matilda-Quokka-1-40B",
-  "revision": "8271ff85d023e3b55ec1607200610ff8739aa233",
-  "manifest": "blake3:9a189869cca020bcc01e223cfee5088d00a172f5ae14bc60d5ed892cc05489fc",
+  "revision": "5d529b8956d58702ed11a3fdec0ab2d8f789f290",
+  "manifest": "blake3:32a037fa29a5204cd4455f5da1fb77fc27c14ad0572a3963b8ea8f69a3d6ae05",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Maincode/Matilda-Quokka-1-40B",
-    "readme": "file:README.md@sha256:1208b095a7f3bc3737d8c3b2669098265e369d34fb1551e5a87018102890ffce",
-    "config": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176"
+    "readme": "file:README.md@sha256:f708c61c82dcbe814c0e85a1dfbba0909e5de459233513f0ca2ddf84c093a295",
+    "config": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e"
   },
   "summary": {
     "value": "Matilda Quokka 1 is a 40B-parameter open-weights reasoning model from Maincode. It is a dense transformer with 96 layers and 39.1B parameters, plus the Quokka image tower (0.46B parameters), which turns images into tokens the language model reads alongside text.",
-    "source": "file:README.md@sha256:1208b095a7f3bc3737d8c3b2669098265e369d34fb1551e5a87018102890ffce"
+    "source": "file:README.md@sha256:f708c61c82dcbe814c0e85a1dfbba0909e5de459233513f0ca2ddf84c093a295"
   },
   "glance": {
     "task": {
@@ -33,20 +33,20 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 39559546352,
+      "value": 39984245744,
       "source": "api:safetensors.total"
     },
     "architecture": {
       "value": "Quokka",
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#model_type"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#model_type"
     },
     "architecture_id": {
       "value": "quokka",
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#model_type"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#model_type"
     },
     "context": {
       "value": 262144,
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#max_position_embeddings"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#max_position_embeddings"
     },
     "precision": {
       "value": "BF16 100%",
@@ -74,64 +74,64 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-19",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 330,
+      "value": 411,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1068,
+      "value": 3039,
       "source": "api:downloadsAllTime"
     }
   },
   "architecture": {
     "layers": {
       "value": 96,
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#num_hidden_layers"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#num_hidden_layers"
     },
     "hidden": {
       "value": 5120,
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#hidden_size"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#hidden_size"
     },
     "heads": {
       "value": 24,
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#num_attention_heads"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#num_attention_heads"
     },
     "kv_heads": {
       "value": 4,
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#num_key_value_heads"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#num_key_value_heads"
     },
     "vocab": {
       "value": 248320,
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#vocab_size"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#vocab_size"
     },
     "context": {
       "value": 262144,
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#max_position_embeddings"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#max_position_embeddings"
     },
     "tied": {
       "value": false,
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#tie_word_embeddings"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#tie_word_embeddings"
     },
     "vision_encoder": {
       "value": "quokka_image_tower",
-      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#vision_config"
+      "source": "file:config.json@sha256:9fa485d07341ee2606b5d4b05ff79545fc41e7b112bee8dd5ed53291761c616e#vision_config"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 13,
-        "Fine tuned": 1
+        "Quantized": 15,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 13,
-        "finetune": 1
+        "quantized": 15,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }

@@ -4,7 +4,7 @@
   "revision": "2e85a62840ccac27daa451df36c736c4636b8628",
   "manifest": "blake3:a4abf6895179ea4485dfe234e12b6a354ba871a1988aa7fe8a4c3705a32ced20",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/zai-org/GLM-OCR",
     "readme": "file:README.md@sha256:172334449c3df98650bc9a42781c254c64c9d466b440e2ca8ce31f99829212b2",
@@ -90,11 +90,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2245,
+      "value": 2255,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 37096457,
+      "value": 37463127,
       "source": "api:downloadsAllTime"
     }
   },
@@ -527,16 +527,16 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 15,
-        "Quantized": 44,
+        "Adapter": 16,
+        "Quantized": 45,
         "Fine tuned": 45
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 15,
-        "quantized": 44,
+        "adapter": 16,
+        "quantized": 45,
         "finetune": 45
       },
       "source": "api:childrenModelCount"
@@ -568,8 +568,8 @@
     "value": {
       "count": 100,
       "top": [
-        "finebooks/bhl-ocr-leaderboard",
         "prithivMLmods/GLM-OCR-Demo",
+        "finebooks/bhl-ocr-leaderboard",
         "uv-scripts/run-on-jobs"
       ]
     },

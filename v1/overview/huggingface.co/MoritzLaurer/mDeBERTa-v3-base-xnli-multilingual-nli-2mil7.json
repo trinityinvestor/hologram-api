@@ -4,7 +4,7 @@
   "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
   "manifest": "blake3:e5613a783308418cf8551b814bb8bc65c86a006f4ddc8dae9d84f720c795681e",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
     "readme": "file:README.md@sha256:0784c14bc6eb570eaba78dc8c6bb3c437e88e38dbf064e98023f28ff19397205",
@@ -109,11 +109,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 403,
+      "value": 410,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11254733,
+      "value": 11448635,
       "source": "api:downloadsAllTime"
     }
   },
@@ -197,7 +197,7 @@
     "children": {
       "value": {
         "Adapter": 6,
-        "Quantized": 3,
+        "Quantized": 4,
         "Fine tuned": 29
       },
       "source": "api:childrenModelCount"
@@ -205,7 +205,7 @@
     "children_raw": {
       "value": {
         "adapter": 6,
-        "quantized": 3,
+        "quantized": 4,
         "finetune": 29
       },
       "source": "api:childrenModelCount"
@@ -278,7 +278,7 @@
   },
   "spaces": {
     "value": {
-      "count": 59,
+      "count": 62,
       "top": [
         "akdeniz27/turkish-zero-shot-text-classification-with-multilingual-models",
         "nutrientdocs/grounding-leaderboard",

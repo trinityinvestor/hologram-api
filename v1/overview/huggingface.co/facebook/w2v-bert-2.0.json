@@ -4,7 +4,7 @@
   "revision": "da985ba0987f70aaeb84a80f2851cfac8c697a7b",
   "manifest": "blake3:4bef24f19a8b0338985161896bfa0e60bfc42388a564729cdb7f0911398f3994",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/facebook/w2v-bert-2.0",
     "readme": "file:README.md@sha256:478afeacb3b4ce0d86b361f099416d28a7e7673ade31775c0f85f396979b7fc2",
@@ -174,11 +174,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 238,
+      "value": 240,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 43580164,
+      "value": 43716604,
       "source": "api:downloadsAllTime"
     }
   },
@@ -199,17 +199,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 3,
-        "Quantized": 3,
-        "Fine tuned": 542
+        "Adapter": 2,
+        "Quantized": 4,
+        "Fine tuned": 548
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 3,
-        "quantized": 3,
-        "finetune": 542
+        "adapter": 2,
+        "quantized": 4,
+        "finetune": 548
       },
       "source": "api:childrenModelCount"
     }
@@ -240,9 +240,9 @@
     "value": {
       "count": 100,
       "top": [
+        "embedl/hfviewer",
         "IndexTeam/IndexTTS-2-Demo",
-        "CharlesW/Confucius4-TTS",
-        "Amphion/maskgct"
+        "sarulab-speech/sidon_demo_beta"
       ]
     },
     "source": "api:spaces"

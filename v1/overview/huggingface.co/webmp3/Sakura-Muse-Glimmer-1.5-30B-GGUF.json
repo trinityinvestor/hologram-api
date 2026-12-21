@@ -1,0 +1,79 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "webmp3/Sakura-Muse-Glimmer-1.5-30B-GGUF",
+  "revision": "945e94bbbeb6bbcc5af0433696d073470f646ad3",
+  "manifest": "blake3:e75895bfa46fbe4fa47443bdf6b52134c2e215372bacd7583f78da6140c1c95c",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/webmp3/Sakura-Muse-Glimmer-1.5-30B-GGUF",
+    "readme": "file:README.md@sha256:268df19c6271c4ba61d66dac01ece4bc77e5fa21d8be89812e45c73f5fb44374"
+  },
+  "summary": {
+    "value": "mmproj-Muse-Glimmer-1.5-30B-BF16.gguf is the vision projector of the original GGUF repository ggml-org/Muse-Glimmer-1.5-30B-GGUF, copied unchanged. Use it together with any of the files above to give the model images.",
+    "source": "file:README.md@sha256:268df19c6271c4ba61d66dac01ece4bc77e5fa21d8be89812e45c73f5fb44374"
+  },
+  "glance": {
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ggml-org/Muse-Glimmer-1.5-30B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6465,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

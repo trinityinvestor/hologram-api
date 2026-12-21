@@ -4,7 +4,7 @@
   "revision": "a9723ea7f1b39c1eae772870f3b547bf6ef7e6c1",
   "manifest": "blake3:be2fe64add0aea8da569f5be2c1bc5f667693569dbca9a1bf79e6231a9d8dd7b",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/google-t5/t5-base",
     "readme": "file:README.md@sha256:c43c23f205b6839a6adb10f0757265f76c1c6f96b7793a4e53582d3a61cbfb23",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 803,
+      "value": 804,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 180078885,
+      "value": 180490481,
       "source": "api:downloadsAllTime"
     }
   },
@@ -122,7 +122,7 @@
         "Adapter": 85,
         "Merged": 1,
         "Quantized": 15,
-        "Fine tuned": 726
+        "Fine tuned": 728
       },
       "source": "api:childrenModelCount"
     },
@@ -131,7 +131,7 @@
         "adapter": 85,
         "merge": 1,
         "quantized": 15,
-        "finetune": 726
+        "finetune": 728
       },
       "source": "api:childrenModelCount"
     }
@@ -213,9 +213,9 @@
     "value": {
       "count": 100,
       "top": [
-        "facebook/MusicGen",
-        "Surn/UnlimitedMusicGen",
-        "Zeyue7/AudioX"
+        "embedl/hfviewer",
+        "microsoft/HuggingGPT",
+        "patgpt4/MusicGen"
       ]
     },
     "source": "api:spaces"

@@ -4,7 +4,7 @@
   "revision": "7dd20894a642a0aa287e9827cb1a1f7f91386b67",
   "manifest": "blake3:b48b600c9fcbb67e687e4f286c9d12e1a7914e30a1e622ef534973d08e69ecc6",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/zai-org/GLM-4.7-Flash",
     "readme": "file:README.md@sha256:7bfcbced42741ceb3fff8809f8d6c84ada9696850e257c4e53e6c2fe9ef4f9bf",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1868,
+      "value": 1865,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 16624104,
+      "value": 16769482,
       "source": "api:downloadsAllTime"
     }
   },
@@ -175,16 +175,16 @@
     "children": {
       "value": {
         "Adapter": 22,
-        "Quantized": 122,
-        "Fine tuned": 87
+        "Quantized": 129,
+        "Fine tuned": 89
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 22,
-        "quantized": 122,
-        "finetune": 87
+        "quantized": 129,
+        "finetune": 89
       },
       "source": "api:childrenModelCount"
     }
@@ -197,6 +197,16 @@
     "processor": {
       "value": "AutoTokenizer",
       "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "cloudflare",
+          "status": "live",
+          "task": "conversational"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
     }
   },
   "papers": {
@@ -216,8 +226,8 @@
       "count": 100,
       "top": [
         "pliny-the-prompter/obliteratus",
-        "akhaliq/anycoder",
-        "huggingface-projects/ai-video-composer"
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "embedl/hfviewer"
       ]
     },
     "source": "api:spaces"

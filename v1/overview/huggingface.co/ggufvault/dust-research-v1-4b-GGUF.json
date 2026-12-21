@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ggufvault/dust-research-v1-4b-GGUF",
+  "revision": "5b3ac7fee265062418f12795a33d3bec086451c7",
+  "manifest": "blake3:7a39875210f45c65a02b311f2be3e938a4eaf161f7ed423314e4c3dbed535fc7",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ggufvault/dust-research-v1-4b-GGUF",
+    "readme": "file:README.md@sha256:b0f3e79b39832e67bc052de67da7ca481edddee0158e4f453284dabddfd022fe"
+  },
+  "summary": {
+    "value": "This repository provides quantized GGUF model files (Q6K, Q5KM, Q4KM) for Sandflow/dust-research-v1-4b built with llama.cpp — ready for local deployment on Ollama, llama.cpp, LM Studio, Jan, and Open WebUI.",
+    "source": "file:README.md@sha256:b0f3e79b39832e67bc052de67da7ca481edddee0158e4f453284dabddfd022fe"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4841450496,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Sandflow/dust-research-v1-4b"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 682,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

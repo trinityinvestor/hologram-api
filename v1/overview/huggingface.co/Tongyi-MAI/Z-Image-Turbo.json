@@ -4,7 +4,7 @@
   "revision": "f332072aa78be7aecdf3ee76d5c247082da564a6",
   "manifest": "blake3:6d3e8ada83b598fa073c1dfdc7bdd3f7734ac9d2ed3424f1d5e15b7e656999cc",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Tongyi-MAI/Z-Image-Turbo",
     "readme": "file:README.md@sha256:87af5e1d7933dbfe091c4048a20805541130690ee813b8039b7f396b47e64338"
@@ -70,30 +70,30 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 5404,
+      "value": 5435,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11047901,
+      "value": 11300903,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 909,
+        "Adapter": 932,
         "Merged": 6,
-        "Quantized": 114,
-        "Fine tuned": 183
+        "Quantized": 118,
+        "Fine tuned": 188
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 909,
+        "adapter": 932,
         "merge": 6,
-        "quantized": 114,
-        "finetune": 183
+        "quantized": 118,
+        "finetune": 188
       },
       "source": "api:childrenModelCount"
     }
@@ -103,6 +103,11 @@
       "value": [
         {
           "provider": "fal-ai",
+          "status": "live",
+          "task": "text-to-image"
+        },
+        {
+          "provider": "replicate",
           "status": "live",
           "task": "text-to-image"
         },
@@ -146,8 +151,8 @@
       "count": 100,
       "top": [
         "Lakonik/pi-H3",
-        "mrfakename/Z-Image-Turbo",
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "gabrielpor/pi-H3ROS",
+        "mrfakename/Z-Image-Turbo"
       ]
     },
     "source": "api:spaces"

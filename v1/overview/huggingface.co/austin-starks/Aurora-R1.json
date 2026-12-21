@@ -4,7 +4,7 @@
   "revision": "4ae9ed2f7a9cba375200ad9fd31fc95b8c15bffd",
   "manifest": "blake3:154ea5436fe850b7065d0fcc6adcf78dc941b3705a0fc35dd11a6a4db64d2bf8",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/austin-starks/Aurora-R1",
     "readme": "file:README.md@sha256:ee588ea946f60b17964e59d9f7c32a9d7c3c8c5a16b7e47e23c7b3c385e94aba"
@@ -51,12 +51,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 57,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 54,
+      "value": 643,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "datasets": {

@@ -4,7 +4,7 @@
   "revision": "894b53b57d89dbef6e6c16cd0c89986009a5aa9b",
   "manifest": "blake3:3c991146c0f3652fd469fe60a35946bb5e48c0478c765eaf9dc79cf6816b6d7d",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/QUASAR-QAT/Qwen4-35B-A3B-GGUF",
     "readme": "file:README.md@sha256:157acd83feefddc3a136f897c0710b5de5918dfcf69bd97a40c5f701e68b1129"
@@ -89,12 +89,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 45,
+      "value": 136,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 19752,
+      "value": 351921,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

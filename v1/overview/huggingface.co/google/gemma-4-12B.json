@@ -4,7 +4,7 @@
   "revision": "1a2c7729392586f5ecddae8807ee2ef741eabb9a",
   "manifest": "blake3:5f9b1290aa8ff257753bfdeedf8e37ad3e6629da920cdc3d6ca4be442aeab8a0",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/gemma-4-12B",
     "readme": "file:README.md@sha256:131e26f7f1fa69445dc4b0ab98a2251811f8c3128426bf09fcef6ac5ee16e7e4",
@@ -81,11 +81,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 898,
+      "value": 920,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1049772,
+      "value": 1062133,
       "source": "api:downloadsAllTime"
     }
   },
@@ -142,17 +142,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 22,
-        "Quantized": 61,
-        "Fine tuned": 110
+        "Adapter": 23,
+        "Quantized": 63,
+        "Fine tuned": 113
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 22,
-        "quantized": 61,
-        "finetune": 110
+        "adapter": 23,
+        "quantized": 63,
+        "finetune": 113
       },
       "source": "api:childrenModelCount"
     }
@@ -181,11 +181,11 @@
   },
   "spaces": {
     "value": {
-      "count": 25,
+      "count": 27,
       "top": [
         "RioShiina/ImageGen",
-        "EuroEval/euroeval_leaderboard",
-        "build-small-hackathon/multi-agent-lab"
+        "Kanameishi/ImageGen",
+        "EuroEval/euroeval_leaderboard"
       ]
     },
     "source": "api:spaces"

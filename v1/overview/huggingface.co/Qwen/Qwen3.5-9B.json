@@ -4,7 +4,7 @@
   "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
   "manifest": "blake3:61d4ce9f6fc4335070a45f52015071c141f9e441ece55f4fe00a0dc6fc9de9a1",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.5-9B",
     "readme": "file:README.md@sha256:c5f5a8c2dddab69cfbf05279235aa5fddb137939a06539c4c7637aa900fef6d0",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2482,
+      "value": 2563,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 80738532,
+      "value": 81584968,
       "source": "api:downloadsAllTime"
     }
   },
@@ -541,19 +541,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1268,
-        "Merged": 48,
-        "Quantized": 869,
-        "Fine tuned": 1818
+        "Adapter": 1352,
+        "Merged": 49,
+        "Quantized": 916,
+        "drafter": 6,
+        "Fine tuned": 1906
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1268,
-        "merge": 48,
-        "quantized": 869,
-        "finetune": 1818
+        "adapter": 1352,
+        "merge": 49,
+        "quantized": 916,
+        "drafter": 6,
+        "finetune": 1906
       },
       "source": "api:childrenModelCount"
     }
@@ -583,11 +585,6 @@
           "provider": "primeintellect",
           "status": "live",
           "task": "conversational"
-        },
-        {
-          "provider": "together",
-          "status": "live",
-          "task": "conversational"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -598,8 +595,8 @@
       "count": 100,
       "top": [
         "pliny-the-prompter/obliteratus",
-        "RioShiina/ImageGen",
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "VIDraft/AI-Model-Market",
+        "RioShiina/ImageGen"
       ]
     },
     "source": "api:spaces"

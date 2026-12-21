@@ -4,7 +4,7 @@
   "revision": "b2df0e5fcedd292f502e92255d5d3db5b8070685",
   "manifest": "blake3:928f20af617479744426c1e3064429d7510d9a8221fe82bc36e4570d1e2980cc",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Nemotron-3.5-Parse",
     "readme": "file:README.md@sha256:e9cc208ef6b406b39178306a3af299f80d4387ab46878949a7a6802ff513d330",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 271,
+      "value": 279,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 48867,
+      "value": 54175,
       "source": "api:downloadsAllTime"
     }
   },
@@ -279,7 +279,7 @@
       "value": {
         "Adapter": 2,
         "Quantized": 12,
-        "Fine tuned": 14
+        "Fine tuned": 15
       },
       "source": "api:childrenModelCount"
     },
@@ -287,7 +287,7 @@
       "value": {
         "adapter": 2,
         "quantized": 12,
-        "finetune": 14
+        "finetune": 15
       },
       "source": "api:childrenModelCount"
     }
@@ -296,14 +296,18 @@
     "auto_model": {
       "value": "AutoModelForCausalLM",
       "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
     }
   },
   "spaces": {
     "value": {
       "count": 5,
       "top": [
-        "nvidia/Nemotron-Parse-3.5",
         "nebius-build-week/britannica-across-time",
+        "nvidia/Nemotron-Parse-3.5",
         "hsinjululu/huggingface-official-benchmark-leaderboards"
       ]
     },

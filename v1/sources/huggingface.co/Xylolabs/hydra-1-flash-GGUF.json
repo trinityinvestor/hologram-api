@@ -1,18 +1,18 @@
 {
   "name": "Xylolabs/hydra-1-flash-GGUF",
-  "manifest": "blake3:d8059403fafd26c054952aa199cda3ae7712bde6cf5279c733f7bfaac6d9f74e",
-  "revision": "9af9887eb8b44674e5086d5d44f9ead75d414445",
-  "checked": "2026-12-20",
+  "manifest": "blake3:2accb8dd56e2050e935cce3c5bbeb1ad9df8dd11798c8b856bf2b8c13d1bb59a",
+  "revision": "6ac0581581746e6ef38abbb3970136bbe0720b2a",
+  "checked": "2026-12-21",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Xylolabs/hydra-1-flash-GGUF",
       "page": "https://huggingface.co/Xylolabs/hydra-1-flash-GGUF",
-      "files": 68,
-      "identical": 68,
-      "weights": 59,
-      "weights_identical": 59
+      "files": 69,
+      "identical": 69,
+      "weights": 60,
+      "weights_identical": 60
     },
     {
       "kind": "modelscope.cn",
@@ -20,14 +20,16 @@
       "repo": "Xylolabs/hydra-1-flash-GGUF",
       "page": "https://modelscope.cn/models/Xylolabs/hydra-1-flash-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/hydra-1-flash-GGUF/resolve/master/",
-      "files": 68,
-      "identical": 65,
-      "weights": 59,
-      "weights_identical": 59,
+      "files": 69,
+      "identical": 64,
+      "weights": 60,
+      "weights_identical": 60,
       "missing": [
         ".gitattributes",
         "MANIFEST",
-        "README.md"
+        "README.md",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

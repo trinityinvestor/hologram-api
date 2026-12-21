@@ -4,7 +4,7 @@
   "revision": "beca70cfdea28322e3ed11e224848936fb0ccfc6",
   "manifest": "blake3:5b696c3b9871807ef649f7c3f6412eabbc6cb4a660edc8372bfed1890b9605e9",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/bartowski/Qwen4-35B-A3B-GGUF",
     "readme": "file:README.md@sha256:11b8529f9a7ebc12e56358b7622b72a83391b349e609a265229235c9fc9d56a0"
@@ -77,12 +77,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 92,
+      "value": 94,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 618560,
+      "value": 828407,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

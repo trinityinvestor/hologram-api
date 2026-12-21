@@ -4,7 +4,7 @@
   "revision": "9b0285b3fe8403aa8e2f1dbb2165a80a4294c970",
   "manifest": "blake3:0cad5140a3a381797eac55051f2a64925695e4c0e8be66cf2893e6cd3dbce688",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/inworld/voice-isolator",
     "readme": "file:README.md@sha256:8bf3db2e54829d24b90a99cfa66cc9d4661aa6ff70851a01933f860a79a2dd20"
@@ -52,11 +52,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 921,
+      "value": 923,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 78982,
+      "value": 111020,
       "source": "api:downloadsAllTime"
     }
   },
@@ -64,16 +64,16 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 11,
-        "Fine tuned": 8
+        "Quantized": 14,
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 11,
-        "finetune": 8
+        "quantized": 14,
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
     }
@@ -82,9 +82,9 @@
     "value": {
       "count": 5,
       "top": [
+        "fffiloni/voice-isolator",
         "mrfakename/voice-isolator",
-        "mrfakename/voice-isolator-webgpu",
-        "fffiloni/voice-isolator"
+        "mrfakename/voice-isolator-webgpu"
       ]
     },
     "source": "api:spaces"

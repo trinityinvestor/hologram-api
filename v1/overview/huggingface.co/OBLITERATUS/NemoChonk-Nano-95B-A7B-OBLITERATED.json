@@ -1,0 +1,84 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED",
+  "revision": "671a06e99f7231f10af284e100ea3049be32c6be",
+  "manifest": "blake3:72280f792dd23459c3faaede85e8a239ad00daf09e4e826ca34ca2a4a58e621c",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED",
+    "readme": "file:README.md@sha256:4206f9303ecb50f9b2ff014aedd5bff809ee9199abbd66a7194263b1ab0b2ca1"
+  },
+  "summary": {
+    "value": "An OBLITERATED (abliterated / refusal-removed, zero-LoRA) release of mistralai/NemoChonk-Nano-95B-A7B-Preview (95.2B total / 6.7B active parameters, 40-block hybrid Mamba/Attention MoE with 512 MXFP4 routed experts and 3× wide residual streams — runs fast on a single H200).",
+    "source": "file:README.md@sha256:4206f9303ecb50f9b2ff014aedd5bff809ee9199abbd66a7194263b1ab0b2ca1"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "vllm",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 294,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "StillDeadcode/mistral-5-nano-iq8r-rtn",
+  "revision": "a306a8d7d421d3bf1e27083e0341843e9950e331",
+  "manifest": "blake3:4bc74bed35fba0a3045b831e55d779c7d687fdc9e2f87018bce63bbf2e1ed599",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/StillDeadcode/mistral-5-nano-iq8r-rtn",
+    "readme": "file:README.md@sha256:c2c150fffa8ef6a1dd01f6002f6c088821f28d0601238615db2062146a30e5c5"
+  },
+  "summary": {
+    "value": "Mistral 5 Nano (95B-A7B) converted into a single .rad container for the radiance inference engine (2.11.0+, AMD RDNA4 / ROCm) using data/recipes/nemochonk-nano-iq8r-head.recipe.",
+    "source": "file:README.md@sha256:c2c150fffa8ef6a1dd01f6002f6c088821f28d0601238615db2062146a30e5c5"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "radiance",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 26,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

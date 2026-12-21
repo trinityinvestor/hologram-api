@@ -4,7 +4,7 @@
   "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
   "manifest": "blake3:a0e1800dacfc1e1b081f31bd4cd818accac09425b710ae8d9f6e6bffa8a84596",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/pnnbao-ump/VieNeu-TTS-v3-Turbo",
     "readme": "file:README.md@sha256:5d5bb2de661fabc0e073b3b844dc131696fac3dddd5ea882d10fd9a849108eb7",
@@ -80,11 +80,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 119,
+      "value": 129,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7253374,
+      "value": 8120103,
       "source": "api:downloadsAllTime"
     }
   },
@@ -122,7 +122,7 @@
     "children": {
       "value": {
         "Adapter": 3,
-        "Quantized": 6,
+        "Quantized": 7,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
@@ -130,7 +130,7 @@
     "children_raw": {
       "value": {
         "adapter": 3,
-        "quantized": 6,
+        "quantized": 7,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -144,11 +144,11 @@
   },
   "spaces": {
     "value": {
-      "count": 26,
+      "count": 29,
       "top": [
         "hf-audio/open_tts_leaderboard",
-        "pnnbao-ump/VieNeu-TTS-v3-Turbo",
-        "Thomcles/yodalingua-tts-arena"
+        "kenysmiles/HSTranslator-Narration",
+        "pnnbao-ump/VieNeu-TTS-v3-Turbo"
       ]
     },
     "source": "api:spaces"

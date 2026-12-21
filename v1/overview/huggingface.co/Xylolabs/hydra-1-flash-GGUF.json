@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/hydra-1-flash-GGUF",
-  "revision": "9af9887eb8b44674e5086d5d44f9ead75d414445",
-  "manifest": "blake3:d8059403fafd26c054952aa199cda3ae7712bde6cf5279c733f7bfaac6d9f74e",
+  "revision": "6ac0581581746e6ef38abbb3970136bbe0720b2a",
+  "manifest": "blake3:2accb8dd56e2050e935cce3c5bbeb1ad9df8dd11798c8b856bf2b8c13d1bb59a",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/hydra-1-flash-GGUF",
-    "readme": "file:README.md@sha256:1f6459ed05e1829043dda8db6702599e8694117b43d7e1088ea1434f6782da13"
+    "readme": "file:README.md@sha256:2a01e4de27117967fd7d7455a533c5d66d456e6dda637d9f1558885a4d438e1a"
   },
   "summary": {
-    "value": "Twelve quantized tiers of perplexity-ai/hydra-1-flash (0932da0b0130) for upstream llama.cpp (glm5next), paired with mmproj-BF16.gguf (1.16 GB) and mmproj-F16.gguf (1.13 GB) for image input.",
-    "source": "file:README.md@sha256:1f6459ed05e1829043dda8db6702599e8694117b43d7e1088ea1434f6782da13"
+    "value": "Twelve quantized tiers of perplexity-ai/hydra-1-flash (0932da0b0130) for upstream llama.cpp (glm5next), paired with mmproj-Q80.gguf (0.62 GB), mmproj-F16.gguf (1.13 GB), and mmproj-BF16.gguf (1.16 GB) for image input.",
+    "source": "file:README.md@sha256:2a01e4de27117967fd7d7455a533c5d66d456e6dda637d9f1558885a4d438e1a"
   },
   "glance": {
     "task": {
@@ -74,15 +74,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1,
+      "value": 2,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 39402,
+      "value": 44657,
       "source": "api:downloadsAllTime"
     }
   }

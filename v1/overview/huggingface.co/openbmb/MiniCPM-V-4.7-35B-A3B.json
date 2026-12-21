@@ -4,7 +4,7 @@
   "revision": "98e79ba972b586ac6146d3505771ce1467e199ba",
   "manifest": "blake3:6a008517969cfe459a6742b0233ad14a0ed8e0cc7ecb6253a33ff7457b0ffbbc",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/openbmb/MiniCPM-V-4.7-35B-A3B",
     "readme": "file:README.md@sha256:85c95f1782003035481e037250e864fa05ad03c0c9986b6a5e6b567e7e090bed",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 656,
+      "value": 647,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1536956,
+      "value": 1738153,
       "source": "api:downloadsAllTime"
     }
   },
@@ -169,15 +169,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 76,
-        "Fine tuned": 10
+        "Quantized": 80,
+        "drafter": 1,
+        "Fine tuned": 11
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 76,
-        "finetune": 10
+        "quantized": 80,
+        "drafter": 1,
+        "finetune": 11
       },
       "source": "api:childrenModelCount"
     }

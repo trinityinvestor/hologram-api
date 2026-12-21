@@ -3,7 +3,7 @@
   "name": "bharatgenai/Param2-Embedding-1.4B",
   "revision": "87559b19396cd2de69b45854e4b148fb06fa047c",
   "addressed": false,
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/bharatgenai/Param2-Embedding-1.4B",
     "readme": "file:README.md@sha256:d93b8c1e5fa098e0963bc129e855b1b4866bbb11446d16a159fa8595b9bfaf3a"
@@ -103,8 +103,22 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 133,
+      "value": 152,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

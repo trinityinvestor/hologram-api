@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "LokkenJP/TenEros_Max_optimized_learned",
-  "revision": "66459109d70f752ff80b4ba83df94ffa84fabdb5",
-  "manifest": "blake3:6db3973a0e5ea75c0387eca0cde83857c44e8e859c95fb4bb0a3d83504cc60ac",
+  "revision": "a1e747d0ca5cb9c11b99e3d6a4dc1f43562a23da",
+  "manifest": "blake3:aff1cd646f218504d581dfbe8e2def4830cdf613a8bde18db65f80fce4b553b8",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/LokkenJP/TenEros_Max_optimized_learned",
-    "readme": "file:README.md@sha256:8b6fdd093734ea33993ed596cd34183494df0bdcae49981d9a76e6a562f2874b"
+    "readme": "file:README.md@sha256:9692b2b5bf4442af205bc26af0aaef2573ca912267f1367dd8a31ddee05240ce"
   },
   "summary": {
-    "value": "This repository contains four quantization tiers for the H3-based TenStrip ErosMax v1 Ref2VA Orthfix video model, using advanced activation-aware training on the quantized weights for better precision and lower reconstruction error than traditional lower precision checkpoints.",
-    "source": "file:README.md@sha256:8b6fdd093734ea33993ed596cd34183494df0bdcae49981d9a76e6a562f2874b"
+    "value": "I fitted four sizes of TenStrip’s ErosMax v1 Ref2VA Orthfix transformer to reproduce the original BF16 model’s layer outputs. The sample workflows cover text, starting images, references and clip continuation.",
+    "source": "file:README.md@sha256:9692b2b5bf4442af205bc26af0aaef2573ca912267f1367dd8a31ddee05240ce"
   },
   "glance": {
     "task": {
@@ -43,15 +43,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-19",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 181,
+      "value": 189,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 610003,
+      "value": 624498,
       "source": "api:downloadsAllTime"
     }
   }

@@ -4,7 +4,7 @@
   "revision": "412917a4dbf42232b5366e00e5913926e63f2973",
   "manifest": "blake3:fd2fc984acf7e5463ffcb9a1fd331bd57760cb8cb42161fe4b2bab8350780204",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Inkling-2-Mini-GGUF",
     "readme": "file:README.md@sha256:8bea14d2ffc69a3ddc0a8c1d01b06b8b95d643f5c3ddc61e29ed9e0281edaad9"
@@ -78,24 +78,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 117,
+      "value": 118,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 363109,
+      "value": 490827,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 1,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 1,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

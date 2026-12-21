@@ -1,0 +1,79 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "wmcyywq/K128A-DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-IQ1_M-Expert-Pruned-GGUF",
+  "revision": "0fe0303bdc20a36898121dc64cb8b79d1400ea51",
+  "manifest": "blake3:eacb7de08fb57b8c81a9657559bbad359c3d6f8c88d61527a4f03b0f385a74c1",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/wmcyywq/K128A-DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-IQ1_M-Expert-Pruned-GGUF",
+    "readme": "file:README.md@sha256:fb55d28194143a7e351aedb23b6e54809838c623879b1236de27cd2eff1d4a33"
+  },
+  "summary": {
+    "value": "Unofficial community research release. Not affiliated with or endorsed by DeepSeek or AtomicChat.",
+    "source": "file:README.md@sha256:fb55d28194143a7e351aedb23b6e54809838c623879b1236de27cd2eff1d4a33"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 140,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

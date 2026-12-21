@@ -4,7 +4,7 @@
   "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
   "manifest": "blake3:d49a879dda23f70fd5b5b4e98c857d09dc9a2242f29c71f4e38deb44a79fe391",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B",
     "readme": "file:README.md@sha256:3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 489,
+      "value": 493,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 33520394,
+      "value": 33784951,
       "source": "api:downloadsAllTime"
     }
   },
@@ -141,19 +141,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 523,
+        "Adapter": 533,
         "Merged": 23,
-        "Quantized": 120,
-        "Fine tuned": 869
+        "Quantized": 122,
+        "drafter": 2,
+        "Fine tuned": 895
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 523,
+        "adapter": 533,
         "merge": 23,
-        "quantized": 120,
-        "finetune": 869
+        "quantized": 122,
+        "drafter": 2,
+        "finetune": 895
       },
       "source": "api:childrenModelCount"
     }
@@ -185,7 +187,7 @@
       "count": 100,
       "top": [
         "pliny-the-prompter/obliteratus",
-        "KrishBakshi/latent-lens-explained",
+        "galilai-group/prh_demo",
         "Steveeeeeeen/SpeechLLM-Playbook"
       ]
     },

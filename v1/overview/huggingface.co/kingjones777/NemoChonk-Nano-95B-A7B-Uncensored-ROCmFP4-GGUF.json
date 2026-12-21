@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "kingjones777/NemoChonk-Nano-95B-A7B-Uncensored-ROCmFP4-GGUF",
+  "revision": "b2de4ef2cc28b7f3adac744f154154222ebf24e3",
+  "manifest": "blake3:837957593162a2f9683ea5dde1aadb6b3623cf6c9b6878d2f04e6b5a9b08e542",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/kingjones777/NemoChonk-Nano-95B-A7B-Uncensored-ROCmFP4-GGUF",
+    "readme": "file:README.md@sha256:c488fe5411c7d06bb6a3ccb534d6bee383055e12358e16320037be6d7256222f"
+  },
+  "summary": {
+    "value": "Speed video: the spec card, a live chat answer and about 25 seconds of steady generation on Lemonade's Monitor, recorded on a Ryzen AI Max+ 395.",
+    "source": "file:README.md@sha256:c488fe5411c7d06bb6a3ccb534d6bee383055e12358e16320037be6d7256222f"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 98492739727,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 619,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

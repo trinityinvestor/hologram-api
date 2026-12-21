@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mogra-ai/loyal-6gb-iphone",
+  "revision": "cf6a458a59c69f8393aaa23afc184999c31740eb",
+  "manifest": "blake3:cda6682c77057a4496aa7b6d7a880a349de9524fc5d99e64d4e2dbbf959e5b04",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mogra-ai/loyal-6gb-iphone",
+    "readme": "file:README.md@sha256:cb24fc4086199654b6b7f0b57affe54979966356a6aa9f647377e55f104175fb"
+  },
+  "summary": {
+    "value": "An unofficial conversion of Loyal 6GB that stock llama.cpp can load, including iPhone apps such as PocketPal AI.",
+    "source": "file:README.md@sha256:cb24fc4086199654b6b7f0b57affe54979966356a6aa9f647377e55f104175fb"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26895998464,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LoyalAI/loyal-6gb"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1177,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

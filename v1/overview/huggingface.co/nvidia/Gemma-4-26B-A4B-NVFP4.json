@@ -4,7 +4,7 @@
   "revision": "a19cfe00be84568a6867111c9a68c9c44fdcffe6",
   "manifest": "blake3:b816734d6ae8497170680cc95c8b6859d18b316775f525e3567c008721ecd5e3",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Gemma-4-26B-A4B-NVFP4",
     "readme": "file:README.md@sha256:5d20eecdd5d4a08acc541e9884bf967055e706baa4d100d4623d7575d65080b0",
@@ -98,7 +98,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11940535,
+      "value": 12208348,
       "source": "api:downloadsAllTime"
     }
   },
@@ -151,14 +151,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 3,
+        "Quantized": 4,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3,
+        "quantized": 4,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -166,11 +166,11 @@
   },
   "spaces": {
     "value": {
-      "count": 8,
+      "count": 7,
       "top": [
-        "VIDraft/AI-Model-Market",
         "osolmaz/leaderboard",
-        "tog/GPUguesstimator"
+        "tog/GPUguesstimator",
+        "annanurov/rainytrek"
       ]
     },
     "source": "api:spaces"

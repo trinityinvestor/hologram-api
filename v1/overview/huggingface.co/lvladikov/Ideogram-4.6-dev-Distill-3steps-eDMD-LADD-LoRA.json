@@ -1,0 +1,91 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA",
+  "revision": "b38e5e79f2a4a86375ea72dfb04ae46ab8a4b8e6",
+  "manifest": "blake3:97b3baad820a6a4bd32f8c7bfe23957225eef1b80cc00836aad347ed11b1ba41",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA",
+    "readme": "file:README.md@sha256:9d11cee6f9125ed955f59bc701758f562725edc278bf2a219beddc75a6580fea"
+  },
+  "summary": {
+    "value": "3 steps instead of 12 · a quarter of the model calls · text to image and image edits · twelve trained sizes from 1824×1024 to 512×768 · 24,000 training samples",
+    "source": "file:README.md@sha256:9d11cee6f9125ed955f59bc701758f562725edc278bf2a219beddc75a6580fea"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "ideogram-ai/Ideogram-4.6-dev"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 350,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.17194",
+        "title": "eDMD: Endpoint Distribution Matching for Few-Step Diffusion Distillation",
+        "first_author": "Tong Zhao",
+        "authors": 7,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/ideogram-46-3step-lora"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

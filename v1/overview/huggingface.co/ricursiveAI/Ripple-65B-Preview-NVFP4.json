@@ -4,7 +4,7 @@
   "revision": "2789217ba87d93e8d032fad25217c4c63a0e1d5b",
   "manifest": "blake3:d55e9cc6edf1ba39ca683b0acf1978c588e7a7095bc8e7dae9e05ff7e160e7d3",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/ricursiveAI/Ripple-65B-Preview-NVFP4",
     "readme": "file:README.md@sha256:50f5baea5d57c8b8a6b80657d59c9942d09a53bdb0bb0fcb5094b4951c95112f",
@@ -53,15 +53,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-16",
+      "value": "2026-12-17",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 49,
+      "value": 50,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 12021,
+      "value": 13816,
       "source": "api:downloadsAllTime"
     }
   },
@@ -106,12 +106,14 @@
   "family": {
     "children": {
       "value": {
+        "Quantized": 1,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "quantized": 1,
         "finetune": 1
       },
       "source": "api:childrenModelCount"

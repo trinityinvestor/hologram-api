@@ -2,7 +2,7 @@
   "name": "mudler/Qwen4-35B-A3B-APEX-GGUF",
   "manifest": "blake3:3d01a6a6bf49d00e9cef7552d6b69ae5c64797f8e42a926e7724938f7f6a2ace",
   "revision": "17f573d037559d453433d03d220db4be3222565b",
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,17 @@
       "page": "https://modelscope.cn/models/mudler/Qwen4-35B-A3B-APEX-GGUF",
       "resolve": "https://modelscope.cn/models/mudler/Qwen4-35B-A3B-APEX-GGUF/resolve/master/",
       "files": 11,
-      "identical": 10,
+      "identical": 4,
       "weights": 9,
-      "weights_identical": 9,
+      "weights_identical": 4,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "Qwen4-35B-A3B-APEX-I-Balanced.gguf",
+        "Qwen4-35B-A3B-APEX-I-Compact.gguf",
+        "Qwen4-35B-A3B-APEX-I-Mini.gguf",
+        "Qwen4-35B-A3B-APEX-I-Nano.gguf",
+        "Qwen4-35B-A3B-APEX-I-Quality.gguf",
+        "README.md"
       ]
     }
   ]

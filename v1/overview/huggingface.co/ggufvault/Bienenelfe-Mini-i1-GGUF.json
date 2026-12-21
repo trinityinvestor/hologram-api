@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "ggufvault/Bienenelfe-Mini-i1-GGUF",
-  "revision": "cd0ee7fc8f15ef667a8ff7267497e089fe2d098f",
-  "manifest": "blake3:2f59c410c774d032aa47c354d343f078e441137bf51d1d1df2e1cc0db494d1dc",
+  "revision": "bc48f2a385af9148767a382a49f7abe547430e33",
+  "manifest": "blake3:d6de92f718609ab7eace6423b9a3258e84573e9568c190f8d2a1b60219fff85b",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/ggufvault/Bienenelfe-Mini-i1-GGUF",
-    "readme": "file:README.md@sha256:4ac792e165d32a59fa6d62470ada4133affae4d8f607ea03655c89441539c0d1"
+    "readme": "file:README.md@sha256:6fe3ed2d9871584a4adbadda930faf2fad436c450bf3d3da63617e80bda6e484"
   },
   "summary": {
     "value": "This repository provides quantized GGUF model files (IQ4NL, IQ4XS, IQ3M) for Aleph-Alpha/Bienenelfe-Mini built with llama.cpp — ready for local deployment on Ollama, llama.cpp, LM Studio, Jan, and Open WebUI.",
-    "source": "file:README.md@sha256:4ac792e165d32a59fa6d62470ada4133affae4d8f607ea03655c89441539c0d1"
+    "source": "file:README.md@sha256:6fe3ed2d9871584a4adbadda930faf2fad436c450bf3d3da63617e80bda6e484"
   },
   "glance": {
     "task": {
@@ -29,6 +29,26 @@
         "text"
       ],
       "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 11924513024,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Bienenelfe1",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "bienenelfe1",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
     },
     "library": {
       "value": "transformers",
@@ -64,7 +84,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-15",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
@@ -72,7 +92,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2013,
+      "value": 4920,
       "source": "api:downloadsAllTime"
     }
   },

@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "lodestones/kromoss-artist-embeddings",
-  "revision": "b2af36f1e84f715be3eaf91e28a6b1024e6aac85",
-  "manifest": "blake3:c4e6aec17b662f9c6e7e56dd2795361c2192281936a30d3d36faeafe151d95a9",
+  "revision": "b16b942524556ed03f4447be67175b892534a52b",
+  "manifest": "blake3:bb0717d79d34ecea0d131e416802f110c1d3042bca0102211964680d51509746",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/lodestones/kromoss-artist-embeddings",
-    "readme": "file:README.md@sha256:40de74905e96c41c4a863b68276fd9d496165cf83634ba5324263bf5f01e3104"
+    "readme": "file:README.md@sha256:186b7c45e75d3ce3e38d9573775b51a230731186617851916a2a157abe94a388"
   },
   "summary": {
     "value": "Pure single-token artist prefix embeddings ([N, 4096] in Qwen3.5 hidden space) trained directly against frozen lodestones/Kromoss (kromoss-v3-bbox-69800) — zero LoRA required, plus standalone ComfyUI custom nodes with live @artist autocomplete, long-prompt anti-drowning length compensation, and (phrase:weight)…",
-    "source": "file:README.md@sha256:40de74905e96c41c4a863b68276fd9d496165cf83634ba5324263bf5f01e3104"
+    "source": "file:README.md@sha256:186b7c45e75d3ce3e38d9573775b51a230731186617851916a2a157abe94a388"
   },
   "glance": {
     "license": {
@@ -37,7 +37,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {

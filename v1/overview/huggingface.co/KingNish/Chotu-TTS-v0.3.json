@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "KingNish/Chotu-TTS-v0.3",
-  "revision": "f3b54cf7c861d5bc3e5c64942873edb71480dba8",
-  "manifest": "blake3:403aefad6e59c34b769aa3d1c7b19d9efef0d5417df803cb50a2e8793628ebea",
+  "revision": "cb381cebf3b28d32156789dd3f43fe87f6c2c764",
+  "manifest": "blake3:dadb43df8da7acdafa48d545e8476216340bcffe54181d959f7691c904eb326d",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/KingNish/Chotu-TTS-v0.3",
-    "readme": "file:README.md@sha256:9a4bc6f9d895b86cb0509badbc8b352f057fc6128492877847dcb1963cef4d9b",
+    "readme": "file:README.md@sha256:190e07c8041ba90b8e650ae3c0306049e9f34f5a35b4b80eccb394d044ad55d4",
     "config": "file:config.json@sha256:65fc3a3e709f001ba06ee060f9511b924b7d94447f25ed726683cb654fb78093"
   },
   "summary": {
-    "value": "8 built-in blendable voices (896 B each, 224 x float32). Samples below are raw, unedited 24 kHz outputs directly from Chotu-TTS v0.3:",
-    "source": "file:README.md@sha256:9a4bc6f9d895b86cb0509badbc8b352f057fc6128492877847dcb1963cef4d9b"
+    "value": "Code, examples & training: github.com/KingNish24/chotu-tts · Live demo: Chotu-TTS Space · Install: pip install chotu-tts",
+    "source": "file:README.md@sha256:190e07c8041ba90b8e650ae3c0306049e9f34f5a35b4b80eccb394d044ad55d4"
   },
   "glance": {
     "task": {
@@ -55,38 +55,39 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-18",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 155,
+      "value": 232,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 630,
+      "value": 1209,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Quantized": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "quantized": 3
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "KingNish/Chotu-TTS",
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Jesse93311/Chotu-TTS"
       ]
     },
     "source": "api:spaces"

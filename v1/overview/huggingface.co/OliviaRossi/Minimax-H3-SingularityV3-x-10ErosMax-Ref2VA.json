@@ -1,0 +1,54 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
+  "revision": "b1ffe8934a645a78b09271f6082681fd0544c2c7",
+  "manifest": "blake3:0054f6a2004ac462e0629392a25bd13212284d1611a009567c3b4e74abe4f143",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
+    "readme": "file:README.md@sha256:1f6063a2ce70893b5a5ba9ab135c55b958581b2166331f5eba5d3e38af7b00ba"
+  },
+  "summary": {
+    "value": "A PRISM spectral-denoised, polar-geodesic merge of two non-turbo MiniMax-H3 ref2va checkpoints, pruned cleanly to the canonical ComfyUI 20.1B rank-8 AdaLN format and packaged with both BF16 and stock ComfyUI INT8 ConvRot weights.",
+    "source": "file:README.md@sha256:1f6063a2ce70893b5a5ba9ab135c55b958581b2166331f5eba5d3e38af7b00ba"
+  },
+  "glance": {
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "DataifyResearch/Minimax-h3_Singularity_V3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 44,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 30443,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

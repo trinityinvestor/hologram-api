@@ -4,7 +4,7 @@
   "revision": "1fc9221b7823a371d6e97f92d527cc847e24e107",
   "manifest": "blake3:9095bec723f4cd1484da2f00bc74faef3c239e08c1f77dab4557bf41bb05bf46",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/ATH-MaaS/OvisOCR2",
     "readme": "file:README.md@sha256:03c876522bb7be5e8410eed758854dbb933204935afa898758d929c10725945d",
@@ -91,7 +91,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 589784,
+      "value": 599230,
       "source": "api:downloadsAllTime"
     }
   },
@@ -257,14 +257,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 27,
+        "Quantized": 28,
         "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 27,
+        "quantized": 28,
         "finetune": 6
       },
       "source": "api:childrenModelCount"
@@ -296,8 +296,8 @@
     "value": {
       "count": 12,
       "top": [
-        "finebooks/bhl-ocr-leaderboard",
         "ATH-MaaS/OvisOCR2",
+        "finebooks/bhl-ocr-leaderboard",
         "uv-scripts/run-on-jobs"
       ]
     },

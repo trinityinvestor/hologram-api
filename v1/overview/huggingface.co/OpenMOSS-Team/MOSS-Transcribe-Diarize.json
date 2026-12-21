@@ -4,7 +4,7 @@
   "revision": "10304d926740cf5a5cee05a268086e3265197910",
   "manifest": "blake3:0ea4444e54ad085afb8d628898a49896fe966f86161fb4b359bd2f920eeffb33",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenMOSS-Team/MOSS-Transcribe-Diarize",
     "readme": "file:README.md@sha256:aadaeb9d2d8dc22b21a265b4cc7d57898ea065f0e1e098eb101c2fb0f5014067",
@@ -85,11 +85,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 545,
+      "value": 553,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 963136,
+      "value": 975048,
       "source": "api:downloadsAllTime"
     }
   },
@@ -211,15 +211,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 25,
-        "Fine tuned": 40
+        "Quantized": 26,
+        "drafter": 2,
+        "Fine tuned": 39
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 25,
-        "finetune": 40
+        "quantized": 26,
+        "drafter": 2,
+        "finetune": 39
       },
       "source": "api:childrenModelCount"
     }
@@ -248,11 +250,11 @@
   },
   "spaces": {
     "value": {
-      "count": 15,
+      "count": 16,
       "top": [
         "quantid/huggingface-official-benchmark-leaderboards",
         "microsoft/paza-bench",
-        "ankandrew/MOSS-Transcribe-Diarize"
+        "uv-scripts/run-on-jobs"
       ]
     },
     "source": "api:spaces"

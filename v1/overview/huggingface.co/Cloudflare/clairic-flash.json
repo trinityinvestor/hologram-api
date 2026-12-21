@@ -4,7 +4,7 @@
   "revision": "36ad68b999560f56b57ef16a22180f8cb83c6d77",
   "manifest": "blake3:697223cf05593e4d440af34715e1d64b0661602cd8843928146962e8a79e7cbd",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Cloudflare/clairic-flash",
     "readme": "file:README.md@sha256:745751c3aa3e756fef50beb93cf221f3292ad43abb5caea583fd1f288d64d06a",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 105,
+      "value": 108,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3285,
+      "value": 3759,
       "source": "api:downloadsAllTime"
     }
   },
@@ -132,13 +132,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 10
+        "Quantized": 10,
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 10
+        "quantized": 10,
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }

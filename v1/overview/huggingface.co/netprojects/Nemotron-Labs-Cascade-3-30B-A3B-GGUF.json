@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+  "revision": "2db6c1d5ea4c24f1bde2e64ac3b7a32e7996febf",
+  "manifest": "blake3:dfd314ede47c4dae2e3d76fa6ae658eb858ba4f44073455af94b6093296e8523",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+    "readme": "file:README.md@sha256:73e8253b746d875df4de9473541e72f01364fa88a40dc86d3d64fa538ebd962f"
+  },
+  "summary": {
+    "value": "GGUF builds of nvidia/Nemotron-Labs-Cascade-3-30B-A3B (revision 69f8b672) for llama.cpp and apps built on it.",
+    "source": "file:README.md@sha256:73e8253b746d875df4de9473541e72f01364fa88a40dc86d3d64fa538ebd962f"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 31577940288,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemotron H MoE",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemotron_h_moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 25855,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

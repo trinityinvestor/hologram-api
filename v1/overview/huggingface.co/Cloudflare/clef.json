@@ -4,7 +4,7 @@
   "revision": "171287b2571042abec9e7b99752aee58216b0ed0",
   "manifest": "blake3:74751094e74a0b8ffc4bd8431a3344004aa396feea79ff346dfcb32a43297a07",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Cloudflare/clef",
     "readme": "file:README.md@sha256:16ee04d296b1ef5edcdb3c4d3d3cd369acdc627fb5d255b34264a73e224d821a",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2349,
+      "value": 2357,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 123959,
+      "value": 130960,
       "source": "api:downloadsAllTime"
     }
   },
@@ -203,8 +203,8 @@
       "value": {
         "Adapter": 7,
         "Merged": 1,
-        "Quantized": 48,
-        "Fine tuned": 14
+        "Quantized": 49,
+        "Fine tuned": 15
       },
       "source": "api:childrenModelCount"
     },
@@ -212,8 +212,8 @@
       "value": {
         "adapter": 7,
         "merge": 1,
-        "quantized": 48,
-        "finetune": 14
+        "quantized": 49,
+        "finetune": 15
       },
       "source": "api:childrenModelCount"
     }
@@ -226,15 +226,35 @@
     "processor": {
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "cloudflare",
+          "status": "live",
+          "task": "zero-shot-classification"
+        },
+        {
+          "provider": "deepinfra",
+          "status": "live",
+          "task": "zero-shot-classification"
+        },
+        {
+          "provider": "primeintellect",
+          "status": "live",
+          "task": "zero-shot-classification"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
     }
   },
   "spaces": {
     "value": {
-      "count": 28,
+      "count": 27,
       "top": [
         "multimodalart/jev-decision-index",
-        "tardellirs/typed-decisions-explorer",
-        "hotchpotch/S1MB-leaderboard"
+        "hotchpotch/S1MB-leaderboard",
+        "hugging-apps/clef-decision-model"
       ]
     },
     "source": "api:spaces"

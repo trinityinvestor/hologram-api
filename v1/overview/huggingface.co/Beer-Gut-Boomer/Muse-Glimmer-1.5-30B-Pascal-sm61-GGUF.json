@@ -1,0 +1,72 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Beer-Gut-Boomer/Muse-Glimmer-1.5-30B-Pascal-sm61-GGUF",
+  "revision": "504002ad1b9b1c5f869e91cb3b9cadd9ebbe9971",
+  "manifest": "blake3:2fce50e132dbd60f83bd112e56eca955fe1fa82bcdfef75b4f6e2691f44f81ba",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Beer-Gut-Boomer/Muse-Glimmer-1.5-30B-Pascal-sm61-GGUF",
+    "readme": "file:README.md@sha256:422e5e4439bbd7d144e02ef2848dbbfd97a567d0f74b51f89fdfbe78daa14edc"
+  },
+  "summary": {
+    "value": "Built and audited by Pascal Factory by BeerGutBoomer for NVIDIA Pascal (sm61: GT 1030 / GTX 1050 Ti / 1060 / 1070 / 1080 / Single & Dual GTX 1080 Ti / Tesla P40 / Quadro P6000) and legacy x86 hosts (AVX1/F16C).",
+    "source": "file:README.md@sha256:422e5e4439bbd7d144e02ef2848dbbfd97a567d0f74b51f89fdfbe78daa14edc"
+  },
+  "glance": {
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ggml-org/Muse-Glimmer-1.5-30B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

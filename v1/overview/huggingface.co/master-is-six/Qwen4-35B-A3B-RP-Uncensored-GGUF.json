@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF",
-  "revision": "5bbcd65e5429fc4ae0c9227b818781d1a1a0db2a",
-  "manifest": "blake3:ab24eb3c347ec09750d420af9eaca3d23c3bbfbad26d689af011504a6cd29f4d",
+  "revision": "55b4d3a42a636db479e9949de69cf441049bc06a",
+  "manifest": "blake3:66aaff97f408bd102a07b5bbace2d9e222c52fd1fdff639fc11b48678497c67e",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF",
     "readme": "file:README.md@sha256:1ab924b834e3b87fff11125ce7e67c2b0d3260da7a991ef066b1a133a65af842"
@@ -85,15 +85,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-14",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 30,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 363585,
+      "value": 531612,
       "source": "api:downloadsAllTime"
     }
   },
@@ -182,5 +182,19 @@
       }
     ],
     "source": "api:evalResults"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
   }
 }

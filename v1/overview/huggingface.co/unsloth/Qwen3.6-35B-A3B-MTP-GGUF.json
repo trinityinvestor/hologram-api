@@ -4,7 +4,7 @@
   "revision": "5bc3e238d916f48a861bac2f8a1990a0e9b7e98d",
   "manifest": "blake3:9f047857ca5589ee304ae09ac8df0779b764af2226930828a0896b3aab9b883c",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
     "readme": "file:README.md@sha256:03b88d9a26d2c06644e8620f0ee0a3fbb98749321344a4e7e40805ffdaf49e6e"
@@ -86,7 +86,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 10315655,
+      "value": 11188097,
       "source": "api:downloadsAllTime"
     }
   },
@@ -95,7 +95,8 @@
       "value": {
         "Adapter": 3,
         "Merged": 1,
-        "Quantized": 8
+        "Quantized": 8,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
@@ -103,7 +104,8 @@
       "value": {
         "adapter": 3,
         "merge": 1,
-        "quantized": 8
+        "quantized": 8,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

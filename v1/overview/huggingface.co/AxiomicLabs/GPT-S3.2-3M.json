@@ -4,7 +4,7 @@
   "revision": "b747f4a4b25e03ab2c39e32771cd262d399e20bc",
   "manifest": "blake3:f4aec3a6e1649d1539bee72895aabdcb5a6c5a38ead7c6b8893b3d6b7a1ece9d",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/AxiomicLabs/GPT-S3.2-3M",
     "readme": "file:README.md@sha256:65fcb0e9a265abb96d27ae177c90529d48bf70ef4e71962de90fcb919a5fc138",
@@ -87,7 +87,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 188,
+      "value": 665,
       "source": "api:downloadsAllTime"
     }
   },
@@ -130,5 +130,14 @@
       "value": "AutoModelForCausalLM",
       "source": "api:transformersInfo.auto_model"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "StentorLabs/SLM_Arena"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

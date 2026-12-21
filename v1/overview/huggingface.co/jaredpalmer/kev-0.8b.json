@@ -4,7 +4,7 @@
   "revision": "bf75a6a8848ea6960ff2ed108d9ed44c2941174f",
   "manifest": "blake3:c4e8b6cf74096c444574b960980d574acd509f2423dd9cc93696524a18b31d59",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/jaredpalmer/kev-0.8b",
     "readme": "file:README.md@sha256:96df0121af5e6097916920c1c3a119600cddfe0af8cd0d90b2f16de7d1f2e185"
@@ -67,11 +67,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 69,
+      "value": 70,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 42051,
+      "value": 43924,
       "source": "api:downloadsAllTime"
     }
   },
@@ -153,18 +153,18 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 11,
+        "Adapter": 12,
         "Merged": 2,
-        "Quantized": 16,
+        "Quantized": 18,
         "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 11,
+        "adapter": 12,
         "merge": 2,
-        "quantized": 16,
+        "quantized": 18,
         "finetune": 6
       },
       "source": "api:childrenModelCount"
@@ -193,8 +193,8 @@
       "count": 15,
       "top": [
         "jaredpalmer/kev",
-        "singularity-layer/MARC-writeup",
-        "hotchpotch/S1MB-leaderboard"
+        "hotchpotch/S1MB-leaderboard",
+        "MahmoudGhraibeh/kev-decisions"
       ]
     },
     "source": "api:spaces"

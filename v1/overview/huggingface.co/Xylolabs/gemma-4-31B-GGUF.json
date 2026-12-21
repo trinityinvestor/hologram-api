@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/gemma-4-31B-GGUF",
-  "revision": "9ff520db4feb0da1b7b80788cbd199c28d348438",
-  "manifest": "blake3:34531c9dd4ea4b0bc2c62fabe90e841f8f4c92ec8e7660fab4c47916a6145d18",
+  "revision": "05243be621f8c17754110a928cbd7465e96c47c3",
+  "manifest": "blake3:b90ece4d1eafaf5165d7683ae18e1dc6aad8ce3641e3f88031eed6c14782326f",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/gemma-4-31B-GGUF",
-    "readme": "file:README.md@sha256:4285b5a4e8b7df8fa376c62b671a586f788f945a16295a744bc565421b326899"
+    "readme": "file:README.md@sha256:a186d243035ba6e2ecb2b0274bee26944ddcc81d558274d30c780b8a18680680"
   },
   "summary": {
-    "value": "The plots average WikiText-2 and held-out text scores against the model's BF16 GGUF weights.",
-    "source": "file:README.md@sha256:4285b5a4e8b7df8fa376c62b671a586f788f945a16295a744bc565421b326899"
+    "value": "BF16 reference KL and top-1 agreement (-ngl 99 -c 512, WikiText-2 40 chunks, held-out 20 chunks). Full rival rows and answer checks: BENCHMARKS.md · accuracy-by-size.csv.",
+    "source": "file:README.md@sha256:a186d243035ba6e2ecb2b0274bee26944ddcc81d558274d30c780b8a18680680"
   },
   "glance": {
     "task": {
@@ -92,7 +92,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 18806,
+      "value": 29901,
       "source": "api:downloadsAllTime"
     }
   }

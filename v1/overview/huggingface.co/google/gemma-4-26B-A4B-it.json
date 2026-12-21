@@ -4,7 +4,7 @@
   "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
   "manifest": "blake3:8220c3f07894098a0657ab8de8488676f11532e372d98178b74af088c562d1c8",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/gemma-4-26B-A4B-it",
     "readme": "file:README.md@sha256:4f463225c4fe49ec120115b0f9bb6713ff1556293a909903ffdae3df7bf974da",
@@ -95,11 +95,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1911,
+      "value": 1947,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 79661360,
+      "value": 80372599,
       "source": "api:downloadsAllTime"
     }
   },
@@ -932,19 +932,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 188,
+        "Adapter": 231,
         "Merged": 22,
-        "Quantized": 509,
-        "Fine tuned": 343
+        "Quantized": 529,
+        "drafter": 9,
+        "Fine tuned": 352
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 188,
+        "adapter": 231,
         "merge": 22,
-        "quantized": 509,
-        "finetune": 343
+        "quantized": 529,
+        "drafter": 9,
+        "finetune": 352
       },
       "source": "api:childrenModelCount"
     }
@@ -962,6 +964,11 @@
       "value": [
         {
           "provider": "amazon-bedrock",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "cloudflare",
           "status": "live",
           "task": "conversational"
         },
@@ -1005,9 +1012,9 @@
     "value": {
       "count": 100,
       "top": [
-        "fastgpu/vram-and-gpu-cost-calculator",
         "VIDraft/AI-Model-Market",
-        "OnePunchMonk101010/halo-gemma-balanced-experts"
+        "plotarmordev/halo-gemma4-tokenization",
+        "fastgpu/vram-and-gpu-cost-calculator"
       ]
     },
     "source": "api:spaces"

@@ -1,0 +1,88 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "prakharprasad/Muse-Glimmer-1.5-30B-DFlash2-Q2_K_S-MIX-GGUF",
+  "revision": "869a2d285e7893e58b43cb9e0a9683730fd1247f",
+  "manifest": "blake3:ac7a0a76e0ef279355c5cd7c2f5efd6c3e0d9636544b5d5eb4a9a9c7fe6be658",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/prakharprasad/Muse-Glimmer-1.5-30B-DFlash2-Q2_K_S-MIX-GGUF",
+    "readme": "file:README.md@sha256:23a7d09a37df94ed52ef073a26a7fbb3d4a6e9650bd256c6f229afa1d3d93e64"
+  },
+  "summary": {
+    "value": "dflash-Muse-Glimmer-1.5-30B-Q2KS-MIX.gguf is an imatrix-calibrated, mixed-precision DFlash-2 draft model for Muse-Glimmer-1.5-30B (887.47 MiB, 49.4% of the official Q4KM drafter, -909.24 MiB VRAM).",
+    "source": "file:README.md@sha256:23a7d09a37df94ed52ef073a26a7fbb3d4a6e9650bd256c6f229afa1d3d93e64"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2772159744,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dflash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dflash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/Muse-Glimmer-1.5-30B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 490,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dendriteholdings/Ingot-genesis-Affine-9B-6GB",
+  "revision": "b0a13a967be76f28d5279a755ced753ddb7bf751",
+  "manifest": "blake3:24333ad17cfa4c8023d690fc179cda013eda71082db4a505cfd0b21866a3739c",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dendriteholdings/Ingot-genesis-Affine-9B-6GB"
+  },
+  "summary": {
+    "value": "Ingot-genesis-Affine-9B-6GB is a 9B Qwen 35 model by dendriteholdings, released Dec 2026.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "parameters": {
+      "value": 8953803264,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "released": {
+      "value": "2026-12-14",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-14",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 709143,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

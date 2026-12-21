@@ -4,7 +4,7 @@
   "revision": "bf77c3174f68ad409e1c2aa60daeb46e32d1c606",
   "manifest": "blake3:95a77d78083a6db808e5d7710d789372b3e64a0b4e9d115f56b89a26941972b9",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
     "readme": "file:README.md@sha256:faec6eef185d9993d92a0f03c6ad872381bf252b21699bf5b3ecb52fdeac112b",
@@ -94,11 +94,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 833,
+      "value": 835,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 12415437,
+      "value": 12473326,
       "source": "api:downloadsAllTime"
     }
   },
@@ -169,16 +169,16 @@
     "children": {
       "value": {
         "Adapter": 300,
-        "Quantized": 82,
-        "Fine tuned": 81
+        "Quantized": 84,
+        "Fine tuned": 80
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 300,
-        "quantized": 82,
-        "finetune": 81
+        "quantized": 84,
+        "finetune": 80
       },
       "source": "api:childrenModelCount"
     }
@@ -245,11 +245,11 @@
   },
   "spaces": {
     "value": {
-      "count": 53,
+      "count": 52,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
         "hadadxyz/ai",
-        "hadadxyz/blog"
+        "hfmlsoc/different-flops"
       ]
     },
     "source": "api:spaces"

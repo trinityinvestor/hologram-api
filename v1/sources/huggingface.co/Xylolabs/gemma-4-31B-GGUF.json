@@ -1,8 +1,8 @@
 {
   "name": "Xylolabs/gemma-4-31B-GGUF",
-  "manifest": "blake3:34531c9dd4ea4b0bc2c62fabe90e841f8f4c92ec8e7660fab4c47916a6145d18",
-  "revision": "9ff520db4feb0da1b7b80788cbd199c28d348438",
-  "checked": "2026-12-20",
+  "manifest": "blake3:b90ece4d1eafaf5165d7683ae18e1dc6aad8ce3641e3f88031eed6c14782326f",
+  "revision": "05243be621f8c17754110a928cbd7465e96c47c3",
+  "checked": "2026-12-21",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,14 +21,17 @@
       "page": "https://modelscope.cn/models/Xylolabs/gemma-4-31B-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/gemma-4-31B-GGUF/resolve/master/",
       "files": 30,
-      "identical": 26,
+      "identical": 23,
       "weights": 22,
-      "weights_identical": 22,
+      "weights_identical": 21,
       "missing": [
         ".gitattributes",
+        "BENCHMARKS.md",
         "MANIFEST",
-        "NOTICE",
-        "README.md"
+        "README.md",
+        "accuracy-by-size.csv",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

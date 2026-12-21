@@ -1,0 +1,95 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "localhost-pl/Bocian-35B-A3B-GGUF",
+  "revision": "466ffc85b366de71c636e6f2493065564a0b77ae",
+  "manifest": "blake3:25444177e0478b6a13335eee09162deb4558c0c39d9c7e6818212774ed907311",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/localhost-pl/Bocian-35B-A3B-GGUF",
+    "readme": "file:README.md@sha256:76795f2e34fd624e61a512b9aef573d21c464b3fbe28a2703bd970793a6c0699"
+  },
+  "summary": {
+    "value": "Bocian S 1.01 w formacie GGUF dla llama.cpp. To te same wagi co w Bocian-35B-A3B, skwantyzowane do IQ3S.",
+    "source": "file:README.md@sha256:76795f2e34fd624e61a512b9aef573d21c464b3fbe28a2703bd970793a6c0699"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 35896293748,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "pl",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "localhost-pl/Bocian-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-16",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 9,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4037,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,18 +1,18 @@
 {
   "name": "audio-cpp/audio.cpp-gguf",
-  "manifest": "blake3:100565d479d67b74a6a2139adfaa65e7619a30e1408a82cca41e68f611a5f3c4",
-  "revision": "6cfb9fb92f11caa4c99665eff95f9ed44daad818",
-  "checked": "2026-12-20",
+  "manifest": "blake3:80e7c4a84f0328df2da041d6f6a70272443ed40ed7ee0713ab3368643cdfde5a",
+  "revision": "3c1b13f7af7c29d14e312acf62679025cc67b01e",
+  "checked": "2026-12-21",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "audio-cpp/audio.cpp-gguf",
       "page": "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-      "files": 626,
-      "identical": 626,
-      "weights": 508,
-      "weights_identical": 508
+      "files": 641,
+      "identical": 641,
+      "weights": 522,
+      "weights_identical": 522
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,27 @@
       "repo": "audio-cpp/audio.cpp-gguf",
       "page": "https://modelscope.cn/models/audio-cpp/audio.cpp-gguf",
       "resolve": "https://modelscope.cn/models/audio-cpp/audio.cpp-gguf/resolve/master/",
-      "files": 626,
+      "files": 641,
       "identical": 625,
-      "weights": 508,
+      "weights": 522,
       "weights_identical": 508,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "DeFormer-GGUF/deformer-m-bf16.gguf",
+        "DeFormer-GGUF/deformer-m-f16.gguf",
+        "DeFormer-GGUF/deformer-m-f32.gguf",
+        "DeFormer-GGUF/deformer-s-bf16.gguf",
+        "DeFormer-GGUF/deformer-s-f16.gguf",
+        "DeFormer-GGUF/deformer-s-f32.gguf",
+        "Irodori-TTS-v5-Small-GGUF/README.md",
+        "Irodori-TTS-v5-Small-GGUF/irodori-tts-v5-small-f16.gguf",
+        "Irodori-TTS-v5-Small-GGUF/irodori-tts-v5-small-mf-f16.gguf",
+        "Irodori-TTS-v5-Small-GGUF/irodori-tts-v5-small-mf-q8_0.gguf",
+        "Irodori-TTS-v5-Small-GGUF/irodori-tts-v5-small-q8_0.gguf",
+        "Overtone-GGUF/overtone-base-f16.gguf",
+        "Overtone-GGUF/overtone-small-f16.gguf",
+        "ReDimNet2-Plus-LMFT-GGUF/redimnet2-plus-lmft-f32.gguf",
+        "WeSpeaker-ResNet34-LM-GGUF/wespeaker-resnet34-lm-f32.gguf"
       ]
     }
   ]

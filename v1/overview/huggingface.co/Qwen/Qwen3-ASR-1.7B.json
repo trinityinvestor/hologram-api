@@ -4,7 +4,7 @@
   "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
   "manifest": "blake3:c2daa3b27cf8e76b05eb95d504c2409b26371b0b0f11304b7d77932003769671",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-ASR-1.7B",
     "readme": "file:README.md@sha256:5058416891bc47a2051557765997e8c42f8eb78a0e33c3e775bd17d4b0ba4d50",
@@ -69,11 +69,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1270,
+      "value": 1289,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 20403605,
+      "value": 20832542,
       "source": "api:downloadsAllTime"
     }
   },
@@ -165,16 +165,18 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 29,
-        "Quantized": 112,
+        "Adapter": 30,
+        "Quantized": 123,
+        "drafter": 4,
         "Fine tuned": 200
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 29,
-        "quantized": 112,
+        "adapter": 30,
+        "quantized": 123,
+        "drafter": 4,
         "finetune": 200
       },
       "source": "api:childrenModelCount"
@@ -214,8 +216,8 @@
       "count": 100,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "treble-technologies/ffasr",
-        "elmresearchcenter/open_universal_arabic_asr_leaderboard"
+        "mrfakename/yue2-3b",
+        "embedl/hfviewer"
       ]
     },
     "source": "api:spaces"

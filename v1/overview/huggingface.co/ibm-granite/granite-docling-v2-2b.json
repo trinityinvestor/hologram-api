@@ -4,7 +4,7 @@
   "revision": "1188de9c73d1944d15bbd03ea8691fffe9d1ac09",
   "manifest": "blake3:9c78ee24d1acdd19990cc7acb0b184a2bc604870ec76b4a924702381bd9a617c",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/ibm-granite/granite-docling-v2-2b",
     "readme": "file:README.md@sha256:6cd27aeaaf792aacc1ec35f27db4f3a630fff69b28b3890810a10bbe2b559b8e",
@@ -104,11 +104,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1134,
+      "value": 1219,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 36306,
+      "value": 59531,
       "source": "api:downloadsAllTime"
     }
   },
@@ -217,14 +217,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 24,
+        "Quantized": 30,
         "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 24,
+        "quantized": 30,
         "finetune": 6
       },
       "source": "api:childrenModelCount"
@@ -261,11 +261,11 @@
   },
   "spaces": {
     "value": {
-      "count": 8,
+      "count": 7,
       "top": [
         "ibm-granite/granite-docling-v2-playground",
-        "VIDraft/AI-Model-Market",
-        "uv-scripts/run-on-jobs"
+        "uv-scripts/run-on-jobs",
+        "ibm-granite/granite-vision-5.0-4b"
       ]
     },
     "source": "api:spaces"

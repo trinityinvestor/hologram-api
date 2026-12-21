@@ -4,7 +4,7 @@
   "revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
   "manifest": "blake3:8d9c3127f488a25ef114ffd2486f43cc7bbd3844b42b49eaf68755a041a5efdb",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-Omni-30B-A3B-Instruct",
     "readme": "file:README.md@sha256:0e44065c4c4a27071f7239afd5b5a33af5bc2e437dd7ea9950e51aafabfde3df",
@@ -81,11 +81,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1065,
+      "value": 1071,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11236060,
+      "value": 11352152,
       "source": "api:downloadsAllTime"
     }
   },
@@ -223,19 +223,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 33,
+        "Adapter": 35,
         "Merged": 1,
-        "Quantized": 44,
-        "Fine tuned": 61
+        "Quantized": 48,
+        "Fine tuned": 66
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 33,
+        "adapter": 35,
         "merge": 1,
-        "quantized": 44,
-        "finetune": 61
+        "quantized": 48,
+        "finetune": 66
       },
       "source": "api:childrenModelCount"
     }
@@ -252,11 +252,11 @@
   },
   "spaces": {
     "value": {
-      "count": 35,
+      "count": 34,
       "top": [
-        "elmresearchcenter/open_universal_arabic_asr_leaderboard",
-        "quantid/huggingface-official-benchmark-leaderboards",
-        "Qwen/Qwen3-Omni-Demo"
+        "quantid/measurement-lab",
+        "Qwen/Qwen3-Omni-Demo",
+        "elmresearchcenter/open_universal_arabic_asr_leaderboard"
       ]
     },
     "source": "api:spaces"

@@ -4,7 +4,7 @@
   "revision": "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
   "manifest": "blake3:f2b1e0ceeff9e464260f3b0b8b8d9a2f71be6a5339415c5b8fd464dc26cb5819",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/gemma-4-31B",
     "readme": "file:README.md@sha256:9871799033826e5aca148dfd2c8167c5386fedb669aa486846dadbd11d42a872",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 627,
+      "value": 642,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4117366,
+      "value": 4126896,
       "source": "api:downloadsAllTime"
     }
   },
@@ -123,19 +123,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 4,
+        "Adapter": 5,
         "Merged": 6,
-        "Quantized": 51,
-        "Fine tuned": 113
+        "Quantized": 52,
+        "drafter": 1,
+        "Fine tuned": 117
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 4,
+        "adapter": 5,
         "merge": 6,
-        "quantized": 51,
-        "finetune": 113
+        "quantized": 52,
+        "drafter": 1,
+        "finetune": 117
       },
       "source": "api:childrenModelCount"
     }

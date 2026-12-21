@@ -4,7 +4,7 @@
   "revision": "cd4a6a66a2fa23be677e1fca1a415361aa894ecb",
   "manifest": "blake3:f2f2593457f97f45ada20ae42ae554674b599bb4ab8a38153ead23e81452149a",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
     "readme": "file:README.md@sha256:ebff03a18622607825a722f7e69008fdc4ad0e4705ee93c52654ca2a260b90ce"
@@ -70,11 +70,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 307,
+      "value": 720,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 745366,
+      "value": 3357623,
       "source": "api:downloadsAllTime"
     }
   },
@@ -82,14 +82,14 @@
     "children": {
       "value": {
         "Quantized": 1,
-        "Fine tuned": 1
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 1,
-        "finetune": 1
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -102,9 +102,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 3,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Krang326/Qwen4-35B-A3B-Abliterated-Chat",
+        "RebelBroUncensored/qwen4-35b-abliterated-chat"
       ]
     },
     "source": "api:spaces"

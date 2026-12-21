@@ -4,7 +4,7 @@
   "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
   "manifest": "blake3:3e4a8de2219b34e193b25d0f9b8e367f2335e6483682b03fbbb628280250ab4b",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct",
     "readme": "file:README.md@sha256:b19c806a904db6dc878a0462e70b551f6b7ac78dfbb88c2eb966ca2b9109ae15",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 787,
+      "value": 796,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 82063084,
+      "value": 83181044,
       "source": "api:downloadsAllTime"
     }
   },
@@ -137,19 +137,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1156,
+        "Adapter": 1198,
         "Merged": 47,
-        "Quantized": 434,
-        "Fine tuned": 1250
+        "Quantized": 457,
+        "drafter": 6,
+        "Fine tuned": 1231
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1156,
+        "adapter": 1198,
         "merge": 47,
-        "quantized": 434,
-        "finetune": 1250
+        "quantized": 457,
+        "drafter": 6,
+        "finetune": 1231
       },
       "source": "api:childrenModelCount"
     }
@@ -182,7 +184,7 @@
       "top": [
         "pliny-the-prompter/obliteratus",
         "VIDraft/AI-Model-Market",
-        "allenai/reward-bench"
+        "embedl/hfviewer"
       ]
     },
     "source": "api:spaces"

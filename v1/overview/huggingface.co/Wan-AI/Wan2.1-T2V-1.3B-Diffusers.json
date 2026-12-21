@@ -4,7 +4,7 @@
   "revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
   "manifest": "blake3:2227bd80097a220e6c2e4cabb1bdf295d51792df8dca903d1311068c7224eef6",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
     "readme": "file:README.md@sha256:816554be63d52aceaf640948c87ae0888887846ee2d2cdcc48231b3322089e37"
@@ -71,30 +71,30 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 180,
+      "value": 184,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3681699,
+      "value": 3799419,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 17,
+        "Adapter": 20,
         "Merged": 1,
         "Quantized": 1,
-        "Fine tuned": 55
+        "Fine tuned": 59
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 17,
+        "adapter": 20,
         "merge": 1,
         "quantized": 1,
-        "finetune": 55
+        "finetune": 59
       },
       "source": "api:childrenModelCount"
     }
@@ -103,9 +103,9 @@
     "value": {
       "count": 100,
       "top": [
-        "TensorForger/Steppe",
-        "numanajmal0/wan-video-api",
-        "multimodalart/civitai-to-hf"
+        "webgpu-kernels/diffusers.js",
+        "Zhu-FaceOnLive/diffusers.js",
+        "Yupip111/UniGen"
       ]
     },
     "source": "api:spaces"

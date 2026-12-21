@@ -4,7 +4,7 @@
   "revision": "22b75507981345858dd152fbd9a6f8c0c4068b0a",
   "manifest": "blake3:932badb913303dbf782fe04b751f9f162805acc83466ba039dd88c4cf4d3559e",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Cloudflare/clef-flash",
     "readme": "file:README.md@sha256:53a3dc4ac96a1b2f17e6c03d9cf19a50b25ddad8d270fbe655902f6ce68bb4b5",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 912,
+      "value": 916,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 97313,
+      "value": 103567,
       "source": "api:downloadsAllTime"
     }
   },
@@ -201,19 +201,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 14,
+        "Adapter": 15,
         "Merged": 1,
-        "Quantized": 68,
-        "Fine tuned": 21
+        "Quantized": 74,
+        "Fine tuned": 25
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 14,
+        "adapter": 15,
         "merge": 1,
-        "quantized": 68,
-        "finetune": 21
+        "quantized": 74,
+        "finetune": 25
       },
       "source": "api:childrenModelCount"
     }
@@ -226,15 +226,30 @@
     "processor": {
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "cloudflare",
+          "status": "live",
+          "task": "zero-shot-classification"
+        },
+        {
+          "provider": "primeintellect",
+          "status": "live",
+          "task": "zero-shot-classification"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
     }
   },
   "spaces": {
     "value": {
-      "count": 23,
+      "count": 24,
       "top": [
         "multimodalart/jev-decision-index",
-        "tardellirs/typed-decisions-explorer",
-        "singularity-layer/MARC-writeup"
+        "hotchpotch/S1MB-leaderboard",
+        "benchmarkheaven/JevBench"
       ]
     },
     "source": "api:spaces"

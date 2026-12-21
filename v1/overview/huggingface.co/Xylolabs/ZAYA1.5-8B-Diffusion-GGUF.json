@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/ZAYA1.5-8B-Diffusion-GGUF",
-  "revision": "7c8cce3a4479dee4c5824a8b0bef2a7026411d68",
-  "manifest": "blake3:3eb4cdc629625abf0232c76e2a7dd19d29db0795009099980b1fd31041dcd1fb",
+  "revision": "8aac5d54b7d84661d5cfadfa3e56e6a28ae21bcf",
+  "manifest": "blake3:3ca140c9a57b8bf125faef8172366d7b9807075c4a8d16254f4793d24bec5789",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/ZAYA1.5-8B-Diffusion-GGUF",
-    "readme": "file:README.md@sha256:72435c6851e6251ffb1e1ca4e8dfdac06f0af849098a34d7309b3362704da542"
+    "readme": "file:README.md@sha256:e367915976d7a1b253f6d1f43d07624755edcfab9fc418d445f3a879c67b3987"
   },
   "summary": {
-    "value": "Quantized Zyphra/ZAYA1.5-8B-Diffusion (78515d407392), quantized with OBS/GPTQ for llama.cpp autoregressive inference. The upstream diffusion draft heads (draft-heads.safetensors) are not used by llama.cpp and are omitted.",
-    "source": "file:README.md@sha256:72435c6851e6251ffb1e1ca4e8dfdac06f0af849098a34d7309b3362704da542"
+    "value": "Measured on NVIDIA H200 (llama.cpp a96a04d, -ngl 99, context 512) against BF16 across WikiText-2, chat, and held-out text.",
+    "source": "file:README.md@sha256:e367915976d7a1b253f6d1f43d07624755edcfab9fc418d445f3a879c67b3987"
   },
   "glance": {
     "task": {
@@ -73,7 +73,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-14",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
@@ -81,7 +81,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2848,
+      "value": 4944,
       "source": "api:downloadsAllTime"
     }
   }

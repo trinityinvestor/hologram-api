@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-  "revision": "8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07",
-  "manifest": "blake3:d7d786c71e15652153532c536fa38db9306976af20f72694e3c8cde392e39849",
+  "revision": "001e8a39c5a0559a4da5683056bcc5547f0a2a18",
+  "manifest": "blake3:45c37c4a911f9e797eafd673208dddef0eeb5f1dd9bfea87d7366cf1aff03f42",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "readme": "file:README.md@sha256:3ad75606089ff050916400eac1c2a64e8225b6a78ad275c6a35dc10770a80136"
+    "readme": "file:README.md@sha256:be54cc52f7d865b7ce6fe4f7aad3e2062e53c7f828327836404587cef1bed436"
   },
   "summary": {
     "value": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.",
-    "source": "file:README.md@sha256:3ad75606089ff050916400eac1c2a64e8225b6a78ad275c6a35dc10770a80136"
+    "source": "file:README.md@sha256:be54cc52f7d865b7ce6fe4f7aad3e2062e53c7f828327836404587cef1bed436"
   },
   "glance": {
     "task": {
@@ -97,15 +97,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-18",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1558,
+      "value": 2079,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6081,
+      "value": 24547,
       "source": "api:downloadsAllTime"
     }
   },
@@ -153,17 +153,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 3,
-        "Quantized": 148,
-        "Fine tuned": 48
+        "Adapter": 9,
+        "Quantized": 208,
+        "Fine tuned": 90
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 3,
-        "quantized": 148,
-        "finetune": 48
+        "adapter": 9,
+        "quantized": 208,
+        "finetune": 90
       },
       "source": "api:childrenModelCount"
     }
@@ -184,9 +184,9 @@
     "value": {
       "count": 6,
       "top": [
-        "harness-hub/harness-leaderboard",
         "VIDraft/AI-Model-Market",
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "quantid/measurement-lab"
       ]
     },
     "source": "api:spaces"

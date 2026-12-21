@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-  "revision": "ddc45d5ce879ca947f31e9d2da2009d262bdd97a",
-  "manifest": "blake3:a2686d3b0d0572062053a29f1697cf15bf814bf66de1b78c9b4ffeea8b99706d",
+  "revision": "bc7cb792152134294667bfa476e4144360b59ab1",
+  "manifest": "blake3:4a46dff9f2b3ca793a3c9d1e02454e1e7d51b167659317e636a620f3174e5916",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
     "readme": "file:README.md@sha256:9824f1fa5e351c398641751f6cab307295401fb51abc77856b1fe02e8582f601"
@@ -77,28 +77,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 548,
+      "value": 593,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 468812,
+      "value": 708467,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 4
+        "Quantized": 4,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 4
+        "quantized": 4,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }

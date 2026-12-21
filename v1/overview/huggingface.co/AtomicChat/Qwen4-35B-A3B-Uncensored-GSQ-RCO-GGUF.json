@@ -1,0 +1,97 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF",
+  "revision": "9c018838153a5b5ab77fc301b913c11acef6533e",
+  "manifest": "blake3:6fb174a6576461ea9eb7adf9b5964672ce27b379384d0d8e110ba5c0367d6741",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF",
+    "readme": "file:README.md@sha256:add55ec8b81930bf24ab29ad90cc3a7482a7e6f8788610ede8cbf9ea8a0bfeb2"
+  },
+  "summary": {
+    "value": "Top-1 agreement and mean KL compare the corresponding Repair-merged GGUF and Strata over 42,987 held-out tokens. The external adapter scored 260/300 on the IQ3S-GSQ task panel.",
+    "source": "file:README.md@sha256:add55ec8b81930bf24ab29ad90cc3a7482a7e6f8788610ede8cbf9ea8a0bfeb2"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2002944,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-08",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 66,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 249458,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Merged": 1,
+        "Quantized": 3,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "merge": 1,
+        "quantized": 3,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

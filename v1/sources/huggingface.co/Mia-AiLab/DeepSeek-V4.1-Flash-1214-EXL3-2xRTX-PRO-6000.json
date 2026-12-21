@@ -1,18 +1,18 @@
 {
   "name": "Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-2xRTX-PRO-6000",
-  "manifest": "blake3:9c4713c2554aa5f6f503b35ad4baafd9538e785fa56f6075495595ef7db1437b",
-  "revision": "49a6c3634382ef9d707419d9491aefce83f7256e",
-  "checked": "2026-12-20",
+  "manifest": "blake3:162b254c9549a07601f5df0c32e58f4725aab811fcaa60c7f94e13f791385f2e",
+  "revision": "1de5e12afe3615d0bef641646bb13db941049123",
+  "checked": "2026-12-21",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-2xRTX-PRO-6000",
       "page": "https://huggingface.co/Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-2xRTX-PRO-6000",
-      "files": 65,
-      "identical": 65,
-      "weights": 45,
-      "weights_identical": 45
+      "files": 70,
+      "identical": 70,
+      "weights": 46,
+      "weights_identical": 46
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,18 @@
       "repo": "Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-2xRTX-PRO-6000",
       "page": "https://modelscope.cn/models/Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-2xRTX-PRO-6000",
       "resolve": "https://modelscope.cn/models/Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-2xRTX-PRO-6000/resolve/master/",
-      "files": 65,
-      "identical": 64,
-      "weights": 45,
+      "files": 70,
+      "identical": 63,
+      "weights": 46,
       "weights_identical": 45,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "assets/dsv41_1214_250_swebench100_airgapped.png",
+        "eval/swebench-verified-100/DeepSeek-V4.1-Flash-1214.dsv41-250-airgapped-max-verified100-t250.json",
+        "eval/swebench-verified-100/DeepSeek-V4.1-Flash-1214.dsv41-250-airgapped-max-verified100-t50.json",
+        "eval/swebench-verified-100/summary.json",
+        "eval/swebench-verified-100/verified-100-stratified-seed42.json"
       ]
     }
   ]

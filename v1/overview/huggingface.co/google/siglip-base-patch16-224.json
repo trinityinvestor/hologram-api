@@ -4,7 +4,7 @@
   "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
   "manifest": "blake3:4f20b9ed71a4a5c7b959904a65ba43ce5a339e54ed7f199c310d5343cf3f2763",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/siglip-base-patch16-224",
     "readme": "file:README.md@sha256:86c231c4a7bf0ee2435295413ad5c7cf567c9426f00b79711ce8eda884b7a8d3",
@@ -78,7 +78,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 25525456,
+      "value": 25718512,
       "source": "api:downloadsAllTime"
     }
   },
@@ -104,14 +104,14 @@
     "children": {
       "value": {
         "Quantized": 10,
-        "Fine tuned": 16
+        "Fine tuned": 18
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 10,
-        "finetune": 16
+        "finetune": 18
       },
       "source": "api:childrenModelCount"
     }
@@ -149,9 +149,9 @@
     "value": {
       "count": 100,
       "top": [
-        "bappy2001/omnicart-embeddings",
-        "ByteDance-Seed/BAGEL",
-        "embedl/hfviewer"
+        "hugging-apps/sensenova-sensenova-vision-7b-mot",
+        "embedl/hfviewer",
+        "ThalisAI/solstice-62m-webgpu"
       ]
     },
     "source": "api:spaces"

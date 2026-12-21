@@ -4,7 +4,7 @@
   "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
   "manifest": "blake3:90239f5b3a5140b786b6335b29b4884b5bcd51fb72feb3b949ad4a49733b3560",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-VL-8B-Instruct",
     "readme": "file:README.md@sha256:6d5d06e0c3f069097002445d30dce9ee107db3afaf15563f09e6df49b8dcb4d7",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1240,
+      "value": 1257,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 83687044,
+      "value": 84439576,
       "source": "api:downloadsAllTime"
     }
   },
@@ -312,6 +312,24 @@
         "source": "https://huggingface.co/datasets/Delores-Lin/MDPBench"
       },
       {
+        "dataset": "deep1024/dimbench-rfq",
+        "task": "test",
+        "value": 81.9,
+        "date": "2026-12-17T02:16:49.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/deep1024/dimbench-rfq",
+        "notes": "zero-shot, greedy, 1024 max new tokens"
+      },
+      {
+        "dataset": "deep1024/dimbench-rfq",
+        "task": "hard",
+        "value": 70.6,
+        "date": "2026-12-17T02:16:49.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/deep1024/dimbench-rfq",
+        "notes": "zero-shot, greedy, 1024 max new tokens"
+      },
+      {
         "dataset": "MBZUAI/longshot-bench",
         "task": "overall",
         "value": 34.47,
@@ -425,19 +443,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 271,
+        "Adapter": 281,
         "Merged": 4,
-        "Quantized": 133,
-        "Fine tuned": 809
+        "Quantized": 135,
+        "drafter": 1,
+        "Fine tuned": 821
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 271,
+        "adapter": 281,
         "merge": 4,
-        "quantized": 133,
-        "finetune": 809
+        "quantized": 135,
+        "drafter": 1,
+        "finetune": 821
       },
       "source": "api:childrenModelCount"
     }
@@ -499,8 +519,8 @@
     "value": {
       "count": 100,
       "top": [
+        "VIDraft/AI-Model-Market",
         "RioShiina/ImageGen",
-        "fastgpu/vram-and-gpu-cost-calculator",
         "LPX55/Qwen-Image-Edit-2511-Turbo-Lightning"
       ]
     },

@@ -1,0 +1,56 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "bottlecapai/ThinkingCap-Qwen4-35B-A3B-Basalt",
+  "revision": "74441d84099c580cb3d1d68720d94103eb9ae23b",
+  "manifest": "blake3:0b79d19d981a81a82ac271bddfad954da1ed1bfdd77cef9393cd33bbd06d066e",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/bottlecapai/ThinkingCap-Qwen4-35B-A3B-Basalt",
+    "readme": "file:README.md@sha256:160f6552901c28122d74a8cd78b38568a4bb337b545b7828a6baf4a1d70a11e4"
+  },
+  "summary": {
+    "value": "Build of bottlecapai/ThinkingCap-Qwen4-35B-A3B for Basalt, a local inference engine for NVIDIA Blackwell GPUs (sm120: RTX PRO 6000, RTX 5090 and others).",
+    "source": "file:README.md@sha256:160f6552901c28122d74a8cd78b38568a4bb337b545b7828a6baf4a1d70a11e4"
+  },
+  "glance": {
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "bottlecapai/ThinkingCap-Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2527,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

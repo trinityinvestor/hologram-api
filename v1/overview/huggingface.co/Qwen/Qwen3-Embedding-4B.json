@@ -4,7 +4,7 @@
   "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
   "manifest": "blake3:533acc6f64adbed5316c3188aa99c4af3322a0921ea93b7fb39d9cdb06490149",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-4B",
     "readme": "file:README.md@sha256:3c8dafc1e6529491fa8918cd96c62b90229b317fd83f2794cea20cda100d6122",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 353,
+      "value": 357,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 26252838,
+      "value": 26806026,
       "source": "api:downloadsAllTime"
     }
   },
@@ -132,16 +132,16 @@
     "children": {
       "value": {
         "Adapter": 45,
-        "Quantized": 58,
-        "Fine tuned": 83
+        "Quantized": 59,
+        "Fine tuned": 84
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 45,
-        "quantized": 58,
-        "finetune": 83
+        "quantized": 59,
+        "finetune": 84
       },
       "source": "api:childrenModelCount"
     }
@@ -185,10 +185,10 @@
   },
   "spaces": {
     "value": {
-      "count": 31,
+      "count": 33,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "hakari-bench/leaderboard",
+        "MTEB-BR/leaderboard",
         "embedl/hfviewer"
       ]
     },

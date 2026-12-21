@@ -4,7 +4,7 @@
   "revision": "f10afb355f104535e3e3e98cf7ab7795c72bd292",
   "manifest": "blake3:ae2c487a8b0207923b1b549214f01ee2ffc2c8b7776b3fdb6db65f376c0a5d93",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/prism-ml/Bonsai-27B-gguf",
     "readme": "file:README.md@sha256:11d03fc8a0b969fa6df837e23b613bfe34fef2283649b8e4d0aea496040a549c"
@@ -81,11 +81,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 948,
+      "value": 950,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3996526,
+      "value": 4029635,
       "source": "api:downloadsAllTime"
     }
   },
@@ -123,6 +123,7 @@
       "value": {
         "Adapter": 2,
         "Quantized": 9,
+        "drafter": 1,
         "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
@@ -131,6 +132,7 @@
       "value": {
         "adapter": 2,
         "quantized": 9,
+        "drafter": 1,
         "finetune": 9
       },
       "source": "api:childrenModelCount"
@@ -141,8 +143,8 @@
       "count": 24,
       "top": [
         "webml-community/bonsai-webgpu-kernels",
-        "ginigen-ai/edge-ai-news",
-        "FINAL-Bench/POCKET-26B-CPU"
+        "FINAL-Bench/POCKET-26B-CPU",
+        "FINAL-Bench/POCKET-35B-CPU"
       ]
     },
     "source": "api:spaces"

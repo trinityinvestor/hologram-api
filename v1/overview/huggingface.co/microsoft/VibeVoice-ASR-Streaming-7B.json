@@ -4,7 +4,7 @@
   "revision": "60d858b518b4e19d404af3737f848fc185b30177",
   "manifest": "blake3:60061d13b58a4498046bc14901b250b9a9dc08ed2e9cb78d7b3f2f9af8d7b52a",
   "addressed": true,
-  "generated": "2026-12-13",
+  "generated": "2026-12-21",
   "provenance": {
     "api": "https://huggingface.co/api/models/microsoft/VibeVoice-ASR-Streaming-7B",
     "readme": "file:README.md@sha256:f50b2d8c861a80cad359d6a622c4f84771ee6fd9b31c58aaf7cb6a1f1888dbbc",
@@ -92,7 +92,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 29046,
+      "value": 32223,
       "source": "api:downloadsAllTime"
     }
   },
@@ -100,14 +100,16 @@
     "children": {
       "value": {
         "Quantized": 8,
-        "Fine tuned": 2
+        "drafter": 1,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 8,
-        "finetune": 2
+        "drafter": 1,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

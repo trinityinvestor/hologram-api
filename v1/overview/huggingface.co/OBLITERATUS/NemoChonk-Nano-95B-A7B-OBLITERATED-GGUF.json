@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED-GGUF",
+  "revision": "9eabded56ae85e539cca61220dad859956e44feb",
+  "manifest": "blake3:7ba7d423b27454bdec05fa03fb420dda8eeeec5e0f75db97762e75d8f6bb2e29",
+  "addressed": true,
+  "generated": "2026-12-21",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED-GGUF",
+    "readme": "file:README.md@sha256:6c67b35e72f1c2e5f816814ae48300ab9a376c9492bfa21b6e6216cf312da898"
+  },
+  "summary": {
+    "value": "GGUF conversion of OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED (95.2B total / 6.7B active hybrid Mamba/Attention MoE, 100% pure from-scratch abliterated release of mistralai/NemoChonk-Nano-95B-A7B-Preview).",
+    "source": "file:README.md@sha256:6c67b35e72f1c2e5f816814ae48300ab9a376c9492bfa21b6e6216cf312da898"
+  },
+  "glance": {
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 7,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 16843,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}
