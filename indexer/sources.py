@@ -19,7 +19,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = "hologram-index/1 (+https://github.com/humuhumu33/hologram-api)"
+UA = "hologram-index/1 (+https://github.com/trinityinvestor/hologram-api)"
 
 
 def get_json(url, tries=3):
@@ -98,7 +98,7 @@ def check(root, entry, today):
                      "weights_identical": len(weights), "missing": []}
             bt = alias["bittorrent"]
             result["sources"].append({"kind": "bittorrent", "name": "BitTorrent", "p2p": True,
-                                      "page": f"https://humuhumu33.github.io/hologram-api/{bt['torrent']}",
+                                      "page": f"https://trinityinvestor.github.io/hologram-api/{bt['torrent']}",
                                       "magnet": bt["magnet"], "infohash_v2": bt["infohash_v2"], **every})
             ipfs = alias.get("ipfs") or {}
             if ipfs.get("pinned") and ipfs.get("gateway"):

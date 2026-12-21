@@ -3,11 +3,11 @@
 **Content-address and verify any bytes, right where they already are.**
 An address is the hash of the bytes, so anyone can recompute it and nobody has to be trusted.
 
-→ **https://humuhumu33.github.io/hologram-api/** — drop a file to address or verify it; nothing is uploaded.
-→ Agents: [`llms.txt`](https://humuhumu33.github.io/hologram-api/llms.txt) · [`capabilities.json`](https://humuhumu33.github.io/hologram-api/capabilities.json)
+→ **https://trinityinvestor.github.io/hologram-api/** — drop a file to address or verify it; nothing is uploaded.
+→ Agents: [`llms.txt`](https://trinityinvestor.github.io/hologram-api/llms.txt) · [`capabilities.json`](https://trinityinvestor.github.io/hologram-api/capabilities.json)
 
 ```js
-import { address, verify, fetchVerified, resolve } from "https://humuhumu33.github.io/hologram-api/hologram.js";
+import { address, verify, fetchVerified, resolve } from "https://trinityinvestor.github.io/hologram-api/hologram.js";
 
 await address(file)                          // { sha256: "sha256:…", blake3: "blake3:…", size }
 await verify(file, "sha256:…")               // { ok, expected, received }
@@ -18,7 +18,7 @@ await resolve("sentence-transformers/all-MiniLM-L6-v2")   // every file of a mod
 ```bash
 sha256sum file.bin                                   # address, anywhere, no install
 echo "<hex>  file.bin" | sha256sum -c -              # verify
-curl -s https://humuhumu33.github.io/hologram-api/v1/huggingface.co/<owner>/<repo>/latest.json   # resolve a model
+curl -s https://trinityinvestor.github.io/hologram-api/v1/huggingface.co/<owner>/<repo>/latest.json   # resolve a model
 ```
 
 ## Why there is no server

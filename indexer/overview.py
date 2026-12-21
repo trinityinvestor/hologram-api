@@ -26,7 +26,7 @@ import urllib.parse
 import requests
 
 HF = "https://huggingface.co"
-UA = {"User-Agent": "hologram-index/1 (+https://github.com/humuhumu33/hologram-api)"}
+UA = {"User-Agent": "hologram-index/1 (+https://github.com/trinityinvestor/hologram-api)"}
 if os.environ.get("HF_TOKEN"):
     UA["Authorization"] = f"Bearer {os.environ['HF_TOKEN']}"
 EXPAND = ["author", "cardData", "config", "createdAt", "lastModified", "tags", "pipeline_tag", "library_name",

@@ -1,6 +1,6 @@
 // Hologram API — content-address and verify any bytes, where the bytes already are.
 //
-//   import { address, verify, fetchVerified, resolve } from "https://humuhumu33.github.io/hologram-api/hologram.js";
+//   import { address, verify, fetchVerified, resolve } from "https://trinityinvestor.github.io/hologram-api/hologram.js";
 //
 //   await address(file)                        → { sha256: "sha256:…", blake3: "blake3:…", size }
 //   await verify(file, "sha256:…")             → { ok: true|false, expected, received, size }
@@ -15,8 +15,8 @@ import { createBLAKE3, createSHA1, createSHA256 } from "./vendor/hash-wasm/index
 export const VERSION = "1.0.0";
 
 export const HOSTS = [
-  "https://humuhumu33.github.io/hologram-api",
-  "https://cdn.jsdelivr.net/gh/humuhumu33/hologram-api@main",
+  "https://trinityinvestor.github.io/hologram-api",
+  "https://cdn.jsdelivr.net/gh/trinityinvestor/hologram-api@main",
 ];
 
 const PATTERNS = {
