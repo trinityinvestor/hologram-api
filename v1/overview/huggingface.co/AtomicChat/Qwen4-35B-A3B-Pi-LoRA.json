@@ -4,7 +4,7 @@
   "revision": "583dc980699a3b981e9e07844b97bc9cf90e97c2",
   "manifest": "blake3:47a1bdd079ae53b19183376e81d285e857c663be0f402c8a99a57312940dceef",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
     "readme": "file:README.md@sha256:16dbfaa5a17b74ec11080723dac6d9dec8921188d09b83a057f6e556ee89e2b6"
@@ -77,23 +77,25 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 64,
+      "value": 70,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 652664,
+      "value": 1077021,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Merged": 4,
         "Quantized": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "merge": 4,
         "quantized": 3
       },
       "source": "api:childrenModelCount"

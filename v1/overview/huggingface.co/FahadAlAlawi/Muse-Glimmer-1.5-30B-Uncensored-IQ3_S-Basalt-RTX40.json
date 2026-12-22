@@ -1,0 +1,56 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "FahadAlAlawi/Muse-Glimmer-1.5-30B-Uncensored-IQ3_S-Basalt-RTX40",
+  "revision": "133f08b2b0edec7a13ed613a410a8a323b194246",
+  "manifest": "blake3:7bd1b55c4f2fecda87b284d2d3ec9fdce5787b3953f1bf1e56bb79f4712dc51c",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/FahadAlAlawi/Muse-Glimmer-1.5-30B-Uncensored-IQ3_S-Basalt-RTX40",
+    "readme": "file:README.md@sha256:a82293187581e1ef3615dbc06820bee753ad08641440bf0c9b60f903cdff27ab"
+  },
+  "summary": {
+    "value": "Two Uncensored IQ3S files for Basalt-RTX40: a text-only file and a text + vision file. Both include Meta's official DFlash 2 drafter.",
+    "source": "file:README.md@sha256:a82293187581e1ef3615dbc06820bee753ad08641440bf0c9b60f903cdff27ab"
+  },
+  "glance": {
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2123,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

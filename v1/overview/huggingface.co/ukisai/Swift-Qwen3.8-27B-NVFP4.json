@@ -4,7 +4,7 @@
   "revision": "17d5f9dfcb6e1e6ccbd11d93da2b60b7754f7fe4",
   "manifest": "blake3:1b59b1ed8c17aa08a94bcbed91797f968d898cac5592c74e78ceb30dd023dba9",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/ukisai/Swift-Qwen3.8-27B-NVFP4",
     "readme": "file:README.md@sha256:0c04e3035529e54fd8aee882588e0f751ade211a57ac687643922a88a82a43b5",
@@ -49,7 +49,7 @@
       "source": "file:config.json@sha256:f86a8fdcc5406e30958d7335af88df4f437954517ec58c93155c41e6b3e12bd5#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT8 51%, FP8 40%, BF16 12%",
+      "value": "UINT8 101%, FP8 40%, BF16 12%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -81,7 +81,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-09-24",
+      "value": "2026-12-18",
       "source": "api:lastModified"
     },
     "likes": {
@@ -89,7 +89,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 21024,
+      "value": 21079,
       "source": "api:downloadsAllTime"
     }
   },

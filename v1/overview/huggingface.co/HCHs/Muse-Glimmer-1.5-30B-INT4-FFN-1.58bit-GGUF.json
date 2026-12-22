@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "HCHs/Muse-Glimmer-1.5-30B-INT4-FFN-1.58bit-GGUF",
-  "revision": "99617b8e8ba0eba77e5169b143269a85c3c92e21",
-  "manifest": "blake3:9d1c1abb59ff5bd48fb4e4cb2c4ac80ff727c1135bd78f46efd212f48afb6d8a",
+  "revision": "f49affe325d912f9e0f98a7ba59879b9271b0f31",
+  "manifest": "blake3:05868c6ffdb46bf3dfbedd98ecb61e095fe11a03da5826fc098b95d4cd721208",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/HCHs/Muse-Glimmer-1.5-30B-INT4-FFN-1.58bit-GGUF",
-    "readme": "file:README.md@sha256:6e866d357a62e5fcba05ed0e564292621b2d5374f104b2eb8cd3e8c4defae2b4"
+    "readme": "file:README.md@sha256:05b4e8e5a4f55aa95178c0a372ba8590021f41a77c2a950d96fd35e89bdbaf94"
   },
   "summary": {
     "value": "Experimental 1.58-bit ternary post-training quantization of Muse Glimmer 1.5 30B INT4, packaged as GGUF for a dedicated llama.cpp branch. Only the SwiGLU FFN projections (mlp.gateproj, mlp.upproj, and mlp.downproj in all 52 layers) are converted to ternary weights in {-1, 0, +1}.",
-    "source": "file:README.md@sha256:6e866d357a62e5fcba05ed0e564292621b2d5374f104b2eb8cd3e8c4defae2b4"
+    "source": "file:README.md@sha256:05b4e8e5a4f55aa95178c0a372ba8590021f41a77c2a950d96fd35e89bdbaf94"
   },
   "glance": {
     "task": {
@@ -78,7 +78,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {

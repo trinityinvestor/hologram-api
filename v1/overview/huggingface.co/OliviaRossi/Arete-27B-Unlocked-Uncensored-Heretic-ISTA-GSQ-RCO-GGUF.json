@@ -1,0 +1,84 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OliviaRossi/Arete-27B-Unlocked-Uncensored-Heretic-ISTA-GSQ-RCO-GGUF",
+  "revision": "eed31ce99c4a2d3a4bb77f0e7bc42a090f0d92fc",
+  "manifest": "blake3:19c08580263094e3396940ee0405a662febc059beb083249d7cfd73b4fda958e",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OliviaRossi/Arete-27B-Unlocked-Uncensored-Heretic-ISTA-GSQ-RCO-GGUF",
+    "readme": "file:README.md@sha256:fb4c3b865c66bfe21ee746cd51d1ff5340abc9b0716b9356d58d60f83b5d7c43"
+  },
+  "summary": {
+    "value": "Quantized GGUF models built by applying OliviaRossi/Arete-27B-Unlocked-Uncensored-Heretic-LoRA (Arete-27B-Unlocked-Uncensored-Heretic weight diff, effective $\\alpha=256$) directly in-place onto the mixed-precision GSQ-RCO GGUF quantizations of ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF, preserving 100% identical tensor…",
+    "source": "file:README.md@sha256:fb4c3b865c66bfe21ee746cd51d1ff5340abc9b0716b9356d58d60f83b5d7c43"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26895998464,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 5828,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

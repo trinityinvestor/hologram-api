@@ -1,0 +1,624 @@
+{
+ "name": "speridlabs/iris-360",
+ "substrate": "huggingface.co",
+ "revision": "062d32569f5299e904003916be7141e9cce19244",
+ "manifest": "blake3:83d9511f2690c6e321d40327a51af3a276530c45f700ebb71127323791a233f5",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 3819,
+   "hub_etag": "gitsha1:650a59a2e9bd091090038a4a7e0928439f8a41f7",
+   "address": "sha256:8d3b35a505f9e2a26955737caea2c38092a678e3ca45f756d187513e489b4251",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/.gitattributes"
+  },
+  {
+   "path": "Iris-360-dev-base/capabilities.json",
+   "size": 204,
+   "hub_etag": "gitsha1:c20fdc55c1ae82a75240713517f2b7ade4143675",
+   "address": "sha256:15c018959ac6e2f6e1fcd2b04cef3962497ddab0a526996a4d868903b56462a5",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-base/capabilities.json"
+  },
+  {
+   "path": "Iris-360-dev-base/config.json",
+   "size": 463,
+   "hub_etag": "gitsha1:a5005c1b9ce79a22f84f483a20e81087bb8c1aa0",
+   "address": "sha256:7fad99f9ed54624dcd5d5ac9a20264550a68d3ede2ef14d86d0ce9507cdcc322",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-base/config.json"
+  },
+  {
+   "path": "Iris-360-dev-base/diffusion_pytorch_model-00001-of-00004.safetensors",
+   "size": 4902108184,
+   "address": "sha256:0b44105d24b7bf9d25d48953b5ce6e514b48ee3d72b99e4b4e2127796cb08def",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-base/diffusion_pytorch_model-00001-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev-base/diffusion_pytorch_model-00002-of-00004.safetensors",
+   "size": 4898961064,
+   "address": "sha256:684bcd6860ec0d85cd60d891d5b10f8b46257a5ac811f327e9fa76940272652a",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-base/diffusion_pytorch_model-00002-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev-base/diffusion_pytorch_model-00003-of-00004.safetensors",
+   "size": 4798294912,
+   "address": "sha256:f381f66ee6efbd4405df782fda4569939e1e9e444e883b8bfab2a50dd93a11e8",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-base/diffusion_pytorch_model-00003-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev-base/diffusion_pytorch_model-00004-of-00004.safetensors",
+   "size": 3557826688,
+   "address": "sha256:15a4dcfd7774a039064869b2ab8f7f334a1161d43b0d5944f4532c87098e3ad2",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-base/diffusion_pytorch_model-00004-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev-base/diffusion_pytorch_model.safetensors.index.json",
+   "size": 24910,
+   "hub_etag": "gitsha1:6c2c755592f52b75025a94a659f3fb3e583cacd7",
+   "address": "sha256:ad01291415ec07e6e87621f32a9432009825e5b1352f1ba01cc4d5baf5a94b40",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-base/diffusion_pytorch_model.safetensors.index.json"
+  },
+  {
+   "path": "Iris-360-dev-int8/capabilities.json",
+   "size": 337,
+   "hub_etag": "gitsha1:490be362aa8c727f45c7a62bc5e7cda186d54c66",
+   "address": "sha256:0555145680b1034b6680282c5c835aedcd6177375abfd03907262070828c8d9f",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-int8/capabilities.json"
+  },
+  {
+   "path": "Iris-360-dev-int8/config.json",
+   "size": 463,
+   "hub_etag": "gitsha1:a5005c1b9ce79a22f84f483a20e81087bb8c1aa0",
+   "address": "sha256:7fad99f9ed54624dcd5d5ac9a20264550a68d3ede2ef14d86d0ce9507cdcc322",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-int8/config.json"
+  },
+  {
+   "path": "Iris-360-dev-int8/diffusion_pytorch_model-00001-of-00004.safetensors",
+   "size": 2521782008,
+   "address": "sha256:229f9e9ff0989d1455e84a5a57db8827efc96274092e6e6407c578fcfdc3a9a7",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-int8/diffusion_pytorch_model-00001-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev-int8/diffusion_pytorch_model-00002-of-00004.safetensors",
+   "size": 2451409712,
+   "address": "sha256:8043c431b6055b1cd3b294151beb7d71cbb7801c59cf6c71807815dc93fcb5bb",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-int8/diffusion_pytorch_model-00002-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev-int8/diffusion_pytorch_model-00003-of-00004.safetensors",
+   "size": 2400957824,
+   "address": "sha256:cd483eaf67a8f8b2d4e27d1de4021bc20a61adeb74d0944a0454c57de0e2cf0c",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-int8/diffusion_pytorch_model-00003-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev-int8/diffusion_pytorch_model-00004-of-00004.safetensors",
+   "size": 1814308824,
+   "address": "sha256:939cfd5a8d2a4938e500c2eec212acc029f4e8e79286d34e087b5344a34a510f",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-int8/diffusion_pytorch_model-00004-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev-int8/diffusion_pytorch_model.safetensors.index.json",
+   "size": 41497,
+   "hub_etag": "gitsha1:4f46ad7013b2cef47ae3fe64826144d38a4842b3",
+   "address": "sha256:45ddd2964ce4304f63000afde65f3ad5ba01ea230f5716660f2a4a069288260a",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-int8/diffusion_pytorch_model.safetensors.index.json"
+  },
+  {
+   "path": "Iris-360-dev-int8/weights8.json",
+   "size": 239,
+   "hub_etag": "gitsha1:33fdb1349e14c44b38d1f60032433c9bdd3580c9",
+   "address": "sha256:bd8adcd05f303587242128b1d437bbf0f6c29bfa453ada1b1a043591bc23a7a9",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev-int8/weights8.json"
+  },
+  {
+   "path": "Iris-360-dev/capabilities.json",
+   "size": 337,
+   "hub_etag": "gitsha1:490be362aa8c727f45c7a62bc5e7cda186d54c66",
+   "address": "sha256:0555145680b1034b6680282c5c835aedcd6177375abfd03907262070828c8d9f",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev/capabilities.json"
+  },
+  {
+   "path": "Iris-360-dev/config.json",
+   "size": 463,
+   "hub_etag": "gitsha1:a5005c1b9ce79a22f84f483a20e81087bb8c1aa0",
+   "address": "sha256:7fad99f9ed54624dcd5d5ac9a20264550a68d3ede2ef14d86d0ce9507cdcc322",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev/config.json"
+  },
+  {
+   "path": "Iris-360-dev/diffusion_pytorch_model-00001-of-00004.safetensors",
+   "size": 4902108184,
+   "address": "sha256:96371fdb85ceb33d19e08301a02b107b42ff91fab356e020c94d24d8cecaeaa1",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev/diffusion_pytorch_model-00001-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev/diffusion_pytorch_model-00002-of-00004.safetensors",
+   "size": 4898961064,
+   "address": "sha256:685064b840a1e36f9a31c163714417c21d60a0a9322e55461364ad296b16fbab",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev/diffusion_pytorch_model-00002-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev/diffusion_pytorch_model-00003-of-00004.safetensors",
+   "size": 4798294912,
+   "address": "sha256:cbffeceb92b2de19cbcd90314f4e8b834f4ac44244675e4af4a9b71089ade904",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev/diffusion_pytorch_model-00003-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev/diffusion_pytorch_model-00004-of-00004.safetensors",
+   "size": 3557826688,
+   "address": "sha256:c6a3fceb4a25cd9ab835a0eb0b11497ebafe9bf836602eeb1e72e25b2eaeb211",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev/diffusion_pytorch_model-00004-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-dev/diffusion_pytorch_model.safetensors.index.json",
+   "size": 24910,
+   "hub_etag": "gitsha1:6c2c755592f52b75025a94a659f3fb3e583cacd7",
+   "address": "sha256:ad01291415ec07e6e87621f32a9432009825e5b1352f1ba01cc4d5baf5a94b40",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-dev/diffusion_pytorch_model.safetensors.index.json"
+  },
+  {
+   "path": "Iris-360-fast-int8/capabilities.json",
+   "size": 749,
+   "hub_etag": "gitsha1:0e88d1067040f037d62ca7a5f597fcf6331770de",
+   "address": "sha256:088a9560b5061981215ea81ce3e7025c9baf79b524817219f0109346f876229c",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast-int8/capabilities.json"
+  },
+  {
+   "path": "Iris-360-fast-int8/config.json",
+   "size": 463,
+   "hub_etag": "gitsha1:a5005c1b9ce79a22f84f483a20e81087bb8c1aa0",
+   "address": "sha256:7fad99f9ed54624dcd5d5ac9a20264550a68d3ede2ef14d86d0ce9507cdcc322",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast-int8/config.json"
+  },
+  {
+   "path": "Iris-360-fast-int8/diffusion_pytorch_model-00001-of-00004.safetensors",
+   "size": 2521782008,
+   "address": "sha256:fdcd7fb1f3dd9d75410f7154aee59ee78d5682ab26986523e039faf05a39af3b",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast-int8/diffusion_pytorch_model-00001-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-fast-int8/diffusion_pytorch_model-00002-of-00004.safetensors",
+   "size": 2451409712,
+   "address": "sha256:6c56d0a1b5d3ff728a677bd66a0cd448a8fa023190ad2747291a40c8542d5b28",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast-int8/diffusion_pytorch_model-00002-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-fast-int8/diffusion_pytorch_model-00003-of-00004.safetensors",
+   "size": 2400957824,
+   "address": "sha256:0fd45e528129f5a2292da05455091c3cb617fa256fbf9a918ba6a1fc72c03e52",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast-int8/diffusion_pytorch_model-00003-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-fast-int8/diffusion_pytorch_model-00004-of-00004.safetensors",
+   "size": 1814308824,
+   "address": "sha256:e38bcad4b40ea766267370ef1408908783a9a612ce7cd10ea9abb93b3d16a9fa",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast-int8/diffusion_pytorch_model-00004-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-fast-int8/diffusion_pytorch_model.safetensors.index.json",
+   "size": 41497,
+   "hub_etag": "gitsha1:4f46ad7013b2cef47ae3fe64826144d38a4842b3",
+   "address": "sha256:45ddd2964ce4304f63000afde65f3ad5ba01ea230f5716660f2a4a069288260a",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast-int8/diffusion_pytorch_model.safetensors.index.json"
+  },
+  {
+   "path": "Iris-360-fast-int8/weights8.json",
+   "size": 240,
+   "hub_etag": "gitsha1:a848144bdc84da824ae60c38c471d84bd2deeb1f",
+   "address": "sha256:958d40539f8ea7267acbeed9da1548ac2f5d3f418ac77edb35b39c7f72fb4684",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast-int8/weights8.json"
+  },
+  {
+   "path": "Iris-360-fast/capabilities.json",
+   "size": 749,
+   "hub_etag": "gitsha1:0e88d1067040f037d62ca7a5f597fcf6331770de",
+   "address": "sha256:088a9560b5061981215ea81ce3e7025c9baf79b524817219f0109346f876229c",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast/capabilities.json"
+  },
+  {
+   "path": "Iris-360-fast/config.json",
+   "size": 463,
+   "hub_etag": "gitsha1:a5005c1b9ce79a22f84f483a20e81087bb8c1aa0",
+   "address": "sha256:7fad99f9ed54624dcd5d5ac9a20264550a68d3ede2ef14d86d0ce9507cdcc322",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast/config.json"
+  },
+  {
+   "path": "Iris-360-fast/diffusion_pytorch_model-00001-of-00004.safetensors",
+   "size": 4902108184,
+   "address": "sha256:72520805617689fd7c177eec3d829c3ab407a0029b09338c9351fd8d6af7b8ba",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast/diffusion_pytorch_model-00001-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-fast/diffusion_pytorch_model-00002-of-00004.safetensors",
+   "size": 4898961064,
+   "address": "sha256:6ca26947e09125b84c3621d1550986a49e4a5e8847b980d3ce26352cbc2d54e0",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast/diffusion_pytorch_model-00002-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-fast/diffusion_pytorch_model-00003-of-00004.safetensors",
+   "size": 4798294912,
+   "address": "sha256:890ad35d9be1dc8df8ad018a416db0158985b2997ef7388c1173526781162876",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast/diffusion_pytorch_model-00003-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-fast/diffusion_pytorch_model-00004-of-00004.safetensors",
+   "size": 3557826688,
+   "address": "sha256:eefed2677a36c92a54a7868b09e8997721479fa3cf598187f7e5c276e50895a4",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast/diffusion_pytorch_model-00004-of-00004.safetensors"
+  },
+  {
+   "path": "Iris-360-fast/diffusion_pytorch_model.safetensors.index.json",
+   "size": 24910,
+   "hub_etag": "gitsha1:6c2c755592f52b75025a94a659f3fb3e583cacd7",
+   "address": "sha256:ad01291415ec07e6e87621f32a9432009825e5b1352f1ba01cc4d5baf5a94b40",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/Iris-360-fast/diffusion_pytorch_model.safetensors.index.json"
+  },
+  {
+   "path": "LICENSE-FLUX.md",
+   "size": 18158,
+   "hub_etag": "gitsha1:f6eb422412c4d98986fa3671bb46363894f099bb",
+   "address": "sha256:468d9f4332c0c895e9132c035982a40a12750092603a2e910913cb49aa887d3b",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/LICENSE-FLUX.md"
+  },
+  {
+   "path": "LICENSE.md",
+   "size": 11285,
+   "hub_etag": "gitsha1:a8b7268be51a5fb161b688fb213e2b714347c999",
+   "address": "sha256:9c70cc291e83c65a1ab6abf36d8f4bb4026f05f123cd32cca7f31847317406dc",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/LICENSE.md"
+  },
+  {
+   "path": "README.md",
+   "size": 20575,
+   "hub_etag": "gitsha1:f0c4f4948876e9c0b233182354cf4d63a9b7a946",
+   "address": "sha256:e120bf4cda41c913acda3ec6d63a3c4793c4e88c5270b22310d83db22a40fd2b",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/README.md"
+  },
+  {
+   "path": "assets/figures/architecture.webp",
+   "size": 53422,
+   "hub_etag": "gitsha1:dea8e3837e80fb3597dc89be8aa51c6d9991a4e4",
+   "address": "sha256:c268de597459bf750805505cc6b72ca7effefaf1048ee3a46a0f708e5ea06c12",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/figures/architecture.webp"
+  },
+  {
+   "path": "assets/figures/evaluation.webp",
+   "size": 54382,
+   "hub_etag": "gitsha1:6c13612e603571cad4ae72a9aebecfb26fde866c",
+   "address": "sha256:3d041faf21b0e6804e1d43438b9133de12ac3eb02dc90fc6ccaefd3026dc6b83",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/figures/evaluation.webp"
+  },
+  {
+   "path": "assets/figures/prompt.webp",
+   "size": 233800,
+   "address": "sha256:0ad2ec0fd9bce5c3f713cb091c8699421f54cb97dc694ce908421c8242f27c8f",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/figures/prompt.webp"
+  },
+  {
+   "path": "assets/figures/sphere.webp",
+   "size": 160904,
+   "address": "sha256:9b56115e8693638df266e6174c7bdfacc332e2e17ba1453ea45b68f621fa6543",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/figures/sphere.webp"
+  },
+  {
+   "path": "assets/gallery/bedroom.webp",
+   "size": 49096,
+   "hub_etag": "gitsha1:184c7fcd5546ba7a195012008e9d690ab862aec2",
+   "address": "sha256:c261e22f1c2bc88006b7268b054668624bf8135529c03d90f95c9eb3058075d3",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/gallery/bedroom.webp"
+  },
+  {
+   "path": "assets/gallery/courtyard.webp",
+   "size": 131068,
+   "address": "sha256:f7bb3867a5d65e45b138c99227aceae216f2f709097cb5af464ee66407efb96b",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/gallery/courtyard.webp"
+  },
+  {
+   "path": "assets/gallery/showroom.webp",
+   "size": 97410,
+   "hub_etag": "gitsha1:0a71cd3efa0b7dd508fd38472ebd27ad8d246de1",
+   "address": "sha256:87883431aefd9d58708f2c1f5ad82cbd2ea3be76b511009a57eb42b870051f57",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/gallery/showroom.webp"
+  },
+  {
+   "path": "assets/gallery/storm.webp",
+   "size": 159958,
+   "address": "sha256:8e7156a1da5ccb1edb7c5b281d1451dc9ec59cb9d52c7357dd237a2548ad67cc",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/gallery/storm.webp"
+  },
+  {
+   "path": "assets/gallery/tower.webp",
+   "size": 128900,
+   "address": "sha256:ef44de16f9becc025fd8f0a6a67bea3cee7a250cc237f9535d20e15e06b33531",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/gallery/tower.webp"
+  },
+  {
+   "path": "assets/gallery/workshop.webp",
+   "size": 194216,
+   "address": "sha256:19e5d1d2d3af0e369610730f22f2c2f0ec6f86091037643c75aedfe0793d004f",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/gallery/workshop.webp"
+  },
+  {
+   "path": "assets/iris-360-launch.mp4",
+   "size": 70912662,
+   "address": "sha256:a1072bdf820b166314915b5203bdb19601face5d22dd434d6579cc973535ec0f",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/iris-360-launch.mp4"
+  },
+  {
+   "path": "assets/iris-360-launch.webp",
+   "size": 443920,
+   "address": "sha256:a46675619949450e4d3a8fc88989c1c245e46909bd37f0793a0e936d4fda1d01",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/iris-360-launch.webp"
+  },
+  {
+   "path": "assets/showcase/forest-floor.mp4",
+   "size": 22546848,
+   "address": "sha256:fbfceed9c3647023235b9d9cf4afae22e658840810dcad4c75684c1be3f03140",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/showcase/forest-floor.mp4"
+  },
+  {
+   "path": "assets/showcase/forest-floor.webp",
+   "size": 236186,
+   "address": "sha256:1d1735525591e5d71ed87943c3b7cccaa2e9fd74f408594b0f2967bd51243b7e",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/showcase/forest-floor.webp"
+  },
+  {
+   "path": "assets/showcase/patio-night.mp4",
+   "size": 21599160,
+   "address": "sha256:252af727d076c547dab703d7bbd85b86dac42b385a2778e2e45753b458b5cf7b",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/showcase/patio-night.mp4"
+  },
+  {
+   "path": "assets/showcase/patio-night.webp",
+   "size": 374704,
+   "address": "sha256:8a90bfb1f434947d70babee45f50202676c6023f2f8ea8cf0d7185d7ade70300",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/showcase/patio-night.webp"
+  },
+  {
+   "path": "assets/speridlabs-dark.webp",
+   "size": 7214,
+   "hub_etag": "gitsha1:b6d92b1469142a618cc80205ba1ae55672b5c6e9",
+   "address": "sha256:5d46c7a53e836a8fe6e4eb5370341d441c2dc78f21f9ab29994bce81246c5c1a",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/speridlabs-dark.webp"
+  },
+  {
+   "path": "assets/speridlabs-plate.webp",
+   "size": 5578,
+   "hub_etag": "gitsha1:35f6e1649b42733d8b1878484e5fa4e21b06c726",
+   "address": "sha256:30b19083d1839714de1c0210e0a5a049980e9b7f656b407c62d2e30e4e712958",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/speridlabs-plate.webp"
+  },
+  {
+   "path": "assets/speridlabs.webp",
+   "size": 7208,
+   "hub_etag": "gitsha1:5d09e522abcbbb3010574f16e2938a140103edf4",
+   "address": "sha256:cb68edc912cef05d90201cec8e6a611da5a842ea1f03dd5f82b63a41542127a8",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/speridlabs.webp"
+  },
+  {
+   "path": "assets/text/text.webp",
+   "size": 141036,
+   "address": "sha256:885679d34b4f259c5b63eb16c02daa45652b7c4b0a3cb514da9a868efd44b10e",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/text/text.webp"
+  },
+  {
+   "path": "assets/versus/factory.mp4",
+   "size": 40787037,
+   "address": "sha256:9c67cc7c0e3acef27b0a456a4752c7932ba73ac491f4129dca81678f0f57c7b3",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/versus/factory.mp4"
+  },
+  {
+   "path": "assets/versus/factory.webp",
+   "size": 557274,
+   "address": "sha256:7aec04bef71b026663a5d1cd16cdd64b8687fac46561ae084ed2b31778fe5d3e",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/assets/versus/factory.webp"
+  },
+  {
+   "path": "scheduler/scheduler_config.json",
+   "size": 486,
+   "hub_etag": "gitsha1:7e53605e2643440b310fa554f087641893883c5f",
+   "address": "sha256:067afb012cef64553a763447d1efd93daeffcc0123ca7e25b09f8de20b90762e",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/scheduler/scheduler_config.json"
+  },
+  {
+   "path": "text_encoder-int8/config.json",
+   "size": 1538,
+   "hub_etag": "gitsha1:dd0d909c489845c5042d866f0d9f258784a90304",
+   "address": "sha256:57866e90a1d6328a7ed53eca732bce106f86c76ab99d7629e01f0a319fa57998",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder-int8/config.json"
+  },
+  {
+   "path": "text_encoder-int8/generation_config.json",
+   "size": 214,
+   "hub_etag": "gitsha1:f5af93d0c7764fa38e3b1cd3aaba1b6307246d3b",
+   "address": "sha256:4347b1aeed2b2b78bc059920a0b7f5fec71482e1344952b76d7665d638d71f13",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder-int8/generation_config.json"
+  },
+  {
+   "path": "text_encoder-int8/model-00001-of-00004.safetensors",
+   "size": 3075039336,
+   "address": "sha256:3c97a23a8fc498303f082c094a23e01d76db88e58e4ed89acf09285db6732cea",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder-int8/model-00001-of-00004.safetensors"
+  },
+  {
+   "path": "text_encoder-int8/model-00002-of-00004.safetensors",
+   "size": 2460081864,
+   "address": "sha256:617928e2cbe91f2d2018fa4f8ee5829ea760caffedd417ce79f8fbc12c843c26",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder-int8/model-00002-of-00004.safetensors"
+  },
+  {
+   "path": "text_encoder-int8/model-00003-of-00004.safetensors",
+   "size": 2493668352,
+   "address": "sha256:4ba7c2cd5e2774086d09d78414d163c7b3d6310a93e241a8c1b5616b5f49ada6",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder-int8/model-00003-of-00004.safetensors"
+  },
+  {
+   "path": "text_encoder-int8/model-00004-of-00004.safetensors",
+   "size": 790867520,
+   "address": "sha256:020a05cdf82a122ba6afffa117e9559ed31e24821c00ae8d0d165887113a645e",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder-int8/model-00004-of-00004.safetensors"
+  },
+  {
+   "path": "text_encoder-int8/model.safetensors.index.json",
+   "size": 54940,
+   "hub_etag": "gitsha1:7657972beff96292b933ffa7083f4af7ca1b95de",
+   "address": "sha256:687d7b834e14ccf29aaa526c084039edcdd229f368e45e84c5d9dfa122833c08",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder-int8/model.safetensors.index.json"
+  },
+  {
+   "path": "text_encoder-int8/weights8.json",
+   "size": 241,
+   "hub_etag": "gitsha1:e6ff78a0566f8d66bac6a3312fdfb0db9ffc345a",
+   "address": "sha256:8410e89fc908c71b59ad6dfb45983e8bab317b9d00b4ef8f20386832ca5506c4",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder-int8/weights8.json"
+  },
+  {
+   "path": "text_encoder/config.json",
+   "size": 1538,
+   "hub_etag": "gitsha1:dd0d909c489845c5042d866f0d9f258784a90304",
+   "address": "sha256:57866e90a1d6328a7ed53eca732bce106f86c76ab99d7629e01f0a319fa57998",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder/config.json"
+  },
+  {
+   "path": "text_encoder/generation_config.json",
+   "size": 214,
+   "hub_etag": "gitsha1:f5af93d0c7764fa38e3b1cd3aaba1b6307246d3b",
+   "address": "sha256:4347b1aeed2b2b78bc059920a0b7f5fec71482e1344952b76d7665d638d71f13",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder/generation_config.json"
+  },
+  {
+   "path": "text_encoder/model-00001-of-00004.safetensors",
+   "size": 4902257696,
+   "address": "sha256:c0dc64934ae0f730ddc80d99af44968d01a89e8454df07d762096ea1356446bc",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder/model-00001-of-00004.safetensors"
+  },
+  {
+   "path": "text_encoder/model-00002-of-00004.safetensors",
+   "size": 4915960368,
+   "address": "sha256:d58533b468c31caa0222540a8aefddea1d74dc6e1fee928da8556d3d85729d6e",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder/model-00002-of-00004.safetensors"
+  },
+  {
+   "path": "text_encoder/model-00003-of-00004.safetensors",
+   "size": 4983068496,
+   "address": "sha256:74927fec432e050365bf757bb30348f560a44394efac89f492680b7c910b64fd",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder/model-00003-of-00004.safetensors"
+  },
+  {
+   "path": "text_encoder/model-00004-of-00004.safetensors",
+   "size": 1580230264,
+   "address": "sha256:cb73f466fade5716702bda38d4e3b321c9358c39889e46fb9d613fb038bfcb2f",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder/model-00004-of-00004.safetensors"
+  },
+  {
+   "path": "text_encoder/model.safetensors.index.json",
+   "size": 32914,
+   "hub_etag": "gitsha1:991332e2a7dada9479948259f715fe1f6c69db54",
+   "address": "sha256:e7e4bdc58d3302c97357f27979b270987dd620cf0cd9b1c130e3a51c9d64df95",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/text_encoder/model.safetensors.index.json"
+  },
+  {
+   "path": "tokenizer/added_tokens.json",
+   "size": 707,
+   "hub_etag": "gitsha1:b54f9135e44c1e81047e8d05cb027af8bc039eed",
+   "address": "sha256:c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/tokenizer/added_tokens.json"
+  },
+  {
+   "path": "tokenizer/chat_template.jinja",
+   "size": 4168,
+   "hub_etag": "gitsha1:01be9b307daa2d425f7c168c9fb145a286e0afb4",
+   "address": "sha256:a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/tokenizer/chat_template.jinja"
+  },
+  {
+   "path": "tokenizer/merges.txt",
+   "size": 1671853,
+   "hub_etag": "gitsha1:31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+   "address": "sha256:8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/tokenizer/merges.txt"
+  },
+  {
+   "path": "tokenizer/special_tokens_map.json",
+   "size": 613,
+   "hub_etag": "gitsha1:ac23c0aaa2434523c494330aeb79c58395378103",
+   "address": "sha256:76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/tokenizer/special_tokens_map.json"
+  },
+  {
+   "path": "tokenizer/tokenizer.json",
+   "size": 11422654,
+   "address": "sha256:aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/tokenizer/tokenizer.json"
+  },
+  {
+   "path": "tokenizer/tokenizer_config.json",
+   "size": 5404,
+   "hub_etag": "gitsha1:ddaf69808214a44fdd26d3785b66c1367c78277a",
+   "address": "sha256:443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/tokenizer/tokenizer_config.json"
+  },
+  {
+   "path": "tokenizer/vocab.json",
+   "size": 2776833,
+   "hub_etag": "gitsha1:4783fe10ac3adce15ac8f358ef5462739852c569",
+   "address": "sha256:ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/tokenizer/vocab.json"
+  },
+  {
+   "path": "vae/config.json",
+   "size": 821,
+   "hub_etag": "gitsha1:c3f38eb4c188a96a462519159356bd0fcc28cd14",
+   "address": "sha256:0d6dfb69ae95a5e2ac9836284bbb63d8b38ce67b25ba2dff380752b2a10ab948",
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/vae/config.json"
+  },
+  {
+   "path": "vae/diffusion_pytorch_model.safetensors",
+   "size": 168120878,
+   "address": "sha256:ca70d2202afe6415bdbcb8793ba8cd99fd159cfe6192381504d6c4d3036e0f04",
+   "weights": true,
+   "url": "https://huggingface.co/speridlabs/iris-360/resolve/062d32569f5299e904003916be7141e9cce19244/vae/diffusion_pytorch_model.safetensors"
+  }
+ ]
+}

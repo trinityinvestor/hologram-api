@@ -1,0 +1,98 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "djinnn/Apriel-Agent-26B-A4B-Uncensored-GGUF",
+  "revision": "e35d712594838a8f785fc986164e1858e062be94",
+  "manifest": "blake3:88fbe2b7db129808f468316a0655f401c7dd638608cae0a0f3d8b263ea42eab2",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/djinnn/Apriel-Agent-26B-A4B-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:803be312edee5aa46d966b1b0195bfaeb43a473db2d2c012d1a164c997ab7841"
+  },
+  "summary": {
+    "value": "An uncensored derivative of ServiceNow-AI/Apriel-Agent-26B-A4B-Preview, an enterprise agent post-trained from google/gemma-4-26B-A4B-it (Gemma 4 MoE): 26B total / 4B active parameters, 30 layers, 128 routed experts (top-8) with dense/shared FFN branches, hidden 2816, 16 query / 8 KV heads (2 KV on global layers),…",
+    "source": "file:README.md@sha256:803be312edee5aa46d966b1b0195bfaeb43a473db2d2c012d1a164c997ab7841"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 25233142046,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ServiceNow-AI/Apriel-Agent-26B-A4B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

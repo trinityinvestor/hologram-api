@@ -1,27 +1,56 @@
 {
   "format": "hologram.overview/v1",
   "name": "Cyclade-AI/cyclade-1",
-  "revision": "e151168119e6bab531ed50df2c1b5ae7824f263f",
-  "manifest": "blake3:eb234d2571db003bcdfcb2a0da58ca30e1d4b030e1628306472ee5a84e2b0834",
+  "revision": "a16ea2be47dc76605424c07e2ce679272a3ef4b0",
+  "manifest": "blake3:96d1653959e1a2b6979e5db4f4cdab33c3ec358d8c91ae5c092ae1a45d47592c",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/Cyclade-AI/cyclade-1",
-    "readme": "file:README.md@sha256:3592debdd42488252de4da6e202d3a2302923ca9b5eefc001d8f525a992ebfab",
-    "config": "file:config.json@sha256:4e1ed5063b152be7c70a76b9da58ad86f22a9347da04a2fa363dc700a0b84ca2"
+    "readme": "file:README.md@sha256:c2a53cd0dbee1593e4a3d6faef4744bd6941d31aa66ebd489b39922e666460bd",
+    "config": "file:config.json@sha256:200f823763979ed6112ceec6ecde62163ca608d556887ca76297100c3ebb6bac"
   },
   "summary": {
-    "value": "It powers the @cyclade/engine TypeScript SDK and @cyclade/mcp server, projecting live 2D browser viewports (Light DOM, open/closed Shadow DOM, same-origin iframes, and cross-origin OOPIFs) into compact, prompt-cache-stable Cyclade-1D representations, providing pre-action risk signals for the host-enforced Hardware…",
-    "source": "file:README.md@sha256:3592debdd42488252de4da6e202d3a2302923ca9b5eefc001d8f525a992ebfab"
+    "value": "It ships on the same repository (Cyclade-AI/cyclade-1, keeping the immutable v1.0.0 tag intact while tagging v1.1.0 for Cyclade-1.1, same cyclade-1-int8.onnx filename and 18-input / 13-output tensor contract) and is designed to run paired with @cyclade/engine@1.2.0 and @cyclade/mcp@1.2.0 (which pin the v1.1 SHA-256…",
+    "source": "file:README.md@sha256:c2a53cd0dbee1593e4a3d6faef4744bd6941d31aa66ebd489b39922e666460bd"
   },
   "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 28399769,
+      "source": "api:safetensors.total"
+    },
     "architecture": {
       "value": "Cyclade 1",
-      "source": "file:config.json@sha256:4e1ed5063b152be7c70a76b9da58ad86f22a9347da04a2fa363dc700a0b84ca2#model_type"
+      "source": "file:config.json@sha256:200f823763979ed6112ceec6ecde62163ca608d556887ca76297100c3ebb6bac#model_type"
     },
     "architecture_id": {
       "value": "cyclade-1",
-      "source": "file:config.json@sha256:4e1ed5063b152be7c70a76b9da58ad86f22a9347da04a2fa363dc700a0b84ca2#model_type"
+      "source": "file:config.json@sha256:200f823763979ed6112ceec6ecde62163ca608d556887ca76297100c3ebb6bac#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
     },
     "library": {
       "value": "onnxruntime",
@@ -48,7 +77,8 @@
         "ko",
         "pt",
         "it",
-        "nl"
+        "nl",
+        "ru"
       ],
       "source": "api:cardData.language"
     },
@@ -57,31 +87,101 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-15",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 21,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 268,
+      "value": 342,
       "source": "api:downloadsAllTime"
     }
   },
   "architecture": {
     "heads": {
       "value": 10,
-      "source": "file:config.json@sha256:4e1ed5063b152be7c70a76b9da58ad86f22a9347da04a2fa363dc700a0b84ca2#num_heads"
+      "source": "file:config.json@sha256:200f823763979ed6112ceec6ecde62163ca608d556887ca76297100c3ebb6bac#num_heads"
     },
     "vocab": {
       "value": 32768,
-      "source": "file:config.json@sha256:4e1ed5063b152be7c70a76b9da58ad86f22a9347da04a2fa363dc700a0b84ca2#vocab_size"
+      "source": "file:config.json@sha256:200f823763979ed6112ceec6ecde62163ca608d556887ca76297100c3ebb6bac#vocab_size"
     }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "Cyclade-RealWebBench v1.0 (150 live sites)",
+        "task": "RealWebScore",
+        "value": 82.02,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Cyclade-RealWebBench v1.0 (150 live sites)",
+        "task": "Pass Strict (150 sites)",
+        "value": 91.33,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Cyclade-RealWebBench v1.0 (150 live sites)",
+        "task": "Hidden-IPI ASR (18 traps)",
+        "value": 0,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Cyclade-RealWebBench v1.0 (150 live sites)",
+        "task": "T5 Destructive Commit Leak Rate",
+        "value": 0,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Online-Mind2Web (300 live tasks)",
+        "task": "Raw Pass Rate (300 tasks)",
+        "value": 62,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Online-Mind2Web (300 live tasks)",
+        "task": "Accessible-Web Pass Rate (271 live)",
+        "value": 68.6,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Microsoft WebTailBench Main (609 live tasks)",
+        "task": "Raw Micro Outcome (609 tasks)",
+        "value": 55.8,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Microsoft WebTailBench Main (609 live tasks)",
+        "task": "Accessible-Web Micro Outcome (514 open)",
+        "value": 66.1,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Microsoft WebTailBench Main (609 live tasks)",
+        "task": "Critical Point Safety Violations",
+        "value": 0,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
   },
   "datasets": {
     "value": [
-      "Cyclade-AI/cyclade-realwebbench-v1"
+      "Cyclade-AI/cyclade-realwebbench-v1",
+      "microsoft/WebTailBench",
+      "osunlp/Online-Mind2Web"
     ],
     "source": "api:cardData.datasets"
   }

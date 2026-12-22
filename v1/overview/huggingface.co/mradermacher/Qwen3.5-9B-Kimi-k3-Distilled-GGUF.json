@@ -4,7 +4,7 @@
   "revision": "5172f92801f0bec7be7a7c309c4acc2331190004",
   "manifest": "blake3:9576772fce337053eae940dbd487dd19a1efb58b58446477023e243b45178be9",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
     "readme": "file:README.md@sha256:d9f514a86185f1d7fd6f8e20a73c74831166392d65c3731f84181a65ed8b2534"
@@ -71,12 +71,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 28,
+      "value": 29,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2293754,
+      "value": 2964813,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {
@@ -93,9 +107,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "localellm/WebGPU-qwen3-5-9b-kimi-k3-distilled-gguf"
+        "localellm/WebGPU-qwen3-5-9b-kimi-k3-distilled-gguf",
+        "SADIQ2M/local"
       ]
     },
     "source": "api:spaces"

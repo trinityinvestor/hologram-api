@@ -1,0 +1,104 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "kicer/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
+  "revision": "8b05984018c4058451ada37a25559f5e2b11d89c",
+  "manifest": "blake3:f5c3df3521de475854009fe800cd67f5f9f2756b8e2604da2d5a4a9c1194821e",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/kicer/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:f11e74ba3aafd6453248d6b0379f68d8cd5402ad5380328dfee48f2bcfa1c55b"
+  },
+  "summary": {
+    "value": "A GGUF of OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored (the v2 weights, revision a9a8737, weights unchanged since ebe0214), built with the same recipe and layout as unsloth's UD-Q4KXL of the stock model (unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF, revision 25d0e95).",
+    "source": "file:README.md@sha256:f11e74ba3aafd6453248d6b0379f68d8cd5402ad5380328dfee48f2bcfa1c55b"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "pt",
+        "it",
+        "ja",
+        "ko",
+        "ru",
+        "zh",
+        "ar",
+        "hi"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 3,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4726,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

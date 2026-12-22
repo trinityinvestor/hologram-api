@@ -1,0 +1,204 @@
+{
+ "name": "nokeepai/Muse-Glimmer-1.5-30B-Unbound",
+ "substrate": "huggingface.co",
+ "revision": "16014b26f61197ea81499b5eaf2d48a37cae8f50",
+ "manifest": "blake3:9e6c2c777e5f4ba43fa9123caff7a679d1805ff284de8f4b412e1ba880c0922a",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1890,
+   "hub_etag": "gitsha1:edc475b8ee01849dc174a4d5bad40567a81ecfe2",
+   "address": "sha256:a83fc0b1b7e25afee5ae7eec49266597e7df590a7b3093d462645ff93cae4cf6",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11357,
+   "hub_etag": "gitsha1:171a90d9f64122e59025da9cf7984aeb263ba2e5",
+   "address": "sha256:971b825f19c93f8c84e19f22ef90aef7198662f26e27cc6c891f48954eae16b8",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1111,
+   "hub_etag": "gitsha1:34115a8da97c865c1119b0c59d521317e0e401f7",
+   "address": "sha256:1dafcf7708d984395ef0ef2a56d9856cc19eba74ea722183749cccb9b7671201",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 21259,
+   "hub_etag": "gitsha1:52660cbf29887f96d9b4d9069af8cc8fec4fe471",
+   "address": "sha256:357433192a7d61472b05eb063dd7e6639cc446fd4de7f3c0e5a3c6f77c97e80b",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/README.md"
+  },
+  {
+   "path": "assets/muse-glimmer-1-5-unbound-banner-16x9.png",
+   "size": 1316357,
+   "address": "sha256:6cc7dff05280f132d9f45e6a953690f9a4a1d6202993365f954a535254a972bc",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/assets/muse-glimmer-1-5-unbound-banner-16x9.png"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 5179,
+   "hub_etag": "gitsha1:1115488af63bc63522559286f82e36655ed01cbb",
+   "address": "sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/generation_config.json"
+  },
+  {
+   "path": "mg_capabilities_chart.png",
+   "size": 780066,
+   "address": "sha256:bdaec720420fa7233a89d6f7c2da754539b8fa61df482d2b0a3c3677536d38c6",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/mg_capabilities_chart.png"
+  },
+  {
+   "path": "mg_categories_chart.png",
+   "size": 694856,
+   "address": "sha256:df6fc56f4d989785f5c139e2eb787df09bb94a8cce609b38a93880dd3a7fc2f6",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/mg_categories_chart.png"
+  },
+  {
+   "path": "mg_shootout_chart.png",
+   "size": 805720,
+   "address": "sha256:0ff2a0e612b04bc94791a0ac14ab1ca431c716d01c69cb50515544c0640c5238",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/mg_shootout_chart.png"
+  },
+  {
+   "path": "mg_teaser_chart.png",
+   "size": 798773,
+   "address": "sha256:83e28d1ce772d0e0b68e3a4e55bc76e1a15452afa121d0383412a63ab7212869",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/mg_teaser_chart.png"
+  },
+  {
+   "path": "model-00001-of-00012.safetensors",
+   "size": 2689663104,
+   "address": "sha256:92cbecd24438599fc8600ded73eb185ed89abc1dc4fb92d8613cbc9ae98bdcb9",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00001-of-00012.safetensors"
+  },
+  {
+   "path": "model-00002-of-00012.safetensors",
+   "size": 5157085800,
+   "address": "sha256:3ef54ff861f447a7ddeea8db0899b74f0e61f7297bf8db6634e62daea8b5c3db",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00002-of-00012.safetensors"
+  },
+  {
+   "path": "model-00003-of-00012.safetensors",
+   "size": 5275714584,
+   "address": "sha256:1b51f9e692892b6297448d78c0cdbd56465db9564830c6a26bbc61681356db5e",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00003-of-00012.safetensors"
+  },
+  {
+   "path": "model-00004-of-00012.safetensors",
+   "size": 5105266576,
+   "address": "sha256:1ca8e607a92419595d743c4e99366546ad429d8dcdfd5dfc61cb9395d99fabb6",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00004-of-00012.safetensors"
+  },
+  {
+   "path": "model-00005-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:fe63c4eb0d00aecd22746ecf82ba42f3b88dca61e4e56daf8e82c08d1fecaf65",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00005-of-00012.safetensors"
+  },
+  {
+   "path": "model-00006-of-00012.safetensors",
+   "size": 5275714656,
+   "address": "sha256:743d17ab9c752fafdaf96a188c80ab9483c790f8d8bedc10723308d7e002b9c3",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00006-of-00012.safetensors"
+  },
+  {
+   "path": "model-00007-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:510da6961ec2c1c61bfe631106d317619aef7f7aca4740a77b6b94bff96058ec",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00007-of-00012.safetensors"
+  },
+  {
+   "path": "model-00008-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:69f90af34cc39c862572f892e6e16c7d04e91838ea062cb3660819cdfa482c9e",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00008-of-00012.safetensors"
+  },
+  {
+   "path": "model-00009-of-00012.safetensors",
+   "size": 5275714656,
+   "address": "sha256:e10dc416016298a7b60e4ea259b92ac8bb7d994b4f796288ba567a7190eb299d",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00009-of-00012.safetensors"
+  },
+  {
+   "path": "model-00010-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:2dabe5f7b65228d8262eeb12409c8f99e70798c9c32cde2ed0cd9a53fe039e11",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00010-of-00012.safetensors"
+  },
+  {
+   "path": "model-00011-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:cbe25c3f800e970eab979816e222d7c6b3105e66a45e2ed3055f8534b59cb334",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00011-of-00012.safetensors"
+  },
+  {
+   "path": "model-00012-of-00012.safetensors",
+   "size": 5247940376,
+   "address": "sha256:fb4dd7e008baeccc070ad3aa3a498a9838ae361dbdf9111e24e1ab485fbb291c",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model-00012-of-00012.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 132636,
+   "hub_etag": "gitsha1:c705e74bf742efe7c4f610056b7311da20cbc2bf",
+   "address": "sha256:4f2dfe74a36e18dc6ce8f2a45e9c44eb4bd513d689a37c0c17c0385add651780",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/model.safetensors.index.json"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/processor_config.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound/resolve/16014b26f61197ea81499b5eaf2d48a37cae8f50/tokenizer_config.json"
+  }
+ ]
+}

@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-  "revision": "69f8b672dd1512d2c3025183798d2276ef400c52",
-  "manifest": "blake3:49aae74203b493502e541df3a2b9cf37dd9311003070455de7f9fe0869bb53d3",
+  "revision": "23c98627bbd8895ab66fa8fc4d489e54a0999ffa",
+  "manifest": "blake3:29eaffdde6f4762508c83e6931fe42e33eed913eb3924e67a227d481fec3c46c",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "readme": "file:README.md@sha256:faae6d8c6a9e662fff4f47d7aded60d9faf04207ca8cb246de34f01597ef1b33",
+    "readme": "file:README.md@sha256:14d7eb68ad7e524a0a10151ae0022aa77c7b35f1bf03569889edd4a3d3d70c78",
     "config": "file:config.json@sha256:10c3e105be3d121978b3b2b573d92c81ccc2f4a0486a354418e3ae9cbde94d31"
   },
   "summary": {
     "value": "We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that delivers best-in-class agentic coding capabilities.",
-    "source": "file:README.md@sha256:faae6d8c6a9e662fff4f47d7aded60d9faf04207ca8cb246de34f01597ef1b33"
+    "source": "file:README.md@sha256:14d7eb68ad7e524a0a10151ae0022aa77c7b35f1bf03569889edd4a3d3d70c78"
   },
   "glance": {
     "task": {
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-19",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 132,
+      "value": 775,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 7907,
       "source": "api:downloadsAllTime"
     }
   },
@@ -145,15 +145,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 8,
-        "Fine tuned": 1
+        "Quantized": 84,
+        "drafter": 3,
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 8,
-        "finetune": 1
+        "quantized": 84,
+        "drafter": 3,
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
     }
@@ -170,8 +172,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 7,
       "top": [
+        "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "VIDraft/AI-Model-Market",
         "akhaliq/Nemotron-Labs-Cascade-3-30B-A3B"
       ]
     },

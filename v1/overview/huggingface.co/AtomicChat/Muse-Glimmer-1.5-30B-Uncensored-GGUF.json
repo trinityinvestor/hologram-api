@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-  "revision": "726ee5fe760f14ab5cc2e28851e680cf5bdf96a9",
-  "manifest": "blake3:efd6a4ce5a87166927169406d6c3d71c5b0b044396194a25efa268b892afdde2",
+  "revision": "e7a89419e5ef0e888720dd2eca9c7e76fdbfb9a2",
+  "manifest": "blake3:bca201255255a71e4a73251bed6a12d298c8b2878e8c0f607697893eeafeeda5",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:9fd049d3d6c3e7ff565814cca040fa753bad50e68bafcd37ced0ed8fd99cb5aa"
+    "readme": "file:README.md@sha256:9d93e0d027c0ef3410bc20242a27a8f7a529faf449153444dec831bb434e726e"
   },
   "summary": {
-    "value": "Updated build (19 December 2026). The refusal direction is now taken at residual row 32 from English harmful and harmless prompts and applied identically to every writer at strength 1.1; the first build used per-layer directions at strength 1.0 and still refused at reasoning effort xhigh (Atomic Chat’s Extra High).",
-    "source": "file:README.md@sha256:9fd049d3d6c3e7ff565814cca040fa753bad50e68bafcd37ced0ed8fd99cb5aa"
+    "value": "Uncensored edit. All main model files on this page include the same rank-1 edit at strength 1.1.",
+    "source": "file:README.md@sha256:9d93e0d027c0ef3410bc20242a27a8f7a529faf449153444dec831bb434e726e"
   },
   "glance": {
     "task": {
@@ -82,7 +82,7 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 596,
+      "value": 742,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -94,14 +94,16 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 7
+        "Quantized": 8,
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 7
+        "quantized": 8,
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }

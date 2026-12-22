@@ -1,785 +1,1247 @@
 {
  "name": "unifiedenergy11/SymbioteAI",
  "substrate": "huggingface.co",
- "revision": "dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64",
- "manifest": "blake3:c9663078615c8e41108cc2af8b872044f4eb6be70d581372c82fa1bc58524b3d",
+ "revision": "8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb",
+ "manifest": "blake3:e09e7d00a36eb5de907c5843e4d44ac272ead27a736daf73f25cb4f151d93d81",
  "files": [
   {
    "path": ".gitattributes",
    "size": 1758,
    "hub_etag": "gitsha1:ee55c1fe36130d03912d67a44b9c98d29cc0084d",
    "address": "sha256:e9e941cf4d437a728707b1b868b89679ff078f67fc085609f537cdf96880cf6b",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/.gitattributes"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/.gitattributes"
   },
   {
    "path": "MANIFEST_SHA256.json",
-   "size": 9212,
-   "hub_etag": "gitsha1:1c213b71d26e058c3f51a759cf0192a091ded9c8",
-   "address": "sha256:92d145b59762dfee9291f9d14a4e3605c0a5a9e91d4e41bc7cee6b9dae8f501b",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/MANIFEST_SHA256.json"
+   "size": 6450,
+   "hub_etag": "gitsha1:22b71504572f7431932dddf9ccba4f71e48135fc",
+   "address": "sha256:281c2ee430d0fc5c6b1ab504257d27a62503a02af4ea4fcaa7316ba7a2dd1b0d",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/MANIFEST_SHA256.json"
   },
   {
    "path": "README.md",
-   "size": 11717,
-   "hub_etag": "gitsha1:7d609c6970f5072d867f603a58a13b197e873247",
-   "address": "sha256:027cf6c704713fad686d669938a4b998fa24eafc4546c6785e9f87ea20bfdbfa",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/README.md"
+   "size": 28553,
+   "hub_etag": "gitsha1:b8e8bd3a60a93e757b42f570fe829d8cbe74f146",
+   "address": "sha256:798384a2a15342a0107b078c8b23717d75d78b9200e6a1633c06bf225913e1e5",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/README.md"
   },
   {
    "path": "assets/paper13_immune_figures.svg",
    "size": 9451,
    "hub_etag": "gitsha1:0246e1db0a3ac028667ba3fc9d2d4ca1a6e0a6fa",
    "address": "sha256:43a37db97343545c4463d0cba6a6fcada4e3ef9c7a981bb7fdc13c54843c117d",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/paper13_immune_figures.svg"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/paper13_immune_figures.svg"
   },
   {
    "path": "assets/paper14_ssm_scaling.svg",
    "size": 7424,
    "hub_etag": "gitsha1:5dc9b131a64e8f984d955cd0933915ce9c0dcaf4",
    "address": "sha256:2d762a0a6fa2cf4724c6bf9e984571e3420c5e7782bc8eca18fc8fb8dceb7cf3",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/paper14_ssm_scaling.svg"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/paper14_ssm_scaling.svg"
   },
   {
    "path": "assets/paper15_amortization_merkle.svg",
    "size": 8447,
    "hub_etag": "gitsha1:af7e5b83961517bcf1e16e013aed6a94e31c47e1",
    "address": "sha256:f05f9b24177c2a52a6b5c72939b82e8e45ab4ce67a068f0034a02c6f6957fc18",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/paper15_amortization_merkle.svg"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/paper15_amortization_merkle.svg"
   },
   {
    "path": "assets/paper16_law25_harmonization.svg",
    "size": 6405,
    "hub_etag": "gitsha1:2cc5c8e48ec90980e16b77c69d9c0a6f43f23777",
    "address": "sha256:d9c2e782bba5ac635e58926d526eac2a2e4fff999e8d974d993d428dfb7b8c96",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/paper16_law25_harmonization.svg"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/paper16_law25_harmonization.svg"
   },
   {
    "path": "assets/v67_symbiote_ai_v1_architecture.png",
    "size": 338458,
    "address": "sha256:516954ca3ce56bf36151cf8078c66938abaa7b3ba8942f613f80d8a2dc0e6e80",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/v67_symbiote_ai_v1_architecture.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/v67_symbiote_ai_v1_architecture.png"
   },
   {
    "path": "assets/v67_symbiote_ai_v1_architecture.svg",
    "size": 15631,
    "hub_etag": "gitsha1:e24cde0d659221abd2f8ee47b541427328fdc7b9",
    "address": "sha256:8404f5953d2567a8e7cd9b846e96271f00a32fbb8685d04a1ccf3419cd7e3c90",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/v67_symbiote_ai_v1_architecture.svg"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/v67_symbiote_ai_v1_architecture.svg"
   },
   {
    "path": "assets/v68_symbiote_ai_v2_architecture.png",
    "size": 340324,
    "address": "sha256:d2c44e8cdb236d9c06910b14d5f32777a9b04c8a9d1eea512156318eb7c66065",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/v68_symbiote_ai_v2_architecture.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/v68_symbiote_ai_v2_architecture.png"
   },
   {
    "path": "assets/v68_symbiote_ai_v2_architecture.svg",
    "size": 15114,
    "hub_etag": "gitsha1:ecdb1ec5be0cc3a1eb7b34bb943a2e3f04580300",
    "address": "sha256:295c6f2e2cea1cbe3e9d28b57b0e57e5478f7836810e0dc88d570b07a2254b1a",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/v68_symbiote_ai_v2_architecture.svg"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/v68_symbiote_ai_v2_architecture.svg"
   },
   {
    "path": "assets/v69_symbiote_ai_v3_living_network.png",
    "size": 334907,
    "address": "sha256:12720d4a9b8c66e16b43e41017f137491df3ce441a2728fa5cfb44dbc532d4a6",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/v69_symbiote_ai_v3_living_network.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/v69_symbiote_ai_v3_living_network.png"
   },
   {
    "path": "assets/v69_symbiote_ai_v3_living_network.svg",
    "size": 14609,
    "hub_etag": "gitsha1:d6a349ceaed4c91fd9df6b6eb65578653959c51f",
    "address": "sha256:7b78aff762280780c62099db9d74d4fb25954ed0ba966f093b301dc521d0a03c",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/assets/v69_symbiote_ai_v3_living_network.svg"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/assets/v69_symbiote_ai_v3_living_network.svg"
   },
   {
    "path": "cores/v61_discovered_group_bundles.pt",
    "size": 8897,
    "address": "sha256:15e0104235c7bd0b735d785fb0d78730b248ebf047eec82905a5ef488999f749",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/cores/v61_discovered_group_bundles.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/cores/v61_discovered_group_bundles.pt"
   },
   {
    "path": "organs/Organ_21_ModularInverse.py",
    "size": 480,
    "hub_etag": "gitsha1:a294c23fe477c63a3c6cf2139ab332473040942a",
    "address": "sha256:b2098396633ef61430ae536061d3400c06bed15c47d95f2ef854772adbedd0e9",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_21_ModularInverse.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_21_ModularInverse.py"
   },
   {
    "path": "organs/Organ_21_ModularInverse.qr.png",
    "size": 2512,
    "hub_etag": "gitsha1:2d2051cec220c42b4275e4e06871f1a991b175c8",
    "address": "sha256:e34f6215bebe12856aaf52364df33bfc5522ca8474e65be7c26c1c31599801ad",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_21_ModularInverse.qr.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_21_ModularInverse.qr.png"
   },
   {
    "path": "organs/Organ_22_RationalAlgebra.py",
    "size": 2067,
    "hub_etag": "gitsha1:1ed414ef8e0fd421095742e16504a1c9648569a2",
    "address": "sha256:02b679eca254af629d7ab0ccc1f75f6ecda74db6fb6dcce5eae7a0134bd7a9f9",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_22_RationalAlgebra.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_22_RationalAlgebra.py"
   },
   {
    "path": "organs/Organ_22_RationalAlgebra.qr.png",
    "size": 4226,
    "hub_etag": "gitsha1:390de779b4826c3372d53a797e36bb0031388b25",
    "address": "sha256:6b964357cb2ab05d8f8891c2c10e1d4277d9f332deda66886e75df61cdf0a7cc",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_22_RationalAlgebra.qr.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_22_RationalAlgebra.qr.png"
   },
   {
    "path": "organs/Organ_23_UnitsDimensions.py",
    "size": 1280,
    "hub_etag": "gitsha1:1146016bac16874a9ba2b4b42edaa4fafa2c7f8a",
    "address": "sha256:ea7a13ad8da7bda5de6fce29a1bb6bb1047dca676d0affa7102bf642cfeefde6",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_23_UnitsDimensions.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_23_UnitsDimensions.py"
   },
   {
    "path": "organs/Organ_23_UnitsDimensions.qr.png",
    "size": 3913,
    "hub_etag": "gitsha1:028e98c697056858bb6006ee4c3c56158d3339b6",
    "address": "sha256:782d366ad80d98e47c22ced9697eb55fff5040a0993fc5633ac94dadd8a6a528",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_23_UnitsDimensions.qr.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_23_UnitsDimensions.qr.png"
   },
   {
    "path": "organs/Organ_24_CalendarDates.py",
    "size": 921,
    "hub_etag": "gitsha1:087afa494d8cfbc7b533cbf3d6e654a9d01fbac6",
    "address": "sha256:93c8eff5f49cee868f016aa8f3b0d7e3df6181832c23ede9df69ab2c2a6f5840",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_24_CalendarDates.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_24_CalendarDates.py"
   },
   {
    "path": "organs/Organ_24_CalendarDates.qr.png",
    "size": 3018,
    "hub_etag": "gitsha1:e5ad708fe609bcd17943082160404b794d152cca",
    "address": "sha256:c44e211a6bb9e62d739247e9d92eaa250133eb7625d2b811edf3884037d01895",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_24_CalendarDates.qr.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_24_CalendarDates.qr.png"
   },
   {
    "path": "organs/Organ_25_IntervalBounds.py",
    "size": 1162,
    "hub_etag": "gitsha1:2ca628d0d7b5d2477eba89fb2c031573bfe11f91",
    "address": "sha256:f49e35914f8cbf34d0d8834afbbd45b52351d61b573e835e0521ebc0c3794f25",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_25_IntervalBounds.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_25_IntervalBounds.py"
   },
   {
    "path": "organs/Organ_25_IntervalBounds.qr.png",
    "size": 3295,
    "hub_etag": "gitsha1:c49759662d8bdced7e7fd398fb8a3c0c5892c7c6",
    "address": "sha256:a0a1a5f1c9851fdd48dc502ecc38913170de90e10ea190305e25b55ea50083e3",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_25_IntervalBounds.qr.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_25_IntervalBounds.qr.png"
   },
   {
    "path": "organs/Organ_26_HashEncoding.py",
    "size": 834,
    "hub_etag": "gitsha1:ab92b1ad604d0e4456d6ba5342480cb3a4eb1694",
    "address": "sha256:ff9f9341f21fdce0cc6862ab3d78bb68e646f0dd523a8b0854e928ebb9bfa3df",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_26_HashEncoding.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_26_HashEncoding.py"
   },
   {
    "path": "organs/Organ_26_HashEncoding.qr.png",
    "size": 2717,
    "hub_etag": "gitsha1:776d15c2c1658e83e1d9292242aa97e6817a294b",
    "address": "sha256:7ccf12c4a2ea6d66b6e537536533457e1440ac4bb8ff6e1b2d6ead845bffa454",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_26_HashEncoding.qr.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_26_HashEncoding.qr.png"
   },
   {
    "path": "organs/Organ_27_FinanceAmortization.py",
    "size": 1004,
    "hub_etag": "gitsha1:b8df1b52bf03836b7bf5d0c2fbbbd83f85c4cbc5",
    "address": "sha256:96fa8468615d2a52e53aae04f00440afca1afc37469e1555436c3a0cb6187053",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_27_FinanceAmortization.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_27_FinanceAmortization.py"
   },
   {
    "path": "organs/Organ_27_FinanceAmortization.qr.png",
    "size": 3262,
    "hub_etag": "gitsha1:419baecc32382751cc4687d29b59b55dd680bebf",
    "address": "sha256:b79c150217f03dc832a2562b206824ccfaac14233a4d1668ef8b3a613d3e1a03",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_27_FinanceAmortization.qr.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_27_FinanceAmortization.qr.png"
   },
   {
    "path": "organs/Organ_28_StatsBayes.py",
    "size": 1263,
    "hub_etag": "gitsha1:2221711b5d3f607c0361e7a6cb8be1e41bab6e6b",
    "address": "sha256:631ac91ac8e0cab7af24d22df930209bc6d9ebd33429e6941ea208e0afc6e409",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_28_StatsBayes.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_28_StatsBayes.py"
   },
   {
    "path": "organs/Organ_28_StatsBayes.qr.png",
    "size": 3507,
    "hub_etag": "gitsha1:3a38c945529dcd6a738d64bfba53bcaf9a90c4fa",
    "address": "sha256:4e6367cdb02c3c6b34a1cc49a0eeec7757e1cf336910e066125d17fa2d061aa7",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_28_StatsBayes.qr.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_28_StatsBayes.qr.png"
   },
   {
    "path": "organs/Organ_29_LinearAlgebra.py",
    "size": 1532,
    "hub_etag": "gitsha1:dba0305f1b32672eaf4e630b7a1ebc6eabb06db4",
    "address": "sha256:c9f69603e83127ab2e25ed61d4bf7d4dafe9ac19e8d747bfe938c5ea17d8c0b8",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_29_LinearAlgebra.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_29_LinearAlgebra.py"
   },
   {
    "path": "organs/Organ_29_LinearAlgebra.qr.png",
    "size": 3511,
    "hub_etag": "gitsha1:d553e398241a933abf4db8ad8a0d56142bab93ce",
    "address": "sha256:86b6bf5deef118ea0e0334f2dcfb49ab65d8bff5ac31bede784096312a167741",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/Organ_29_LinearAlgebra.qr.png"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_29_LinearAlgebra.qr.png"
+  },
+  {
+   "path": "organs/Organ_32_SymbolicCalc.py",
+   "size": 920,
+   "hub_etag": "gitsha1:b8b5d5453cd844ce7560812dee6b8a0e91773432",
+   "address": "sha256:b53eba45a62bb0ce2743c539dbffb3a6aeafbea4877d76d2177d1ac542e28c60",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_32_SymbolicCalc.py"
+  },
+  {
+   "path": "organs/Organ_32_SymbolicCalc.qr.png",
+   "size": 3009,
+   "hub_etag": "gitsha1:218e25ea989d04ba4e3797b03d1f9cf95de4f579",
+   "address": "sha256:bb50ea3af7f5363718a82d11ca1a89f7fa91132f62698b93e48bf26119a7f0e5",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_32_SymbolicCalc.qr.png"
+  },
+  {
+   "path": "organs/Organ_33_MatrixEigen.py",
+   "size": 1498,
+   "hub_etag": "gitsha1:cfe45566249617a3f413f362d0b464a976fd02c9",
+   "address": "sha256:3db1e13457939a180ad40bc16002a4ccece53ac1510f5e8ed587fb65043ef349",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_33_MatrixEigen.py"
+  },
+  {
+   "path": "organs/Organ_33_MatrixEigen.qr.png",
+   "size": 3541,
+   "hub_etag": "gitsha1:d8c3adb896c4714021888d606d910533b0a6143d",
+   "address": "sha256:fe30f597c76f08c6810c425cb0e44d38dd00d83556740880bc319d117f811a4e",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_33_MatrixEigen.qr.png"
+  },
+  {
+   "path": "organs/Organ_34_TableQuery.py",
+   "size": 1377,
+   "hub_etag": "gitsha1:7a30bb0d403a1769aa4ae238448e6fb759d5dbe0",
+   "address": "sha256:2a86e948d3125db56432ca13acb838532c3d0b601132d7336e32d1be2a46d53e",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_34_TableQuery.py"
+  },
+  {
+   "path": "organs/Organ_34_TableQuery.qr.png",
+   "size": 3492,
+   "hub_etag": "gitsha1:c9a0c7b93c7667d31641d2932e65728e2d6770b4",
+   "address": "sha256:ca34c365c7d2d23e15391c4e62ceb3184597d969a1c797ca3ca18affa1d04b01",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_34_TableQuery.qr.png"
+  },
+  {
+   "path": "organs/Organ_35_PhysicsUnits.py",
+   "size": 1271,
+   "hub_etag": "gitsha1:bd7000d5b3a8316d40550e6c1bee94341b13ff7f",
+   "address": "sha256:0b93256f2418216320ab828593260f5698fcad2e25463821e4aa6558518ffe70",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_35_PhysicsUnits.py"
+  },
+  {
+   "path": "organs/Organ_35_PhysicsUnits.qr.png",
+   "size": 3509,
+   "hub_etag": "gitsha1:c452fcb34f350d809291d0ab2180119126087a39",
+   "address": "sha256:cfe0a062acdea9ccefba2844c22388927ae9cdd590d2a471654b8a74afc9cbbf",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_35_PhysicsUnits.qr.png"
+  },
+  {
+   "path": "organs/Organ_36_RegexAudit.py",
+   "size": 808,
+   "hub_etag": "gitsha1:d014d441df0aff6427d3312f1acbcdd6473bdb0c",
+   "address": "sha256:0534665307afc9cd81553646ff4cfa1d774d1ad7b40a6134f403bde9db57245f",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_36_RegexAudit.py"
+  },
+  {
+   "path": "organs/Organ_36_RegexAudit.qr.png",
+   "size": 2995,
+   "hub_etag": "gitsha1:fbb4f1e422d4c5462b3be7884201b609daa9dff6",
+   "address": "sha256:cdfaba9c2f983c6862a49a0a402f9109d10b29aef9ca0d58d09e5b3a67d13def",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_36_RegexAudit.qr.png"
+  },
+  {
+   "path": "organs/Organ_37_BellmanFord.py",
+   "size": 2169,
+   "hub_etag": "gitsha1:56f50041d0d0e0aaa762381107d88e1c0c07e771",
+   "address": "sha256:2c2ed986761f383e599b17a2f83f23384973feb8e64341b6bfe28ae584c6523f",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_37_BellmanFord.py"
+  },
+  {
+   "path": "organs/Organ_37_BellmanFord.qr.png",
+   "size": 4496,
+   "hub_etag": "gitsha1:36883c68f513317536f197f47e67a3b99ae51fd0",
+   "address": "sha256:0727d4b46df0f4b32c92cca5fdcfbe3aafb36de7673cd303000869843ab7c3db",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/Organ_37_BellmanFord.qr.png"
   },
   {
    "path": "organs/manifest.json",
-   "size": 13772,
-   "hub_etag": "gitsha1:fa01d94613287eae5a09104d7f38de8714ad9d05",
-   "address": "sha256:d92399c283a781c9d111bd963a464291d0f7fa6c12ce941634476e3ca8d75ab7",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/organs/manifest.json"
+   "size": 24013,
+   "hub_etag": "gitsha1:26baac2bac4fa648e761309492d849e445ea1a9c",
+   "address": "sha256:0a1a663e9f95d9ff89721b39b32eed9d68260cf5621346c3ae5dccf39b1c9adf",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/organs/manifest.json"
+  },
+  {
+   "path": "receipts/law26_qwen4_calibration.json",
+   "size": 34104,
+   "hub_etag": "gitsha1:fb217e32204f37a6a88f3a368e84aa81b7f757b9",
+   "address": "sha256:642a4d22273217761caf50304313ca5ae2f93244d1a1adf358bc4ed77779a6b4",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/law26_qwen4_calibration.json"
+  },
+  {
+   "path": "receipts/law29_mahalanobis_wire_sentinel.json",
+   "size": 603997,
+   "hub_etag": "gitsha1:805bd3a0240650075f71dcb46881830991b55c80",
+   "address": "sha256:74d82bc6aaa210c4e2550d340dffe9e1e9fb8d1a14c0a720418c8e67a411a9e5",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/law29_mahalanobis_wire_sentinel.json"
   },
   {
    "path": "receipts/mamba370m_law24_mpu_receipt.json",
    "size": 667,
    "hub_etag": "gitsha1:3c7da853fd5bfabed0139eaf294ca9407158b77d",
    "address": "sha256:7a87a57120c7d5a914eaa61356274bc7088b8ba8f7800eaee8339109d8f9276a",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/mamba370m_law24_mpu_receipt.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/mamba370m_law24_mpu_receipt.json"
   },
   {
    "path": "receipts/mamba370m_law25_mpu_receipt.json",
    "size": 817,
    "hub_etag": "gitsha1:1ef6e3851e83c528934b8555c7d086873acafd65",
    "address": "sha256:c38b3d1adb3521eb5f61980b02f67dce2d8a2e019b7211e8be7d5af100b178bb",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/mamba370m_law25_mpu_receipt.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/mamba370m_law25_mpu_receipt.json"
+  },
+  {
+   "path": "receipts/morning_lab_briefing.json",
+   "size": 1574,
+   "hub_etag": "gitsha1:2a0aaf166b28750ea30f051c7b80716e042d5c33",
+   "address": "sha256:9baa796a03efde81a1378f9cac687214656ccf7f9e5879830a154cb1a84bdeeb",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/morning_lab_briefing.json"
+  },
+  {
+   "path": "receipts/morning_lab_briefing_v14.json",
+   "size": 697,
+   "hub_etag": "gitsha1:8979061abd43f50046254d261e98a3851ac025aa",
+   "address": "sha256:f132a3bbff841824743d239aed84aa9d1252a398268018e749af3d335989b23e",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/morning_lab_briefing_v14.json"
+  },
+  {
+   "path": "receipts/organ43_hyperbolic_lorentz.json",
+   "size": 464825,
+   "hub_etag": "gitsha1:b70861b9737c3557a758f99a96c985c726f14914",
+   "address": "sha256:bda3f1258c4e4457d5cd7119a48a0db53ef327c5e0e9de2d438bd1175bb1c234",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/organ43_hyperbolic_lorentz.json"
+  },
+  {
+   "path": "receipts/organ44_mamba_lookahead.json",
+   "size": 1327,
+   "hub_etag": "gitsha1:d0448d0899edec65e4146ac393b2a5bcde133df8",
+   "address": "sha256:ba0e9fbb77c48cbe235a6eea85a6a8f2f2981c0752c3bf63641004a30fffb872",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/organ44_mamba_lookahead.json"
   },
   {
    "path": "receipts/paper13_exp1_law24_receipt.json",
    "size": 50056,
    "hub_etag": "gitsha1:b51f78e965d8bc3ea142a324de08f7a2aad22701",
    "address": "sha256:b5e5d1ec78c3688277504a55539e04f056e2edf8258a1d3b5387ae60dbd95b58",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/paper13_exp1_law24_receipt.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper13_exp1_law24_receipt.json"
   },
   {
    "path": "receipts/paper13_exp2_rank1_hijack_receipt.json",
    "size": 5957,
    "hub_etag": "gitsha1:2cbb48b0a6d944fd58be17f588592b86e987da82",
    "address": "sha256:a99cbd2b15a1d4a75adf35b2466f35a97dd2b2a1367b8502fa4002a7db1fcbbf",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/paper13_exp2_rank1_hijack_receipt.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper13_exp2_rank1_hijack_receipt.json"
   },
   {
    "path": "receipts/paper14_ssm_scaling_receipt.json",
    "size": 12639,
    "hub_etag": "gitsha1:8ef4e51a75ff039bf003ed329081e631f8844654",
    "address": "sha256:1b0b3a18aea29bf1d337444a947d4549f0333a6781cc4584713a694ccb8d6e73",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/paper14_ssm_scaling_receipt.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper14_ssm_scaling_receipt.json"
   },
   {
    "path": "receipts/paper15_endosymbiotic_receipt.json",
    "size": 4065,
    "hub_etag": "gitsha1:6b651dc4128e60a1cb64c3d89d13a66d92dcfc6e",
    "address": "sha256:ddfa2fcda42ef3967df07beb806246d2fde5a1da354f92e928a779123a6ef180",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/paper15_endosymbiotic_receipt.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper15_endosymbiotic_receipt.json"
   },
   {
    "path": "receipts/paper16_law25_harmonization_receipt.json",
    "size": 1406,
    "hub_etag": "gitsha1:42f9999dfab3450f971a760a70e7520f7283fa7b",
    "address": "sha256:2ce1a96ec37ed0ddda26c85d668993a071e9eb492a7c2e687494ede9afcdeca4",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/paper16_law25_harmonization_receipt.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper16_law25_harmonization_receipt.json"
+  },
+  {
+   "path": "receipts/paper17_20model_moe_atlas.symproof.json",
+   "size": 4731,
+   "hub_etag": "gitsha1:06c6e4b9cbae0013395b0b817badb8dbec147f60",
+   "address": "sha256:1a3aa584b38804869a9885d2be249dea922a7a6c8ee0f22f575410b338c6411c",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper17_20model_moe_atlas.symproof.json"
+  },
+  {
+   "path": "receipts/paper17_law26_wire_guard_receipt.json",
+   "size": 2771,
+   "hub_etag": "gitsha1:605327a552a51481b2710274701c911bd8c3cfd3",
+   "address": "sha256:b200e43d658209f5454a012bde1ff3e801e9440199832275d0b6f37ae753b29d",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper17_law26_wire_guard_receipt.json"
+  },
+  {
+   "path": "receipts/paper18_moe_speed_shootout_receipt.json",
+   "size": 15017,
+   "hub_etag": "gitsha1:6574f5ec290a510f30e1b555bab0366d3f35cf58",
+   "address": "sha256:dd26ff0c99f8360a35891cde5c3577bc8a0fbb2dbc543b66fa3bb9089dacd8f8",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper18_moe_speed_shootout_receipt.json"
+  },
+  {
+   "path": "receipts/paper19_organ_foundry_receipt.json",
+   "size": 2499,
+   "hub_etag": "gitsha1:cf1e330c1578137c198b8c5dfebdd2b42614647e",
+   "address": "sha256:abb8e28c645132a3917ece79c852cb04b9a3ebe84de7bcbe42084351e777386b",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper19_organ_foundry_receipt.json"
+  },
+  {
+   "path": "receipts/paper20_memory_palace_swarm_receipt.json",
+   "size": 4443,
+   "hub_etag": "gitsha1:13fc2a76ef0f280d5b52863df8ce90302e385e24",
+   "address": "sha256:c5411e22971406418e899ebcbc024d71fd03b190800129cb1ff8c8985bf1c7a2",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper20_memory_palace_swarm_receipt.json"
+  },
+  {
+   "path": "receipts/paper21_ovip_receipt.json",
+   "size": 3119,
+   "hub_etag": "gitsha1:7bd087f0eaac432d221258069a8eae8614fd95de",
+   "address": "sha256:7d5e8f713bc2950a377303b537b2079c9dbeabd5adf344ae3b977e742fad34c5",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper21_ovip_receipt.json"
+  },
+  {
+   "path": "receipts/paper22_law28_alignment.symproof.json",
+   "size": 2287,
+   "hub_etag": "gitsha1:3df56f10b0c87d3df9ebf2d519f171e5724a3d1a",
+   "address": "sha256:44c530007a0762810537bf9e26ca2bdb4e0ca9bc387c7219a504083997c74686",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper22_law28_alignment.symproof.json"
+  },
+  {
+   "path": "receipts/paper22_law28_epistemic_alignment_receipt.json",
+   "size": 4576,
+   "hub_etag": "gitsha1:c4cfbd7ca02813188bc20a2de78fb6dacae95460",
+   "address": "sha256:708174f83d14b61f446aa15ec9ffd6a96422a2dc926126e2e4d5624710e951e6",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper22_law28_epistemic_alignment_receipt.json"
+  },
+  {
+   "path": "receipts/paper22_unified_mpu_training_receipt.json",
+   "size": 1088,
+   "hub_etag": "gitsha1:5e9b947120d9315bd742d0877c98a2b908ecd05c",
+   "address": "sha256:197c3435006d3a46a7ca90b91d43334518f52765c913466edba86fc0344ed08c",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper22_unified_mpu_training_receipt.json"
+  },
+  {
+   "path": "receipts/paper23_multimodal_visual_organs_receipt.json",
+   "size": 1096,
+   "hub_etag": "gitsha1:9c1aff7d7941744294d9a78f361f085dd0fc2456",
+   "address": "sha256:5286ba32ac2db97ceffb0b3151af955d70cc9e2d8330c8cdf457fba10fc44e31",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper23_multimodal_visual_organs_receipt.json"
+  },
+  {
+   "path": "receipts/paper23_multimodal_visuals.symproof.json",
+   "size": 4068,
+   "hub_etag": "gitsha1:ae0b3c75cfd87501a2b0eebd52cf654834d0b061",
+   "address": "sha256:f8b650190241286f4c1061c2feddefd1b76d23ff2ca4b5821bf5c23a88fce50d",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper23_multimodal_visuals.symproof.json"
+  },
+  {
+   "path": "receipts/paper24_law29_conformal.symproof.json",
+   "size": 2418,
+   "hub_etag": "gitsha1:90eb0e5112b7fb13a56759a4a091f2c335877fca",
+   "address": "sha256:78ee7670638fd33b05df1887d87c53ff990386678664374312ccb57ddc40f1ef",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper24_law29_conformal.symproof.json"
+  },
+  {
+   "path": "receipts/paper24_law29_conformal_creative_receipt.json",
+   "size": 2612,
+   "hub_etag": "gitsha1:f25d6338b0a03b43a139ece0eab2d25903301b82",
+   "address": "sha256:b14b7d55dcfdd93b2adea9ca401c05c9db293c98adcd1552f93bd3cc83e8644e",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper24_law29_conformal_creative_receipt.json"
+  },
+  {
+   "path": "receipts/paper25_law30_mondrian_sr.symproof.json",
+   "size": 2206,
+   "hub_etag": "gitsha1:9984428647d73710d6984714768b0e76a7702f3c",
+   "address": "sha256:74839ad8cecc567395ea4237c559e4b76eeae6db28b3fb54290dd98592eb5faa",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper25_law30_mondrian_sr.symproof.json"
+  },
+  {
+   "path": "receipts/paper25_law30_mondrian_sr_receipt.json",
+   "size": 5013,
+   "hub_etag": "gitsha1:c23bc39789f9045cb63f5889aa73869fd9842574",
+   "address": "sha256:af479a50111e3da8ded2dc3caec714d088554cc2df48f50927b86a478571f028",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper25_law30_mondrian_sr_receipt.json"
+  },
+  {
+   "path": "receipts/paper26_organ43_hyperbolic.symproof.json",
+   "size": 1912,
+   "hub_etag": "gitsha1:f37461cbb92697c5fa8ba28421e5af833016f110",
+   "address": "sha256:6aa9409977f31be619250ba84852fb935d312cb508903f8ce84010540d675b27",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper26_organ43_hyperbolic.symproof.json"
+  },
+  {
+   "path": "receipts/paper26_organ43_hyperbolic_receipt.json",
+   "size": 884,
+   "hub_etag": "gitsha1:700216b60c13e1410e8201fc35f9cde26041abaa",
+   "address": "sha256:145a020a7d79973eeeb3b1975b6c550105a3aa5a5c60f601b30a0acb2cac95bd",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper26_organ43_hyperbolic_receipt.json"
+  },
+  {
+   "path": "receipts/paper27_organ44_lookahead_refrain.symproof.json",
+   "size": 1982,
+   "hub_etag": "gitsha1:82788ba7eb1e73c70d093f7ebf03068bb2aa50f6",
+   "address": "sha256:5e56b4e4958fe548b8c8af18cb1332f02eec163e0944542bbcf5784af1412f8e",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper27_organ44_lookahead_refrain.symproof.json"
+  },
+  {
+   "path": "receipts/paper27_organ44_lookahead_refrain_receipt.json",
+   "size": 930,
+   "hub_etag": "gitsha1:ee0f3cd29bf940e0eabbd26f28fb93c779b2bfca",
+   "address": "sha256:97c7fab10a1ba1721e97bc7ae69b884762fd9e62b509fb3d7a836e5e80256ba0",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper27_organ44_lookahead_refrain_receipt.json"
+  },
+  {
+   "path": "receipts/paper28_organ45_reflexion_crucible.symproof.json",
+   "size": 1837,
+   "hub_etag": "gitsha1:c569a1de719ff6a4e18134a66dd9960adf4e1d7c",
+   "address": "sha256:f89d4ec81f3b02a5f5e221b2a2a1ec353da18f51c0ffec45ce0c82093cd2a869",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper28_organ45_reflexion_crucible.symproof.json"
+  },
+  {
+   "path": "receipts/paper28_organ45_reflexion_crucible_receipt.json",
+   "size": 1017,
+   "hub_etag": "gitsha1:78c5b7a120466aa2b9838aa4479300ca28bb0a7d",
+   "address": "sha256:e7b5a25fab7fce7bd62aeeb123da0bc84d160b9abe7bffbd7b2d3e4fa0f153a2",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper28_organ45_reflexion_crucible_receipt.json"
+  },
+  {
+   "path": "receipts/paper29_law31_cellular_sheaf.symproof.json",
+   "size": 2589,
+   "hub_etag": "gitsha1:0cc98dc9b033f01a6fa424f72eb9ae46de3e7732",
+   "address": "sha256:fa10e26ae244dc2bcc34bc75beb10283b81c26aaa0ebab175a62483d0a46d2da",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper29_law31_cellular_sheaf.symproof.json"
+  },
+  {
+   "path": "receipts/paper29_law31_cellular_sheaf_receipt.json",
+   "size": 3076,
+   "hub_etag": "gitsha1:2b9b796eabb0b2513a5a099fb451ce80afc9e525",
+   "address": "sha256:7131c91281345d1b6fb9a364906edf0d41a07914debf0534f087e3c887406d27",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper29_law31_cellular_sheaf_receipt.json"
+  },
+  {
+   "path": "receipts/paper30_law32_v23.symproof.json",
+   "size": 5223,
+   "hub_etag": "gitsha1:e9ba182c60e2355a7c8b3c7e5c9d86079c0660de",
+   "address": "sha256:ebe7154fe836e240add5e46208bd89e5a72af46b21d2b68339ec47d4611677ce",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper30_law32_v23.symproof.json"
+  },
+  {
+   "path": "receipts/paper30_speculative_draft_receipt.json",
+   "size": 15454,
+   "hub_etag": "gitsha1:afef07eb0f11c555fa114d7b8129321bbc628545",
+   "address": "sha256:bba79fd0deac75f37793c8528873784d95cc6be736e6455f07d7c717caa7fc84",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper30_speculative_draft_receipt.json"
+  },
+  {
+   "path": "receipts/paper30_v23_external_benchmarks_receipt.json",
+   "size": 4439,
+   "hub_etag": "gitsha1:ebe38f1fcd07ca97d72fe061af1959d82b6b2349",
+   "address": "sha256:b326a605b764d8404c79c3fc1d5b40a2818ac542d9b2661767e34f315dc56194",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper30_v23_external_benchmarks_receipt.json"
+  },
+  {
+   "path": "receipts/paper31_law33_v24.symproof.json",
+   "size": 4648,
+   "hub_etag": "gitsha1:402ecc2b57846e8153691aa31a5131565f332df6",
+   "address": "sha256:c1c02baf724dd08a7043622b16b9269b8afc4d50eaf03977b5d60c490dadfb64",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper31_law33_v24.symproof.json"
+  },
+  {
+   "path": "receipts/paper31_v24_law33_powered_benchmarks_receipt.json",
+   "size": 3405,
+   "hub_etag": "gitsha1:6adf6ac2c3359ec160feed25be6ac9b9238f76c5",
+   "address": "sha256:5b3aaa4dd7e58fef7d90c20a2f48b39491f9859079f91aca4fffe15b054bc30b",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper31_v24_law33_powered_benchmarks_receipt.json"
+  },
+  {
+   "path": "receipts/paper32_organ50_v25.symproof.json",
+   "size": 4183,
+   "hub_etag": "gitsha1:5c9969ec47b548f33c539a5c46bf83dc5a9810a7",
+   "address": "sha256:e4aa92351f927c1c072a0ee226c73f5150d5b3fab87c881842c3838d1c1614b0",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper32_organ50_v25.symproof.json"
+  },
+  {
+   "path": "receipts/paper32_v25_cortex_xray_mri_receipt.json",
+   "size": 27369,
+   "hub_etag": "gitsha1:26759569b26f11e6b849aab2502fd50ff9782c90",
+   "address": "sha256:7a5d79ecd84e12ee9a327bb26071b064a4fa2d4e9d0938ed2aa6487df0ce85ab",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper32_v25_cortex_xray_mri_receipt.json"
+  },
+  {
+   "path": "receipts/paper33_cymatics_v26.symproof.json",
+   "size": 3166,
+   "hub_etag": "gitsha1:38e783bb75a0d08e41e48bfa40036556adbd0d44",
+   "address": "sha256:4326537b05060f4111c05f1a7ff35ef562c36464327bdd7e803d9c22c828bd4e",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper33_cymatics_v26.symproof.json"
+  },
+  {
+   "path": "receipts/paper33_v26_cymatics_register_receipt.json",
+   "size": 6629,
+   "hub_etag": "gitsha1:e24a94f63cf78da716fad07af2f14b8e1ad11105",
+   "address": "sha256:8364670847b0c68ac75a6fd06d1c3e375666bb072a33a3202a63dc61eecd81f2",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper33_v26_cymatics_register_receipt.json"
+  },
+  {
+   "path": "receipts/paper34_frontier_v27.symproof.json",
+   "size": 4030,
+   "hub_etag": "gitsha1:389eefed8266b5f62e4adde385192f63d687a304",
+   "address": "sha256:10fa2c283d11bac9f74163351b964f242d9a93c2fc8a02fe69312ec0662a0dff",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper34_frontier_v27.symproof.json"
+  },
+  {
+   "path": "receipts/paper34_v27_frontier_breakthroughs_receipt.json",
+   "size": 5599,
+   "hub_etag": "gitsha1:9418fc4fba9f34643a986aa76bd8c559427fa2ba",
+   "address": "sha256:ba7798149825f3ee4ef29ac61c201b1caf556233a0e60e79f87618340c2e5687",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper34_v27_frontier_breakthroughs_receipt.json"
+  },
+  {
+   "path": "receipts/paper35_resonance_v28.symproof.json",
+   "size": 4284,
+   "hub_etag": "gitsha1:8352037de3428b6314a00c53e836963b210a95ce",
+   "address": "sha256:9d5c10aa44c80fedd0174d4c7c0f0490e7b355adbf299b49d8bbdbdcdda595ad",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper35_resonance_v28.symproof.json"
+  },
+  {
+   "path": "receipts/paper35_v28_cognitive_resonance_receipt.json",
+   "size": 1978,
+   "hub_etag": "gitsha1:5ea294898efee52cd1d476b0dcd7cd5268acf8c3",
+   "address": "sha256:3b6849b34ab977378cd219212ee19180c0bbeb2ed80bb23292b4f459eda56ac8",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper35_v28_cognitive_resonance_receipt.json"
+  },
+  {
+   "path": "receipts/paper36_law35_math500_v29.symproof.json",
+   "size": 3680,
+   "hub_etag": "gitsha1:7039c755e749b74f8e68191e8c05e1d49c075537",
+   "address": "sha256:72675124dfeb546c9796d5cb0177bf549cc5dc96745161bf52842cc023d00652",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper36_law35_math500_v29.symproof.json"
+  },
+  {
+   "path": "receipts/paper36_v29_math500_law35_receipt.json",
+   "size": 31741,
+   "hub_etag": "gitsha1:97244df477a99375aaac9a9d6aa7a599c791aaec",
+   "address": "sha256:9507eb7df9fe1cb4274907b49bf805d6864ccf364c451ff88c928543faa62387",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper36_v29_math500_law35_receipt.json"
+  },
+  {
+   "path": "receipts/paper37_sleep_consolidation_v30.symproof.json",
+   "size": 4334,
+   "hub_etag": "gitsha1:644beac7f8b279249c87ed9d0ad806b65cb7f6ab",
+   "address": "sha256:f56f0c383a9584d0bf591f1f1a8f3de83086b6454930397a786a0041eace2df9",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper37_sleep_consolidation_v30.symproof.json"
+  },
+  {
+   "path": "receipts/paper37_v30_sleep_consolidation_receipt.json",
+   "size": 11166,
+   "hub_etag": "gitsha1:c3a3caf1ecd708c6ef7922af55060ed767cc8dd5",
+   "address": "sha256:00f10fac8cac2347ce4c829931afe02a947001e51e7f591d7bff806f7f4e110e",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/paper37_v30_sleep_consolidation_receipt.json"
   },
   {
    "path": "receipts/plinius_422b_qr_xray.json",
    "size": 4637,
    "hub_etag": "gitsha1:8f7f5d85e010728191add74f3ae45476e891d83a",
    "address": "sha256:9c8f93686229a55538b3533110102e265950d960b6b5256a9c57dc517cea07ee",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/plinius_422b_qr_xray.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/plinius_422b_qr_xray.json"
+  },
+  {
+   "path": "receipts/qwen4_local_router_health_card.json",
+   "size": 1074,
+   "hub_etag": "gitsha1:3c8e7685d03d33d6a25b3f2fef5674d5a6a743a1",
+   "address": "sha256:0b511e6353307bf5072ded730453299c77426205a01436e8c96d41d69426f11f",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/qwen4_local_router_health_card.json"
+  },
+  {
+   "path": "receipts/sidequest_moe_router_svd_receipt.json",
+   "size": 5915885,
+   "hub_etag": "gitsha1:a85a227c3dfb21482fd83ee0da5495f7fad7548e",
+   "address": "sha256:3a9fe01f063198cbbfab1d30c85b8c494e107ad6cdbfebc1f20e5e4adc83a935",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/sidequest_moe_router_svd_receipt.json"
   },
   {
    "path": "receipts/symbiote_v1_phase1_inference.json",
    "size": 20968,
    "hub_etag": "gitsha1:0f265e464e7c427d01027150ac8739af22809846",
    "address": "sha256:83b908a2e123ef5294a8bdeb280958a9f4a1b9bbbebb75debdad779495953f00",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v1_phase1_inference.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v1_phase1_inference.json"
   },
   {
    "path": "receipts/symbiote_v1_phase2_cotrain.json",
    "size": 4137,
    "hub_etag": "gitsha1:51b9bcbdd4ff3e9fb3e10de701013176cf014e67",
    "address": "sha256:f24ac288beae0631941c050f19acd5b4f8edb0ceaed5c6b797dd7bbc3617dcc2",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v1_phase2_cotrain.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v1_phase2_cotrain.json"
   },
   {
    "path": "receipts/symbiote_v1_preregistered.json",
    "size": 2979,
    "hub_etag": "gitsha1:d99423946e3b739bd49ad5ce457e8118195d1b4b",
    "address": "sha256:ab34b498c4c28b5c4dd6dbe43de1ec72478b9bae18dd4281489389bfed35d2b7",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v1_preregistered.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v1_preregistered.json"
   },
   {
    "path": "receipts/symbiote_v2_phase1_sleep_cycles.json",
    "size": 8686,
    "hub_etag": "gitsha1:98595b701017e4ceae80ca4fee38ce0a96bb0ee3",
    "address": "sha256:6ebe3b86eabb71e04e8f625ddb85d6c30de73b851893946414f32288eb253e36",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v2_phase1_sleep_cycles.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v2_phase1_sleep_cycles.json"
   },
   {
    "path": "receipts/symbiote_v2_phase2_universal_bus.json",
    "size": 11771,
    "hub_etag": "gitsha1:aa1f070991a804004067c45d32a27d1da7196aca",
    "address": "sha256:7074cacb749e459edfff84ddb50f0abfebb04b4881bffa45846ca401300d1789",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v2_phase2_universal_bus.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v2_phase2_universal_bus.json"
   },
   {
    "path": "receipts/symbiote_v2_phase3_real_code.json",
    "size": 1502,
    "hub_etag": "gitsha1:1e68c4a017bb8b4dd9ef073eba13d7d107a16eff",
    "address": "sha256:ab14f59dc02793495cf7111c19cc8b819a2539a01c80156a7bd1d48ef508f6c2",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v2_phase3_real_code.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v2_phase3_real_code.json"
   },
   {
    "path": "receipts/symbiote_v2_phase4_edge_triad.json",
    "size": 4643,
    "hub_etag": "gitsha1:74b825a53b185a11cf17f014f496de2e8e35f88c",
    "address": "sha256:46a62c30d402311923320229286cb5ac32b4c721b2b850345a59f2d64fb57d13",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v2_phase4_edge_triad.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v2_phase4_edge_triad.json"
   },
   {
    "path": "receipts/symbiote_v2_preregistered.json",
    "size": 3818,
    "hub_etag": "gitsha1:8f655bb63471334d7dc7bf8efcf6deb14cbe62e8",
    "address": "sha256:8c2e47a683655db905d0378345f59e48390db02055640072adb1c4f89e8963e3",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v2_preregistered.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v2_preregistered.json"
   },
   {
    "path": "receipts/symbiote_v3_phase1_organ18_and_genesis.json",
    "size": 9636,
    "hub_etag": "gitsha1:b77ed819d5a69d0427c79b34881f336ebf2d3bd4",
    "address": "sha256:5f14d73c654c09765c09a31ec8dc010f619566c45135af2f9c5b563dcec9aad8",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v3_phase1_organ18_and_genesis.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v3_phase1_organ18_and_genesis.json"
   },
   {
    "path": "receipts/symbiote_v3_phase2_shadow_consolidation.json",
    "size": 5932,
    "hub_etag": "gitsha1:72c7721eb55c0b5f348febb6da199aa3c6517658",
    "address": "sha256:f695253e9c4d46c8e70719f89b0e0992853c35aee4b6143294caa469abfc9c7d",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v3_phase2_shadow_consolidation.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v3_phase2_shadow_consolidation.json"
   },
   {
    "path": "receipts/symbiote_v3_phase3_dag_and_obp_mesh.json",
    "size": 4423,
    "hub_etag": "gitsha1:94ac6d1beb77866a38142cdeacc212d53b973a71",
    "address": "sha256:8e6642b6b8180735306aad8a3b62608c26d137fd7fbb15a8738a42a5eb7e6401",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/receipts/symbiote_v3_phase3_dag_and_obp_mesh.json"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/receipts/symbiote_v3_phase3_dag_and_obp_mesh.json"
   },
   {
    "path": "run_symbiote.py",
    "size": 6777,
    "hub_etag": "gitsha1:fd01223de0dff0a764ab117e43af6e639414fbdc",
    "address": "sha256:0c712bcc1029e972aa23b328e61ea70788e9576ac7c87524c87a44d1b2ec57b4",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/run_symbiote.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/run_symbiote.py"
   },
   {
    "path": "sockets/mamba_130m/law18_mpu_10slot.pt",
    "size": 839125,
    "address": "sha256:294c162ba6867f8e16bd3bccbdd3b61c28e86c5105431d7e910f2f6cf663b486",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/law18_mpu_10slot.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/law18_mpu_10slot.pt"
   },
   {
    "path": "sockets/mamba_130m/organ1_dyck_stack.pt",
    "size": 628929,
    "address": "sha256:13cdd7f3d3c18f58c38985928d3cc4111e14fd92b574167f89c7a1f5668a268c",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ1_dyck_stack.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ1_dyck_stack.pt"
   },
   {
    "path": "sockets/mamba_130m/organ2_se2_nav.pt",
    "size": 4033509,
    "address": "sha256:8e707d349bc3da566b81208f1a03d6f7c72d0d87002f39f4ed401bedf4542580",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ2_se2_nav.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ2_se2_nav.pt"
   },
   {
    "path": "sockets/mamba_130m/organ3_z2_weboflies.pt",
    "size": 964667,
    "address": "sha256:74a2969b0bd690696ad91bb6871f9a8f5278c6a83f604d5532ccf0d4bcb3802a",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ3_z2_weboflies.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ3_z2_weboflies.pt"
   },
   {
    "path": "sockets/mamba_130m/organ3_z2_weboflies_symbiotic.pt",
    "size": 965015,
    "address": "sha256:09cee587d19d002677c5d2b9b4901d69e007122022b6d2c7fd359769ca7cf0da",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ3_z2_weboflies_symbiotic.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ3_z2_weboflies_symbiotic.pt"
   },
   {
    "path": "sockets/mamba_130m/organ4_sinf_tracking.pt",
    "size": 3910381,
    "address": "sha256:17b8caefa0a9e4d60de7129894d6540cfbf63a803d8e514c2557b5d310e2c676",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ4_sinf_tracking.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ4_sinf_tracking.pt"
   },
   {
    "path": "sockets/mamba_130m/organ5_bool_stack.pt",
    "size": 619201,
    "address": "sha256:cb40c7e6a748988af472fe484e950aa3df88002b4fa9ce43e00a95875e0bf55d",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ5_bool_stack.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ5_bool_stack.pt"
   },
   {
    "path": "sockets/mamba_130m/organ6_arith_stack.pt",
    "size": 625429,
    "address": "sha256:7cb21d7d161452553c4a62904a55468eb7760def57f112d1e72f9f69c8a10cd4",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ6_arith_stack.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ6_arith_stack.pt"
   },
   {
    "path": "sockets/mamba_130m/organ7_interval_b24.pt",
    "size": 4526315,
    "address": "sha256:f2a1aef2f9fac99b917fa5ef81ffd1fde1a72c1ccc2621052a1bf41faf280328",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ7_interval_b24.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ7_interval_b24.pt"
   },
   {
    "path": "sockets/mamba_130m/organ8_obj_count.pt",
    "size": 5310765,
    "address": "sha256:626f2383a63acb5347adb249b6660e0309d91bbf80c7ef9b72db51f3a48edf24",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ8_obj_count.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ8_obj_count.pt"
   },
   {
    "path": "sockets/mamba_130m/organ9_poset_csp.pt",
    "size": 3720113,
    "address": "sha256:0a16ebb3bd35d08789bd8ea57e7c2289b1c91e4f59bb1883fc08c6fcd936555a",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_130m/organ9_poset_csp.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_130m/organ9_poset_csp.pt"
   },
   {
    "path": "sockets/mamba_370m/law24_mpu_15slot.pt",
    "size": 1141653,
    "address": "sha256:bf8dd18bc9b040c8d75da82e96425816aa560d8600d9ea77f93f836ee56b7649",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/mamba_370m/law24_mpu_15slot.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/mamba_370m/law24_mpu_15slot.pt"
   },
   {
    "path": "sockets/qwen25_15b/law18_mpu_10slot.pt",
    "size": 1662421,
    "address": "sha256:9bd623ebd8bfa27ae1f7aea39ae89c0510db97286323c27b276c46ac373420d4",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/law18_mpu_10slot.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/law18_mpu_10slot.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ1_dyck_stack.pt",
    "size": 1246401,
    "address": "sha256:47efc29b02d89ec794b1489f463ca66947d2c82557684ccd0a4b8e8b4fa858d3",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ1_dyck_stack.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ1_dyck_stack.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ2_se2_nav.pt",
    "size": 6432741,
    "address": "sha256:4d4c600523bc65b9cb4ee672b797e17485944509a76c797980e9ed099945d9cd",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ2_se2_nav.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ2_se2_nav.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ3_z2_weboflies.pt",
    "size": 1769531,
    "address": "sha256:991be923630db359f7a4527af913e9f0ad28a88ff755e4cf43f0fa2d8df1855e",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ3_z2_weboflies.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ3_z2_weboflies.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ3_z2_weboflies_symbiotic.pt",
    "size": 1769879,
    "address": "sha256:a46336aaf6518bfc6b6950217438ec6ea7f8d8ca9742c00443cc01298efb135f",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ3_z2_weboflies_symbiotic.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ3_z2_weboflies_symbiotic.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ4_sinf_tracking.pt",
    "size": 5507821,
    "address": "sha256:334f9473a36b699d87a836629c251a1c5266631f11d4ca86546494a42928bf54",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ4_sinf_tracking.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ4_sinf_tracking.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ5_bool_stack.pt",
    "size": 1227457,
    "address": "sha256:725e0ffd35a336077d16f57212b45e356af8d55eb1b5fa2712dfa957ce33fa16",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ5_bool_stack.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ5_bool_stack.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ6_arith_stack.pt",
    "size": 1233685,
    "address": "sha256:fd826a61a1ba4f7d1c163a0ff4dd4038ae1d957cb726653bc54457b77cffc855",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ6_arith_stack.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ6_arith_stack.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ7_interval_b24.pt",
    "size": 7321835,
    "address": "sha256:b565aee86f93746eb0161f3cfa083409fd82cce38e1808334095e8a03a94c5d8",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ7_interval_b24.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ7_interval_b24.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ8_obj_count.pt",
    "size": 8401197,
    "address": "sha256:e3e5433f4a4d94c714c24fea202e0732015dbd38dc13fbb0f9cc7a5a13d6186e",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ8_obj_count.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ8_obj_count.pt"
   },
   {
    "path": "sockets/qwen25_15b/organ9_poset_csp.pt",
    "size": 5317553,
    "address": "sha256:d0d16de0e855b3a6025a4855842ec34747cd292dd20cb584c474861515a7da36",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen25_15b/organ9_poset_csp.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen25_15b/organ9_poset_csp.pt"
   },
   {
    "path": "sockets/qwen4_55b/ncpu_law18_mpu_10slot_55b.pt",
    "size": 2212837,
    "address": "sha256:c55d3ab8d1e1f32a71568b722f5cb3ba5e94a917289f1042894225b06793f634",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen4_55b/ncpu_law18_mpu_10slot_55b.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen4_55b/ncpu_law18_mpu_10slot_55b.pt"
   },
   {
    "path": "sockets/qwen4_55b/organ14_obj_count_55b.pt",
    "size": 10461905,
    "address": "sha256:cf82c39345d60e6afc8339e3df04be445ec1fec0ab5dae26c13efd7d3e346a61",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen4_55b/organ14_obj_count_55b.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen4_55b/organ14_obj_count_55b.pt"
   },
   {
    "path": "sockets/qwen4_55b/organ16_cruxeval_mpu_55b.pt",
    "size": 1612629,
    "address": "sha256:927953dec85c4efb2ebf8c62b755dd976f7e2c6a0be8d45b5461527e0a7301e4",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen4_55b/organ16_cruxeval_mpu_55b.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen4_55b/organ16_cruxeval_mpu_55b.pt"
   },
   {
    "path": "sockets/qwen4_55b/organ3_z2_weboflies_symbiotic.pt",
    "size": 2306583,
    "address": "sha256:a012af875d49e2bc45b052a51fab4467c5e81c482930feca5c863ef2670ad142",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen4_55b/organ3_z2_weboflies_symbiotic.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen4_55b/organ3_z2_weboflies_symbiotic.pt"
   },
   {
    "path": "sockets/qwen4_55b/wild_l40_entity_ptr_s7_55b.pt",
    "size": 6570301,
    "address": "sha256:5d854c4fdc446423bdcbd66e3759d27c4be5db526c074c4cca148a8a8064f2bf",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets/qwen4_55b/wild_l40_entity_ptr_s7_55b.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets/qwen4_55b/wild_l40_entity_ptr_s7_55b.pt"
   },
   {
    "path": "sockets_v2/mamba_130m/organ3_z2_r3_v2.pt",
    "size": 964963,
    "address": "sha256:0681cc74a7dcc205ac8fabaa8cdbb5dfc37b83392c331a2bc826e449a33e4e54",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/mamba_130m/organ3_z2_r3_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/mamba_130m/organ3_z2_r3_v2.pt"
   },
   {
    "path": "sockets_v2/mamba_130m/organ8_obj_count_v2.pt",
    "size": 5311081,
    "address": "sha256:0b6aec74b8617681733b14544264c862dfb0cef9ef88ff24ee97559144829788",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/mamba_130m/organ8_obj_count_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/mamba_130m/organ8_obj_count_v2.pt"
   },
   {
    "path": "sockets_v2/qwen25_15b/organ16_cruxeval_adapter_v2.pt",
    "size": 2020775,
    "address": "sha256:598017b8434392cce4fcb9fbbd6bf6af1f6054978a2b50d5ed0b31e81469ff99",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/qwen25_15b/organ16_cruxeval_adapter_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/qwen25_15b/organ16_cruxeval_adapter_v2.pt"
   },
   {
    "path": "sockets_v2/qwen25_15b/organ3_z2_r3_v2.pt",
    "size": 1769827,
    "address": "sha256:1d17bb8dddec12c9899ab867079c516e0b177ae3d720cef2662afac0f24bee90",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/qwen25_15b/organ3_z2_r3_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/qwen25_15b/organ3_z2_r3_v2.pt"
   },
   {
    "path": "sockets_v2/qwen25_15b/organ8_obj_count_v2.pt",
    "size": 8401513,
    "address": "sha256:2c3354aec5c682644f414d0d82e82437887d07eff880c53e5b17c73da0786bef",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/qwen25_15b/organ8_obj_count_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/qwen25_15b/organ8_obj_count_v2.pt"
   },
   {
    "path": "sockets_v2/qwen25_7b/ncpu_law18_mpu_15slot_7b_v2.pt",
    "size": 3935109,
    "address": "sha256:8b337ec29210833bc262bde4d50e6f4e1b1ec7f8a0c5cad079bb8d5b7f383a76",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/qwen25_7b/ncpu_law18_mpu_15slot_7b_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/qwen25_7b/ncpu_law18_mpu_15slot_7b_v2.pt"
   },
   {
    "path": "sockets_v2/qwen4_55b/ncpu_law18_mpu_15slot_55b_v2.pt",
    "size": 2257877,
    "address": "sha256:d3182c42acdcddcad2e17e38664cefb61e2a592ab9652b4da74f9ad3c2ab2ff4",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/qwen4_55b/ncpu_law18_mpu_15slot_55b_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/qwen4_55b/ncpu_law18_mpu_15slot_55b_v2.pt"
   },
   {
    "path": "sockets_v2/qwen4_55b/organ3_z2_r3_v2.pt",
    "size": 2306467,
    "address": "sha256:4543335ad423c715bb43a9776ed59e29e9e0caaf681471ba30a08dcbf8c6b890",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/qwen4_55b/organ3_z2_r3_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/qwen4_55b/organ3_z2_r3_v2.pt"
   },
   {
    "path": "sockets_v2/qwen4_55b/organ4_sinf_tracking_symbiotic_v2.pt",
    "size": 6573897,
    "address": "sha256:9017ecdba4dd1be6f8952d57a3613aab637dd9e310d7d5e065f6fff2bd334f79",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/qwen4_55b/organ4_sinf_tracking_symbiotic_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/qwen4_55b/organ4_sinf_tracking_symbiotic_v2.pt"
   },
   {
    "path": "sockets_v2/qwen4_55b/organ8_obj_count_v2.pt",
    "size": 10461801,
    "address": "sha256:85818ee919d38f3be20ba8eaaaa0d8e5794622289c2c2f2f3506cca2bc9fac28",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v2/qwen4_55b/organ8_obj_count_v2.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v2/qwen4_55b/organ8_obj_count_v2.pt"
+  },
+  {
+   "path": "sockets_v3/mamba370m_law28_mpu.pt",
+   "size": 1141061,
+   "address": "sha256:171a50a78a605a5aceea0c732b5e2fd7c0d5b61c02684e9b8eb9570ce80eed4d",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v3/mamba370m_law28_mpu.pt"
   },
   {
    "path": "sockets_v3/qwen25_15b/gen1_consolidated_delta_15b_rank8_exact.pt",
    "size": 6062803,
    "address": "sha256:5381e4a0a642300dfb0808a433ba868112f444f23656a663d1ae66cf45e29360",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v3/qwen25_15b/gen1_consolidated_delta_15b_rank8_exact.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v3/qwen25_15b/gen1_consolidated_delta_15b_rank8_exact.pt"
   },
   {
    "path": "sockets_v3/qwen25_7b/gen1_consolidated_delta_7b_rank8_exact.pt",
    "size": 9745229,
    "address": "sha256:3b1cc57c922f8bbdaf836f57bf73dda08cf114fc8b786c6a9f575950e382e91e",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v3/qwen25_7b/gen1_consolidated_delta_7b_rank8_exact.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v3/qwen25_7b/gen1_consolidated_delta_7b_rank8_exact.pt"
   },
   {
    "path": "sockets_v3/qwen25_7b/organ19_synthesized_graph.py",
    "size": 1205,
    "hub_etag": "gitsha1:bb15e7e4b50c3f7b85f95cdd2e1968152137d544",
    "address": "sha256:cca5d22eca1cb574c0c56ebb0ca9274e1be1fb9bdfa39808990f0494f3223dc3",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v3/qwen25_7b/organ19_synthesized_graph.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v3/qwen25_7b/organ19_synthesized_graph.py"
   },
   {
    "path": "sockets_v3/qwen25_7b/organ20_synthesized_se3.py",
    "size": 1296,
    "hub_etag": "gitsha1:0386db8786b63ec6a3aefdc023a3876df3a156ee",
    "address": "sha256:e820acfbfb85a05a11b714b7e752a3e950a479f0471e85d772de5a326f03dbfc",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v3/qwen25_7b/organ20_synthesized_se3.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v3/qwen25_7b/organ20_synthesized_se3.py"
   },
   {
    "path": "sockets_v3/qwen25_7b/organ_genesis_law18_mpu_7b.pt",
    "size": 2831925,
    "address": "sha256:3fb72de6ec9f7cb116094dc22882cc871185a88a0ab91ec261d4acf21eaa95bd",
    "weights": true,
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/sockets_v3/qwen25_7b/organ_genesis_law18_mpu_7b.pt"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v3/qwen25_7b/organ_genesis_law18_mpu_7b.pt"
+  },
+  {
+   "path": "sockets_v3/qwen4_law26_mpu_15slot.pt",
+   "size": 2259445,
+   "address": "sha256:d7e84b4d9e0c0cad84af1587eae9ea77bcd708938ef2bc2621ca8da9bfee1d90",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/sockets_v3/qwen4_law26_mpu_15slot.pt"
   },
   {
    "path": "symbiote_lab/__init__.py",
    "size": 109,
    "hub_etag": "gitsha1:4c8680c7bd6eb1312dee45e5a92d490083f5e8a1",
    "address": "sha256:f86b8b78526e8fa39d17f4f976a903339460c6518f80e90077b088eb905092c5",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/__init__.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/__init__.py"
   },
   {
    "path": "symbiote_lab/cortex_organ_dyck.py",
    "size": 5121,
    "hub_etag": "gitsha1:85892729a5e3ef646f385e540fc7dafe501422db",
    "address": "sha256:0ddd70996e25af2a2b475774c704d199247c00511313be9c2442c2f56b832955",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/cortex_organ_dyck.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/cortex_organ_dyck.py"
   },
   {
    "path": "symbiote_lab/cortex_organs_bbh_suite.py",
    "size": 28603,
    "hub_etag": "gitsha1:628339029ef5631381bdb35b47e7ca096163eb8b",
    "address": "sha256:5845e6ea3c67d36ad1bf70e345469d04e264ff287c69f5397a16652635753a43",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/cortex_organs_bbh_suite.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/cortex_organs_bbh_suite.py"
   },
   {
    "path": "symbiote_lab/ncpu_coprocessor.py",
    "size": 29165,
    "hub_etag": "gitsha1:68c66fb83b2e26fefbba08599210547a6d5d11d4",
    "address": "sha256:3c4477671bb34950fa642cbe4d7d1316555477dd72586ad70ea802a6b25d5b58",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/ncpu_coprocessor.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/ncpu_coprocessor.py"
   },
   {
    "path": "symbiote_lab/organ17_sat_csp.py",
    "size": 15537,
    "hub_etag": "gitsha1:360cef87ca6eab27bba8901a51ca5678d5778a6a",
    "address": "sha256:a06ab31c8aeaebc44c9f4d07c0fa3afaaa1ddb82200f3d12d41dad66165f00c0",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/organ17_sat_csp.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/organ17_sat_csp.py"
   },
   {
    "path": "symbiote_lab/organ18_metacognition.py",
    "size": 21235,
    "hub_etag": "gitsha1:c0731166b294c5d86aebbfc68f5fb1bec4a03217",
    "address": "sha256:a4f70e8fdb0218d0d2655d0bd1c352a3cb53775b0146fffe8a3c79f315c9ad5a",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/organ18_metacognition.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/organ18_metacognition.py"
   },
   {
    "path": "symbiote_lab/organ_bus_protocol.py",
    "size": 12541,
    "hub_etag": "gitsha1:9f82d74dea91b55792d36fca35df7397afbcb81f",
    "address": "sha256:e05dbe33ca4438c51e96d4863fde62f48a5655fedfd4d312b09cfcd56ded7a1b",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/organ_bus_protocol.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/organ_bus_protocol.py"
   },
   {
    "path": "symbiote_lab/organ_genesis.py",
    "size": 12121,
    "hub_etag": "gitsha1:03657c5152b3ea57b8e941cc12fc84bcc9471e74",
    "address": "sha256:72f0a1cdf316c51d8d0af1b17b46a87556efba867805262424bcb7c8e7c2b3d6",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/organ_genesis.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/organ_genesis.py"
   },
   {
    "path": "symbiote_lab/shadow_consolidation.py",
    "size": 10194,
    "hub_etag": "gitsha1:d6c007f2cf599e5fbdd5d7a6660c71ee659bc0ad",
    "address": "sha256:8e3b88a094872318fc4bb65e5c7241bbe2cf884e869fe1fec74bd414de42e1a5",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/shadow_consolidation.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/shadow_consolidation.py"
   },
   {
    "path": "symbiote_lab/symbiote_bus.py",
    "size": 16144,
    "hub_etag": "gitsha1:2e3991d86f4d95bfc2c98061352919c73c6404ad",
    "address": "sha256:f5590f77430368fb5b00a1d96fd25202566a522e7a2907202bedc27471f1af91",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/symbiote_bus.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/symbiote_bus.py"
   },
   {
    "path": "symbiote_lab/symbiote_cotrain.py",
    "size": 18382,
    "hub_etag": "gitsha1:3f827989015cbc3a5cc2c4665cb2b753f5c35793",
    "address": "sha256:6963f2bded40503fb3d907e4a7d6f1e73a8cc9e49927e961d53f35f9c07cd11a",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/symbiote_cotrain.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/symbiote_cotrain.py"
   },
   {
    "path": "symbiote_lab/symbiote_sleep.py",
    "size": 18259,
    "hub_etag": "gitsha1:96abca04212c230ca310f241c443668463dd862c",
    "address": "sha256:3fec964fc4d280bfa2808b5b0626437281fc1d8d2fe2d2f648c3cf0d233768d5",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/symbiote_sleep.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/symbiote_sleep.py"
   },
   {
    "path": "symbiote_lab/symbiote_working_memory.py",
    "size": 14665,
    "hub_etag": "gitsha1:7eecd43873b25fa5b6516c21f626915200a77ee5",
    "address": "sha256:73361b214224738a22521489075d033927db917fd7fcb7d1bfa91452b10d1f7c",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/symbiote_working_memory.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/symbiote_working_memory.py"
   },
   {
    "path": "symbiote_lab/wild_sensory_socket.py",
    "size": 34560,
    "hub_etag": "gitsha1:1745656c5b3047b348673d87432e6ca12a6eaf5d",
    "address": "sha256:1f46750abd21088d60342dbb46f28f17f7d0a049e85e133226461615ef8907eb",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/wild_sensory_socket.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/wild_sensory_socket.py"
   },
   {
    "path": "symbiote_lab/working_memory_dag.py",
    "size": 12999,
    "hub_etag": "gitsha1:fd1b880a4c668c463ed833ce62f12964b75ddc76",
    "address": "sha256:d511d721f485a70b43b6493d01de6ec143967307e6f16ab6ac5b05ecfc131b5e",
-   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/dd3f5a3e411af83c857e9cbaccd8ed8d1b2bfe64/symbiote_lab/working_memory_dag.py"
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbiote_lab/working_memory_dag.py"
+  },
+  {
+   "path": "symbioteos/core/law32_sheaf_conformal_arbiter.py",
+   "size": 26360,
+   "hub_etag": "gitsha1:4c2100acaf4f35547dc3385e50ec57ca3de168b0",
+   "address": "sha256:cc13e6ca303a030dcfc9cafceb59dc310c3a6000ebcd301f74f17142d0da6e9b",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbioteos/core/law32_sheaf_conformal_arbiter.py"
+  },
+  {
+   "path": "symbioteos/core/law33_unknown_shift_conformal_cas.py",
+   "size": 25026,
+   "hub_etag": "gitsha1:64f815d0213cc915aa3e849eace76e87c450b0ff",
+   "address": "sha256:b92bf5a0e3f2e3e35b9abe111b97ab9754d7c04ab4efc2d5d15a04a6b0771ed1",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbioteos/core/law33_unknown_shift_conformal_cas.py"
+  },
+  {
+   "path": "symbioteos/core/organ49_typed_composition.py",
+   "size": 20653,
+   "hub_etag": "gitsha1:e4dc4230596e40b91d289feeb3ae5af936e38192",
+   "address": "sha256:864d2e996e82af16f893c7dbe20d5a17d1a2b65c1728ccf736659c6250a5a4db",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbioteos/core/organ49_typed_composition.py"
+  },
+  {
+   "path": "symbioteos_manifest.json",
+   "size": 7497,
+   "hub_etag": "gitsha1:6e843eab42f46248cefb4833e5fcd4976ad21612",
+   "address": "sha256:d6628c306d514f0f0ad02db740da8ede791a1da1ab64a4235b19506824e88b9d",
+   "url": "https://huggingface.co/unifiedenergy11/SymbioteAI/resolve/8a25f5de5a510d2c4c1755c82b3adf0ffc635ddb/symbioteos_manifest.json"
   }
  ]
 }

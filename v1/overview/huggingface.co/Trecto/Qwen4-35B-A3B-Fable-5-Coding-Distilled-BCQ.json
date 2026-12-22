@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Trecto/Qwen4-35B-A3B-Fable-5-Coding-Distilled-BCQ",
-  "revision": "bec581d941a89c6df6aad56832894bf33de96daa",
-  "manifest": "blake3:4747152f6c3d20e5ce724cc1f9fd8156e330f34e8a4f09d7692ad414194feec3",
+  "revision": "f7cd598ab947a41bd39cb67459e8f59f34bdda76",
+  "manifest": "blake3:349ad83f6ed1219c61be9890a7f26ff9d2e52cf60c1f0a2ead1274b6649bae7f",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/Trecto/Qwen4-35B-A3B-Fable-5-Coding-Distilled-BCQ",
-    "readme": "file:README.md@sha256:abc6d3115e2205a62cbe0b64558951ced5ab3dd91ae6e9ae7fe403117da5f41a",
+    "readme": "file:README.md@sha256:c14fba19f0c3ca986967d32a3154e10534cb8735ec137700620bd04f78a00ca6",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
-    "value": "A BCQ quantization of banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF (revision d08636e8), a coding-distilled LoRA fine-tune of Qwen4-35B-A3B (see the author's card for details). All credit for the model goes to its author; this repo only changes the weight format.",
-    "source": "file:README.md@sha256:abc6d3115e2205a62cbe0b64558951ced5ab3dd91ae6e9ae7fe403117da5f41a"
+    "value": "A BCQ v3.0 quantization of banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF, a coding-distilled fine-tune of Qwen4-35B-A3B. All credit for the base model goes to its author.",
+    "source": "file:README.md@sha256:c14fba19f0c3ca986967d32a3154e10534cb8735ec137700620bd04f78a00ca6"
   },
   "glance": {
     "parameters": {
@@ -80,7 +80,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
@@ -88,7 +88,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 466,
       "source": "api:downloadsAllTime"
     }
   },

@@ -1,0 +1,79 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "DevQuasar/meta-llama.Llama-Guard-4-12B-GGUF",
+  "revision": "8144548a379b0279a235d0cdc19df3935d3b589f",
+  "manifest": "blake3:ad6ff8ba9a0d541251f4f3e873eed56c7847508a734358ca4bf04618ac544f62",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/DevQuasar/meta-llama.Llama-Guard-4-12B-GGUF",
+    "readme": "file:README.md@sha256:2e4921700796fe748d5a2f15f8d3dba6ea4f8336af901523bd65f4f19ba54477"
+  },
+  "summary": {
+    "value": "meta-llama.Llama-Guard-4-12B-GGUF is a 11.1B Llama 4 model for text generation by DevQuasar, released Sep 2025.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 11129164864,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Llama 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "llama4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 10485760,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "meta-llama/Llama-Guard-4-12B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-09-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-09-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3308,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

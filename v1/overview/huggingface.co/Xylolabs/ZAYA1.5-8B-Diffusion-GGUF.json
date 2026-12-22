@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/ZAYA1.5-8B-Diffusion-GGUF",
-  "revision": "8aac5d54b7d84661d5cfadfa3e56e6a28ae21bcf",
-  "manifest": "blake3:3ca140c9a57b8bf125faef8172366d7b9807075c4a8d16254f4793d24bec5789",
+  "revision": "3d55310dc4fe74d3fb78769e9c6c32c59b317a0e",
+  "manifest": "blake3:cb928c53ff895cf24c2ebcf4d0fc5ba21e9656e297b84809462bbf246824923a",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/ZAYA1.5-8B-Diffusion-GGUF",
-    "readme": "file:README.md@sha256:e367915976d7a1b253f6d1f43d07624755edcfab9fc418d445f3a879c67b3987"
+    "readme": "file:README.md@sha256:3885976373c97eb2cdbeb0f75709d19c1e08f8f148a9ed4ce76cf21c3ed2f7c9"
   },
   "summary": {
-    "value": "Measured on NVIDIA H200 (llama.cpp a96a04d, -ngl 99, context 512) against BF16 across WikiText-2, chat, and held-out text.",
-    "source": "file:README.md@sha256:e367915976d7a1b253f6d1f43d07624755edcfab9fc418d445f3a879c67b3987"
+    "value": "\\ Below 4.5 bpw; intended for memory-limited setups. BF16 answers 19/33 + 6/7.",
+    "source": "file:README.md@sha256:3885976373c97eb2cdbeb0f75709d19c1e08f8f148a9ed4ce76cf21c3ed2f7c9"
   },
   "glance": {
     "task": {
@@ -73,7 +73,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {

@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "apple/FLiTo",
-  "revision": "b84cb6fe868b9724c27b9c832dccd743c9af7d9a",
-  "manifest": "blake3:6d259905aed45e53b68e244244ce80a23f4361a91d729ff681ff250044566984",
+  "revision": "c672b01568d2541820e26509a7b577bf3607c27d",
+  "manifest": "blake3:33d5ef5b0b28be8541437cef5e7551c33ec6dc525d8054f3eb25717c8277fab3",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/apple/FLiTo",
-    "readme": "file:README.md@sha256:38cefa4a3f5f73c54ea9e3fca342fe816b1638c7e0156375c8fb01dc11e5a18e"
+    "readme": "file:README.md@sha256:08f2f9c823e6aecc2ffcad931064068e54901ff5de0791904518fdc65c88bed4"
   },
   "summary": {
     "value": "FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design novel losses that retain the high quality of LiTo (Surface Light Field Tokenization, ICLR 2026) during distillation.",
-    "source": "file:README.md@sha256:38cefa4a3f5f73c54ea9e3fca342fe816b1638c7e0156375c8fb01dc11e5a18e"
+    "source": "file:README.md@sha256:08f2f9c823e6aecc2ffcad931064068e54901ff5de0791904518fdc65c88bed4"
   },
   "glance": {
     "task": {
@@ -34,17 +34,45 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-17",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 67,
+      "value": 802,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
     }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.29504",
+        "title": "FLiTo: Fast High-Fidelity 3D Generation via Image Supervision",
+        "first_author": "Dorian Chan",
+        "authors": 6,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
   },
   "datasets": {
     "value": [
@@ -55,10 +83,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 8,
       "top": [
         "townbox/FLiTo",
-        "mikeaskew4/FLiTo-xr"
+        "VIDraft/AI-Model-Market",
+        "mianmian7/FLiTo"
       ]
     },
     "source": "api:spaces"

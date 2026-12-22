@@ -4,7 +4,7 @@
   "revision": "0e63937a2437f06fd9f81572d6137dc2c1eb5656",
   "manifest": "blake3:f603b7af25d1284392aa5e07a48aa2dfc3e6375b08e66ee8884888e70086a5af",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/sergiogmn/Inkling-2-Mini-Cyber-GGUF",
     "readme": "file:README.md@sha256:f2f841e9766c2c811817f89a5c05f0903e16a5d59366f9126546317aba659c21"
@@ -84,12 +84,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 161,
+      "value": 166,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 543432,
+      "value": 563027,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

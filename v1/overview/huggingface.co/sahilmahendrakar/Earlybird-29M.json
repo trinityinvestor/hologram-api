@@ -4,7 +4,7 @@
   "revision": "b24d6bd6b92ab2a0ef31e438b775662d495c0860",
   "manifest": "blake3:7eabdb4d1ed6adb9023a3153043c787eec9717143cf38f323666755438a55a8c",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/sahilmahendrakar/Earlybird-29M",
     "readme": "file:README.md@sha256:c7e321c6849f28a181b66f6374e6f7930f4d8c77c755e5fa5f76894ae21ef33b",
@@ -80,11 +80,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 37,
+      "value": 129,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 757,
+      "value": 1800,
       "source": "api:downloadsAllTime"
     }
   },
@@ -118,6 +118,20 @@
       "source": "file:config.json@sha256:60a8c3595143aee9253aa679bc3369cdc582a2b48d362a5775dd0c1eaf0bb754#tie_word_embeddings"
     }
   },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
   "run": {
     "auto_model": {
       "value": "AutoModelForSpeechSeq2Seq",
@@ -142,8 +156,9 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "VIDraft/AI-Model-Market",
         "sahilmahendrakar/earlybird"
       ]
     },

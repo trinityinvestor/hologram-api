@@ -1,0 +1,58 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "SOLRICKS/MiniMax-H3-Upscaler",
+  "revision": "45906eab5ce1693c1327db65775440ce098fe538",
+  "manifest": "blake3:d6eae499ee9a1ef547682f1ba760eea81d1fce21856d3ec426e2d0781c56eb5a",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/SOLRICKS/MiniMax-H3-Upscaler",
+    "readme": "file:README.md@sha256:e523d3aa94992f7bd2b1b10ed665a17b55b0bc1025c7033c838969b6a49f8df6"
+  },
+  "summary": {
+    "value": "Model files and example workflows for a custom ComfyUI node that upscales videos and enhances detail.",
+    "source": "file:README.md@sha256:e523d3aa94992f7bd2b1b10ed665a17b55b0bc1025c7033c838969b6a49f8df6"
+  },
+  "glance": {
+    "task": {
+      "value": "video-to-video",
+      "source": "api:pipeline_tag"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "MiniMaxAI/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-05",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 23,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 14550,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "name": "m-a-p/MERT-v2-FullSong",
   "manifest": "blake3:b31f44dfb95f2254162484913d7b9178fe23b057d5de34303a78c8b81e73d765",
   "revision": "ef3b0e441d17b9f6ecd3b031d8d6d2d8f25fc683",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,12 @@
       "page": "https://modelscope.cn/models/m-a-p/MERT-v2-FullSong",
       "resolve": "https://modelscope.cn/models/m-a-p/MERT-v2-FullSong/resolve/master/",
       "files": 12,
-      "identical": 11,
+      "identical": 10,
       "weights": 2,
       "weights_identical": 2,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "modeling_mert2.py"
       ]
     }
   ]

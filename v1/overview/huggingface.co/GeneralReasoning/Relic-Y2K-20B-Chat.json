@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "GeneralReasoning/Relic-Y2K-20B-Chat",
-  "revision": "cbaa70b4916569483293b65ea74b383b87b7364f",
-  "manifest": "blake3:15969d8009f699701f4ba4a98ca9240485e8767b48483ca5c3a75a5e9620f479",
+  "revision": "1a4170aab71bb16ebc1455c1d95ab3f3d8293e44",
+  "manifest": "blake3:991b88a010d3e86f12a221677567c0dce97b82d33ea23de18b60efc1ce3d0814",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/GeneralReasoning/Relic-Y2K-20B-Chat",
     "readme": "file:README.md@sha256:57a1eba665b2e5ce93a42ab078e2bcc93f005d35849a01b6cd6e381cdeb346b0",
@@ -79,15 +79,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-17",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 49,
+      "value": 392,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 2119,
       "source": "api:downloadsAllTime"
     }
   },
@@ -128,15 +128,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1,
-        "Fine tuned": 1
+        "Adapter": 1,
+        "Quantized": 17,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1,
-        "finetune": 1
+        "adapter": 1,
+        "quantized": 17,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -153,8 +155,9 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "VIDraft/AI-Model-Market",
         "ML-Intern-lab/relic-y2k-chat"
       ]
     },

@@ -1,0 +1,107 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "hspatel/vantage-Qwen3-1.7B-GGUF",
+  "revision": "57913656bc9957e07dd8a70c15239b5dfe3c8494",
+  "manifest": "blake3:edcadb0efa03845dc21bcc1448fadc5b7b88979174d301c93da6bdbb5a4c7b45",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/hspatel/vantage-Qwen3-1.7B-GGUF",
+    "readme": "file:README.md@sha256:53a3b0e677b02e86c1614baa97e9c38a8e82a2232e0e219ceeda4f6a96b87d04",
+    "config": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307"
+  },
+  "summary": {
+    "value": "Unmodified copy of unsloth/Qwen3-1.7B-GGUF at d7f544eead698dbd1f15126ef60b45a1e1933222, kept as a download mirror. Only some of the upstream files are included.",
+    "source": "file:README.md@sha256:53a3b0e677b02e86c1614baa97e9c38a8e82a2232e0e219ceeda4f6a96b87d04"
+  },
+  "glance": {
+    "parameters": {
+      "value": 1720574976,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#max_position_embeddings"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/Qwen3-1.7B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 28,
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 151936,
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#vocab_size"
+    },
+    "context": {
+      "value": 40960,
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 1000000,
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#rope_theta"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:e93b85675e213fdc3dd2c2b094552bff563164f1880359a3ec7301c39ec6e307#tie_word_embeddings"
+    }
+  }
+}

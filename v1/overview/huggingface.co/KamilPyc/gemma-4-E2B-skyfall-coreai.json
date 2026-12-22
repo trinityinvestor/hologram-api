@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "KamilPyc/gemma-4-E2B-skyfall-coreai",
+  "revision": "3b011f7cc4efee7ea2b7d17cc629ec04f8060104",
+  "manifest": "blake3:e99a119d69753ded160794a529e5745ddd2594287fb344cb471fe54af686a5ad",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/KamilPyc/gemma-4-E2B-skyfall-coreai",
+    "readme": "file:README.md@sha256:eccc89ee970ac4a3b6c4f6f2a1ad61d597dc7f115180034f76c526b0caf29631"
+  },
+  "summary": {
+    "value": "Gemma 4 E2B fine-tuned for Skyfall, a local macOS assistant that acts on the accessibility tree. It ships as a LiteRT-LM Core AI bundle, and the text decoder runs on the Apple Neural Engine.",
+    "source": "file:README.md@sha256:eccc89ee970ac4a3b6c4f6f2a1ad61d597dc7f115180034f76c526b0caf29631"
+  },
+  "glance": {
+    "library": {
+      "value": "litert-lm",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "google/gemma-4-E2B-it-qat-mobile-transformers"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "macpaw-research/Screen2AX-Tree",
+      "macpaw-research/UiPad",
+      "OpenAssistant/oasst1"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "facebook/ActionMeshV2",
+  "revision": "d0f256c0a93793548ccaf161bd32991d4a3b49fc",
+  "manifest": "blake3:b9441e4eba26e0d3b19ea829c422ed4aede1030ce2f93fa42f2edf4e4b11c037",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/facebook/ActionMeshV2",
+    "readme": "file:README.md@sha256:68930d82a76b705a78f554fb5bd71d7c390b5eb07d283183009d5ed7b6a9cd65",
+    "config": "file:config.json@sha256:ae58a096e2dbac9bb7eedcd933a7b214dc49e4c1a0388fed52529923c788520c"
+  },
+  "summary": {
+    "value": "ActionMeshV2 animates a 3D asset, a mesh or 3D Gaussians, so that it follows the motion of a video. It factorizes the asset into a fixed identity and 128 deformation nodes, and generates only the motion of the nodes, which scales to long videos.",
+    "source": "file:README.md@sha256:68930d82a76b705a78f554fb5bd71d7c390b5eb07d283183009d5ed7b6a9cd65"
+  },
+  "glance": {
+    "task": {
+      "value": "image-to-3d",
+      "source": "api:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Custom",
+      "source": "file:config.json@sha256:ae58a096e2dbac9bb7eedcd933a7b214dc49e4c1a0388fed52529923c788520c#model_type"
+    },
+    "architecture_id": {
+      "value": "custom",
+      "source": "file:config.json@sha256:ae58a096e2dbac9bb7eedcd933a7b214dc49e4c1a0388fed52529923c788520c#model_type"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-10",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 152,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 51,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.29558",
+        "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+        "first_author": "Remy Sabathier",
+        "authors": 4,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "facebook/ActionMeshV2",
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

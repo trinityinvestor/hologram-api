@@ -1,0 +1,111 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "SebastianBodza/Kartoffel-TinyVoca-Nano",
+  "revision": "dc84c1909ae87a8a4de0e0917d86004180c36f91",
+  "manifest": "blake3:0e82f9150c425cc51732734392f73913438e9d56d010df47b0acb9117760cbc8",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/SebastianBodza/Kartoffel-TinyVoca-Nano",
+    "readme": "file:README.md@sha256:bc64216a8b54753ac37da7453910286a19c910a70ce3a93837bfaeb6a6930866",
+    "config": "file:config.json@sha256:ca6caaf9190668cce61acb58a4c2c378d7ea82353f2ef539f125cd376a0df867"
+  },
+  "summary": {
+    "value": "v0.3.1 is a longer training run of the same 6.80M-parameter (25.97 MB) non-autoregressive German TTS as v0.3, on more data. Same architecture, same API, same speed (15× realtime on 1 CPU thread).",
+    "source": "file:README.md@sha256:bc64216a8b54753ac37da7453910286a19c910a70ce3a93837bfaeb6a6930866"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 6799144,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "pytorch",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-4.0",
+        "name": "CC BY 4.0",
+        "commercial": "yes",
+        "note": "Attribution required"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "de"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-16",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 26,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 669,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "vocab": {
+      "value": 73,
+      "source": "file:config.json@sha256:ca6caaf9190668cce61acb58a4c2c378d7ea82353f2ef539f125cd376a0df867#vocab_size"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "SebastianBodza/Kartoffel-TinyVoca"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

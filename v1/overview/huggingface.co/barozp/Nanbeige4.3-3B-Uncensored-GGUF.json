@@ -4,7 +4,7 @@
   "revision": "94df8cf09d5d5f693c495c63ab5191dd0724bbba",
   "manifest": "blake3:40944b1a1b2d20895e685288263036dd0cbc18118571644aa5c18d0fa2b4a1df",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/barozp/Nanbeige4.3-3B-Uncensored-GGUF",
     "readme": "file:README.md@sha256:001d5215c3571e0c7b35c216adf58cf5fe3d8081532dc677be3e22ef6813d939"
@@ -88,12 +88,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 26,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11766,
+      "value": 21212,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

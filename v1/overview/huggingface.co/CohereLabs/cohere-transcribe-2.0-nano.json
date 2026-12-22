@@ -4,7 +4,7 @@
   "revision": "d99838e261282b5198596c33d7a106ca66230ff0",
   "manifest": "blake3:1029ec5d0a054be84538ec756822d32fa15c0f33822b0ba329fe60ba4129441b",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/CohereLabs/cohere-transcribe-2.0-nano",
     "readme": "file:README.md@sha256:a41de05914602fb0b45e473d1555f1f850216878957cb1979828f497073bfe9e",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 542,
+      "value": 623,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 22559,
+      "value": 33909,
       "source": "api:downloadsAllTime"
     }
   },
@@ -113,15 +113,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 120,
-        "Fine tuned": 53
+        "Quantized": 150,
+        "Fine tuned": 67
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 120,
-        "finetune": 53
+        "quantized": 150,
+        "finetune": 67
       },
       "source": "api:childrenModelCount"
     }
@@ -138,11 +138,11 @@
   },
   "spaces": {
     "value": {
-      "count": 18,
+      "count": 20,
       "top": [
         "CohereLabs/cohere-transcribe-2.0",
         "rjwittams/earshot",
-        "VIDraft/AI-Model-Market"
+        "elmresearchcenter/open_universal_arabic_asr_leaderboard"
       ]
     },
     "source": "api:spaces"

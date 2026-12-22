@@ -1,0 +1,145 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ARTPARK-IISc/SraVaani-1.5",
+  "revision": "5b421b22c0476987a216619b3705981d294826ad",
+  "addressed": false,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ARTPARK-IISc/SraVaani-1.5",
+    "readme": "file:README.md@sha256:aeddb29ed209af2085ab1da0e377534cd132527eed835326298b9dfc0c00978b"
+  },
+  "summary": {
+    "value": "SraVaani 1.5 is a 458 million parameter FastConformer-based Automatic Speech Recognition (ASR) model with a hybrid TDT-CTC decoder. It is released as an FP16 TorchScript export of the TDT path (about 940 MB).",
+    "source": "file:README.md@sha256:aeddb29ed209af2085ab1da0e377534cd132527eed835326298b9dfc0c00978b"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Sravaani Tdt",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "sravaani_tdt",
+      "source": "api:config.model_type"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "hi",
+        "kn",
+        "ml",
+        "te",
+        "en",
+        "gu",
+        "pa",
+        "or",
+        "bn",
+        "ta",
+        "as",
+        "sa",
+        "ne",
+        "mr",
+        "mai",
+        "kok",
+        "brx",
+        "doi",
+        "mni",
+        "sat",
+        "sd",
+        "ur",
+        "ks"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "ARTPARK-IISc/SraVaani-1.0"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-09",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 270,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2608.08235",
+        "title": "SraVaani 1.0: Scaling Inclusive Speech Recognition for Indic Languages",
+        "first_author": "Sujith Pulikodan",
+        "authors": 7,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "ARTPARK-IISc/Vaani",
+      "ARTPARK-IISc/Vaani-transcription-part"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "ARTPARK-IISc/SraVaani-Multilingual-ASR"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

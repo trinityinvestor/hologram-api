@@ -1,18 +1,18 @@
 {
   "name": "Xylolabs/ZAYA1.5-8B-Diffusion-GGUF",
-  "manifest": "blake3:3ca140c9a57b8bf125faef8172366d7b9807075c4a8d16254f4793d24bec5789",
-  "revision": "8aac5d54b7d84661d5cfadfa3e56e6a28ae21bcf",
-  "checked": "2026-12-21",
+  "manifest": "blake3:cb928c53ff895cf24c2ebcf4d0fc5ba21e9656e297b84809462bbf246824923a",
+  "revision": "3d55310dc4fe74d3fb78769e9c6c32c59b317a0e",
+  "checked": "2026-12-22",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Xylolabs/ZAYA1.5-8B-Diffusion-GGUF",
       "page": "https://huggingface.co/Xylolabs/ZAYA1.5-8B-Diffusion-GGUF",
-      "files": 20,
-      "identical": 20,
-      "weights": 13,
-      "weights_identical": 13
+      "files": 18,
+      "identical": 18,
+      "weights": 11,
+      "weights_identical": 11
     },
     {
       "kind": "modelscope.cn",
@@ -20,15 +20,16 @@
       "repo": "Xylolabs/ZAYA1.5-8B-Diffusion-GGUF",
       "page": "https://modelscope.cn/models/Xylolabs/ZAYA1.5-8B-Diffusion-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/ZAYA1.5-8B-Diffusion-GGUF/resolve/master/",
-      "files": 20,
-      "identical": 16,
-      "weights": 13,
+      "files": 18,
+      "identical": 13,
+      "weights": 11,
       "weights_identical": 11,
       "missing": [
         ".gitattributes",
+        "BENCHMARKS.md",
         "MANIFEST",
-        "accuracy-mean-kl-dark.png",
-        "accuracy-top1-dark.png"
+        "README.md",
+        "accuracy-by-size.csv"
       ]
     }
   ]

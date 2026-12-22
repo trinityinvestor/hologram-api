@@ -1,0 +1,102 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "webmp3/Sakura-LFM3-1.7B-DFlash2-GGUF",
+  "revision": "f36c89f78b461fa01ee9b895877a493ee47ef0ac",
+  "manifest": "blake3:5b285aa76fff8c6d014a27d08317e5e10ad38265f5bf9400725aee29ba55c11b",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/webmp3/Sakura-LFM3-1.7B-DFlash2-GGUF",
+    "readme": "file:README.md@sha256:2656fdc7db56a602de1f8acd3072b7a089d4b35c281e026fee2de9e706b648a5"
+  },
+  "summary": {
+    "value": "The speculative-decoding drafter for LFM3-1.7B from Liquid AI, as GGUF files for llama.cpp. It is a drafter for LFM3-1.7B, not a model to run on its own: a small model guesses several tokens ahead, the target model checks them, and the output stays the same as without a drafter.",
+    "source": "file:README.md@sha256:2656fdc7db56a602de1f8acd3072b7a089d4b35c281e026fee2de9e706b648a5"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 338797824,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dflash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dflash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 128000,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LiquidAI/LFM3-1.7B-DFlash2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.00514",
+        "title": "LFM3 Technical Report",
+        "first_author": "Mayank Agarwal",
+        "authors": 61,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

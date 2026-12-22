@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "zamay/Anima-Gem-2.9B",
-  "revision": "3dfef6ca5fe26365af5b235fa163e4aa0946e6e1",
-  "manifest": "blake3:3b183c37047134a5853d8eaceda5bb2923ab503a56855638f2ef936c751a9891",
+  "revision": "3567b9ae57b8c3f613b5e215ecb002376eba74d1",
+  "manifest": "blake3:13c1ca5c86064b4d20cac11b69c3825e0e4b6506111135e6efb0df678c98ca57",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/zamay/Anima-Gem-2.9B",
-    "readme": "file:README.md@sha256:8803ec889ed34e6fa928d8da1942f9dea4ea8cbdddc3d4d493982028dc7b566d"
+    "readme": "file:README.md@sha256:aca193fb98a5508b07df1b15073d5c04fd412d921937c0fa36b7c7414b902236"
   },
   "summary": {
     "value": "Pure 2D Japanese Pixiv anime post-training family on the 40-layer Anima-2.9B architecture (CosmosTransformer3DModel + Qwen3-0.6B + AnimaLLMAdapter + Wan VAE).",
-    "source": "file:README.md@sha256:8803ec889ed34e6fa928d8da1942f9dea4ea8cbdddc3d4d493982028dc7b566d"
+    "source": "file:README.md@sha256:aca193fb98a5508b07df1b15073d5c04fd412d921937c0fa36b7c7414b902236"
   },
   "glance": {
     "task": {
@@ -61,11 +61,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 16,
+      "value": 23,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -98,5 +98,14 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Kanameishi/ImageGen"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

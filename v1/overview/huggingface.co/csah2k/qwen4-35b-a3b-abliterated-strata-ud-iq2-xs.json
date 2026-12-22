@@ -1,0 +1,83 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "csah2k/qwen4-35b-a3b-abliterated-strata-ud-iq2-xs",
+  "revision": "5641f6df255dbaa9a93c50158a0662c5d92d116e",
+  "manifest": "blake3:d77da11ee313020b8925e2bba2da053ee83e65d7b5688e9b70bfd5a7cbf3871c",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/csah2k/qwen4-35b-a3b-abliterated-strata-ud-iq2-xs",
+    "readme": "file:README.md@sha256:1ac2c6acf0e1dcde42f196b60254d9eae73cc4fab231c318a9759a484ffe960d"
+  },
+  "summary": {
+    "value": "This repository packages the UD-IQ2XS files from SC117/Qwen4-35B-A3B-abliterated-UD-GGUF for Strata's Qwen4 native GGUF engine path. It is an inference-format conversion of that model, not a new fine-tune or a new abliteration.",
+    "source": "file:README.md@sha256:1ac2c6acf0e1dcde42f196b60254d9eae73cc4fab231c318a9759a484ffe960d"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 20480458752,
+      "source": "api:gguf.total"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-14",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-14",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1848,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

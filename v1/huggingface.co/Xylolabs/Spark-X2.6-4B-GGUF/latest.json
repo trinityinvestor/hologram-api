@@ -1,0 +1,204 @@
+{
+ "name": "Xylolabs/Spark-X2.6-4B-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "26ca1687e83e2b39500540ec1a0c6650d5281586",
+ "manifest": "blake3:31717a42704c11e82b6faef2f4e527126ab06d008432e55677ac1ba10153ecff",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 2809,
+   "hub_etag": "gitsha1:6dd96f5b570609176f8991fa7318cf4852679849",
+   "address": "sha256:6da4595f23dc7a8e6bb7c4f86ee110ee4e86b16100ce6a76ac9bf9cd01abe6ce",
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/.gitattributes"
+  },
+  {
+   "path": "BENCHMARKS.md",
+   "size": 3972,
+   "hub_etag": "gitsha1:70ddbf26ab2b6a549a4ae8d71570f74f06cf0628",
+   "address": "sha256:55a978ef8e448e90fe64ac94286f5cb56594e1eead8e5eda0b894d87b64e6cf3",
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/BENCHMARKS.md"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11338,
+   "hub_etag": "gitsha1:b7456707c547e5df6a88ee0255ad9c422ac52f9b",
+   "address": "sha256:525c465ab952779d2d360a9ff36f7f49ae018a23d80302ff839a850a77784c36",
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/LICENSE"
+  },
+  {
+   "path": "MANIFEST",
+   "size": 2580,
+   "hub_etag": "gitsha1:fc745a601822555d2f65e6e528bd6d827a7d7489",
+   "address": "sha256:50ff8c00638ba4146fc9276cbbee32488d16e761201dc151c0410be66708dcce",
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/MANIFEST"
+  },
+  {
+   "path": "NOTICE",
+   "size": 339,
+   "hub_etag": "gitsha1:46b103ef9cae07cd3b5fa333039404ec038e8aa6",
+   "address": "sha256:89b452a774395a7f300e98bbd2b01f102f19d9048452917a26772258e4ca614c",
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 2934,
+   "hub_etag": "gitsha1:9c95a381d262db22f832250a1e5741b715036980",
+   "address": "sha256:63b2e499a53bca6d2d6aef9bf7ad3e15592af20fe38255e998508b63291f4a25",
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/README.md"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ1_M.gguf",
+   "size": 1283755168,
+   "address": "sha256:9cb4289206501a6f985fbeabbc0f964c107babee27d7406b556ad99638afebb0",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ1_M.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ1_S.gguf",
+   "size": 1219823008,
+   "address": "sha256:f7e6687c0b2fe2b3ee5c862aa212980f694d2857016e2a725f95ca29e60181b2",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ1_S.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ2_M.gguf",
+   "size": 1560425888,
+   "address": "sha256:2118e34c012bdfa031e91fe4f9625cb3919f6a003925f7712c30cb7e5e0d6757",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ2_M.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ2_S.gguf",
+   "size": 1551081888,
+   "address": "sha256:b0eb21679a28d3e517a5242ed66ebb2333006fdd961425184108ef243e6d51e9",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ2_S.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ2_XS.gguf",
+   "size": 1487348128,
+   "address": "sha256:b93f37c41d61e95f533c2757b3e1a3981d6dead947311332072cfbfd455dd72e",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ2_XS.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ2_XXS.gguf",
+   "size": 1390308768,
+   "address": "sha256:a510a75ce2caa71772890b227358d6d06fb23bffb9c3cd31bd77564e12550cfc",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ2_XXS.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ3_M.gguf",
+   "size": 2043300768,
+   "address": "sha256:68c56e7a31bee639842c2114c8cb8af2ae5db0dedc43cbae1e919376e8bc4924",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ3_M.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ3_S.gguf",
+   "size": 1979239328,
+   "address": "sha256:55c42bdff6bfffbe9644439d18ad6042a5f74e187bb21b2d98f322bbd7c07c59",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ3_S.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ3_XXS.gguf",
+   "size": 1801895328,
+   "address": "sha256:a8adf721950685045a5cba06fa0e58612f47832432b1a632aa46b4095a0bf074",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ3_XXS.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ4_NL.gguf",
+   "size": 2476361888,
+   "address": "sha256:b969caf58df9e2a009c724952613aad70c81fe936a475ceceba57eba98aa484e",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ4_NL.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-IQ4_XS.gguf",
+   "size": 2376046080,
+   "address": "sha256:c9df5b2cf28bc7cd275eedd08fd08a826a6b38c3dbcd42bb6d50d6a7a19d84a5",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-IQ4_XS.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-Q2_K.gguf",
+   "size": 1787397120,
+   "address": "sha256:456496b42970715ac5215c50e8716bddd1f831ea3c446ca0beb7fa9548728de3",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-Q2_K.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-Q3_K_M.gguf",
+   "size": 2165198080,
+   "address": "sha256:63cec62c0803c4219e497cd9c07fed319b358ae07c079f74ad372f863a90b374",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-Q3_K_M.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-Q4_K_M.gguf",
+   "size": 2600225280,
+   "address": "sha256:4a4bc916769115e091a3c3703b61d68be382845284a5d316657c2b9e9ca32c6a",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-Q4_K_M.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-Q4_K_S.gguf",
+   "size": 2426554880,
+   "address": "sha256:159c78fef55897cdb2771c099d67a5a2d9fb342b092af266a376524bf4289166",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-Q4_K_S.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-Q5_K_M.gguf",
+   "size": 2977896960,
+   "address": "sha256:e687199cf28f2086e114542e19f503eb543c59458dcb698fbaf2a3b512416df3",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-Q5_K_M.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-Q6_K.gguf",
+   "size": 3379173120,
+   "address": "sha256:8cef1ded121b32ee36cfe4d23474b9c7a15c128d42055d0177359efcf292e175",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-Q6_K.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-Q8_0.gguf",
+   "size": 4375021888,
+   "address": "sha256:4abab4c912c1f3e502b2590ca446101893e23d5260b8be373485339119cc6c55",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-Q8_0.gguf"
+  },
+  {
+   "path": "Spark-X2.6-4B-imat.imatrix",
+   "size": 7151808,
+   "address": "sha256:b1d7ea3b5aedb16cc4f635c2f5c54353eb79314822a581ae76631e65a83db9f1",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/Spark-X2.6-4B-imat.imatrix"
+  },
+  {
+   "path": "accuracy-by-size.csv",
+   "size": 3076,
+   "hub_etag": "gitsha1:23620f34798ef646c3bd5d3cc6e18e49fd729c7d",
+   "address": "sha256:e23186d6e5180b0bfa9cbc85695096db1308cced41fc73a62a9087131470063a",
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/accuracy-by-size.csv"
+  },
+  {
+   "path": "accuracy-mean-kl-dark.png",
+   "size": 113886,
+   "address": "sha256:51dc64fd7ce9e1cd8e943ad051ce0f444429e6a82c9ea6a7a45176c3651be0f0",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/accuracy-mean-kl-dark.png"
+  },
+  {
+   "path": "accuracy-top1-dark.png",
+   "size": 85672,
+   "address": "sha256:772f2c54f10a00f4b98fe5b127dff4a16075b04fb509099848a39f4d06676274",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/Spark-X2.6-4B-GGUF/resolve/26ca1687e83e2b39500540ec1a0c6650d5281586/accuracy-top1-dark.png"
+  }
+ ]
+}

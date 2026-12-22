@@ -1,0 +1,91 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AXERA-TECH/Muse-Glimmer-1.5-30B-AX8860-llama.cpp",
+  "revision": "e372d0923b3424b3df3ff06bbef1062a44219527",
+  "manifest": "blake3:18a15a130c5354f34d4804a15f1737ab8ebdf3aebe65c5850290abe3380309ed",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AXERA-TECH/Muse-Glimmer-1.5-30B-AX8860-llama.cpp",
+    "readme": "file:README.md@sha256:5b2ed8605ba94bdeb0be2a870447719d2ff3c0d7e5441b0331bb23049028bfd8"
+  },
+  "summary": {
+    "value": "在爱芯 AX8860 / AX8860P 上使用 llama.cpp（ggml-axera 后端）直接运行 Muse-Glimmer-1.5-30B（社区标准 INT4-Q4K GGUF，零离线转换、支持文本 + 图像理解、最长 256K 上下文），并支持 DFlash2 无损投机解码 与 OpenAI 兼容服务。",
+    "source": "file:README.md@sha256:5b2ed8605ba94bdeb0be2a870447719d2ff3c0d7e5441b0331bb23049028bfd8"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1299,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

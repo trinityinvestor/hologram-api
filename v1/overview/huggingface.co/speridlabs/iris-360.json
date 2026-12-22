@@ -1,0 +1,85 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "speridlabs/iris-360",
+  "revision": "062d32569f5299e904003916be7141e9cce19244",
+  "manifest": "blake3:83d9511f2690c6e321d40327a51af3a276530c45f700ebb71127323791a233f5",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/speridlabs/iris-360",
+    "readme": "file:README.md@sha256:e120bf4cda41c913acda3ec6d63a3c4793c4e88c5270b22310d83db22a40fd2b"
+  },
+  "summary": {
+    "value": "iris-360 Dev is a 9B-parameter open-weights model that turns a prompt, photos, or both into a 360° panorama.",
+    "source": "file:README.md@sha256:e120bf4cda41c913acda3ec6d63a3c4793c4e88c5270b22310d83db22a40fd2b"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "iris-360",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "black-forest-labs/FLUX.2-klein-base-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "speridlabs/iris-360"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "9ee1c4d4a1857b24a48693361224671d3b54e30c",
   "manifest": "blake3:a0b3cd5e5da3145d70245fa4e8d1bbe3bba39434f6a33efb5a2733ac22599314",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/Qwen4-35B-A3B-Uncensored-LoRA",
     "readme": "file:README.md@sha256:f7a45a47d7e146c0f853cd08e98d94cb337e910ac8ba7976be7eee1b8671616c"
@@ -68,12 +68,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 42,
+      "value": 49,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2995,
+      "value": 3732,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

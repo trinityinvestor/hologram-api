@@ -1,0 +1,274 @@
+{
+ "name": "ai-forever/Viridian-1-8B-Preview-SFT",
+ "substrate": "huggingface.co",
+ "revision": "9e0b67233d52b0b623b6561894d5dd6d5e9267af",
+ "manifest": "blake3:482c47d624d55bcf2724933c6481b7a912c42b19930281870200fa190346d7f1",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1615,
+   "hub_etag": "gitsha1:9f3125799c5e41726b2efb9f909947b68fe6d8f6",
+   "address": "sha256:f1cd2f6340951f4ad559dc4b3b8fcdc563e6076f308ecdc97a22dee710ea0469",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 232,
+   "hub_etag": "gitsha1:465aa21c13b3290e356850554822d705369973b5",
+   "address": "sha256:b9e032e71bd3dec476ea366b2e9009e8aeade06c5a8ccbc64db5e19add4ca9f2",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 16257,
+   "hub_etag": "gitsha1:5402e5b6366e3311ea5d72812cf250d5b80e4e94",
+   "address": "sha256:4152c3af56dc13cb4ffd6c4869b191245b40f6b39ec03223ba7ca96ff2af57d6",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 3461,
+   "hub_etag": "gitsha1:0667480a24640deb339031d83d63173bf60af947",
+   "address": "sha256:b08a2ed69de941e7a6fe3931ea1ef686418cd466f3720a8dce70f9ff4e953ea8",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/SHA256SUMS"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 39716,
+   "hub_etag": "gitsha1:e6c30c31d71bf5e9203f8f262569d9be526844a8",
+   "address": "sha256:098e3e7f951f31927daefe0849e186506f8048cd109e8d47422e17434c56b769",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 1276,
+   "hub_etag": "gitsha1:03dc47c8d2ddb53090a60cde955ef110ac403bab",
+   "address": "sha256:35c0a574910565452b2007d6534a8439465d0b8ba51986d9656475a85a74a2d4",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/config.json"
+  },
+  {
+   "path": "configuration_viridian.py",
+   "size": 2511,
+   "hub_etag": "gitsha1:a04e68c7e7bfc0fd184f9dd28d929fbd84d48055",
+   "address": "sha256:b8a2e84176c6b74fc852b0e7b9c4c134a5d07513b8bf55171753303333a3ebad",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/configuration_viridian.py"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 131,
+   "hub_etag": "gitsha1:a0fa4db3cdcf9e2d43d0e9e0ce9db180af975ea0",
+   "address": "sha256:758411dc420cd934c57fcfc981e6cf6e1fd39ccbffad86c0841c1fc08d51d0d3",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/generation_config.json"
+  },
+  {
+   "path": "logo.png",
+   "size": 2093900,
+   "address": "sha256:a48ec8f0bc1d77409bc4456960878b619da1751038e1a09c2af50cee8222f499",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/logo.png"
+  },
+  {
+   "path": "model-00001-of-00007.safetensors",
+   "size": 4999931432,
+   "address": "sha256:d100912afdd74d452e142486c8d2ae2399eb83e250643bd61b1fb2d8dadb3f27",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/model-00001-of-00007.safetensors"
+  },
+  {
+   "path": "model-00002-of-00007.safetensors",
+   "size": 4988304080,
+   "address": "sha256:2f38902cf223a56672fba16ce3aa39236b0a54ac64caf8bca892f45338b81387",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/model-00002-of-00007.safetensors"
+  },
+  {
+   "path": "model-00003-of-00007.safetensors",
+   "size": 4863114264,
+   "address": "sha256:7b5a2c48f00197cbd03332ffd88c4f4e447ea3a2763ff95801648b88276c6b76",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/model-00003-of-00007.safetensors"
+  },
+  {
+   "path": "model-00004-of-00007.safetensors",
+   "size": 4973607872,
+   "address": "sha256:6b918b6b11326fca0b1db7d286fd9257948db5ab41ba1df1c083f4fc3eccb32f",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/model-00004-of-00007.safetensors"
+  },
+  {
+   "path": "model-00005-of-00007.safetensors",
+   "size": 4854003456,
+   "address": "sha256:cc4916b250aeac8331185d53d679fa5b3fa2c5bd016653408bd1a7e2bd54f3c6",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/model-00005-of-00007.safetensors"
+  },
+  {
+   "path": "model-00006-of-00007.safetensors",
+   "size": 4839390128,
+   "address": "sha256:d27a2770bfcb710a9696651bbb36bbb3775fb54be81a128146c8979d4f15cd99",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/model-00006-of-00007.safetensors"
+  },
+  {
+   "path": "model-00007-of-00007.safetensors",
+   "size": 3735900208,
+   "address": "sha256:3c30b603a8b697dfda5a7cf5c3e67b6613da33b0984e2b5ae6c80505d54bc985",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/model-00007-of-00007.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 76515,
+   "hub_etag": "gitsha1:6bc2fedbbe8b19c5d67b6d030a9835d98b246cd7",
+   "address": "sha256:245a7206f4e8bf47e019be0e21233eeebf5f3f886cd9b73ca21f032345766995",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/model.safetensors.index.json"
+  },
+  {
+   "path": "modeling_viridian.py",
+   "size": 24007,
+   "hub_etag": "gitsha1:48643c093c3dd3bbb46d6dcaeaa3f8842d6a8a4e",
+   "address": "sha256:a7bf9f273433f72417afade2f6eb6e47916dc144a565edae00523e6f8612911c",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/modeling_viridian.py"
+  },
+  {
+   "path": "release_manifest.json",
+   "size": 2022,
+   "hub_etag": "gitsha1:c8130a32f19c8223eacdde83ff8ffd97ec67db2c",
+   "address": "sha256:c1e4edeac82ef18b6a91da62abb4f5b78530627eb9044e561bd972236f6bcf7c",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/release_manifest.json"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 167,
+   "hub_etag": "gitsha1:4db5640c5b9150a1783597902a6fc63bdcb6298f",
+   "address": "sha256:4afec335590bace23829816114cd3e6c2c07d9c6b60347968adddf9233d4a702",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/requirements.txt"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 276,
+   "hub_etag": "gitsha1:d91fcde70f007f758e57bf674b33e7c820bdb514",
+   "address": "sha256:5d4a6b397eb900972536128341670e9a499823c21291ffc3bf7f29f7a69dae0a",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/special_tokens_map.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 10681356,
+   "address": "sha256:a82690328a1d2b827a165798eb53f3b932936bbeafd8ac8f1d5e1492057353b6",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 45422,
+   "hub_etag": "gitsha1:bb476d14e7861d3f4718dee3bab4908552be78fd",
+   "address": "sha256:b0d276bb5a63aaf5ac808319ea2dbda307d22b5e05f8d57ee18a0a67669b0f18",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/tokenizer_config.json"
+  },
+  {
+   "path": "vllm_plugin/LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/LICENSE"
+  },
+  {
+   "path": "vllm_plugin/README.md",
+   "size": 2590,
+   "hub_etag": "gitsha1:24deac7a783f861f83ce650f47f46fe41bae63ee",
+   "address": "sha256:80e2c09026ec160d8a84a399f79ac8edcf4094f7b97172c00242006d9800fff7",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/README.md"
+  },
+  {
+   "path": "vllm_plugin/dist/viridian_vllm-0.7.0-py3-none-any.whl",
+   "size": 28796,
+   "hub_etag": "gitsha1:641c856294a190224c4ddd2da60b6b04431721be",
+   "address": "sha256:5dd8140e9dca9fe83f93fac937b342b15031342d77214bf5553ba97d9ffc993c",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/dist/viridian_vllm-0.7.0-py3-none-any.whl"
+  },
+  {
+   "path": "vllm_plugin/pyproject.toml",
+   "size": 603,
+   "hub_etag": "gitsha1:7fdf0135c47d7e83bbbc979e57063b18b6980152",
+   "address": "sha256:29ce90fac1b7cfce7452b0f064b0d892cf5df7bb1e3aea019c9e74cbbbfbac39",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/pyproject.toml"
+  },
+  {
+   "path": "vllm_plugin/serve.sh",
+   "size": 1701,
+   "hub_etag": "gitsha1:c39896f3ddf0c55da26b8b000e415695e8f42e4d",
+   "address": "sha256:065360793e62fe22b537a0f4303291cd88a23cac431f399596f45872bd554437",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/serve.sh"
+  },
+  {
+   "path": "vllm_plugin/viridian_vllm/__init__.py",
+   "size": 1963,
+   "hub_etag": "gitsha1:a7e027a6e0c1cdb52e6ab474d01d02faa6d77e8b",
+   "address": "sha256:cf84d8783587dc54bceccd4328bde1dda5dacb0b190c55b32edea52342f77e39",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/viridian_vllm/__init__.py"
+  },
+  {
+   "path": "vllm_plugin/viridian_vllm/chat_parsers.py",
+   "size": 8536,
+   "hub_etag": "gitsha1:153f86027160ec8d668db78c382fa597fbf48884",
+   "address": "sha256:b8b1275da7c0d3a1822eb23f10ec4b3a0f305e683d8e04121e25109343a61677",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/viridian_vllm/chat_parsers.py"
+  },
+  {
+   "path": "vllm_plugin/viridian_vllm/configuration.py",
+   "size": 3483,
+   "hub_etag": "gitsha1:3b0f122408c09045a14b6244fe38a8e370eeb6c2",
+   "address": "sha256:aee867d78ab6048581e9ddfb8d490c05eed6354dfeedc335671232f091f70369",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/viridian_vllm/configuration.py"
+  },
+  {
+   "path": "vllm_plugin/viridian_vllm/decode_options.py",
+   "size": 3919,
+   "hub_etag": "gitsha1:1eb578ba58882a7a9adf549918804a26d36a4208",
+   "address": "sha256:893e425ad68f27211c91631b373b520092580d9efb8fdb05e05e96bf6aa36743",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/viridian_vllm/decode_options.py"
+  },
+  {
+   "path": "vllm_plugin/viridian_vllm/fused.py",
+   "size": 19640,
+   "hub_etag": "gitsha1:4c285bdef1f49e9da867264632703772e1202959",
+   "address": "sha256:ff32dbe3c02de56a1e4c2010478445b920288f59f5de20517ef50b290c5ecceb",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/viridian_vllm/fused.py"
+  },
+  {
+   "path": "vllm_plugin/viridian_vllm/kv_scales.py",
+   "size": 2365,
+   "hub_etag": "gitsha1:284787cbe846cc3c04d5898ee09136d87130b8ff",
+   "address": "sha256:8a07b6f1e604d4854f63bc80949151e737f478f1576653685f8c34450c95f557",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/viridian_vllm/kv_scales.py"
+  },
+  {
+   "path": "vllm_plugin/viridian_vllm/model.py",
+   "size": 28004,
+   "hub_etag": "gitsha1:c0855f70c7d8b21ba16eef3940b30cc2b74bf61b",
+   "address": "sha256:1fe4dbad5f468fb017cc765ed0cc39b819e7016045c45f966d8814d186ba0be9",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/viridian_vllm/model.py"
+  },
+  {
+   "path": "vllm_plugin/viridian_vllm/release_kv_scales.json",
+   "size": 1242,
+   "hub_etag": "gitsha1:478f8471ef63824c13d3d83fb59913188e713641",
+   "address": "sha256:b959a442a08434aa36f8aef68de4bb1b1f014749332c6322c58e0596dbb76e9a",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/viridian_vllm/release_kv_scales.json"
+  },
+  {
+   "path": "vllm_plugin/viridian_vllm/tokenizer.py",
+   "size": 1118,
+   "hub_etag": "gitsha1:d45c7bd83d8f704a2e77e12b2127353d6b6aa34a",
+   "address": "sha256:b183201312f8f8d9095e312538f5035e10d680991dd03e22d129e436a2fe6252",
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT/resolve/9e0b67233d52b0b623b6561894d5dd6d5e9267af/vllm_plugin/viridian_vllm/tokenizer.py"
+  }
+ ]
+}

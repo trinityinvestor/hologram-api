@@ -1,0 +1,176 @@
+{
+ "name": "LokkenJP/Qwen3-VL-H3_optimized_learned",
+ "substrate": "huggingface.co",
+ "revision": "55b6212d6a00086df241c70e7ad47407832a38c9",
+ "manifest": "blake3:db1c222eda920239f5c63d0b12e55b1217a0a73b4764e9c5bab078b9ec90b238",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1753,
+   "hub_etag": "gitsha1:b1be3b4b5e8d4812a070a4b693790047105c214e",
+   "address": "sha256:2deec43be163e7f839d20b47e4ce07db4a3802a8b6648cc7385496db21cdc249",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 17604,
+   "hub_etag": "gitsha1:c389b45855337ccec8ddeb389f4fe902abcd0b19",
+   "address": "sha256:59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 121,
+   "hub_etag": "gitsha1:65d507740b0ae63baacdcc501b35ee1ffa5d1226",
+   "address": "sha256:154fe7fbdf198395d53c57d6786b2fbf7e63a083ff70843c5ef78c0c7303d91a",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/NOTICE"
+  },
+  {
+   "path": "Older_learned/README.md",
+   "size": 8834,
+   "hub_etag": "gitsha1:683e4655e897f0fe254c548b7ba6d8c943586142",
+   "address": "sha256:77fb93f06a16eca97841301712dc767035069b0b6d624f5db0176925322aff67",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/Older_learned/README.md"
+  },
+  {
+   "path": "Older_learned/qwen3vl-learned-reconstruction.png",
+   "size": 352293,
+   "address": "sha256:750405d312990622468d00b5bfffb639ffad2f82b13c8e92e76b70ba31044e31",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/Older_learned/qwen3vl-learned-reconstruction.png"
+  },
+  {
+   "path": "Older_learned/qwen3vl_32b_minimax_h3_learned_compact_w4w6int8.safetensors",
+   "size": 17150405906,
+   "address": "sha256:20481abffbdaf69714461eb9f04cb80fd56654958df498b2f755eab3b81b68c1",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/Older_learned/qwen3vl_32b_minimax_h3_learned_compact_w4w6int8.safetensors"
+  },
+  {
+   "path": "Older_learned/qwen3vl_32b_minimax_h3_learned_micro_w3w4w5.safetensors",
+   "size": 13099730978,
+   "address": "sha256:ea2d0e77da0631907973930727bf1b0a64f9a262a3a779e6bc73db41cbefd52c",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/Older_learned/qwen3vl_32b_minimax_h3_learned_micro_w3w4w5.safetensors"
+  },
+  {
+   "path": "Older_native/README.md",
+   "size": 15041,
+   "hub_etag": "gitsha1:c79b3c3de2d84ac53f2151ea70ce18febb612f7b",
+   "address": "sha256:b9e3389057fca0205aa4b8aa94e348ce0eb0cfb2c0da95f2b2c1304c67e27224",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/Older_native/README.md"
+  },
+  {
+   "path": "Older_native/qwen3vl_32b_minimax_h3_native_w4g128_w6protected_15.35gb.safetensors",
+   "size": 15354664454,
+   "address": "sha256:61cdec876d0a34ced0809664434c013ff2fc8c3f0a39beffae6162942c97c446",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/Older_native/qwen3vl_32b_minimax_h3_native_w4g128_w6protected_15.35gb.safetensors"
+  },
+  {
+   "path": "Older_native/qwen3vl_32b_minimax_h3_native_w4w6_17.93gb.safetensors",
+   "size": 17927710392,
+   "address": "sha256:bc9d8c78b8faa1cdc51fde1d0a4a403e79e4f4f54e980707be461efe162250f7",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/Older_native/qwen3vl_32b_minimax_h3_native_w4w6_17.93gb.safetensors"
+  },
+  {
+   "path": "Older_native/qwen3vl_32b_minimax_h3_native_w6g16_int8protected_23.03gb.safetensors",
+   "size": 23026371302,
+   "address": "sha256:a7c6583e6d6df2b370381797c56a73dec26f5fc0ed659866c9e33495615ca159",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/Older_native/qwen3vl_32b_minimax_h3_native_w6g16_int8protected_23.03gb.safetensors"
+  },
+  {
+   "path": "Older_native/reconstruction-comparison.png",
+   "size": 356571,
+   "address": "sha256:87a8af1bdde398fa368fdf2c9614d281cadbbf5db87d766e6b1a34ea1645b914",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/Older_native/reconstruction-comparison.png"
+  },
+  {
+   "path": "QWEN3VL_H3_V2B_TECHNICAL_OVERVIEW.md",
+   "size": 30906,
+   "hub_etag": "gitsha1:aa48182d95965c5bb08d5524b4ad0c7b856a2719",
+   "address": "sha256:218266dc0992879359355a6ec66527ce93b9eb69455591fe9c1faa0a75dfddce",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/QWEN3VL_H3_V2B_TECHNICAL_OVERVIEW.md"
+  },
+  {
+   "path": "README.md",
+   "size": 9711,
+   "hub_etag": "gitsha1:a626739e860ec88eeff1cee30ce1487c9a4d7981",
+   "address": "sha256:2ea4012be60e52edeafff691aef8ca8ec2f87832aced67e9e485d8b5f364bcd0",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/README.md"
+  },
+  {
+   "path": "qwen3vl-h3-v2b-reconstruction.png",
+   "size": 576796,
+   "address": "sha256:acc4fbadc2ce83fbb27aeae78d5a25eec17bab9654d23e1d19974b4760df3476",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl-h3-v2b-reconstruction.png"
+  },
+  {
+   "path": "qwen3vl_32b_minimax_h3_learned_compact_w4w6int8_v2b.safetensors",
+   "size": 17150405906,
+   "address": "sha256:049fdcff0d6924648b4616bff86fe7ce4341b4fc6bfc2c7646904058614b10e0",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl_32b_minimax_h3_learned_compact_w4w6int8_v2b.safetensors"
+  },
+  {
+   "path": "qwen3vl_32b_minimax_h3_learned_compact_w4w6int8_v2b.safetensors.quantization.json",
+   "size": 78568,
+   "hub_etag": "gitsha1:0cfb20c8917daad4cc20364ef5ae761c46e22f7d",
+   "address": "sha256:670a37c4b4d69945fe84ad0b7f353f518efea9b3ef650c9022e7b0c2eaaf3ddb",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl_32b_minimax_h3_learned_compact_w4w6int8_v2b.safetensors.quantization.json"
+  },
+  {
+   "path": "qwen3vl_32b_minimax_h3_learned_compact_w4w6int8_v2b.safetensors.sha256",
+   "size": 130,
+   "hub_etag": "gitsha1:237d8872e821df14169bafea0663e851c07cd9a6",
+   "address": "sha256:d0e76a1b39008ae781972382e3b298835a5a31e91cfcac585ee8b42647de14e7",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl_32b_minimax_h3_learned_compact_w4w6int8_v2b.safetensors.sha256"
+  },
+  {
+   "path": "qwen3vl_32b_minimax_h3_learned_hq_w6int8_v2b.safetensors",
+   "size": 22249066880,
+   "address": "sha256:e4ecb41f0bc6a16cd466f84e1378c9b4c3d0a8f08036f20f5f2d3e9fec1527be",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl_32b_minimax_h3_learned_hq_w6int8_v2b.safetensors"
+  },
+  {
+   "path": "qwen3vl_32b_minimax_h3_learned_hq_w6int8_v2b.safetensors.quantization.json",
+   "size": 78569,
+   "hub_etag": "gitsha1:3018ab367741be723cbde0f98c728f752e1451f9",
+   "address": "sha256:5cd3a5d985ba0092560aa62dd5394197f8b3800052f9859cd4cd2952e6c1ac0d",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl_32b_minimax_h3_learned_hq_w6int8_v2b.safetensors.quantization.json"
+  },
+  {
+   "path": "qwen3vl_32b_minimax_h3_learned_hq_w6int8_v2b.safetensors.sha256",
+   "size": 123,
+   "hub_etag": "gitsha1:a6bb8796a94a35ca14af8140e40ba0779cc6ccdf",
+   "address": "sha256:3f626c059fdba1a669f0c39a7b252e68ecbdb087b0a20267dc2fa5ddb587ecd7",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl_32b_minimax_h3_learned_hq_w6int8_v2b.safetensors.sha256"
+  },
+  {
+   "path": "qwen3vl_32b_minimax_h3_learned_micro_w3w4w5_v2b.safetensors",
+   "size": 13099730978,
+   "address": "sha256:78144b3e06384d72083e9f21eeffea6983a4978b582b30215f9a027633c5b937",
+   "weights": true,
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl_32b_minimax_h3_learned_micro_w3w4w5_v2b.safetensors"
+  },
+  {
+   "path": "qwen3vl_32b_minimax_h3_learned_micro_w3w4w5_v2b.safetensors.quantization.json",
+   "size": 80032,
+   "hub_etag": "gitsha1:2d2bacceffa1f2528cfeb794a927105b44fda79d",
+   "address": "sha256:4d4833b92dc31e116fce04a54073d520c1bb0478086b682b223ac3070f31c2f4",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl_32b_minimax_h3_learned_micro_w3w4w5_v2b.safetensors.quantization.json"
+  },
+  {
+   "path": "qwen3vl_32b_minimax_h3_learned_micro_w3w4w5_v2b.safetensors.sha256",
+   "size": 126,
+   "hub_etag": "gitsha1:4bc381f0a34ae748a1b78b89a13ac5fc70acd53a",
+   "address": "sha256:510ac7634fbbdb8ffd9823f0107f6b3c3376b6024dbb1743f684fa7e419a0da2",
+   "url": "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/55b6212d6a00086df241c70e7ad47407832a38c9/qwen3vl_32b_minimax_h3_learned_micro_w3w4w5_v2b.safetensors.sha256"
+  }
+ ]
+}

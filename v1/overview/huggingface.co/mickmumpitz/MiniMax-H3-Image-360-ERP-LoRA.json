@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mickmumpitz/MiniMax-H3-Image-360-ERP-LoRA",
+  "revision": "34685051ccbdf24b5c3bfadaf2ba067f07a99626",
+  "manifest": "blake3:1b9d0ec1edac51f7053d9926528655b3b87eb7db2799ba491e30163f7967b250",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mickmumpitz/MiniMax-H3-Image-360-ERP-LoRA",
+    "readme": "file:README.md@sha256:b741ceae05bcf2330e0293cfa09c1078d754ad2d58a9dd288c98d3400db12520"
+  },
+  "summary": {
+    "value": "A LoRA for MiniMax H3 Image that turns a single photo into a seamless 360° equirectangular panorama (2:1). It powers the H3R-360 location workflow of the H3R Realism Pack: one picture of a place → a 360° panorama → straight camera views, so every shot of a scene shares one place.",
+    "source": "file:README.md@sha256:b741ceae05bcf2330e0293cfa09c1078d754ad2d58a9dd288c98d3400db12520"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Comfy-Org/MiniMax-H3-Image"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 270,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "LokkenJP/Qwen3-VL-H3_optimized_learned",
+  "revision": "55b6212d6a00086df241c70e7ad47407832a38c9",
+  "manifest": "blake3:db1c222eda920239f5c63d0b12e55b1217a0a73b4764e9c5bab078b9ec90b238",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/LokkenJP/Qwen3-VL-H3_optimized_learned",
+    "readme": "file:README.md@sha256:2ea4012be60e52edeafff691aef8ca8ec2f87832aced67e9e485d8b5f364bcd0"
+  },
+  "summary": {
+    "value": "I fitted three sizes of the H3-specific Qwen3-VL text encoder to reproduce the original BF16 model’s outputs. I also measured how those differences carry through H3’s own text processing, where the transformer receives its conditioning.",
+    "source": "file:README.md@sha256:2ea4012be60e52edeafff691aef8ca8ec2f87832aced67e9e485d8b5f364bcd0"
+  },
+  "glance": {
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Comfy-Org/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 7754,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

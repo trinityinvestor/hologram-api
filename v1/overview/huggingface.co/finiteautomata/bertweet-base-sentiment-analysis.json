@@ -1,0 +1,152 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "finiteautomata/bertweet-base-sentiment-analysis",
+  "revision": "924fc4c80bccb8003d21fe84dd92c7887717f245",
+  "manifest": "blake3:dabd6923aee8abebb4baad095f587721e0e57261268b74effc707ae44591e456",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/finiteautomata/bertweet-base-sentiment-analysis",
+    "readme": "file:README.md@sha256:17c796994edbc0ac3f52ea8cedaa11de382717f6ba5d584c06e11d5b5a5b26ac",
+    "config": "file:config.json@sha256:235cb0d2042e4bddc8852f414751a7ec53d9d3b0d6f4677c73ccbe4436208cd4"
+  },
+  "summary": {
+    "value": "Model trained with SemEval 2017 corpus (around 40k tweets). Base model is BERTweet, a RoBERTa model trained on English tweets.",
+    "source": "file:README.md@sha256:17c796994edbc0ac3f52ea8cedaa11de382717f6ba5d584c06e11d5b5a5b26ac"
+  },
+  "glance": {
+    "task": {
+      "value": "Text classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "RoBERTa",
+      "source": "file:config.json@sha256:235cb0d2042e4bddc8852f414751a7ec53d9d3b0d6f4677c73ccbe4436208cd4#model_type"
+    },
+    "architecture_id": {
+      "value": "roberta",
+      "source": "file:config.json@sha256:235cb0d2042e4bddc8852f414751a7ec53d9d3b0d6f4677c73ccbe4436208cd4#model_type"
+    },
+    "context": {
+      "value": 130,
+      "source": "file:config.json@sha256:235cb0d2042e4bddc8852f414751a7ec53d9d3b0d6f4677c73ccbe4436208cd4#max_position_embeddings"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2022-03-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2023-02-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 200,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 38293789,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 12,
+      "source": "file:config.json@sha256:235cb0d2042e4bddc8852f414751a7ec53d9d3b0d6f4677c73ccbe4436208cd4#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:235cb0d2042e4bddc8852f414751a7ec53d9d3b0d6f4677c73ccbe4436208cd4#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:235cb0d2042e4bddc8852f414751a7ec53d9d3b0d6f4677c73ccbe4436208cd4#num_attention_heads"
+    },
+    "vocab": {
+      "value": 64001,
+      "source": "file:config.json@sha256:235cb0d2042e4bddc8852f414751a7ec53d9d3b0d6f4677c73ccbe4436208cd4#vocab_size"
+    },
+    "context": {
+      "value": 130,
+      "source": "file:config.json@sha256:235cb0d2042e4bddc8852f414751a7ec53d9d3b0d6f4677c73ccbe4436208cd4#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 17
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 17
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSequenceClassification",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "text-classification"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2106.09462",
+        "title": "pysentimiento: A Python Toolkit for Sentiment Analysis and SocialNLP tasks",
+        "first_author": "Juan Manuel Pérez",
+        "authors": 3,
+        "year": "2021"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 100,
+      "top": [
+        "Really-amin/Datasourceforcryptocurrency-2",
+        "IPN/demo_cms_1",
+        "andyqin18/sentiment-analysis-app"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

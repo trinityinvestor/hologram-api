@@ -1,0 +1,66 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "alesha-pro/Mistral-5-Nano-95B-A7B-Uncensored-Strata",
+  "revision": "344b001fb6adc1064d5a228c18f646aaa834290c",
+  "manifest": "blake3:05cc5547487811b65c3101e3f6f45516a445e60782ee6d3cc14119430f25cc6f",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/alesha-pro/Mistral-5-Nano-95B-A7B-Uncensored-Strata",
+    "readme": "file:README.md@sha256:559b1784fe344a79cf9d2a5d079329f30cb4011dbf6125477e737218408994f4"
+  },
+  "summary": {
+    "value": "Turnkey pack for Mistral 5 Nano (95B-A7B, native MXFP4) on 1× to 4× used RTX 3090 GPUs over PCIe 3.0 with zero NVLink. Original weights untouched — reversible refusal removal via a 1 MB NCV1 control vector.",
+    "source": "file:README.md@sha256:559b1784fe344a79cf9d2a5d079329f30cb4011dbf6125477e737218408994f4"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 22,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 620,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

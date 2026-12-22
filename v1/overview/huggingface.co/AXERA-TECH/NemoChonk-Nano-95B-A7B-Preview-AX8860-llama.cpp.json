@@ -1,0 +1,98 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AXERA-TECH/NemoChonk-Nano-95B-A7B-Preview-AX8860-llama.cpp",
+  "revision": "6c86a87aad13cbeab9fe3ac0747a54e863b13aa3",
+  "manifest": "blake3:01b32b7b23f5e996d9116118172f8078cafc3bd51bf0d0394c3067325a077144",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AXERA-TECH/NemoChonk-Nano-95B-A7B-Preview-AX8860-llama.cpp",
+    "readme": "file:README.md@sha256:c336dc2d0225947889d9854295938fd0ec090745db9ea3080ff949aa1be57105"
+  },
+  "summary": {
+    "value": "在爱芯 AX8860 / AX8860P 单板上使用 llama.cpp（ggml-axera 后端）直接运行 NemoChonk-Nano-95B-A7B-Preview（95B 总参 / 7B 激活 Latent-MoE + 3-stream HC + Rank-3 GDN + QSA 稀疏注意力，社区标准 MXFP4 GGUF + Q80 Pixtral 视觉权重 + 可选 DFlash2 推测解码权重，零离线转换、支持文本 + 图像理解、最长 256K 上下文），并提供 OpenAI 兼容服务。",
+    "source": "file:README.md@sha256:c336dc2d0225947889d9854295938fd0ec090745db9ea3080ff949aa1be57105"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 921720064,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dflash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dflash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1622,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-  "revision": "49f35b4c7e2180028143ce868754e005f9912439",
-  "manifest": "blake3:e6bbf6cf9cdcbb5d3a1ce5708272d52b0bc348051e4547cea5f4d4a4d77c55f5",
+  "revision": "e2b8f44da7572a0aab765d53989773b6e73eac43",
+  "manifest": "blake3:0b82b46d9cd2c308ce9efdc84162c94985d97a7f12b9640d843702613123e4d6",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:df17cbdf2cf7135a2e3865de6e0ffb9f0c9ea25dca361a4f5351fd195038f3e0"
+    "readme": "file:README.md@sha256:83ba9af04f7e534dba218b89cdd95af49ad21acc8069cece10e4f66631722306"
   },
   "summary": {
     "value": "v6 — current GGUFs · v1.8 — original GGUFs · Compare benchmark results",
-    "source": "file:README.md@sha256:df17cbdf2cf7135a2e3865de6e0ffb9f0c9ea25dca361a4f5351fd195038f3e0"
+    "source": "file:README.md@sha256:83ba9af04f7e534dba218b89cdd95af49ad21acc8069cece10e4f66631722306"
   },
   "glance": {
     "task": {
@@ -74,33 +74,33 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-17",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 4103,
+      "value": 4661,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13017502,
+      "value": 16469910,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
+        "Adapter": 2,
         "Merged": 1,
-        "Quantized": 27,
+        "Quantized": 30,
         "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
+        "adapter": 2,
         "merge": 1,
-        "quantized": 27,
+        "quantized": 30,
         "finetune": 5
       },
       "source": "api:childrenModelCount"
@@ -108,11 +108,11 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 8,
       "top": [
         "VIDraft/AI-Model-Market",
         "wskwcwtjun/Qwen4-35B-A3B",
-        "Osone2122/openuncensored-qwen4-demo"
+        "xleontr/model-kiyaslama-panosu"
       ]
     },
     "source": "api:spaces"

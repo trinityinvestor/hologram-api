@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "bartowski/Muse-Glimmer-1.5-30B-GGUF",
+  "revision": "3c3ccdaf7ac7a143554f67852ad2979e7ceb3733",
+  "manifest": "blake3:efd17539206e8c64b9dd37ba423a28dbd8267d01de6d1d65443c8d2da72b600f",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/bartowski/Muse-Glimmer-1.5-30B-GGUF",
+    "readme": "file:README.md@sha256:eddcbcee9b360a2445920cc0ebc191951aaa581d81c6e01ed9d5511c74ca7328"
+  },
+  "summary": {
+    "value": "Model details: - Parameter count: 30B (source checkpoint) - Input support: text, image (with mmproj file) - details - Speculative decoding: yes (dflash draft model) - details - imatrix: yes - details",
+    "source": "file:README.md@sha256:eddcbcee9b360a2445920cc0ebc191951aaa581d81c6e01ed9d5511c74ca7328"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 85029,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

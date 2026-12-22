@@ -1,0 +1,83 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "kentskooking/MiniMax-H3-Motion-LoRAs",
+  "revision": "b3fac5ee8b7bd3181e7931e44d7cdbaae5694105",
+  "addressed": false,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/kentskooking/MiniMax-H3-Motion-LoRAs",
+    "readme": "file:README.md@sha256:a62d0ac46a9b3ec12df1fcbc284aae1cac6223072531929bc15d339fe33c5d4e"
+  },
+  "summary": {
+    "value": "Attention-only motion LoRAs trained to transfer distinct animation movement dynamics onto MiniMax H3 FL2VA while preserving H3's natural photographic texture, lighting, and detail.",
+    "source": "file:README.md@sha256:a62d0ac46a9b3ec12df1fcbc284aae1cac6223072531929bc15d339fe33c5d4e"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "MiniMaxAI/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 276,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "providers": {
+      "value": [
+        {
+          "provider": "wavespeed",
+          "status": "live",
+          "task": "image-to-video"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  }
+}

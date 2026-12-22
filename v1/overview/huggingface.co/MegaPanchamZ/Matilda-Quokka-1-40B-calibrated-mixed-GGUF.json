@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "MegaPanchamZ/Matilda-Quokka-1-40B-calibrated-mixed-GGUF",
+  "revision": "246ea99bdef0807eb281eac1fa21ada67d76a245",
+  "manifest": "blake3:f9b0a5ee8d2c5da289ded58203406d4ea409664a12fa3257b51b5c38abdb4fc6",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/MegaPanchamZ/Matilda-Quokka-1-40B-calibrated-mixed-GGUF",
+    "readme": "file:README.md@sha256:bd2349f7ce87be4c2c927de2540aa4456b30701080acc559a47416fcff80f451"
+  },
+  "summary": {
+    "value": "A community mixed-precision GGUF quantization of Maincode/Matilda-Quokka-1-40B (86b1d4e3462822e60f077c1454d501cd24adfb15), designed to run the 39.1B dense reasoning model at up to 64K context within a 24 GB combined RAM + VRAM budget (tested on dual RTX 5060 Ti 16 GB GPUs).",
+    "source": "file:README.md@sha256:bd2349f7ce87be4c2c927de2540aa4456b30701080acc559a47416fcff80f451"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 39098816256,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Quokka",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "quokka",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Maincode/Matilda-Quokka-1-40B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 815,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "027287f57de3d701f73361bfd35a141c997ebd81",
   "manifest": "blake3:7d0af6f22755e175f251969f92cf5e6e1437f06cfac412cc8b3e0722bf9d67e3",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/WeMM-Embedding-Omni-0.9B",
     "readme": "file:README.md@sha256:be741713d450e223fa117fa277ec97cbf1d62d7d03ac916d97cc45ffcee724e7",
@@ -77,11 +77,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 41,
+      "value": 46,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1753,
+      "value": 3157,
       "source": "api:downloadsAllTime"
     }
   },
@@ -126,15 +126,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 4,
-        "Fine tuned": 1
+        "Quantized": 7,
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 4,
-        "finetune": 1
+        "quantized": 7,
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
@@ -172,8 +172,8 @@
     "value": {
       "count": 5,
       "top": [
-        "Rihong/WeMM-Embedding-Omni-Gallery",
         "MTEB-BR/leaderboard",
+        "Rihong/WeMM-Embedding-Omni-Gallery",
         "Rihong/WeMM-Embedding-Omni-Draw-Challenge"
       ]
     },

@@ -1,0 +1,126 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ai-forever/Viridian-1-8B-Midtrain-256K-Preview",
+  "revision": "74382e012014645c0e28939070f8bd2d70827086",
+  "addressed": false,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ai-forever/Viridian-1-8B-Midtrain-256K-Preview",
+    "readme": "file:README.md@sha256:d0abedb5ec4bc7cb6d716622b25210bcb38dec45b5715f06f588adfec01c3ae2",
+    "config": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15"
+  },
+  "summary": {
+    "value": "Viridian-1-8B (Preview) is a hybrid decoder-only language model designed for fast, efficient inference and long-context processing. It has 8 billion main-model parameters and a 250-million-parameter multi-token prediction (MTP) head for speculative decoding.",
+    "source": "file:README.md@sha256:d0abedb5ec4bc7cb6d716622b25210bcb38dec45b5715f06f588adfec01c3ae2"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8313537098,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Viridian",
+      "source": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15#model_type"
+    },
+    "architecture_id": {
+      "value": "viridian",
+      "source": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "ru"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-11-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-14",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 333,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15#hidden_size"
+    },
+    "heads": {
+      "value": 24,
+      "source": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15#num_attention_heads"
+    },
+    "vocab": {
+      "value": 128256,
+      "source": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:25c86de73f2d593558ccb8aeeb11d185a2664cc2272027414149d3f2e28f5c15#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

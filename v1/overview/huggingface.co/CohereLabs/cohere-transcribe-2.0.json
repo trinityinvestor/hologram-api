@@ -4,7 +4,7 @@
   "revision": "e7a14c47621a0b2f905fe22e42f601ac0e218201",
   "manifest": "blake3:c651d8b0fd78bf75ff471b23303b861009e4122811deae4af4e8f84505401a76",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/CohereLabs/cohere-transcribe-2.0",
     "readme": "file:README.md@sha256:7767af78604a230f54d4743f21a3ec6b1ea5314ccbf5082b9a554877358b185a",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1002,
+      "value": 1296,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 29947,
+      "value": 49780,
       "source": "api:downloadsAllTime"
     }
   },
@@ -113,17 +113,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 5,
-        "Quantized": 83,
-        "Fine tuned": 37
+        "Adapter": 8,
+        "Quantized": 101,
+        "Fine tuned": 46
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 5,
-        "quantized": 83,
-        "finetune": 37
+        "adapter": 8,
+        "quantized": 101,
+        "finetune": 46
       },
       "source": "api:childrenModelCount"
     }
@@ -140,7 +140,7 @@
   },
   "spaces": {
     "value": {
-      "count": 13,
+      "count": 16,
       "top": [
         "CohereLabs/cohere-transcribe-2.0",
         "rjwittams/earshot",

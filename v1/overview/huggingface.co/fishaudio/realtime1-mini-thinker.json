@@ -4,7 +4,7 @@
   "revision": "ef956067ef3ec89fc59d9391719b5472854d8a59",
   "manifest": "blake3:d349957c02c7c60ad9ef38eca4e6cd85a78d16a89f3dc2113ebf1120670a02a3",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/fishaudio/realtime1-mini-thinker",
     "readme": "file:README.md@sha256:5063835c0daf893297821a3661a7e261b4f17655d249e6cddb49b8c57db4184e",
@@ -96,11 +96,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 61,
+      "value": 513,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 62,
+      "value": 2222,
       "source": "api:downloadsAllTime"
     }
   },
@@ -145,22 +145,26 @@
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 1
+        "Quantized": 15,
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 1
+        "quantized": 15,
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 5,
       "top": [
-        "hugging-apps/realtime1-mini-thinker"
+        "VIDraft/AI-Model-Market",
+        "hugging-apps/realtime1-mini-thinker",
+        "hysts-webrtc/talk-to-realtime1-mini"
       ]
     },
     "source": "api:spaces"

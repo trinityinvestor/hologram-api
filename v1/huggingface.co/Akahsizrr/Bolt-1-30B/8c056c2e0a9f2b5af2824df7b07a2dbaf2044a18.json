@@ -1,0 +1,197 @@
+{
+ "name": "Akahsizrr/Bolt-1-30B",
+ "substrate": "huggingface.co",
+ "revision": "8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18",
+ "manifest": "blake3:7731fc1b45e85437ab9b1cea7ed1cf5dbfd79c64e16daea62294cd7fb35f3726",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1737,
+   "hub_etag": "gitsha1:f1a3f783f2c6292dd29d6f3de2d95d796419b30b",
+   "address": "sha256:0678ad379dc65dbdcd36e6d526b3cdb25533fe887ad8f7ca3eda8552b5ea7ceb",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/.gitattributes"
+  },
+  {
+   "path": "FINAL_REPORT.md",
+   "size": 7389,
+   "hub_etag": "gitsha1:bb2710e2367aea748e63bba105819afb8fc722c6",
+   "address": "sha256:00e10c2697c8791abeadc3ce38e538c7ef08093f3fa0a6c45e6cdea7dbaabbf9",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/FINAL_REPORT.md"
+  },
+  {
+   "path": "Muse-Glimmer-1.5-30B-KLDQ-Forge-R5-Q3_K_M.gguf",
+   "size": 13680502112,
+   "address": "sha256:8cd48e26e1cb08186108c2bfb3ccc915671beea7414464b04197993569fae7bc",
+   "weights": true,
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/Muse-Glimmer-1.5-30B-KLDQ-Forge-R5-Q3_K_M.gguf"
+  },
+  {
+   "path": "README.md",
+   "size": 3802,
+   "hub_etag": "gitsha1:0aaabca554f6c0e2da0860b2a235d0a55a4852a7",
+   "address": "sha256:4b68b824d5164dae6b81044dbbd79d87e99c59e455e4a9445eb2880561246f7f",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/README.md"
+  },
+  {
+   "path": "benchmark_chart.png",
+   "size": 85305,
+   "hub_etag": "gitsha1:121d305b8a1556cd692907cf4721cdfeab2402f5",
+   "address": "sha256:f24c776f07ff3551ac42b39becfe572d58b3ccf1d5321fae71dbe59e90e59630",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/benchmark_chart.png"
+  },
+  {
+   "path": "engine/cuda/kldq_forge.cu",
+   "size": 13155,
+   "hub_etag": "gitsha1:08d4c1d7b4d7e3a7dc3fab34d897795e1853c6ac",
+   "address": "sha256:7413958471179be2fc11c45cd3b1a233408fbf55c3c0eff16360b5936d766ee5",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/cuda/kldq_forge.cu"
+  },
+  {
+   "path": "engine/curate_datasets.py",
+   "size": 44886,
+   "hub_etag": "gitsha1:59c5d6dd59aa83cefde0a19bd85b4135ba4cde38",
+   "address": "sha256:570c61975cf336d550ccd043aff7de8786049ff0db856ef0a127ecd39096659a",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/curate_datasets.py"
+  },
+  {
+   "path": "engine/eval_suite.py",
+   "size": 122849,
+   "hub_etag": "gitsha1:ba4c1e02f0b3bce1b79a9fa3868bcc46699875f8",
+   "address": "sha256:26b20afc99fc8d640d3097c97a33cdf3dd202a449482ef3a78df0ab4ce7be005",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/eval_suite.py"
+  },
+  {
+   "path": "engine/generate_synthetic_charts.py",
+   "size": 60059,
+   "hub_etag": "gitsha1:5c10b9b7917b4b5308b34fd7bcd7467d129068e7",
+   "address": "sha256:0261d1c46ec2fee0d09bc7aba4b403c15f5bcd052d90f53c6a275fb7604b87e6",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/generate_synthetic_charts.py"
+  },
+  {
+   "path": "engine/infer_3bit.py",
+   "size": 4884,
+   "hub_etag": "gitsha1:d89e8783402b20c79db4fb99ec3847428b103fcd",
+   "address": "sha256:9d6f1c031e3422d8ee63478a1e688e3895b4e30e87f7a13b7560bbb920e98a85",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/infer_3bit.py"
+  },
+  {
+   "path": "engine/kv_cache.py",
+   "size": 62621,
+   "hub_etag": "gitsha1:2060dae6d29b96758d05f25995f187ea8228748c",
+   "address": "sha256:a4affb27269cffd5b4f5fb72e7b3b5f21b3474b84b738ba44d2e7f46427dac7b",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/kv_cache.py"
+  },
+  {
+   "path": "engine/make_overnight_chart.py",
+   "size": 8533,
+   "hub_etag": "gitsha1:856a95cec2572dacbb865416245f7ef629ad8a8b",
+   "address": "sha256:85b9416e8903a801d05d47c20bc14c1cf8c895280805ff2b701a01b82287168a",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/make_overnight_chart.py"
+  },
+  {
+   "path": "engine/native_3bit.py",
+   "size": 24073,
+   "hub_etag": "gitsha1:570f54abbbba0ce87ead9b150ad595525478415a",
+   "address": "sha256:807605de33eb7cb4b367082bdfd45fd2f8d2210e7a2ddead97968d35e3f2f761",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/native_3bit.py"
+  },
+  {
+   "path": "engine/run_overnight.py",
+   "size": 14103,
+   "hub_etag": "gitsha1:f8d66d2039a90a62982712d33a28a751b78cb1a8",
+   "address": "sha256:5faf41a5010cfab284fb342f15ee88bd8487d5d39dea6b0fc7139f145d4f6bbc",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/run_overnight.py"
+  },
+  {
+   "path": "engine/train_round.py",
+   "size": 37133,
+   "hub_etag": "gitsha1:3396dbfcba1832cf1c17ff07ee1aca5e61b16c7b",
+   "address": "sha256:767a6780a0a7e5b0142ce32120e8fd3be74f319f741169cec446cffe90fecdf7",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/train_round.py"
+  },
+  {
+   "path": "engine/triton_ops.py",
+   "size": 59374,
+   "hub_etag": "gitsha1:327dcc34223642d3688f0512458cc04702010e52",
+   "address": "sha256:5c0d8fc828c117ff13bebefe33cbb7679461917fbe84fc1ed70cdadd9ce2d637",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/triton_ops.py"
+  },
+  {
+   "path": "engine/verify_forge.py",
+   "size": 4072,
+   "hub_etag": "gitsha1:a7f239897e03b08df6bdb66afd1dd06c0b5349c4",
+   "address": "sha256:1f47ca8759a6964d469b70f10e85e09392ec3bba26b6678a1baabc1032e1dc0f",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/engine/verify_forge.py"
+  },
+  {
+   "path": "mmproj-muse-glimmer-1.5-30b-f16.gguf",
+   "size": 3849174144,
+   "address": "sha256:7b8733b052334f1460b6f42320962fc713dd2b554f1a8d80a82737ad200d7eee",
+   "weights": true,
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/mmproj-muse-glimmer-1.5-30b-f16.gguf"
+  },
+  {
+   "path": "overnight_progression.png",
+   "size": 434076,
+   "address": "sha256:6cb7dc17c65c77ebd040c55680e068c81493b7ede31bd2129ae0832861c5903c",
+   "weights": true,
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/overnight_progression.png"
+  },
+  {
+   "path": "results/final_verification.json",
+   "size": 1145,
+   "hub_etag": "gitsha1:c499d543c9c84d1f0a57a25f1d4e7ab1f96475d6",
+   "address": "sha256:eabd37b69f0bfc76afe58049b3efbd387a26a0ea1d64f43c91ec12d0dc39b2c0",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/results/final_verification.json"
+  },
+  {
+   "path": "results/overnight_history.json",
+   "size": 4267,
+   "hub_etag": "gitsha1:e904370c97d7a8d84c5944d8cc415805afac7678",
+   "address": "sha256:a8cee6ea54686b134e8dd296769614ced3b203755cd647bd05ac1fd800f2fb58",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/results/overnight_history.json"
+  },
+  {
+   "path": "results/round_0.json",
+   "size": 4389,
+   "hub_etag": "gitsha1:fddaa4a2ae886df908c472d9fb071225db43b690",
+   "address": "sha256:4c765944e74a277dcb4c7a11ee25efbcc161cc7f577e810a966ce95e70af94be",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/results/round_0.json"
+  },
+  {
+   "path": "results/round_1.json",
+   "size": 4312,
+   "hub_etag": "gitsha1:a91688585682693567a04327870311d2ba405a24",
+   "address": "sha256:f0242e266d37fefe654a69d2afcbb3e6b14d80dac39a3565c6e59effce8ce8d3",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/results/round_1.json"
+  },
+  {
+   "path": "results/round_3.json",
+   "size": 4329,
+   "hub_etag": "gitsha1:fcf7fa93eadeee595c676114e08a1f8a3d1a8adb",
+   "address": "sha256:0790db9268e20f077d4faa0ccf83de3e7a9a204d7dd8040c0e7ef844d36dd0f4",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/results/round_3.json"
+  },
+  {
+   "path": "results/round_4.json",
+   "size": 4334,
+   "hub_etag": "gitsha1:fa6537d9083f7bac8a6566563553194697bc6c17",
+   "address": "sha256:f1fb383266b67b8d69aaee59cdbe4a97ba592fb6a73f2ef5f0ee43c1d3e724c5",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/results/round_4.json"
+  },
+  {
+   "path": "results/round_5.json",
+   "size": 4324,
+   "hub_etag": "gitsha1:62565353673c288d0c6e009c6ee0266607187765",
+   "address": "sha256:e44b37124f7b4b0a84c687fe243d0656a676cda79361a80bb3a3de1a7c9feec4",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/results/round_5.json"
+  },
+  {
+   "path": "results/round_6.json",
+   "size": 4347,
+   "hub_etag": "gitsha1:09cb64eb7f9988d4bf6da9dc47d3f1bb5586b2f8",
+   "address": "sha256:dbc8dded98525bd3b1b48de6785d5b8556bd6634a85a222347e25e5c0ca64ebc",
+   "url": "https://huggingface.co/Akahsizrr/Bolt-1-30B/resolve/8c056c2e0a9f2b5af2824df7b07a2dbaf2044a18/results/round_6.json"
+  }
+ ]
+}

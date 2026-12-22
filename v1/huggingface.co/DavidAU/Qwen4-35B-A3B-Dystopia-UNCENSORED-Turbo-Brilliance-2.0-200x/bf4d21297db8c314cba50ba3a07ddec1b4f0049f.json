@@ -1,0 +1,309 @@
+{
+ "name": "DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x",
+ "substrate": "huggingface.co",
+ "revision": "bf4d21297db8c314cba50ba3a07ddec1b4f0049f",
+ "manifest": "blake3:c6be414eca66dc5748e073874f699569d12b41433705ffdbe6bded8d56da146f",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1625,
+   "hub_etag": "gitsha1:9284d559f528a4f4023be86e141ede39fb8a44c4",
+   "address": "sha256:72499840119b93fbba82b3bbef2e493b164145d2e3a7b84c10313450f021b24b",
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 20355,
+   "hub_etag": "gitsha1:48fb13ba0486b5c514976f82f4f2e0da9fa43f24",
+   "address": "sha256:a4499049b3fd59df7bf8343cc852a89fb6e779a07ad3aae05c334e512ecb5a3b",
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/README.md"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 253127,
+   "hub_etag": "gitsha1:9734707e5dff147c7749dfe702cbcfb0af135dd2",
+   "address": "sha256:b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653",
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 4077,
+   "hub_etag": "gitsha1:da89d5cfb51a3204aa8506e04741bed72932b437",
+   "address": "sha256:2bb9e35d3a53eaa36ef6779544b8e2fc0a45e78d9b00cd116634f2b922641082",
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/config.json"
+  },
+  {
+   "path": "distopia-small.gif",
+   "size": 376667,
+   "address": "sha256:49b1757201f8b98d804641c8b963e1f4ada7929815bd79d9b34b328d073f3651",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/distopia-small.gif"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 214,
+   "hub_etag": "gitsha1:4b7b9fd67c03ac77a3425c0efaf549c7d13a7003",
+   "address": "sha256:ad0d4b09833a529d17847b4eb7ac932124ea43ecaf06a58f4f04f8d337c2981c",
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/generation_config.json"
+  },
+  {
+   "path": "model-00001-of-00033.safetensors",
+   "size": 3840087952,
+   "address": "sha256:8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00001-of-00033.safetensors"
+  },
+  {
+   "path": "model-00002-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00002-of-00033.safetensors"
+  },
+  {
+   "path": "model-00003-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00003-of-00033.safetensors"
+  },
+  {
+   "path": "model-00004-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00004-of-00033.safetensors"
+  },
+  {
+   "path": "model-00005-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00005-of-00033.safetensors"
+  },
+  {
+   "path": "model-00006-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00006-of-00033.safetensors"
+  },
+  {
+   "path": "model-00007-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00007-of-00033.safetensors"
+  },
+  {
+   "path": "model-00008-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00008-of-00033.safetensors"
+  },
+  {
+   "path": "model-00009-of-00033.safetensors",
+   "size": 3840087976,
+   "address": "sha256:e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00009-of-00033.safetensors"
+  },
+  {
+   "path": "model-00010-of-00033.safetensors",
+   "size": 3840087976,
+   "address": "sha256:5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00010-of-00033.safetensors"
+  },
+  {
+   "path": "model-00011-of-00033.safetensors",
+   "size": 3657863056,
+   "address": "sha256:43f9a3d0c5be358710520ca3cf2e11c11d30d3071f3511075674af77b81e15ed",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00011-of-00033.safetensors"
+  },
+  {
+   "path": "model-00012-of-00033.safetensors",
+   "size": 3758097088,
+   "address": "sha256:acb1b04fa0975fb634eb5bb955b07f0568fc74817d2eadda4bade535bd7cc7b1",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00012-of-00033.safetensors"
+  },
+  {
+   "path": "model-00013-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:27de4049495aad327ed6807a9723b22f29a93f9c683cd8ff3b36fbbf6438cca1",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00013-of-00033.safetensors"
+  },
+  {
+   "path": "model-00014-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:432b8ba25744290e08771b49af9bf7e85ebda11ff020d523d109a1f355043058",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00014-of-00033.safetensors"
+  },
+  {
+   "path": "model-00015-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:43f17ab612c5759bb57f835b836756f27999acb4fa1a6b574ecdb60a5b7bb12e",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00015-of-00033.safetensors"
+  },
+  {
+   "path": "model-00016-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:3811646183eeb6f1c3a0e4bbc5541c217723a58cec56f6b99c14c503faad76ea",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00016-of-00033.safetensors"
+  },
+  {
+   "path": "model-00017-of-00033.safetensors",
+   "size": 3221291720,
+   "address": "sha256:fabb83141dc114dd7af3f46e17b4161bb2e5d2b72f83b857d76730ce4b3ab939",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00017-of-00033.safetensors"
+  },
+  {
+   "path": "model-00018-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:2a96399cafbefa0a4929e8e8e76a41cb1aa88feb64f27c55c75d178847beaafb",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00018-of-00033.safetensors"
+  },
+  {
+   "path": "model-00019-of-00033.safetensors",
+   "size": 3238003400,
+   "address": "sha256:1afd1519036fc4529be837f27d246035afc02eb553e2f6307c67ffeac67a5ce5",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00019-of-00033.safetensors"
+  },
+  {
+   "path": "model-00020-of-00033.safetensors",
+   "size": 3223389032,
+   "address": "sha256:562213d8d7555f99b8edce017d80b745c1b35cfeb98e77eb10b765d6790bfaf0",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00020-of-00033.safetensors"
+  },
+  {
+   "path": "model-00021-of-00033.safetensors",
+   "size": 3225420512,
+   "address": "sha256:f2da59cc8d405d1c8fa1e969ceb691ac0d4763afb5bf044314be6dcea4425529",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00021-of-00033.safetensors"
+  },
+  {
+   "path": "model-00022-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:4c7638b64ec1c711268a9afec2f83a7d8752ccc7704e8c4caeb9184df9161b7d",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00022-of-00033.safetensors"
+  },
+  {
+   "path": "model-00023-of-00033.safetensors",
+   "size": 3221242576,
+   "address": "sha256:932b55f542f1b9b401a266d553ea8758e8edd0e24ce31d2865e32e5aedbb6caf",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00023-of-00033.safetensors"
+  },
+  {
+   "path": "model-00024-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:5066cc596ea7420b22b50f60a0c25daf7f57b76222e7c08477a691984aff0d4b",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00024-of-00033.safetensors"
+  },
+  {
+   "path": "model-00025-of-00033.safetensors",
+   "size": 3222274752,
+   "address": "sha256:ca7c2a25fd1e6975e8da0b38ce9f1f726db9e285d3a8ecd72720ce43df1970fb",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00025-of-00033.safetensors"
+  },
+  {
+   "path": "model-00026-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:a37d37d55c9ab478b119a30343bcdd17299d7e67452be3ef3fe968fb3bffb59a",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00026-of-00033.safetensors"
+  },
+  {
+   "path": "model-00027-of-00033.safetensors",
+   "size": 3292529656,
+   "address": "sha256:d9ca39b93587e5ac1a6c974b6a18aecf2b85fdfd5834a7331f1f5f1d7629167c",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00027-of-00033.safetensors"
+  },
+  {
+   "path": "model-00028-of-00033.safetensors",
+   "size": 3223323344,
+   "address": "sha256:3ece8a5969733b788da3f735defcf670269ed7688cc6d91da959832991653c11",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00028-of-00033.safetensors"
+  },
+  {
+   "path": "model-00029-of-00033.safetensors",
+   "size": 3221291736,
+   "address": "sha256:09ee737e5646814f00a079ee4d2d382f02ee38716ff5449d6d811a268f548962",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00029-of-00033.safetensors"
+  },
+  {
+   "path": "model-00030-of-00033.safetensors",
+   "size": 3221242576,
+   "address": "sha256:912580de8a34f57a9bdd07b12c126de9abc76cf84b55e9ba2039a134682780cb",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00030-of-00033.safetensors"
+  },
+  {
+   "path": "model-00031-of-00033.safetensors",
+   "size": 3990681344,
+   "address": "sha256:4f9d23a305c699c8e46a7ab130aa1c6f07d110d4731821efb0097e4a7e4252b9",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00031-of-00033.safetensors"
+  },
+  {
+   "path": "model-00032-of-00033.safetensors",
+   "size": 3983571640,
+   "address": "sha256:0c727f5815c7d2cba6b91dcc03e674fd31d242cf9165dceb08dcb7ba940060b1",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00032-of-00033.safetensors"
+  },
+  {
+   "path": "model-00033-of-00033.safetensors",
+   "size": 1775812056,
+   "address": "sha256:b39d2b5e8a54e93a0faf03e60619aa1aab0a43d8d8494b906f980348e5ed3ced",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model-00033-of-00033.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 150088,
+   "hub_etag": "gitsha1:c6393039cad71006c1fdad8ff242c781b32f6cde",
+   "address": "sha256:0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/model.safetensors.index.json"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1388,
+   "hub_etag": "gitsha1:6e60770111df3372949e2c0d3554064a71b3268d",
+   "address": "sha256:7301e984bc6519e9af57510cc29556cdd35ba237ad279c67dc1aacf44986891a",
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/processor_config.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19989317,
+   "address": "sha256:56ca6598031f546fdcc96fe408ca07831404490b236b4b4c82c7e3e0f8bd8308",
+   "weights": true,
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 266628,
+   "hub_etag": "gitsha1:268421d139ad0b64ce619e40d95e98f27a9511cf",
+   "address": "sha256:dc88e315bf80251dcb36a9e571046c883818adb5122464e8a30d9d078605a6ec",
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x/resolve/bf4d21297db8c314cba50ba3a07ddec1b4f0049f/tokenizer_config.json"
+  }
+ ]
+}

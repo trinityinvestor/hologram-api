@@ -4,7 +4,7 @@
   "revision": "25b28d1db1dee872579b159b2768abfe34def778",
   "manifest": "blake3:6c7cbb33d60bccbf5188c56ae7303b6c092e9f783cdab5caf91ee91995f47cc7",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/gbuzhf/Qwen4-35B-A3B-UD-Q4_K_XL-abliterated-GGUF",
     "readme": "file:README.md@sha256:5f33b45120440e80969cea0f6ba23a25e7141226af023d78b9355c5cbf0e21fc"
@@ -57,12 +57,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 17,
+      "value": 18,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 67797,
+      "value": 93168,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

@@ -1,0 +1,176 @@
+{
+ "name": "Cyclade-AI/cyclade-1",
+ "substrate": "huggingface.co",
+ "revision": "a16ea2be47dc76605424c07e2ce679272a3ef4b0",
+ "manifest": "blake3:96d1653959e1a2b6979e5db4f4cdab33c3ec358d8c91ae5c092ae1a45d47592c",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 2495,
+   "hub_etag": "gitsha1:c0a91fbd20d8ba10b861e1a14d0aa7a49ad7e30b",
+   "address": "sha256:d5523f3c87933ae9058d991a20413a6b4f146ded0ab89be9f1e79aa805cc2bf8",
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:57bc88a15a0ee8266c259b2667e64608d3f7e292",
+   "address": "sha256:c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 2483,
+   "hub_etag": "gitsha1:95a11f43f292b702c6dbc066c152a96147d322c6",
+   "address": "sha256:826692671dd716121de47974ce95426b1c0ebf97dd9907bfa9d3710c92dd167e",
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 41131,
+   "hub_etag": "gitsha1:6e4c2fe7d32a88ad8c3c072a703591ad047e570d",
+   "address": "sha256:c2a53cd0dbee1593e4a3d6faef4744bd6941d31aa66ebd489b39922e666460bd",
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/README.md"
+  },
+  {
+   "path": "assets/01-hero-cyclade.png",
+   "size": 470372,
+   "address": "sha256:b25ad0cdf6cc97289067a1d3856db70209c927e35c5f84082782b3a9cea30713",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/01-hero-cyclade.png"
+  },
+  {
+   "path": "assets/02-realwebbench-score-vs-cost.png",
+   "size": 342183,
+   "address": "sha256:390c459d36e9ba48fd73a3c1797e1ce52087a734793dca3fc1b7d5d95bec3fed",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/02-realwebbench-score-vs-cost.png"
+  },
+  {
+   "path": "assets/03-online-mind2web-300.png",
+   "size": 400068,
+   "address": "sha256:91947bd6aaf9f0d9cf3ebd474772b3450931b1623fdaef17437f806e264aaac9",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/03-online-mind2web-300.png"
+  },
+  {
+   "path": "assets/04-security-anti-ipi-commit-gate.png",
+   "size": 479331,
+   "address": "sha256:a38f36617af82d325d522b12790ef224889d145e7b3e137204ac796a082f194c",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/04-security-anti-ipi-commit-gate.png"
+  },
+  {
+   "path": "assets/05-ablation-cyclade1-cpu.png",
+   "size": 461041,
+   "address": "sha256:d667b0b14b89d5cee7fe7316cce829aeff23395102f46a287c2b9141b3c837b6",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/05-ablation-cyclade1-cpu.png"
+  },
+  {
+   "path": "assets/06-webvoyager-150-cost.png",
+   "size": 431327,
+   "address": "sha256:811da181032eb909d39b7bd7e07ad6504752fb4d581173ffab40aa973532fcc1",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/06-webvoyager-150-cost.png"
+  },
+  {
+   "path": "assets/07-2d-to-1d-perception.png",
+   "size": 526675,
+   "address": "sha256:89c0d4e91f94089396e0c51f5f6a5161d48cd70b84291f8b5d7bef0d971be6bb",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/07-2d-to-1d-perception.png"
+  },
+  {
+   "path": "assets/08-webmcp-three-speeds.png",
+   "size": 460203,
+   "address": "sha256:2fff2018ae3ade2bee2b1a7dcfb000991743eadd7ccb33f0277bd0ef8eb34acf",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/08-webmcp-three-speeds.png"
+  },
+  {
+   "path": "assets/09-webtailbench-609.png",
+   "size": 501507,
+   "address": "sha256:9ba33166eb18379a87b3d3fa69fd467ec2daf1b702b82475e12f77eb7855046b",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/09-webtailbench-609.png"
+  },
+  {
+   "path": "assets/10-v10-to-v12-evolution.png",
+   "size": 388423,
+   "address": "sha256:bc97ac367e342fcc602068627a2944d39b0d048f6f61de7edf4b78f258f652a4",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/10-v10-to-v12-evolution.png"
+  },
+  {
+   "path": "assets/11-same-page-two-models.png",
+   "size": 576277,
+   "address": "sha256:96101f0e3825f527e8f70227b0d594d21434a7299c2d886b5b82bb1ee75b7986",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/11-same-page-two-models.png"
+  },
+  {
+   "path": "assets/cyclade-demo-60s.mp4",
+   "size": 11916601,
+   "address": "sha256:640f3202e1f3f2ca720d9973fbb64aa0b6d184f77c336235aaa0d7637b4521b0",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/cyclade-demo-60s.mp4"
+  },
+  {
+   "path": "assets/cyclade-demo.mp4",
+   "size": 41848143,
+   "address": "sha256:63854462d9a8e48eadc4a90bfe872322b41010d3b703da863adbd69d370e7962",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/assets/cyclade-demo.mp4"
+  },
+  {
+   "path": "config.json",
+   "size": 825,
+   "hub_etag": "gitsha1:e9c5c14327631f4aface56b16c4cecaf07cf6112",
+   "address": "sha256:200f823763979ed6112ceec6ecde62163ca608d556887ca76297100c3ebb6bac",
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/config.json"
+  },
+  {
+   "path": "cyclade-1-int8.onnx",
+   "size": 31132738,
+   "address": "sha256:f955ed86da7beebda9d4b045c9642aa721701b22315ac76e0eec554ebe8407b9",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/cyclade-1-int8.onnx"
+  },
+  {
+   "path": "icon_prototypes.json",
+   "size": 196042,
+   "hub_etag": "gitsha1:4f51447a0b0080e5aa12d4897d9486345bd0b45d",
+   "address": "sha256:6fd4b92d8b7b3858c8bdaf3eb5605edd8c2d61781c3b50f50c60f535937da87e",
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/icon_prototypes.json"
+  },
+  {
+   "path": "manifest.json",
+   "size": 992,
+   "hub_etag": "gitsha1:ba053a1b6f7b2a004e275b20e09e0851ef66046a",
+   "address": "sha256:81f9f289c54103d4dd25d56a8269bc1f071e6ca1bef3c4f6794a1652c41a3fea",
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/manifest.json"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 113622900,
+   "address": "sha256:19b4e1b8c5abfe2c4539e709b093feaf966c40ec09577cc123bae35eadd79d04",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/model.safetensors"
+  },
+  {
+   "path": "potion101_32k/potion101_32k.safetensors",
+   "size": 16777304,
+   "address": "sha256:59fe93c95a884a614c5213b97878f83161ab34df80c76f62d88b2b3ac0234a78",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/potion101_32k/potion101_32k.safetensors"
+  },
+  {
+   "path": "potion101_32k/potion101_vocab.json",
+   "size": 698415,
+   "address": "sha256:9e7090e382a75f85f7788f7644554924c31c234b387352be83439af935ac3a1c",
+   "weights": true,
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1/resolve/a16ea2be47dc76605424c07e2ce679272a3ef4b0/potion101_32k/potion101_vocab.json"
+  }
+ ]
+}

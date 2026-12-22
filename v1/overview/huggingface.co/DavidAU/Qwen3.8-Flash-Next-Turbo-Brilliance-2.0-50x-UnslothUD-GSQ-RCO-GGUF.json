@@ -4,7 +4,7 @@
   "revision": "ced0fbbe00313a1fd8fe23444f96fd09bd3dfab5",
   "manifest": "blake3:1143e90b7b0e34c2ebc73c6635a064fa033b33d857933c91b8bca48f0f5137a2",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/DavidAU/Qwen3.8-Flash-Next-Turbo-Brilliance-2.0-50x-UnslothUD-GSQ-RCO-GGUF",
     "readme": "file:README.md@sha256:624598eef97491d6e79861a7e9fa725a69826173fca6a20f3348916336bec7a6"
@@ -99,12 +99,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 53,
+      "value": 58,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 736330,
+      "value": 876233,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

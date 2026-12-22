@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mahiatlinux/LiquidLilly1",
+  "revision": "d59fd7bc58e20f0638081658316cad18f2fb51d5",
+  "manifest": "blake3:673b5f075f5ac1de9f7b3fdc79daea334b49dd200811167e73435432a66086dd",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mahiatlinux/LiquidLilly1",
+    "readme": "file:README.md@sha256:80d522cf1cddfacefc5f6acaafe86c72164e596ce83fcdc3f5930a054aa176c2"
+  },
+  "summary": {
+    "value": "I built LiquidLilly1 on a tiny budget, purely for fun. It’s my first shot at a full-duplex voice assistant, and version one is suuuper experimental.",
+    "source": "file:README.md@sha256:80d522cf1cddfacefc5f6acaafe86c72164e596ce83fcdc3f5930a054aa176c2"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "LiquidAI/LFM3-Audio-2B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

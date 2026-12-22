@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "PrimeIntellect/INTELLECT-4",
-  "revision": "443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57",
-  "manifest": "blake3:a211973ab21e8349891d74e0e13c9255d21db077240e442756e6a5ecc973d433",
+  "revision": "5f9288c42907ad605acc83963e5f5ad08d20b570",
+  "manifest": "blake3:51039666e199c320238e2f03c2c90cc5c7a212d8eb9b97142a0ef478195aaef4",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/PrimeIntellect/INTELLECT-4",
-    "readme": "file:README.md@sha256:31d1ee050ab4f73ce5828d889bf35a9768db17a8cecdd7904826b376edb193b3",
+    "readme": "file:README.md@sha256:dd8231e898d26216bd65068c0d7bc7f5baad67513568eed8474c475e8f8bdfd6",
     "config": "file:config.json@sha256:25bf95b8d6b0210125e054e86ac312a43c5c1d4ad136ae0d02de135632b2206c"
   },
   "summary": {
     "value": "INTELLECT-4 is a Mixture-of-Experts model with 284B total and 13B active parameters. We post-trained it from DeepSeek-V4-Flash-Base for long-running agentic work.",
-    "source": "file:README.md@sha256:31d1ee050ab4f73ce5828d889bf35a9768db17a8cecdd7904826b376edb193b3"
+    "source": "file:README.md@sha256:dd8231e898d26216bd65068c0d7bc7f5baad67513568eed8474c475e8f8bdfd6"
   },
   "glance": {
     "task": {
@@ -96,15 +96,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-19",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 72,
+      "value": 173,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 63,
+      "value": 1099,
       "source": "api:downloadsAllTime"
     }
   },
@@ -157,12 +157,14 @@
   "family": {
     "children": {
       "value": {
+        "Quantized": 4,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "quantized": 4,
         "finetune": 1
       },
       "source": "api:childrenModelCount"

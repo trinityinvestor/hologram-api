@@ -4,7 +4,7 @@
   "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
   "manifest": "blake3:f691dba552d9b16b74ecd0d3c318ff6a0bb2616c8eaf194f4711455482212376",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/gemma-4-E2B-it",
     "readme": "file:README.md@sha256:3e0608a6be80e3eb040a5aa6c76707809503deb85be6360184a118fb6156526c",
@@ -90,11 +90,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1204,
+      "value": 1225,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 26933637,
+      "value": 27432308,
       "source": "api:downloadsAllTime"
     }
   },
@@ -287,19 +287,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 294,
+        "Adapter": 310,
         "Merged": 5,
-        "Quantized": 539,
-        "Fine tuned": 587
+        "Quantized": 578,
+        "drafter": 5,
+        "Fine tuned": 603
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 294,
+        "adapter": 310,
         "merge": 5,
-        "quantized": 539,
-        "finetune": 587
+        "quantized": 578,
+        "drafter": 5,
+        "finetune": 603
       },
       "source": "api:childrenModelCount"
     }
@@ -331,8 +333,8 @@
       "count": 100,
       "top": [
         "makes-sense/keyboard",
-        "RioShiina/ImageGen",
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "RioShiina/ImageGen"
       ]
     },
     "source": "api:spaces"

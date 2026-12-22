@@ -1,0 +1,103 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "LiquidAI/LFM3-VL-2B-DFlash2-GGUF",
+  "revision": "029d22bdaef815fd6ec44e9a6b01521b947a1729",
+  "manifest": "blake3:1c6549aabafcb8a8a3452b5814f83b93c72ecf2852a9acf086dc05c34c6a8cff",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/LiquidAI/LFM3-VL-2B-DFlash2-GGUF",
+    "readme": "file:README.md@sha256:06fdcd9c214c9e28b5fc96b6226e3b74eb558486779b5a2d0cd81c7253c2f92e"
+  },
+  "summary": {
+    "value": "The LiquidAI/LFM3-VL-2B-DFlash2 speculative-decoding drafter as a GGUF, in llama.cpp's DFlash2 layout (general.architecture = dflash, --spec-type draft-dflash2). It is a drafter for LiquidAI/LFM3-VL-2B, not a model to run on its own.",
+    "source": "file:README.md@sha256:06fdcd9c214c9e28b5fc96b6226e3b74eb558486779b5a2d0cd81c7253c2f92e"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 338797824,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dflash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dflash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 128000,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LiquidAI/LFM3-VL-2B-DFlash2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-15",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.00514",
+        "title": "LFM3 Technical Report",
+        "first_author": "Mayank Agarwal",
+        "authors": 61,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

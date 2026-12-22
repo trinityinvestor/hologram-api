@@ -1,0 +1,72 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-GGUF-UD-Q4_K_XL",
+  "revision": "c1a1d7a740c2db0051c09a0d74841afcef6a0b9a",
+  "manifest": "blake3:faa8043844d3f95d698d37597b47b220ec010aad2bf7703196a9a5375eec32b6",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-GGUF-UD-Q4_K_XL",
+    "readme": "file:README.md@sha256:fb885fac097db800bd7680436e194847de01537366f6ef21dc53dad7bb4c45fc"
+  },
+  "summary": {
+    "value": "License: same as the source repository (LICENSE file included where provided). All credit to the original authors.",
+    "source": "file:README.md@sha256:fb885fac097db800bd7680436e194847de01537366f6ef21dc53dad7bb4c45fc"
+  },
+  "glance": {
+    "parameters": {
+      "value": 748494643824,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 41",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek41",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/DeepSeek-V4.1-Flash-1017-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 641,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

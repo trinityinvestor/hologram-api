@@ -4,7 +4,7 @@
   "revision": "9a341cd1b679d3efd23b46e847b01745a71ed792",
   "manifest": "blake3:ac7a32ecdb5c106c2a173d4fc74b0e109676c9f52bbe6a015831857fb011e841",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Hy-MT2-1.8B",
     "readme": "file:README.md@sha256:c81edecabcbf5c9f312680dd928485dd44830424986e42f450c52864babe5d81",
@@ -118,11 +118,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 472,
+      "value": 474,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 321259,
+      "value": 326114,
       "source": "api:downloadsAllTime"
     }
   },
@@ -165,7 +165,7 @@
       "value": {
         "Adapter": 5,
         "Quantized": 67,
-        "Fine tuned": 20
+        "Fine tuned": 22
       },
       "source": "api:childrenModelCount"
     },
@@ -173,7 +173,7 @@
       "value": {
         "adapter": 5,
         "quantized": 67,
-        "finetune": 20
+        "finetune": 22
       },
       "source": "api:childrenModelCount"
     }
@@ -204,9 +204,9 @@
     "value": {
       "count": 12,
       "top": [
+        "noxwano/Hy-MT2",
         "voxnexusai/voxnexus-mt-0.6b-demo",
-        "ginigen-ai/open-router-leaderboard",
-        "noxwano/Hy-MT2"
+        "playmak3r/HY-MT2-1.8B-GGUF"
       ]
     },
     "source": "api:spaces"

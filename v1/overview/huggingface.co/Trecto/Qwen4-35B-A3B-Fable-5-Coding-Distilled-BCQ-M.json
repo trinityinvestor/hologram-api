@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Trecto/Qwen4-35B-A3B-Fable-5-Coding-Distilled-BCQ-M",
-  "revision": "2374eef78073b498d6d43880e48c7ccff7522170",
-  "manifest": "blake3:69a2a0ccb7a9d7474ab26fe46ba14a4229bf01565cd5f164fab62f0f1567d4cc",
+  "revision": "5495fae158f0ee84c8d162dcdea26932b31eef0e",
+  "manifest": "blake3:e540876b66e35c96d53c17b5a103ef146357027843a679925505950387eb6bf5",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/Trecto/Qwen4-35B-A3B-Fable-5-Coding-Distilled-BCQ-M",
-    "readme": "file:README.md@sha256:a7eb3994148192d65d5acb3d4f8ab5660e31f83525f0744e2c35d5b9525b4079",
+    "readme": "file:README.md@sha256:271b38eaf960b31902ccb657edcadc0de195d41ec544cb2ec0ba215815cb9f9e",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
-    "value": "A BCQ-M quantization of banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF (revision d08636e8), a coding-distilled LoRA fine-tune of Qwen4-35B-A3B (see the author's card for details). All credit for the model goes to its author; this repo only changes the weight format.",
-    "source": "file:README.md@sha256:a7eb3994148192d65d5acb3d4f8ab5660e31f83525f0744e2c35d5b9525b4079"
+    "value": "A BCQ-M quantization (built from BF16, not GGUF) of banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF, a coding-distilled fine-tune of Qwen4-35B-A3B. All credit for the base model goes to its author.",
+    "source": "file:README.md@sha256:271b38eaf960b31902ccb657edcadc0de195d41ec544cb2ec0ba215815cb9f9e"
   },
   "glance": {
     "parameters": {
@@ -80,15 +80,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-17",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 0,
+      "value": 1,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 341,
       "source": "api:downloadsAllTime"
     }
   },

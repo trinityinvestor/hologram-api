@@ -1,0 +1,87 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mesmertech/mesm-tts",
+  "revision": "40a3b2aa25ac9f1eea64b7ecb1da39891590820e",
+  "manifest": "blake3:0ea091f459ed79445b1370003147ab7d65e603b6c3e8a54ac4a9569be7a1fd26",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mesmertech/mesm-tts",
+    "readme": "file:README.md@sha256:f20a5c977f238ed646b710ed7b506fc80c43b7742e25cf807d8ba5c12197a158",
+    "config": "file:config.json@sha256:71b96af95a78f3519e99501a936985bcd3804fd99a464316aceaf1378929f6b9"
+  },
+  "summary": {
+    "value": "Ten English text-to-speech voices, small enough to ship in a web page and fast enough to stream on one CPU core. No GPU, no server, and no onnxruntime in the browser: a tiny WebAssembly engine (pdn) runs them.",
+    "source": "file:README.md@sha256:f20a5c977f238ed646b710ed7b506fc80c43b7742e25cf807d8ba5c12197a158"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Mesm TTS",
+      "source": "file:config.json@sha256:71b96af95a78f3519e99501a936985bcd3804fd99a464316aceaf1378929f6b9#model_type"
+    },
+    "architecture_id": {
+      "value": "mesm-tts",
+      "source": "file:config.json@sha256:71b96af95a78f3519e99501a936985bcd3804fd99a464316aceaf1378929f6b9#model_type"
+    },
+    "library": {
+      "value": "onnx",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "gradium/phonon-31m-en"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-05",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 31,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 267,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

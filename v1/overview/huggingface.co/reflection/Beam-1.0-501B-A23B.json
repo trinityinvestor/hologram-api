@@ -4,7 +4,7 @@
   "revision": "12950ae640b48cbbe9b5bb7735bf197507d6383f",
   "manifest": "blake3:c44eb849bc988aac2931063373c2c5ec469d75770c7bcd838e99bc633a6150e3",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/reflection/Beam-1.0-501B-A23B",
     "readme": "file:README.md@sha256:c00eccb53302bb3266a82e7f465e855a938bc971c555648f58c698df4c4630ab",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 344,
+      "value": 353,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 28650,
+      "value": 31925,
       "source": "api:downloadsAllTime"
     }
   },
@@ -412,14 +412,14 @@
     "children": {
       "value": {
         "Quantized": 14,
-        "Fine tuned": 4
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 14,
-        "finetune": 4
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
     }
@@ -446,11 +446,6 @@
           "provider": "nebius",
           "status": "live",
           "task": "conversational"
-        },
-        {
-          "provider": "together",
-          "status": "live",
-          "task": "conversational"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -473,8 +468,8 @@
       "count": 66,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "reflection/iris",
-        "quantid/huggingface-official-benchmark-leaderboards"
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "VIDraft/ai-media"
       ]
     },
     "source": "api:spaces"

@@ -4,7 +4,7 @@
   "revision": "8472618112abcbd45acbcdc58436aff4233c23f7",
   "manifest": "blake3:3e7d57ce8d8e91bd19d9696b91871f59d0518f92b5a3894ee05714a8f23b1491",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.5-397B-A17B",
     "readme": "file:README.md@sha256:bda4b24e975f65ac677985306ddbad33362e65064637660654c8bb7dea7edf50",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1577,
+      "value": 1582,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6795883,
+      "value": 6821456,
       "source": "api:downloadsAllTime"
     }
   },
@@ -532,8 +532,9 @@
       "value": {
         "Adapter": 18,
         "Merged": 3,
-        "Quantized": 92,
-        "Fine tuned": 50
+        "Quantized": 91,
+        "drafter": 3,
+        "Fine tuned": 48
       },
       "source": "api:childrenModelCount"
     },
@@ -541,8 +542,9 @@
       "value": {
         "adapter": 18,
         "merge": 3,
-        "quantized": 92,
-        "finetune": 50
+        "quantized": 91,
+        "drafter": 3,
+        "finetune": 48
       },
       "source": "api:childrenModelCount"
     }
@@ -578,7 +580,7 @@
       "top": [
         "pliny-the-prompter/obliteratus",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "FineEnvs/RL-Explorer"
+        "OpenEvals/every-leaderboards"
       ]
     },
     "source": "api:spaces"

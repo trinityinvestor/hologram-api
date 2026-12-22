@@ -4,7 +4,7 @@
   "revision": "2508b2437e382c605eb0fc52b83f5545960f6b4a",
   "manifest": "blake3:48181d06f4abff54d75710ed99369240273a106d54adbbc9cf7284ebc342c386",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.5-35B-A3B",
     "readme": "file:README.md@sha256:a26f6904a39f7203b3a1f2abd9d9c33520f0ace7ca8499edc2368b43f2ef1a40",
@@ -95,11 +95,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1566,
+      "value": 1571,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 22757647,
+      "value": 22869186,
       "source": "api:downloadsAllTime"
     }
   },
@@ -147,6 +147,15 @@
   },
   "benchmarks": {
     "value": [
+      {
+        "dataset": "artemsnegirev/razvilka",
+        "task": "short_text",
+        "value": 89.6599,
+        "date": "2026-12-21T21:58:00.000Z",
+        "verified": false,
+        "source": "https://github.com/ai-forever/FRIDA/blob/eaceecb3c1ce679889a87e42dcbc277e3cd4f850/benchmarks/razvilka/results/qwen_35b/default.jsonl",
+        "notes": "Top-1 accuracy (%). 659/735 correct, 735/735 answered. Zero-shot JSON classification via OpenRouter, reasoning disabled. Endpoint qwen/qwen3.5-35b-a3b, exact weight revision unavailable."
+      },
       {
         "dataset": "KeepaceAI/MoveBench",
         "task": "overall",
@@ -350,19 +359,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 50,
+        "Adapter": 51,
         "Merged": 9,
-        "Quantized": 321,
-        "Fine tuned": 219
+        "Quantized": 320,
+        "drafter": 2,
+        "Fine tuned": 227
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 50,
+        "adapter": 51,
         "merge": 9,
-        "quantized": 321,
-        "finetune": 219
+        "quantized": 320,
+        "drafter": 2,
+        "finetune": 227
       },
       "source": "api:childrenModelCount"
     }
@@ -398,7 +409,7 @@
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
         "embedl/hfviewer",
-        "FINAL-Bench/all-bench-leaderboard"
+        "quaedra/best-local-llm-for-your-gpu"
       ]
     },
     "source": "api:spaces"

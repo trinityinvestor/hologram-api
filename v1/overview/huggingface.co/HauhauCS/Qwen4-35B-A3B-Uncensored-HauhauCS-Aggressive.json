@@ -1,0 +1,95 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive",
+  "revision": "24b9937426729653074b43afb11431b125d31e70",
+  "manifest": "blake3:9b580e8ab598444db37d3a7ee14b430df24db19dccd5a4224ca75848431e7767",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive",
+    "readme": "file:README.md@sha256:9c98de09274d4a8e8d4b554e375c592519a962013c9bef86a9a164050199e633"
+  },
+  "summary": {
+    "value": "Every GGUF keeps Qwen4's native MTP head, with Qwen's updated December MTP weights, for stock speculative decoding, and every quant carries the n-gram embedding table at Q80. Vision is included through the separate F16 projector.",
+    "source": "file:README.md@sha256:9c98de09274d4a8e8d4b554e375c592519a962013c9bef86a9a164050199e633"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 38,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

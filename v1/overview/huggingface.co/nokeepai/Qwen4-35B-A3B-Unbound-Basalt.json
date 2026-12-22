@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
-  "revision": "1bbe0c2ed955f321c3bf6708fb41ee9d9b907a62",
-  "manifest": "blake3:4fd645adc8b08722ff0d0c6be87fe2c50dbf72e87a907b01d1486737a2c71013",
+  "revision": "445376de1619eb0b7ee10474065b713c4a0f16e0",
+  "manifest": "blake3:756a15210e4f1b1c0cf670e7c9ab14e6926ac0040bd7670923ded992d8b67198",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
-    "readme": "file:README.md@sha256:7b318ac1d559ddb0d81b11cb4ed4eb3f7717b189eb10782dbbc9ec9944bf9804"
+    "readme": "file:README.md@sha256:7aa9d7c7047c34d23cc2032d7ba4a65bb8f726b6028b9f40a5772e9ddd083eb1"
   },
   "summary": {
-    "value": "Standalone Basalt NVIDIA Blackwell (sm120) release shipping both NVFP4 (32.02 GiB) and NVFP4-PLE-Q80 (41.56 GiB) packs — live verified 3/3 EN/DE/RU on both packs.",
-    "source": "file:README.md@sha256:7b318ac1d559ddb0d81b11cb4ed4eb3f7717b189eb10782dbbc9ec9944bf9804"
+    "value": "Standalone Basalt NVIDIA Blackwell (sm120) release shipping NVFP4 (32.02 GiB), NVFP4-PLE-Q80 (41.56 GiB), MXFP8 (46.08 GiB), and MXFP8-PLE-Q80 (55.62 GiB) packs — all 4 packs live-verified on Blackwell sm120.",
+    "source": "file:README.md@sha256:7aa9d7c7047c34d23cc2032d7ba4a65bb8f726b6028b9f40a5772e9ddd083eb1"
   },
   "glance": {
     "task": {
@@ -66,16 +66,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 386,
+      "value": 396,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 1078366,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

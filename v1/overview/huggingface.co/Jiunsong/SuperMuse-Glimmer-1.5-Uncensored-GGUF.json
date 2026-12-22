@@ -1,0 +1,107 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Jiunsong/SuperMuse-Glimmer-1.5-Uncensored-GGUF",
+  "revision": "f319d186c69fc5f1b1487cb3968480f4f8fff4d2",
+  "manifest": "blake3:f40111140351e86995b50aba032f0491b286b1b0923aa530689247f93d725ea4",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Jiunsong/SuperMuse-Glimmer-1.5-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:8bc4f31ebd1cb26e0f022a207c80228089c54b4eb5d6476f838a9f36ebe20285"
+  },
+  "summary": {
+    "value": "SuperMuse Glimmer 1.5 Uncensored is a post-trained version of Meta Muse Glimmer 1.5 30B by Jiunsong, trained on a single NVIDIA DGX Spark. It targets general English problem solving, Python, data transformations and tool use.",
+    "source": "file:README.md@sha256:8bc4f31ebd1cb26e0f022a207c80228089c54b4eb5d6476f838a9f36ebe20285"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Jiunsong/SuperMuse-Glimmer-1.5-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 19,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 5272,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "openai/gsm8k",
+      "google-research-datasets/mbpp",
+      "tasksource/bigbench"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

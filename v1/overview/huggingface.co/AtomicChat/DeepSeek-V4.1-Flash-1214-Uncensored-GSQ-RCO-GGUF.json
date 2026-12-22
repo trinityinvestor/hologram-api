@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-  "revision": "e16033bb865f15aa492b7ab4a8d97c23ed5d88a3",
-  "manifest": "blake3:a24cdf1faaed9ee4a80be24718571eb0ed3880b6f3e94304f1b37831cb350d2d",
+  "revision": "53ad6e0c5b747e9e882e6855289c1d16af5b6812",
+  "manifest": "blake3:e613c768730355e318e628b340585b92013fd8fdf0ac7c24b43c5a6d1fb0997e",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-22",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-    "readme": "file:README.md@sha256:5cdeced96b06d673550534de3167d3da76966b3b9d79806e32f6f23b4c6637af"
+    "readme": "file:README.md@sha256:82b641b7c86778806846e34075c2fe0e7d6a15d58a433a259387694d9f1460cc"
   },
   "summary": {
     "value": "All six builds have the edit baked in. Download the seven matching shards for one build and open the first shard.",
-    "source": "file:README.md@sha256:5cdeced96b06d673550534de3167d3da76966b3b9d79806e32f6f23b4c6637af"
+    "source": "file:README.md@sha256:82b641b7c86778806846e34075c2fe0e7d6a15d58a433a259387694d9f1460cc"
   },
   "glance": {
     "task": {
@@ -73,23 +73,39 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-15",
+      "value": "2026-12-21",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 320,
+      "value": 741,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 20800,
+      "value": 614641,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 4,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Sergidev/deepseek-v41-uncensored-chat",
+        "Sergidev/deepseek-v41-flash-uncensored"
       ]
     },
     "source": "api:spaces"

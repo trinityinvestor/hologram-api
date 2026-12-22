@@ -1,0 +1,147 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Linkup-Platform/linkup-racine-late",
+  "revision": "2a434c92408d14db65a0d9071fa491d88d928d86",
+  "manifest": "blake3:b0739f14609596af472f61cd30a95f5d4d51ec47bc064be47423d797efb90377",
+  "addressed": true,
+  "generated": "2026-12-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Linkup-Platform/linkup-racine-late",
+    "readme": "file:README.md@sha256:7f2b4e60bcf07c9799778e97b6379df297af214b819fa1b34e1b056a930a2c7b",
+    "config": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4"
+  },
+  "summary": {
+    "value": "Unlike most retrievers that fine-tune an off-the-shelf BERT/ModernBERT checkpoint, Racine is a new encoder backbone trained from scratch with a dedicated, more efficient BM25-normalized tokenizer:",
+    "source": "file:README.md@sha256:7f2b4e60bcf07c9799778e97b6379df297af214b819fa1b34e1b056a930a2c7b"
+  },
+  "glance": {
+    "task": {
+      "value": "Embeddings",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 149015808,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Modernbert",
+      "source": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4#model_type"
+    },
+    "architecture_id": {
+      "value": "modernbert",
+      "source": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4#model_type"
+    },
+    "context": {
+      "value": 8192,
+      "source": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "sentence-transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Linkup-Platform/linkup-racine-late-pretrain"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-10",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 22,
+      "source": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4#num_attention_heads"
+    },
+    "vocab": {
+      "value": 50370,
+      "source": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4#vocab_size"
+    },
+    "context": {
+      "value": 8192,
+      "source": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:352c31c0c77b0d0922ced636bccc85e6fa59e3b81e784185ecdc6711ffece5f4#tie_word_embeddings"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.31336",
+        "title": "Design Debt in Neural Retrieval: Encoders Should Read Like BM25",
+        "first_author": "Pierre Erbacher",
+        "authors": 5,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "Linkup-Platform/racine-fine-tuning-filtered"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}
