@@ -4,7 +4,7 @@
   "revision": "b2ba2a33a33b9885ec2795ad418bcf54735499d1",
   "manifest": "blake3:7f8d657fe6f6a61a271af822c3ac7c76d446623836cd96f909a03e238dd5e298",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
     "readme": "file:README.md@sha256:669e0723c9d9442d5c0bbebcd984819373ea58015104c531161176523eb65d67",
@@ -95,11 +95,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 516,
+      "value": 504,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 121141,
+      "value": 148106,
       "source": "api:downloadsAllTime"
     }
   },
@@ -152,6 +152,7 @@
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Merged": 3,
         "Quantized": 4,
         "Fine tuned": 5
@@ -160,6 +161,7 @@
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "merge": 3,
         "quantized": 4,
         "finetune": 5

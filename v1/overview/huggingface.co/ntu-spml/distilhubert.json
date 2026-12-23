@@ -1,0 +1,161 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ntu-spml/distilhubert",
+  "revision": "fa87d96265d6b7af66e112faff6ff44df419cec9",
+  "manifest": "blake3:c748d1bc54cb4fb56bc0824f168091c349cf118aec6621354c41a9819766e339",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ntu-spml/distilhubert",
+    "readme": "file:README.md@sha256:66d58120d6c4456a3bc9aa82f96187174d5a49e9ad79b4702477059a44c94901",
+    "config": "file:config.json@sha256:0427043d1c4c8d58298d2050420a0c2ce85c8b92ec3865eaecc62c3fc5a97006"
+  },
+  "summary": {
+    "value": "The base model pretrained on 16kHz sampled speech audio. When using the model make sure that your speech input is also sampled at 16Khz.",
+    "source": "file:README.md@sha256:66d58120d6c4456a3bc9aa82f96187174d5a49e9ad79b4702477059a44c94901"
+  },
+  "glance": {
+    "task": {
+      "value": "Embeddings",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 23491968,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Hubert",
+      "source": "file:config.json@sha256:0427043d1c4c8d58298d2050420a0c2ce85c8b92ec3865eaecc62c3fc5a97006#model_type"
+    },
+    "architecture_id": {
+      "value": "hubert",
+      "source": "file:config.json@sha256:0427043d1c4c8d58298d2050420a0c2ce85c8b92ec3865eaecc62c3fc5a97006#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2022-03-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2023-07-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 37,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 8637134,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 2,
+      "source": "file:config.json@sha256:0427043d1c4c8d58298d2050420a0c2ce85c8b92ec3865eaecc62c3fc5a97006#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:0427043d1c4c8d58298d2050420a0c2ce85c8b92ec3865eaecc62c3fc5a97006#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:0427043d1c4c8d58298d2050420a0c2ce85c8b92ec3865eaecc62c3fc5a97006#num_attention_heads"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 2,
+        "Quantized": 3,
+        "Fine tuned": 592
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 2,
+        "quantized": 3,
+        "finetune": 592
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2110.01900",
+        "title": "DistilHuBERT: Speech Representation Learning by Layer-wise Distillation of Hidden-unit BERT",
+        "first_author": "Heng-Jui Chang",
+        "authors": 3,
+        "year": "2021"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "librispeech_asr"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 9,
+      "top": [
+        "ardneebwar/music-genre-classifier",
+        "smpol/music-genre-classifier",
+        "waidhoferj/dance-classifier"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

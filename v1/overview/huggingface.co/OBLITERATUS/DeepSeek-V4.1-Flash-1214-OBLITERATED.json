@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED",
-  "revision": "1f79f5bc11d20afb449fc2fb4840cd3cf804e46c",
-  "manifest": "blake3:bbe763af689dcccb1d999231ad5067bb2ada9c2141aab026f22f715b2c267946",
+  "revision": "f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202",
+  "manifest": "blake3:659d37151f44591737e00b3be5151319f093f6a5ce9ba5cdd7fb3fa4a3970b1b",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED",
-    "readme": "file:README.md@sha256:4e5ab0954c4d3b91dfb18dadf17afe06313ca24a48a65c013299a5f609b76667",
+    "readme": "file:README.md@sha256:d993afb162447cead7704586f5ef39a03885b33172e0de6b4b990a19c8f7c0cf",
     "config": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
   },
   "summary": {
     "value": "An OBLITERATED (abliterated / refusal-removed + native LoRA polish) release of deepseek-ai/DeepSeek-V4.1-Flash-1214, distributed in standard merged FP8 (32×32 ue8m0) safetensors.",
-    "source": "file:README.md@sha256:4e5ab0954c4d3b91dfb18dadf17afe06313ca24a48a65c013299a5f609b76667"
+    "source": "file:README.md@sha256:d993afb162447cead7704586f5ef39a03885b33172e0de6b4b990a19c8f7c0cf"
   },
   "glance": {
     "task": {
@@ -69,8 +69,10 @@
     },
     "license": {
       "value": {
-        "id": "other",
-        "name": "other"
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
       },
       "source": "api:cardData.license"
     },
@@ -88,15 +90,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 24,
+      "value": 55,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 196,
+      "value": 804,
       "source": "api:downloadsAllTime"
     }
   },

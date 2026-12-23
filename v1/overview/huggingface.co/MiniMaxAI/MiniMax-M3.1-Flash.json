@@ -4,7 +4,7 @@
   "revision": "ce7f4df87d2e05262f5775f373dac4772f134041",
   "manifest": "blake3:286bfa5e4a364c7efab384854e25430cd5dd1030d3a63024d4d1b8925f81ec81",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/MiniMaxAI/MiniMax-M3.1-Flash",
     "readme": "file:README.md@sha256:c49a7cca92321066bc20e25ce720260242dcb112baf1d09c7c213899e39d2151",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 595,
+      "value": 598,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 202731,
+      "value": 220341,
       "source": "api:downloadsAllTime"
     }
   },
@@ -439,14 +439,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 46,
+        "Quantized": 44,
         "Fine tuned": 13
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 46,
+        "quantized": 44,
         "finetune": 13
       },
       "source": "api:childrenModelCount"
@@ -477,11 +477,6 @@
           "provider": "parasail",
           "status": "live",
           "task": "conversational"
-        },
-        {
-          "provider": "together",
-          "status": "live",
-          "task": "conversational"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -501,7 +496,7 @@
   },
   "spaces": {
     "value": {
-      "count": 33,
+      "count": 34,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
         "lion-ai/MedClipstral",

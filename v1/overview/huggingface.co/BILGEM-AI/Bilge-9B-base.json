@@ -1,16 +1,16 @@
 {
   "format": "hologram.overview/v1",
   "name": "BILGEM-AI/Bilge-9B-base",
-  "revision": "80a1afcddd45b33cebad7924d3233316d33dde88",
+  "revision": "e7579703dd60b6ad3b97630560cc4840f7ba755b",
   "addressed": false,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/BILGEM-AI/Bilge-9B-base",
-    "readme": "file:README.md@sha256:c95fde7eeae9dd4875006b35f105e8607f462820d018e3ab30611c9aa100abc1"
+    "readme": "file:README.md@sha256:8574634bfb2e00b8e6e914113da070af33615af97715b82f7441abaf682d7322"
   },
   "summary": {
     "value": "Bilge-9B-Base is a foundation model trained from scratch using Turkish, English, Math and Code data.",
-    "source": "file:README.md@sha256:c95fde7eeae9dd4875006b35f105e8607f462820d018e3ab30611c9aa100abc1"
+    "source": "file:README.md@sha256:8574634bfb2e00b8e6e914113da070af33615af97715b82f7441abaf682d7322"
   },
   "glance": {
     "task": {
@@ -72,32 +72,32 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-11",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 784,
+      "value": 794,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 9618,
+      "value": 10092,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 26,
+        "Adapter": 29,
         "Quantized": 74,
-        "Fine tuned": 39
+        "Fine tuned": 40
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 26,
+        "adapter": 29,
         "quantized": 74,
-        "finetune": 39
+        "finetune": 40
       },
       "source": "api:childrenModelCount"
     }
@@ -116,9 +116,9 @@
     "value": {
       "count": 11,
       "top": [
-        "VIDraft/AI-Model-Market",
         "fatih-can/vibebench-tr",
-        "merterbak/Kivilcim-Bilge-9B-Instruct-TR"
+        "merterbak/Kivilcim-Bilge-9B-Instruct-TR",
+        "tamerkanak/sadece-tamamlar-sohbet-etmez"
       ]
     },
     "source": "api:spaces"

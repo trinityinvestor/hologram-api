@@ -1,0 +1,102 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "bgub/pokka",
+  "revision": "b446ce463298e0b45565b8885c6ab5d74b5e141e",
+  "manifest": "blake3:866b19f7866c5ca94ffc6ca38386177ca86a711487d0d20309c09b6bead90ece",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/bgub/pokka",
+    "readme": "file:README.md@sha256:01e6686cc9797764ae3b7bc81c63ae2ea488df407b7548ee3d403e1655fc313e"
+  },
+  "summary": {
+    "value": "Pokka is a compact, fast, streaming multilingual text-to-speech family covering 25 languages with zero-shot voice cloning and 40 built-in studio voices, powered by a single unified Rust runtime (native Metal, WebGPU, CPU SIMD, and browser WASM — zero PyTorch or MLX inference dependency).",
+    "source": "file:README.md@sha256:01e6686cc9797764ae3b7bc81c63ae2ea488df407b7548ee3d403e1655fc313e"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "pokka",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "ru",
+        "ar",
+        "zh",
+        "ja",
+        "ko",
+        "hi",
+        "cs",
+        "uk",
+        "fa",
+        "tr",
+        "id",
+        "pl",
+        "nl",
+        "vi",
+        "yue",
+        "sv",
+        "ur",
+        "th",
+        "bn"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-11",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 22,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "bgub/pokka-tts"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

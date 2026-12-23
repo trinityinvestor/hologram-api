@@ -1,19 +1,35 @@
 {
   "format": "hologram.overview/v1",
   "name": "Comfy-Org/Comfy-Tatami",
-  "revision": "a7ebbdc4d2d4374b4823a2b07a563cfc7be071c1",
-  "manifest": "blake3:2f14cd3e9571b64e3577928b63a12c8f9fb396948201e2ea49a042eea20448d1",
+  "revision": "d80a590524a01086eb7b2dd6af3bdcbc0a3dd085",
+  "manifest": "blake3:5ddfba441ed188f78907fb8b201a306b8f9e404a4a09da72f3157b221ccadd35",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/Comfy-Org/Comfy-Tatami",
-    "readme": "file:README.md@sha256:34b82ce5410cdf3f8a9be48014e3a53a87e25fec6c72db0c58d9e6c92157e8f8"
+    "readme": "file:README.md@sha256:ade8f95fd81889e3c72484fe7a29a1063838512772507a2df4c4c273a2661fe2"
   },
   "summary": {
     "value": "Comfy Tatami turns a texture image into PBR material maps: basecolor, normal, height, roughness, and ambient occlusion. It is a set of five LoRAs, one per map.",
-    "source": "file:README.md@sha256:34b82ce5410cdf3f8a9be48014e3a53a87e25fec6c72db0c58d9e6c92157e8f8"
+    "source": "file:README.md@sha256:ade8f95fd81889e3c72484fe7a29a1063838512772507a2df4c4c273a2661fe2"
   },
   "glance": {
+    "task": {
+      "value": "Image to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "library": {
       "value": "diffusion-single-file",
       "source": "api:library_name"
@@ -41,16 +57,25 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-17",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 46,
+      "value": 367,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 109,
+      "value": 597470,
       "source": "api:downloadsAllTime"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

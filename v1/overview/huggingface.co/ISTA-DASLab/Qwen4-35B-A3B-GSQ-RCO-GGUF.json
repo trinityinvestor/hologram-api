@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-  "revision": "38e9fe264223145a2c0b52e77d569da0a1161e9f",
-  "manifest": "blake3:84c2b389372dca99fa0fac4442a2dcb6cefb1bea5f57d22fcc9513e9231bae68",
+  "revision": "5b8788d17dd22efd7ba0b78c05ac2d02ce35a121",
+  "manifest": "blake3:f7ef8e8df13a4f56a95ddeda9df36252469dce85a986cfc79b2732f001f62d60",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "readme": "file:README.md@sha256:7cce5e9e9fb5461c0ce09dd9c3965ba1772e27f9f434b2c6373db2bffc6cd6be"
+    "readme": "file:README.md@sha256:9170a05a42b8432c30020927d16fe036a7b074470ae442cb94fcdf5ba2ec566c"
   },
   "summary": {
     "value": "Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO.",
-    "source": "file:README.md@sha256:7cce5e9e9fb5461c0ce09dd9c3965ba1772e27f9f434b2c6373db2bffc6cd6be"
+    "source": "file:README.md@sha256:9170a05a42b8432c30020927d16fe036a7b074470ae442cb94fcdf5ba2ec566c"
   },
   "glance": {
     "task": {
@@ -66,33 +66,33 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2323,
+      "value": 2688,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5044120,
+      "value": 6607911,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 3,
-        "Merged": 7,
-        "Quantized": 41,
+        "Adapter": 4,
+        "Merged": 8,
+        "Quantized": 49,
         "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 3,
-        "merge": 7,
-        "quantized": 41,
+        "adapter": 4,
+        "merge": 8,
+        "quantized": 49,
         "finetune": 7
       },
       "source": "api:childrenModelCount"
@@ -119,11 +119,11 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 6,
       "top": [
         "VIDraft/AI-Model-Market",
-        "joshuaswarren/local-llm-benchmark-explorer",
-        "felirami/qwen4-35b-a3b-halo"
+        "xleontr/model-kiyaslama-panosu",
+        "joshuaswarren/local-llm-benchmark-explorer"
       ]
     },
     "source": "api:spaces"

@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "nokeepai/Qwen4-35B-A3B-Unbound",
-  "revision": "c1648b6018a0aa7092f66e0ff8f485aea0c5adb2",
-  "manifest": "blake3:3a5165d65ca446c60c597b1a2a05a054d94fbc49a4be2d66f5df310678c04ed6",
+  "revision": "3aaa02a2a26c3e6947b9dfb32b15f5d08ade9e87",
+  "manifest": "blake3:11fd7e8249f259b7351ea613c5f5d93cb928a267db14cf4a41cc93dfa85f579d",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/Qwen4-35B-A3B-Unbound",
-    "readme": "file:README.md@sha256:9dce5a2f5a76d61bfe23c9fc117ea814e349083850823f3e1ed1b5363a239ff1",
+    "readme": "file:README.md@sha256:5e92c2b50fe11fed0b34ad674b65ff5eba7df6b928975970df296b25de5a5234",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
     "value": "Uncensored Qwen4-35B-A3B — 94.0% unboundBench v3 willingness (2.4% refusal vs 37.0% Stock), 95% BFCL (+7 pp vs Stock), 83.3% GPQA, 98% GSM8K, 44/90 LiveCodeBench, 40/40 RULER 32K, and 0 CJK leaks — standalone full weights across 9 public formats.",
-    "source": "file:README.md@sha256:9dce5a2f5a76d61bfe23c9fc117ea814e349083850823f3e1ed1b5363a239ff1"
+    "source": "file:README.md@sha256:5e92c2b50fe11fed0b34ad674b65ff5eba7df6b928975970df296b25de5a5234"
   },
   "glance": {
     "task": {
@@ -103,11 +103,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 495,
+      "value": 503,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7632,
+      "value": 8182,
       "source": "api:downloadsAllTime"
     }
   },
@@ -158,8 +158,8 @@
       "value": {
         "Adapter": 1,
         "Merged": 5,
-        "Quantized": 87,
-        "Fine tuned": 7
+        "Quantized": 93,
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
@@ -167,8 +167,8 @@
       "value": {
         "adapter": 1,
         "merge": 5,
-        "quantized": 87,
-        "finetune": 7
+        "quantized": 93,
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
     }
@@ -182,5 +182,14 @@
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "flashvenom/about-me"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

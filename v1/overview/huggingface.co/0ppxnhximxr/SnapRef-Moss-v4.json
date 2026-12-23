@@ -1,0 +1,81 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "0ppxnhximxr/SnapRef-Moss-v4",
+  "revision": "05ca53f158e86d431da232d251ebda0e8f11b16b",
+  "manifest": "blake3:1430cf9c9f3f34fdd963e05f984902dd51cb6cf4371c840033951fd90930910c",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/0ppxnhximxr/SnapRef-Moss-v4",
+    "readme": "file:README.md@sha256:0253e13aa64300f9000ed99db1c5ceb56119d94723cf0988cf28a5d4a2b31132"
+  },
+  "summary": {
+    "value": "Keep a character across scenes, cast a group, or borrow the look of a second picture. SnapRef Moss is a reference adapter for MOSS-Image Base.",
+    "source": "file:README.md@sha256:0253e13aa64300f9000ed99db1c5ceb56119d94723cf0988cf28a5d4a2b31132"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "diffusion-single-file",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "OpenMOSS-Team/MOSS-Image-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 36,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "0ppxnhximxr/snapref-moss-v4"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

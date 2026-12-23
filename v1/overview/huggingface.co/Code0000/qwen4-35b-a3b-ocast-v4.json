@@ -4,7 +4,7 @@
   "revision": "685bcb112245973814c7fb4c805d9bc70235ceff",
   "manifest": "blake3:44b439d8d00da63228ee532abc5aab5a4e7574eeef4f7036cc4ee566c319f03c",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/Code0000/qwen4-35b-a3b-ocast-v4",
     "readme": "file:README.md@sha256:cf4e096b721a192f990337e2a9bf7ab64d9d416bd41f0044683e454d0ad54fed"
@@ -29,6 +29,10 @@
     "format": {
       "value": "GGUF",
       "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "radiance",
+      "source": "api:library_name"
     },
     "license": {
       "value": {
@@ -57,11 +61,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 5,
+      "value": 6,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 180,
+      "value": 320,
       "source": "api:downloadsAllTime"
     }
   },

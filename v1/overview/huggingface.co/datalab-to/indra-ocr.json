@@ -4,7 +4,7 @@
   "revision": "bd02167fdf2005a19962cc15188f8496a2c87d3b",
   "manifest": "blake3:4776cfb2a9f6ca2480319a194379ae0dce8a3b0d73853f03d85bf91eed294bad",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/datalab-to/indra-ocr",
     "readme": "file:README.md@sha256:3c4940ddedbd61b948bfa2a91fa4ae95f014554cd82fda89cc7f37234ce515d0",
@@ -71,11 +71,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 530,
+      "value": 536,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 15014,
+      "value": 16760,
       "source": "api:downloadsAllTime"
     }
   },
@@ -116,6 +116,51 @@
         "verified": false,
         "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
         "notes": "omni-parse-bench 1.10.6; rows of results.parquet where system = 'Indra OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "headline_v1_1",
+        "value": 68.28,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Indra OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 74.06,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Indra OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 64.32,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Indra OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "layout_v1_1",
+        "value": 66.46,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Indra OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 24.29,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Indra OCR'"
       }
     ],
     "source": "api:evalResults"
@@ -124,25 +169,25 @@
     "children": {
       "value": {
         "Quantized": 9,
-        "Fine tuned": 2
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 9,
-        "finetune": 2
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 8,
+      "count": 9,
       "top": [
         "finebooks/bhl-ocr-leaderboard",
-        "fusorlabs/indra-ocr-wasm",
-        "datalab-to/indra-ocr"
+        "datalab-to/indra-ocr",
+        "finanfa-tech/finanfa-ocr"
       ]
     },
     "source": "api:spaces"

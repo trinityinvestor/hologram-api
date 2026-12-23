@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Comfy-Org/MiniMax-H3",
-  "revision": "4b53a35191437de05370da548e59aeabe2a5a09a",
-  "manifest": "blake3:2bd5d163170d820bc563a0517b60252e839e932cc46f814b683adb9319f9b826",
+  "revision": "7361244d1a5a44bb6d1b3e72b9b2fe3d7bba968e",
+  "manifest": "blake3:791f7e7d5c336a6f0a06585de792184917f59b1ffa6b92f9a94534b938cea057",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/Comfy-Org/MiniMax-H3",
-    "readme": "file:README.md@sha256:7bcfde0239294cf48a2a49c6cc70c4f513dd406634b259de89eaef6a434322bb"
+    "readme": "file:README.md@sha256:78849bf9182c156785d87d09e892787136f2e98df35fad8868481ea581a220af"
   },
   "summary": {
     "value": "For diffusion models prefer int8convrot if you are able to use pytorch with cu130.",
-    "source": "file:README.md@sha256:7bcfde0239294cf48a2a49c6cc70c4f513dd406634b259de89eaef6a434322bb"
+    "source": "file:README.md@sha256:78849bf9182c156785d87d09e892787136f2e98df35fad8868481ea581a220af"
   },
   "glance": {
     "library": {
@@ -39,34 +39,34 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-15",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2852,
+      "value": 2866,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 130248026,
+      "value": 138867325,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 62,
+        "Adapter": 63,
         "Merged": 12,
-        "Quantized": 16,
-        "Fine tuned": 35
+        "Quantized": 17,
+        "Fine tuned": 36
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 62,
+        "adapter": 63,
         "merge": 12,
-        "quantized": 16,
-        "finetune": 35
+        "quantized": 17,
+        "finetune": 36
       },
       "source": "api:childrenModelCount"
     }
@@ -75,9 +75,9 @@
     "value": {
       "count": 100,
       "top": [
-        "Jojocodex/minimax-h3-spatial-physics-lora",
-        "RioShiina/MiniMax-H3",
-        "embedl/hfviewer"
+        "embedl/hfviewer",
+        "cxrmoon/h3-turbo-wank3r",
+        "signsur4739379373/Image-Editor"
       ]
     },
     "source": "api:spaces"

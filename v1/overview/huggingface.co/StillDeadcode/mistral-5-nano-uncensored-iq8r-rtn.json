@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "StillDeadcode/mistral-5-nano-uncensored-iq8r-rtn",
+  "revision": "c5070fdd8c1d241c683a03228376c6c7dee111ca",
+  "addressed": false,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/StillDeadcode/mistral-5-nano-uncensored-iq8r-rtn",
+    "readme": "file:README.md@sha256:12cabe8c83e9861e20616987b79ff061937f965ece34ac3691799102b8831ece"
+  },
+  "summary": {
+    "value": "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored (Mistral 5 Nano 95B-A7B with its refusal direction abliterated, built via the verified byte-identical sidecar Plus-Ten/Mistral-5-Nano-Uncensored-Sidecar) converted into a single .rad container for the radiance inference engine (2.11.0+, AMD RDNA4 / ROCm) using…",
+    "source": "file:README.md@sha256:12cabe8c83e9861e20616987b79ff061937f965ece34ac3691799102b8831ece"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "radiance",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 19,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

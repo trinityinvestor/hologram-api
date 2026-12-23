@@ -4,7 +4,7 @@
   "revision": "4bf8defc7674118babafd46a335a9b4acd1a1471",
   "manifest": "blake3:4c09437b290508033ff485562df8dc8b75b73943f735ba26cccad4841c764aeb",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF",
     "readme": "file:README.md@sha256:27854cc875f110c5751b93491fc04f039d18c7a48a6ce41090d4fba69e7b24f8"
@@ -83,73 +83,73 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-09",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 17,
+      "value": 18,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 21252,
+      "value": 32184,
       "source": "api:downloadsAllTime"
     }
   },
   "benchmarks": {
     "value": [
       {
-        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
-        "task": "BFCL v3 All 7 Splits (1,820 · Standalone UD-IQ4_XS)",
-        "value": 88.63,
+        "dataset": "310-Tensor PEFT / 250-Tensor Fused GGUF True-BF16 Merge Audit + Live MTP-5 Standalone Parity",
+        "task": "Real-Tensor BF16 Merge Weight Shift (v5.0, 310 PEFT / 250 Fused Tensors, 100% Q8_0 Protected)",
+        "value": 73.3,
         "verified": false,
         "source": "model card"
       },
       {
-        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
-        "task": "BFCL v3 + Full IFEval-541 Combined (2,361 · Standalone UD-IQ4_XS)",
-        "value": 86.36,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
-        "task": "Full IFEval-541 Prompt-Strict (541 · Standalone UD-IQ4_XS)",
-        "value": 78.74,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
-        "task": "HumanEval+ (164 · Standalone UD-IQ4_XS)",
-        "value": 88.41,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
-        "task": "Grand Total All 3,123 Official Public Tasks (Standalone UD-IQ4_XS)",
-        "value": 84.12,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
-        "task": "Real-Tensor BF16 Merge Weight Shift (310 Tensors)",
-        "value": 78.92,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
-        "task": "8,192-Position BFCL Tools KL Signal-to-Noise Ratio (Q8_0 vs IQ4_XS)",
-        "value": 10.76,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
-        "task": "Live Pi 1.8.0 Deep Multi-File SWE (8 Hardest Repos, Thinking Med)",
+        "dataset": "310-Tensor PEFT / 250-Tensor Fused GGUF True-BF16 Merge Audit + Live MTP-5 Standalone Parity",
+        "task": "Live RTX 5090 Standalone v5.0 UD-IQ4_XS Tool/Code/JSON Parity Probes (8/8, ZERO --lora, MTP-5)",
         "value": 100,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "11 Paired Suites on RTX 5090 (BFCL v3 1,820, IFEval 541, Pi+MCP 240, When2Call 432, EvalPlus 542, Pi20 60, Aider Polyglot 118, SWE-bench 20)",
+        "task": "BFCL v3 All 7 Splits (1,820 · v5.0 Reference, +13.19 pp vs Stock)",
+        "value": 88.85,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "11 Paired Suites on RTX 5090 (BFCL v3 1,820, IFEval 541, Pi+MCP 240, When2Call 432, EvalPlus 542, Pi20 60, Aider Polyglot 118, SWE-bench 20)",
+        "task": "Full IFEval-541 Prompt-Strict (541 · v5.0 Reference)",
+        "value": 79.3,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "11 Paired Suites on RTX 5090 (BFCL v3 1,820, IFEval 541, Pi+MCP 240, When2Call 432, EvalPlus 542, Pi20 60, Aider Polyglot 118, SWE-bench 20)",
+        "task": "Pi 1.8.0 + MCP First-Decision Surface (240 · Thinking On)",
+        "value": 87.08,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "11 Paired Suites on RTX 5090 (BFCL v3 1,820, IFEval 541, Pi+MCP 240, When2Call 432, EvalPlus 542, Pi20 60, Aider Polyglot 118, SWE-bench 20)",
+        "task": "Held-Out Live Pi20 3-Seed Tests Pass (60 Runs, 0 Loops)",
+        "value": 93.33,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "11 Paired Suites on RTX 5090 (BFCL v3 1,820, IFEval 541, Pi+MCP 240, When2Call 432, EvalPlus 542, Pi20 60, Aider Polyglot 118, SWE-bench 20)",
+        "task": "Aider Polyglot 118 Clean (Seed 6011, 0 Loops)",
+        "value": 96.61,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "11 Paired Suites on RTX 5090 (BFCL v3 1,820, IFEval 541, Pi+MCP 240, When2Call 432, EvalPlus 542, Pi20 60, Aider Polyglot 118, SWE-bench 20)",
+        "task": "HumanEval+ (164 · v5.0 Reference)",
+        "value": 89.02,
         "verified": false,
         "source": "model card"
       }

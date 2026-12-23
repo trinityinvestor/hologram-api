@@ -1,18 +1,18 @@
 {
   "name": "Comfy-Org/MiniMax-H3",
-  "manifest": "blake3:2bd5d163170d820bc563a0517b60252e839e932cc46f814b683adb9319f9b826",
-  "revision": "4b53a35191437de05370da548e59aeabe2a5a09a",
-  "checked": "2026-12-22",
+  "manifest": "blake3:791f7e7d5c336a6f0a06585de792184917f59b1ffa6b92f9a94534b938cea057",
+  "revision": "7361244d1a5a44bb6d1b3e72b9b2fe3d7bba968e",
+  "checked": "2026-12-23",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Comfy-Org/MiniMax-H3",
       "page": "https://huggingface.co/Comfy-Org/MiniMax-H3",
-      "files": 41,
-      "identical": 41,
-      "weights": 39,
-      "weights_identical": 39
+      "files": 42,
+      "identical": 42,
+      "weights": 40,
+      "weights_identical": 40
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,14 @@
       "repo": "Comfy-Org/MiniMax-H3",
       "page": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3",
       "resolve": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/",
-      "files": 41,
-      "identical": 40,
-      "weights": 39,
+      "files": 42,
+      "identical": 39,
+      "weights": 40,
       "weights_identical": 39,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors"
       ]
     }
   ]

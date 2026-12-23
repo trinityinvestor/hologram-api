@@ -1,0 +1,2185 @@
+{
+ "name": "nerkyor/Qwen4-35B-A3B-Agentic387",
+ "substrate": "huggingface.co",
+ "revision": "9990a2fa480e504f6d139f1c5685a1bca15d00b0",
+ "manifest": "blake3:f0f5cb5a9e050587897ecfec450ba4aad62612ac6bab1748f567af6189fdb05d",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 2240,
+   "hub_etag": "gitsha1:58de8576a9a732426e133b195a9cee4a23b511f9",
+   "address": "sha256:d333ed932ac9158ce640960f3987f284068db460b544c4516f3b871c6b4013be",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/.gitattributes"
+  },
+  {
+   "path": "BF16/LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/LICENSE"
+  },
+  {
+   "path": "BF16/README-tokenizer.md",
+   "size": 7431,
+   "hub_etag": "gitsha1:109b640233124ac245ae381c287fe2cbb6dbda92",
+   "address": "sha256:2470b1f6cfb53ba6315270c97cf290e8cd5458a491cc5cd5a47c64709428df75",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/README-tokenizer.md"
+  },
+  {
+   "path": "BF16/README.md",
+   "size": 16298,
+   "hub_etag": "gitsha1:d09936822c3f4cb74249cf68d9782febd303de17",
+   "address": "sha256:7703ae6c7d083ae929fdc70e014905f8b97b6417ca750bbeed2a71eca670a47e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/README.md"
+  },
+  {
+   "path": "BF16/SHA256SUMS",
+   "size": 3440,
+   "hub_etag": "gitsha1:a59c23d54c5aa1b038bbffacd4634f4b0549f6a2",
+   "address": "sha256:ad074d31955c0158026990cd6522737fb07cbf9530451fe4e9aae3646af96670",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/SHA256SUMS"
+  },
+  {
+   "path": "BF16/config.json",
+   "size": 3831,
+   "hub_etag": "gitsha1:9158e5703f20a821b60b0b32ee7f56c228a4ca29",
+   "address": "sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/config.json"
+  },
+  {
+   "path": "BF16/configuration.json",
+   "size": 29,
+   "hub_etag": "gitsha1:d2e70990713c4a50ee19edb60b99d85c658bea95",
+   "address": "sha256:8fa209ef18ac53dea0c47cf8d6f4e92c907565a4971bee413c1772e314a251fa",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/configuration.json"
+  },
+  {
+   "path": "BF16/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/encoding_qwen4.py"
+  },
+  {
+   "path": "BF16/generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/generation_config.json"
+  },
+  {
+   "path": "BF16/model-00001-of-00033.safetensors",
+   "size": 3840087952,
+   "address": "sha256:8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00001-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00002-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00002-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00003-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00003-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00004-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00004-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00005-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00005-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00006-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00006-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00007-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00007-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00008-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00008-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00009-of-00033.safetensors",
+   "size": 3840087976,
+   "address": "sha256:e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00009-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00010-of-00033.safetensors",
+   "size": 3840087976,
+   "address": "sha256:5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00010-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00011-of-00033.safetensors",
+   "size": 3657863056,
+   "address": "sha256:fffcdb3f48d07ba205a2c268e33de09fdbe8e6f84134a84f61c2f24bba984e81",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00011-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00012-of-00033.safetensors",
+   "size": 3758097088,
+   "address": "sha256:40d540e2978e05d088f83514012da5d0af293fc93bfb6805922915eddc41bbfd",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00012-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00013-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:9f0e53b093e383e5094d78776288912ddd6f22cb455ae11911167e207d6f6561",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00013-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00014-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:b90ae5dfa42b65d406537bf7325bf66e2458e535271c8988b259ee7705d56cb0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00014-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00015-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:c7981bd332476b6f129b9b06a082b5200792eaa23c78a8f66c45c78b601c93e0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00015-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00016-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:d16bc0f0645b20b3e69b62c9b0ad70464cf4507158da52af3d4a41dbcea16eb6",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00016-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00017-of-00033.safetensors",
+   "size": 3221291720,
+   "address": "sha256:29ff0d4b9865f8f3eb8f9b880838d694784f2d30e073ce9778db59d221be74bb",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00017-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00018-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:a09b09057cdb1621da2715158b94b9f90ba69aec5ca7e2e854fdd0ef7e3bab2a",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00018-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00019-of-00033.safetensors",
+   "size": 3238003400,
+   "address": "sha256:f4edcd4965d3e7909d4f621c39db287df63ea0982d68923b3b06a4cf90ff39d1",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00019-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00020-of-00033.safetensors",
+   "size": 3223389032,
+   "address": "sha256:e701f37d2ebbd2117ce7f0bdbb522065812a67065b7462926e4d34ee61646013",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00020-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00021-of-00033.safetensors",
+   "size": 3225420512,
+   "address": "sha256:3ce355340220964cec43e80402abdead97509ced363795275813aa17111f0607",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00021-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00022-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:f3c4b078e4cbe7922797294fbabe4a2c9d53c86dce2f1248a7efbbe6e1120e84",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00022-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00023-of-00033.safetensors",
+   "size": 3221242576,
+   "address": "sha256:87a0ffac7540780cd412f98ffffd4036b1f944699bd59c8fea445e3f24eac4a4",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00023-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00024-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:47f2123ba0debbacf836e9eba9c14b41455f1ffb9a290e55938900f8436a4285",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00024-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00025-of-00033.safetensors",
+   "size": 3222274752,
+   "address": "sha256:6431fbd1cc52602fb46e742c2a216522212ed3ba4cebc157a107b0251bcb86be",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00025-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00026-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:8c23f517390f25e7c0055f106d3e62617f36a8e8155c4b11564d1ff1713baba8",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00026-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00027-of-00033.safetensors",
+   "size": 3292529656,
+   "address": "sha256:4a0263c38327c496476cb394ad5b22921726f836ed9f09731543d82b0fa970b9",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00027-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00028-of-00033.safetensors",
+   "size": 3223323344,
+   "address": "sha256:8ac6d528b8629e6dddce89051c90c82802344e82075fb65042c3709563bedfc5",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00028-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00029-of-00033.safetensors",
+   "size": 3221291736,
+   "address": "sha256:52b574aedde474bc0628d10f5ba200cc7940ae6827ca9925ec438ef0fc058e4c",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00029-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00030-of-00033.safetensors",
+   "size": 3221242576,
+   "address": "sha256:e740b7b0c20952d7b1469da82fe041473f8e5527b93f71781b4c894050ffc865",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00030-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00031-of-00033.safetensors",
+   "size": 3990681344,
+   "address": "sha256:114d5a73636caf30a547c578685ddc23bcc16b8156d2ebc818d91ee8098d9cc8",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00031-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00032-of-00033.safetensors",
+   "size": 3983571640,
+   "address": "sha256:acaa96de92b46992dfdc42fd3c8dd5006022fb665c392b1a8469fbbc21062b79",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00032-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model-00033-of-00033.safetensors",
+   "size": 1775812056,
+   "address": "sha256:abe02085139b5f67044ede017e1958bb5d062e4dc74686c78e337adc6a62a70c",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model-00033-of-00033.safetensors"
+  },
+  {
+   "path": "BF16/model.safetensors.index.json",
+   "size": 150088,
+   "hub_etag": "gitsha1:c6393039cad71006c1fdad8ff242c781b32f6cde",
+   "address": "sha256:0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/model.safetensors.index.json"
+  },
+  {
+   "path": "BF16/preprocessor_config.json",
+   "size": 476,
+   "hub_etag": "gitsha1:5193406987c561d139035b002868f738fa857545",
+   "address": "sha256:87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/preprocessor_config.json"
+  },
+  {
+   "path": "BF16/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/processing_qwen4.py"
+  },
+  {
+   "path": "BF16/processor_config.json",
+   "size": 132,
+   "hub_etag": "gitsha1:dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+   "address": "sha256:7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/processor_config.json"
+  },
+  {
+   "path": "BF16/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/qwen4_detector.py"
+  },
+  {
+   "path": "BF16/tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/tiktoken.model"
+  },
+  {
+   "path": "BF16/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/tokenization_qwen4.py"
+  },
+  {
+   "path": "BF16/tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/tokenizer_config.json"
+  },
+  {
+   "path": "BF16/video_preprocessor_config.json",
+   "size": 471,
+   "hub_etag": "gitsha1:99c30fc9460d75518770fbbb0f3804d77f671896",
+   "address": "sha256:c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/BF16/video_preprocessor_config.json"
+  },
+  {
+   "path": "FP8/LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/LICENSE"
+  },
+  {
+   "path": "FP8/README-tokenizer.md",
+   "size": 7431,
+   "hub_etag": "gitsha1:109b640233124ac245ae381c287fe2cbb6dbda92",
+   "address": "sha256:2470b1f6cfb53ba6315270c97cf290e8cd5458a491cc5cd5a47c64709428df75",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/README-tokenizer.md"
+  },
+  {
+   "path": "FP8/README.md",
+   "size": 16298,
+   "hub_etag": "gitsha1:d09936822c3f4cb74249cf68d9782febd303de17",
+   "address": "sha256:7703ae6c7d083ae929fdc70e014905f8b97b6417ca750bbeed2a71eca670a47e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/README.md"
+  },
+  {
+   "path": "FP8/SHA256SUMS",
+   "size": 3440,
+   "hub_etag": "gitsha1:b876e1715e2b2108dcab2394b18a6f195d87d6b7",
+   "address": "sha256:968f926f39d41038e83c89841d7a015d335fecd7da5010ac3dcaa9590c40fff0",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/SHA256SUMS"
+  },
+  {
+   "path": "FP8/chat_template.jinja",
+   "size": 10298,
+   "hub_etag": "gitsha1:c1600881db253d098c9470bd4ef012e9c044f064",
+   "address": "sha256:e0e1f0634846baf510b9420485cf472024d1c3aa3cec36355f20b2f2b1990bcc",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/chat_template.jinja"
+  },
+  {
+   "path": "FP8/config.json",
+   "size": 56604,
+   "hub_etag": "gitsha1:1a1972f0e08360951ec92acab0f79032e74493e8",
+   "address": "sha256:f54a3fe7df3575669eb632d97dd03b5c4a7ff348668a437a7e2f812616023cee",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/config.json"
+  },
+  {
+   "path": "FP8/configuration.json",
+   "size": 29,
+   "hub_etag": "gitsha1:d2e70990713c4a50ee19edb60b99d85c658bea95",
+   "address": "sha256:8fa209ef18ac53dea0c47cf8d6f4e92c907565a4971bee413c1772e314a251fa",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/configuration.json"
+  },
+  {
+   "path": "FP8/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/encoding_qwen4.py"
+  },
+  {
+   "path": "FP8/generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/generation_config.json"
+  },
+  {
+   "path": "FP8/model-00001-of-00033.safetensors",
+   "size": 1920045106,
+   "address": "sha256:34066d636657f37aa3068f6ffd65c62ab2ef402d5f828f09938f64e80e068ea0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00001-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00002-of-00033.safetensors",
+   "size": 1920044984,
+   "address": "sha256:554286e5ad778f9299e639aae172a408a2a0a4d86c41d950ca03f2143a52b113",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00002-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00003-of-00033.safetensors",
+   "size": 1920044984,
+   "address": "sha256:e0df871caa1bbe1d292d8f8898b3925952ffff4a92fc991ac6aa0894124f6ce2",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00003-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00004-of-00033.safetensors",
+   "size": 1920044984,
+   "address": "sha256:15ed797f7b3c9ea9cebea5375d5c7791ee42541cbd2ee5e77b968e9c77230f42",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00004-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00005-of-00033.safetensors",
+   "size": 1920044984,
+   "address": "sha256:0a55f72f90050d7cc3e9cc762a911f464f573b87d9ad35781e879c6804c49008",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00005-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00006-of-00033.safetensors",
+   "size": 1920044984,
+   "address": "sha256:ccb92bf2c12c420495f1a8249a968a391eabedf9b73e2132580b73781e7e0f8e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00006-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00007-of-00033.safetensors",
+   "size": 1920044984,
+   "address": "sha256:a8a9e571bfb362f6c0a1eecb605d1113f0595add38e21a8e363902c21b67b273",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00007-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00008-of-00033.safetensors",
+   "size": 1920044984,
+   "address": "sha256:14978b5b2a4cc5ee4d218000471d9645be6ec6004da95522caa47eb02863c0f2",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00008-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00009-of-00033.safetensors",
+   "size": 1920044992,
+   "address": "sha256:6de635bd8708abe6164333bcf6fd307f7409eb799325b0d3b142273e9670b9e2",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00009-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00010-of-00033.safetensors",
+   "size": 1920045000,
+   "address": "sha256:de210f175a1edd13f33cf375b638ef2bfcc64b72580f033ef5f003d7071fee3f",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00010-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00011-of-00033.safetensors",
+   "size": 1841234256,
+   "address": "sha256:060f21df12b5052a28eaa601cfd6477e1b2600d9861f6d879baf8d319ce42296",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00011-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00012-of-00033.safetensors",
+   "size": 1880002176,
+   "address": "sha256:ac84c7b19acfa246eb4d1a62fc355c37c96375bf86a717a80c3b41901da22bd6",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00012-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00013-of-00033.safetensors",
+   "size": 1611429720,
+   "address": "sha256:4e70c7326f7f3055e74e3462ed83fd812be46caa48abae28a59028091eaa9391",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00013-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00014-of-00033.safetensors",
+   "size": 1611429720,
+   "address": "sha256:eb9bf59e8d4c5c3ad3859365bcb8bf10dd12680c8031c28061bdb9a5c3765865",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00014-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00015-of-00033.safetensors",
+   "size": 1611429720,
+   "address": "sha256:9907038cadd5ef9a4c02a6a32075f9455c3b55cee22ba7ffbb16757c8dc4fcd0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00015-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00016-of-00033.safetensors",
+   "size": 1611431256,
+   "address": "sha256:21218d459025701eeb43df37e4b651685ed245bfd8071f1c7ac37bdb96ee17d9",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00016-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00017-of-00033.safetensors",
+   "size": 1611498456,
+   "address": "sha256:9f9b2173182c1c6c728f9304c7e40aae2c33ece5379acac18612f6d86b35f5c1",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00017-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00018-of-00033.safetensors",
+   "size": 1611432792,
+   "address": "sha256:6d652fe8ff3145cf9320b9d9118bad0d753b3cce006146c2156a04c8824c3199",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00018-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00019-of-00033.safetensors",
+   "size": 1628210224,
+   "address": "sha256:d37077b6ae5cc0630bf65465f478235a7a73b1de247baeef6da3179c21d4eb6e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00019-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00020-of-00033.safetensors",
+   "size": 1613595776,
+   "address": "sha256:a6caa60936f6dc69a69ae987f5e31d3089cea9225f2bf4e16efa0643cf9c389e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00020-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00021-of-00033.safetensors",
+   "size": 1615627272,
+   "address": "sha256:3d53beb0fe52ab404d2d6f62fd10f05e0e93e72717b25112299fdca1a68e3398",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00021-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00022-of-00033.safetensors",
+   "size": 1611432792,
+   "address": "sha256:7869c17aee41ee283c1f1169766947f1e9e614e6b3ced783bf1d567b3608a9e2",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00022-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00023-of-00033.safetensors",
+   "size": 1611449312,
+   "address": "sha256:f60c375a875976f1980d4b770fdd51204934b727dc56acfd0982b64a1c369548",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00023-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00024-of-00033.safetensors",
+   "size": 1611432792,
+   "address": "sha256:bdaefda201e55e1a2d0c53327a7e162d53f564df3fbee0f1f6e77674bf9561fd",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00024-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00025-of-00033.safetensors",
+   "size": 1612481496,
+   "address": "sha256:2c570e69fd5326cb839a6110d72797785d093abe3a9343a0f9475e281beaa488",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00025-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00026-of-00033.safetensors",
+   "size": 1611432792,
+   "address": "sha256:135a3e475f6eaee19a0dfa7f28ec28e9bae6191b47f668d326f25aa99829cabf",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00026-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00027-of-00033.safetensors",
+   "size": 1682736680,
+   "address": "sha256:43816ffa1ab887a419549020eec4a1a2025e7ec8e1a2e61f2b87ef651e9b587e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00027-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00028-of-00033.safetensors",
+   "size": 1613530096,
+   "address": "sha256:51d16b3c7697ab4998e957d9535d936d35c2214d0abb5005032a54c4babe0809",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00028-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00029-of-00033.safetensors",
+   "size": 1611498480,
+   "address": "sha256:45d661971894c433af967c1b0c77322f07739e6a9f37938d837eded6b9bded6b",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00029-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00030-of-00033.safetensors",
+   "size": 1611449312,
+   "address": "sha256:8c2c42b6e483b0e770a9e70030500cc8fb5ea30b93c58f2729f6e18498a4eb2f",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00030-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00031-of-00033.safetensors",
+   "size": 2380862008,
+   "address": "sha256:bb8d29a334d79ad818ae769759f556028113df3a62614fd08b9ef0c973606e84",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00031-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00032-of-00033.safetensors",
+   "size": 3983571640,
+   "address": "sha256:acaa96de92b46992dfdc42fd3c8dd5006022fb665c392b1a8469fbbc21062b79",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00032-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model-00033-of-00033.safetensors",
+   "size": 1775812056,
+   "address": "sha256:abe02085139b5f67044ede017e1958bb5d062e4dc74686c78e337adc6a62a70c",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model-00033-of-00033.safetensors"
+  },
+  {
+   "path": "FP8/model.safetensors.index.json",
+   "size": 7083525,
+   "hub_etag": "gitsha1:1894058e6eebf91048b102cbb63f6d22d09b102b",
+   "address": "sha256:f9cfe7aee51223d52ae255956f225dfd204755fac9ce31e346a597c3035075ac",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/model.safetensors.index.json"
+  },
+  {
+   "path": "FP8/preprocessor_config.json",
+   "size": 476,
+   "hub_etag": "gitsha1:5193406987c561d139035b002868f738fa857545",
+   "address": "sha256:87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/preprocessor_config.json"
+  },
+  {
+   "path": "FP8/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/processing_qwen4.py"
+  },
+  {
+   "path": "FP8/processor_config.json",
+   "size": 132,
+   "hub_etag": "gitsha1:dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+   "address": "sha256:7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/processor_config.json"
+  },
+  {
+   "path": "FP8/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/qwen4_detector.py"
+  },
+  {
+   "path": "FP8/tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/tiktoken.model"
+  },
+  {
+   "path": "FP8/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/tokenization_qwen4.py"
+  },
+  {
+   "path": "FP8/tokenizer.json",
+   "size": 13305274,
+   "address": "sha256:acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/tokenizer.json"
+  },
+  {
+   "path": "FP8/tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/tokenizer_config.json"
+  },
+  {
+   "path": "FP8/video_preprocessor_config.json",
+   "size": 471,
+   "hub_etag": "gitsha1:99c30fc9460d75518770fbbb0f3804d77f671896",
+   "address": "sha256:c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/FP8/video_preprocessor_config.json"
+  },
+  {
+   "path": "GGUF/Qwen4-35B-A3B-Agentic387-UD-IQ3_XXS.gguf",
+   "size": 26699771552,
+   "address": "sha256:7fd006f333e1116f0c3a48a9b95c117ab42b9c5904e41e0f4ba20f5f3530747e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/GGUF/Qwen4-35B-A3B-Agentic387-UD-IQ3_XXS.gguf"
+  },
+  {
+   "path": "GGUF/Qwen4-35B-A3B-Agentic387-UD-IQ4_XS.gguf",
+   "size": 31538433696,
+   "address": "sha256:425e499a711b262307fe88fff0a7116f025b191627163743d78de40ec11c8465",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/GGUF/Qwen4-35B-A3B-Agentic387-UD-IQ4_XS.gguf"
+  },
+  {
+   "path": "GGUF/Qwen4-35B-A3B-Agentic387-UD-Q5_K_XL.gguf",
+   "size": 41785171616,
+   "address": "sha256:d29242f0e75a51d90b8cc2ab6c767a6c16e2174ab505f841168be260e1e59267",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/GGUF/Qwen4-35B-A3B-Agentic387-UD-Q5_K_XL.gguf"
+  },
+  {
+   "path": "GGUF/Qwen4-35B-A3B-Agentic387.imatrix",
+   "size": 389494400,
+   "address": "sha256:04f6d87ef2f2bd60080b7960d17a52d4244a66de3e51d8f03cf67d7bc302d32d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/GGUF/Qwen4-35B-A3B-Agentic387.imatrix"
+  },
+  {
+   "path": "GGUF/SHA256SUMS",
+   "size": 634,
+   "hub_etag": "gitsha1:967ca888e36485a092b9035ecaa1e3781eebb32d",
+   "address": "sha256:c0aa43b017628f8b2fcc7a05b17e06f9bd4d065b7f12abbb45805a8f3ac76376",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/GGUF/SHA256SUMS"
+  },
+  {
+   "path": "GGUF/mmproj-Qwen4-35B-A3B-Agentic387-BF16.gguf",
+   "size": 902822144,
+   "address": "sha256:215090bee21147f2a662428ce9de101680e719b0bdc02a477124f0e6ca69902a",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/GGUF/mmproj-Qwen4-35B-A3B-Agentic387-BF16.gguf"
+  },
+  {
+   "path": "GGUF/mmproj-Qwen4-35B-A3B-Agentic387-F16.gguf",
+   "size": 899283200,
+   "address": "sha256:08dd8518b830bd93e0b3acc68a41dd1c3f30d9b6165735206de6284cc16ffcf7",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/GGUF/mmproj-Qwen4-35B-A3B-Agentic387-F16.gguf"
+  },
+  {
+   "path": "INT8/W8A16/LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/LICENSE"
+  },
+  {
+   "path": "INT8/W8A16/LOAD_GUIDE.json",
+   "size": 694,
+   "hub_etag": "gitsha1:ace1b7bb039ebdc4fa80eec717dc38ab21711a30",
+   "address": "sha256:479b8c5d525387b3b2142ab4b78857b2c3a7dbfab02b20d1aa7965848b287fde",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/LOAD_GUIDE.json"
+  },
+  {
+   "path": "INT8/W8A16/MTP-BF16/SHA256SUMS",
+   "size": 589,
+   "hub_etag": "gitsha1:3c890ee64e9be6f4db0f0c61e8f83a2d0ca61c8a",
+   "address": "sha256:8cfb736afe8fa363d16e0816b50b41802d427430a6e1c530ae519698fc39ad75",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/MTP-BF16/SHA256SUMS"
+  },
+  {
+   "path": "INT8/W8A16/MTP-BF16/config.json",
+   "size": 3888,
+   "hub_etag": "gitsha1:87729810cf58d73505f793989b0d998000780f83",
+   "address": "sha256:7ce1638002ba6e4743f94ff456f2e6d3c54bf233be456809dd7d6098f59b200b",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/MTP-BF16/config.json"
+  },
+  {
+   "path": "INT8/W8A16/MTP-BF16/configuration.json",
+   "size": 35,
+   "hub_etag": "gitsha1:8a04a399907fa912c52e662bf2300914a1bcb4ec",
+   "address": "sha256:f41c7cb83bfb5f28768d690e2f7ad4807c93c4adb24575b14348da67bd030159",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/MTP-BF16/configuration.json"
+  },
+  {
+   "path": "INT8/W8A16/MTP-BF16/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/MTP-BF16/encoding_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A16/MTP-BF16/model.safetensors",
+   "size": 1717253280,
+   "address": "sha256:20d5865f53dcc88d0f7f8eeff401bd7ed332e560420a0b02cfbc19e3aa8cf046",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/MTP-BF16/model.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/MTP-BF16/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/MTP-BF16/processing_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A16/MTP-BF16/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/MTP-BF16/qwen4_detector.py"
+  },
+  {
+   "path": "INT8/W8A16/MTP-BF16/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/MTP-BF16/tokenization_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A16/README-tokenizer.md",
+   "size": 7431,
+   "hub_etag": "gitsha1:109b640233124ac245ae381c287fe2cbb6dbda92",
+   "address": "sha256:2470b1f6cfb53ba6315270c97cf290e8cd5458a491cc5cd5a47c64709428df75",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/README-tokenizer.md"
+  },
+  {
+   "path": "INT8/W8A16/SHA256SUMS",
+   "size": 3533,
+   "hub_etag": "gitsha1:249f248a3fe95b61f831d3d0310ac838939474f6",
+   "address": "sha256:4b341258dccaa5334be152949b22df438d6cb7fcbc2d22dad1f7dd6158f85feb",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/SHA256SUMS"
+  },
+  {
+   "path": "INT8/W8A16/config.json",
+   "size": 5042,
+   "hub_etag": "gitsha1:385bfa89b94f07eb387f05db77dcb72568a8dd9b",
+   "address": "sha256:52b484b64f4b3e279cf4b1105c770990057ddcd29f07aa13379d1e60c6543a6e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/config.json"
+  },
+  {
+   "path": "INT8/W8A16/configuration.json",
+   "size": 35,
+   "hub_etag": "gitsha1:8a04a399907fa912c52e662bf2300914a1bcb4ec",
+   "address": "sha256:f41c7cb83bfb5f28768d690e2f7ad4807c93c4adb24575b14348da67bd030159",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/configuration.json"
+  },
+  {
+   "path": "INT8/W8A16/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/encoding_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A16/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:b9be45b44f6a566fa99c73dd8391cebfb689592c",
+   "address": "sha256:2a9c067fc2d6a652e174ffee36afede3a6c66261a88e4ac9baba476cee1d377e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/generation_config.json"
+  },
+  {
+   "path": "INT8/W8A16/model-00001-of-00021.safetensors",
+   "size": 3840087952,
+   "address": "sha256:8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00001-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00002-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00002-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00003-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00003-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00004-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00004-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00005-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00005-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00006-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00006-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00007-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00007-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00008-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00008-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00009-of-00021.safetensors",
+   "size": 3840087976,
+   "address": "sha256:e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00009-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00010-of-00021.safetensors",
+   "size": 4149861632,
+   "address": "sha256:2103aa5534b74d7d6b096ca00784d4ea15f0413a090d8471dc4376d40f6677c5",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00010-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00011-of-00021.safetensors",
+   "size": 4149932544,
+   "address": "sha256:cf49dfc9b6d4e153a5a553a5008ca4c22099891680f9e66b354ceb6e142ec9aa",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00011-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00012-of-00021.safetensors",
+   "size": 4151576456,
+   "address": "sha256:353f5aeaf71b2fe5c4a1520f760e30d91b4dbdaa7446289a131f49e12186538d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00012-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00013-of-00021.safetensors",
+   "size": 4151623880,
+   "address": "sha256:2a3671d7621a2c017d6c248f19ef4a8b78cbf02d21cc228c506977714f60f0f6",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00013-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00014-of-00021.safetensors",
+   "size": 4151560424,
+   "address": "sha256:240523b02324829b8e69c7d9626a7f876218eac4ad890cc696ee6fb0a0b625e3",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00014-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00015-of-00021.safetensors",
+   "size": 4151626376,
+   "address": "sha256:1a970588d307b7a6d346213b2fe97461cfb3883ff658bd69d5b9b729e59be10e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00015-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00016-of-00021.safetensors",
+   "size": 4151632192,
+   "address": "sha256:e32c91870c6b4da823e2d410aeb8a5b2e7047ffda86737d70f80f931edecf70a",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00016-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00017-of-00021.safetensors",
+   "size": 4150714976,
+   "address": "sha256:7456a3817febbb7de9a769c2384ed0d734495aabdc895d407a22acafbef165ae",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00017-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00018-of-00021.safetensors",
+   "size": 4150914736,
+   "address": "sha256:d4239c0cae4bbffa7bc552df889e1962fec38f40c27a2d2e6a1a8330d60d947b",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00018-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00019-of-00021.safetensors",
+   "size": 3566009152,
+   "address": "sha256:58d6d15ddc8b878d63a5a5ee660a84fad42a59f8d3a7ef4c7ebc044b168f5504",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00019-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00020-of-00021.safetensors",
+   "size": 4146036992,
+   "address": "sha256:743322b0615036b56df210328eaad570a8c41bddc0dd829f7db28934cfaa6d21",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00020-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model-00021-of-00021.safetensors",
+   "size": 474683848,
+   "address": "sha256:7a7982c82ae4f1ea1427da18823edbda18b739c9604636acabad582cd458fcaf",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model-00021-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A16/model.safetensors.index.json",
+   "size": 10520091,
+   "address": "sha256:802ec66b0969d79e2b0fb287edd18f4dbe52d5e8b04987a3981e05a54777c4a9",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/model.safetensors.index.json"
+  },
+  {
+   "path": "INT8/W8A16/preprocessor_config.json",
+   "size": 415,
+   "hub_etag": "gitsha1:1055510e9824f6f05e7e68c057448745adafb125",
+   "address": "sha256:7a76d399c863dbba26699e397a09b9cb10f3ff70937f082a61ddeea98c508a1e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/preprocessor_config.json"
+  },
+  {
+   "path": "INT8/W8A16/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/processing_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A16/processor_config.json",
+   "size": 122,
+   "hub_etag": "gitsha1:709305b4c0a5cbcfa57cbf77266c08e5fcf828ff",
+   "address": "sha256:b87aed0433899796d56eae9911bccf8cf9e70f490999e04e85bd2819665320c3",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/processor_config.json"
+  },
+  {
+   "path": "INT8/W8A16/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/qwen4_detector.py"
+  },
+  {
+   "path": "INT8/W8A16/recipe.yaml",
+   "size": 324,
+   "hub_etag": "gitsha1:59ef095820270a9de6346d524ba9bafb883a2e3b",
+   "address": "sha256:e5fdcf2cb90dd538842c9a65178f731a161bc9e67326b24cf6d377cd840f6f58",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/recipe.yaml"
+  },
+  {
+   "path": "INT8/W8A16/tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/tiktoken.model"
+  },
+  {
+   "path": "INT8/W8A16/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/tokenization_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A16/tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/tokenizer_config.json"
+  },
+  {
+   "path": "INT8/W8A16/video_preprocessor_config.json",
+   "size": 410,
+   "hub_etag": "gitsha1:2585d1c402bb40baa3ade004adc8a85af09e16eb",
+   "address": "sha256:65ebb70c092f3e7c3da83d1c5563b27e2eaa2276c66df73cc08d79bbe60a9bb1",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A16/video_preprocessor_config.json"
+  },
+  {
+   "path": "INT8/W8A8/LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/LICENSE"
+  },
+  {
+   "path": "INT8/W8A8/LOAD_GUIDE.json",
+   "size": 872,
+   "hub_etag": "gitsha1:6631a41bacee29716a0f8178b6e895a542d6e2c3",
+   "address": "sha256:cb50b50b3ef2695cdbc95e9ca79cf6ed2e1140abb34696b48a0c5b0f4204456e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/LOAD_GUIDE.json"
+  },
+  {
+   "path": "INT8/W8A8/MTP-BF16/SHA256SUMS",
+   "size": 589,
+   "hub_etag": "gitsha1:3c890ee64e9be6f4db0f0c61e8f83a2d0ca61c8a",
+   "address": "sha256:8cfb736afe8fa363d16e0816b50b41802d427430a6e1c530ae519698fc39ad75",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/MTP-BF16/SHA256SUMS"
+  },
+  {
+   "path": "INT8/W8A8/MTP-BF16/config.json",
+   "size": 3888,
+   "hub_etag": "gitsha1:87729810cf58d73505f793989b0d998000780f83",
+   "address": "sha256:7ce1638002ba6e4743f94ff456f2e6d3c54bf233be456809dd7d6098f59b200b",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/MTP-BF16/config.json"
+  },
+  {
+   "path": "INT8/W8A8/MTP-BF16/configuration.json",
+   "size": 35,
+   "hub_etag": "gitsha1:8a04a399907fa912c52e662bf2300914a1bcb4ec",
+   "address": "sha256:f41c7cb83bfb5f28768d690e2f7ad4807c93c4adb24575b14348da67bd030159",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/MTP-BF16/configuration.json"
+  },
+  {
+   "path": "INT8/W8A8/MTP-BF16/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/MTP-BF16/encoding_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A8/MTP-BF16/model.safetensors",
+   "size": 1717253280,
+   "address": "sha256:20d5865f53dcc88d0f7f8eeff401bd7ed332e560420a0b02cfbc19e3aa8cf046",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/MTP-BF16/model.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/MTP-BF16/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/MTP-BF16/processing_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A8/MTP-BF16/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/MTP-BF16/qwen4_detector.py"
+  },
+  {
+   "path": "INT8/W8A8/MTP-BF16/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/MTP-BF16/tokenization_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A8/README-tokenizer.md",
+   "size": 7431,
+   "hub_etag": "gitsha1:109b640233124ac245ae381c287fe2cbb6dbda92",
+   "address": "sha256:2470b1f6cfb53ba6315270c97cf290e8cd5458a491cc5cd5a47c64709428df75",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/README-tokenizer.md"
+  },
+  {
+   "path": "INT8/W8A8/SHA256SUMS",
+   "size": 3557,
+   "hub_etag": "gitsha1:3f9354ae955d0855686dd9482b7cbbd9a57a8e3a",
+   "address": "sha256:f90dd76a3f92f9dd3d5af8a6d6866d641f71b3c93e8ccc7b20eb97bc2acfc8bb",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/SHA256SUMS"
+  },
+  {
+   "path": "INT8/W8A8/config.json",
+   "size": 4318,
+   "hub_etag": "gitsha1:6de0fb8db4a5bbeb2dd80aeeb63d436194cef979",
+   "address": "sha256:feb4c120af0b19d76fa1158ad406437c8406c7e834ed9730665f928ff9890002",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/config.json"
+  },
+  {
+   "path": "INT8/W8A8/config.vllm_compressed_tensors.json",
+   "size": 4776,
+   "hub_etag": "gitsha1:ee7259f578ecbc2f55a8a5d62c228fd76c08ac6b",
+   "address": "sha256:941393eb6e23151d75f163bf400fe3154dfda2bd9674daeeb2179b843a3bcdfe",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/config.vllm_compressed_tensors.json"
+  },
+  {
+   "path": "INT8/W8A8/configuration.json",
+   "size": 35,
+   "hub_etag": "gitsha1:8a04a399907fa912c52e662bf2300914a1bcb4ec",
+   "address": "sha256:f41c7cb83bfb5f28768d690e2f7ad4807c93c4adb24575b14348da67bd030159",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/configuration.json"
+  },
+  {
+   "path": "INT8/W8A8/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/encoding_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A8/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:b9be45b44f6a566fa99c73dd8391cebfb689592c",
+   "address": "sha256:2a9c067fc2d6a652e174ffee36afede3a6c66261a88e4ac9baba476cee1d377e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/generation_config.json"
+  },
+  {
+   "path": "INT8/W8A8/model-00001-of-00021.safetensors",
+   "size": 3840087952,
+   "address": "sha256:8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00001-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00002-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00002-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00003-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00003-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00004-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00004-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00005-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00005-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00006-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00006-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00007-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00007-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00008-of-00021.safetensors",
+   "size": 3840087968,
+   "address": "sha256:c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00008-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00009-of-00021.safetensors",
+   "size": 3840087976,
+   "address": "sha256:e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00009-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00010-of-00021.safetensors",
+   "size": 4149067344,
+   "address": "sha256:ed87f1c980fc04dae9333825659d8380fd8442a0caf23e5442db3d2fef273c3c",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00010-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00011-of-00021.safetensors",
+   "size": 4150381088,
+   "address": "sha256:f5e0ea0371267c0110e9d6141b288ee5a7986de59f7ac6e46ea9c7f9e56c5d50",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00011-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00012-of-00021.safetensors",
+   "size": 4150570144,
+   "address": "sha256:07f8f3d4410bc1c8997eaaeba9b8005823fd294674369464ac53d37b63e800e5",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00012-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00013-of-00021.safetensors",
+   "size": 4150567072,
+   "address": "sha256:ddd782eff0d58354ee169d69f10a0e2783705d625db9825d58b82bbae4934986",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00013-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00014-of-00021.safetensors",
+   "size": 4150502600,
+   "address": "sha256:9c4ceb6d4116add848504ce2c22343044624d5209876f38c0df363e583b3c657",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00014-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00015-of-00021.safetensors",
+   "size": 4150567112,
+   "address": "sha256:db1247b5f6ce951dea0229994ee12d644e5a36171053554b379880db8ac55e58",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00015-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00016-of-00021.safetensors",
+   "size": 4150521248,
+   "address": "sha256:5a448f19eed69a2bdbe426c23f0d3b075a0a551ed1b399c7e91a2febaa14b3ed",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00016-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00017-of-00021.safetensors",
+   "size": 4150718984,
+   "address": "sha256:768d02250188e72df642b1445506108460a288f32b06aa7ed16713e1b82020c6",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00017-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00018-of-00021.safetensors",
+   "size": 4150140648,
+   "address": "sha256:fdeb8ff465be755663cb7c803e4055396d197d74b5df5f97a55823d108c78481",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00018-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00019-of-00021.safetensors",
+   "size": 3630698480,
+   "address": "sha256:792df32b8b19e54af38d7cfc9ba4f78552b64dd1605742ede26310e5cdcdf7e6",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00019-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00020-of-00021.safetensors",
+   "size": 4147021352,
+   "address": "sha256:0eb69a5394b3f87410898e58cdbdbc90d052c6985ecfc70b3af260814cac450e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00020-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model-00021-of-00021.safetensors",
+   "size": 474746360,
+   "address": "sha256:5d21bcc6d037bca86809c535343efbf9eb3ef180ed0d53f26485974bef6da115",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model-00021-of-00021.safetensors"
+  },
+  {
+   "path": "INT8/W8A8/model.safetensors.index.json",
+   "size": 6845643,
+   "hub_etag": "gitsha1:f65c2b9f65c8e7ac7f9c5a8fac1dba10edd53c29",
+   "address": "sha256:af1dd67e684a76e833c97351bc32b7904bac1965bc31c6b55568eb245070bfc5",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/model.safetensors.index.json"
+  },
+  {
+   "path": "INT8/W8A8/preprocessor_config.json",
+   "size": 415,
+   "hub_etag": "gitsha1:1055510e9824f6f05e7e68c057448745adafb125",
+   "address": "sha256:7a76d399c863dbba26699e397a09b9cb10f3ff70937f082a61ddeea98c508a1e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/preprocessor_config.json"
+  },
+  {
+   "path": "INT8/W8A8/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/processing_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A8/processor_config.json",
+   "size": 132,
+   "hub_etag": "gitsha1:dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+   "address": "sha256:7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/processor_config.json"
+  },
+  {
+   "path": "INT8/W8A8/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/qwen4_detector.py"
+  },
+  {
+   "path": "INT8/W8A8/tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/tiktoken.model"
+  },
+  {
+   "path": "INT8/W8A8/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/tokenization_qwen4.py"
+  },
+  {
+   "path": "INT8/W8A8/tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/tokenizer_config.json"
+  },
+  {
+   "path": "INT8/W8A8/video_preprocessor_config.json",
+   "size": 410,
+   "hub_etag": "gitsha1:2585d1c402bb40baa3ade004adc8a85af09e16eb",
+   "address": "sha256:65ebb70c092f3e7c3da83d1c5563b27e2eaa2276c66df73cc08d79bbe60a9bb1",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/W8A8/video_preprocessor_config.json"
+  },
+  {
+   "path": "INT8/evaluation/BENCH_SGLANG_INT8_W8A16_MTP1.json",
+   "size": 2120,
+   "hub_etag": "gitsha1:1f72dc6e87b07e9a5215ce42ed1f341bd01c094c",
+   "address": "sha256:1021e987caa6eee44b0406e19a8c1d3462d4ef703e6a5e90b6a9de40579f128d",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/evaluation/BENCH_SGLANG_INT8_W8A16_MTP1.json"
+  },
+  {
+   "path": "INT8/evaluation/BENCH_SGLANG_INT8_W8A8_MTP1.json",
+   "size": 2127,
+   "hub_etag": "gitsha1:78f913652831d002cd19410ce2a32b0970ca39c0",
+   "address": "sha256:a0eb757b329cbaf9dca16fa553e84a925dee8ec021506e5a9011bf85772204c7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/evaluation/BENCH_SGLANG_INT8_W8A8_MTP1.json"
+  },
+  {
+   "path": "INT8/evaluation/EVAL_798_SGLANG_INT8_W8A16_MTP1.json",
+   "size": 1448,
+   "hub_etag": "gitsha1:1778995116b70993cfe4bf890128e3bbd0a37e5a",
+   "address": "sha256:45cdaf9efea84bf03d38817cd4d993a103a8228c6a99a8b202bcc4e629b0d3a5",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/evaluation/EVAL_798_SGLANG_INT8_W8A16_MTP1.json"
+  },
+  {
+   "path": "INT8/evaluation/EVAL_798_SGLANG_INT8_W8A8_MTP1.json",
+   "size": 1446,
+   "hub_etag": "gitsha1:ff4b9cd9caf80510626065effe1303fa9ca1e71c",
+   "address": "sha256:32b5f36e8055ac63d44276a77b034cdaa859b30266ce006cdc12f2c0e2ee2bac",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/evaluation/EVAL_798_SGLANG_INT8_W8A8_MTP1.json"
+  },
+  {
+   "path": "INT8/evaluation/QUANT_METRICS_INT8.json",
+   "size": 1104,
+   "hub_etag": "gitsha1:86de6b48dbe131a4acffc691cdda22fee8bbbec3",
+   "address": "sha256:5c492b4f3d350288b2de4d0db8d13d39805fc530558fe61c18fd24b473a0d723",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/evaluation/QUANT_METRICS_INT8.json"
+  },
+  {
+   "path": "INT8/evaluation/SHA256SUMS",
+   "size": 494,
+   "hub_etag": "gitsha1:ea9be3f1ef06c92c7a88eb300b8adb274e0cdfa0",
+   "address": "sha256:b94e10cd966aaad54eb228ef2425a610d953a1fb4277397d8f9bf63c5ad9b88c",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/INT8/evaluation/SHA256SUMS"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/LICENSE"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/README-tokenizer.md",
+   "size": 7431,
+   "hub_etag": "gitsha1:109b640233124ac245ae381c287fe2cbb6dbda92",
+   "address": "sha256:2470b1f6cfb53ba6315270c97cf290e8cd5458a491cc5cd5a47c64709428df75",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/README-tokenizer.md"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/SHA256SUMS",
+   "size": 2352,
+   "hub_etag": "gitsha1:efffc836998339212f67670bcbe619525fd0a306",
+   "address": "sha256:09fdd285e6e3220aad452b57ec609e60e0d41f30f2ac5f616c71529e34365fe1",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/SHA256SUMS"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/chat_template.jinja",
+   "size": 11897,
+   "hub_etag": "gitsha1:b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+   "address": "sha256:33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/chat_template.jinja"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/config.json",
+   "size": 220725,
+   "hub_etag": "gitsha1:d480b6fb7d333a3d2530f58d7a941c59c3595eb9",
+   "address": "sha256:241b1b1eab3e3abf4c77d7f06178288b2e030c8a32f077ae1a0fca823ef3237f",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/config.json"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/configuration.json",
+   "size": 29,
+   "hub_etag": "gitsha1:d2e70990713c4a50ee19edb60b99d85c658bea95",
+   "address": "sha256:8fa209ef18ac53dea0c47cf8d6f4e92c907565a4971bee413c1772e314a251fa",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/configuration.json"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/encoding_qwen4.py"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/generation_config.json"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model-00001-of-00009.safetensors",
+   "size": 3897123147,
+   "address": "sha256:1e2698eb6681b971d9904409ecae98fe2150a643a159e4a10e3b4655762752e2",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model-00001-of-00009.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model-00002-of-00009.safetensors",
+   "size": 3535020264,
+   "address": "sha256:46dfd743d717c6feee60a998baaa60565eef99a3ead76e51bdc6d04bb19b0ac3",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model-00002-of-00009.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model-00003-of-00009.safetensors",
+   "size": 3524293276,
+   "address": "sha256:0c38c2578a7745552fafdbf67e5b705194801d4dbde8733bee48e4c2271d88fc",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model-00003-of-00009.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model-00004-of-00009.safetensors",
+   "size": 4101441324,
+   "address": "sha256:45751f221825c1fd9a7c2d92da5af2b2b277405456b0b62ecc43125be0ac7c42",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model-00004-of-00009.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model-00005-of-00009.safetensors",
+   "size": 2997614990,
+   "address": "sha256:bc3ed5d9b4e9915b0a9c044eb0390a94c4cdfa356459c5c8c67d5e11c824d8dc",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model-00005-of-00009.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model-00006-of-00009.safetensors",
+   "size": 3600097760,
+   "address": "sha256:42635f59fdcaca437694d17fc55da3c7905decf3f0b90389f2ed5b75ed59185a",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model-00006-of-00009.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model-00007-of-00009.safetensors",
+   "size": 3600097784,
+   "address": "sha256:620333e010d7ac9b4f8c9c1207c41998c8f0ea84628c8f6f95d06b40dc7aedd4",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model-00007-of-00009.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model-00008-of-00009.safetensors",
+   "size": 3600097798,
+   "address": "sha256:53e725f2e9ebcb29aa7f55a894a4b2e530324afaf8506d7ff757d2c63dda9702",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model-00008-of-00009.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model-00009-of-00009.safetensors",
+   "size": 2000054368,
+   "address": "sha256:42dc939609d004b5d5bbcedb7eaf0b2f9cc0957044284083ec864640e70fa60e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model-00009-of-00009.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/model.safetensors.index.json",
+   "size": 351516,
+   "hub_etag": "gitsha1:0355255014690934031f8d15ce62f402499e0b9d",
+   "address": "sha256:43e6cfae331dc708ef4b5e965d4f8a3552420104f08e9ea8a6ec77cf74541be0",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/model.safetensors.index.json"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/ple-store.json",
+   "size": 83461,
+   "hub_etag": "gitsha1:66bdf42fcc9b7f898b4629d789f64f206ab41a4a",
+   "address": "sha256:32a2a59b4d307d4aac14cace1506015a99c9851083ce75344f2309115c7270d1",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/ple-store.json"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/preprocessor_config.json",
+   "size": 476,
+   "hub_etag": "gitsha1:5193406987c561d139035b002868f738fa857545",
+   "address": "sha256:87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/preprocessor_config.json"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/processing_qwen4.py"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/processor_config.json",
+   "size": 132,
+   "hub_etag": "gitsha1:dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+   "address": "sha256:7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/processor_config.json"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/qwen4_detector.py"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/tiktoken.model"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/tokenization_qwen4.py"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/tokenizer_config.json"
+  },
+  {
+   "path": "MLX/oQ3e-mtp-24GB/video_preprocessor_config.json",
+   "size": 471,
+   "hub_etag": "gitsha1:99c30fc9460d75518770fbbb0f3804d77f671896",
+   "address": "sha256:c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ3e-mtp-24GB/video_preprocessor_config.json"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/LICENSE"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/README-tokenizer.md",
+   "size": 7431,
+   "hub_etag": "gitsha1:109b640233124ac245ae381c287fe2cbb6dbda92",
+   "address": "sha256:2470b1f6cfb53ba6315270c97cf290e8cd5458a491cc5cd5a47c64709428df75",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/README-tokenizer.md"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/SHA256SUMS",
+   "size": 2370,
+   "hub_etag": "gitsha1:9caea9e08acb3149ec1226938800e1f8c38b13fb",
+   "address": "sha256:94c4395261aa1f104906dd91607b93c6f348f048f8d04c61f264e6ea2e142445",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/SHA256SUMS"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/chat_template.jinja",
+   "size": 11897,
+   "hub_etag": "gitsha1:b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+   "address": "sha256:33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/chat_template.jinja"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/config.json",
+   "size": 220021,
+   "hub_etag": "gitsha1:7a516a03d8fc6d60ed9fad19f9df37638fcda8d1",
+   "address": "sha256:23c7c7f46701a14b118cd0931bb4b7290a587ec72ab58ef77e11df04252d7c52",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/config.json"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/configuration.json",
+   "size": 29,
+   "hub_etag": "gitsha1:d2e70990713c4a50ee19edb60b99d85c658bea95",
+   "address": "sha256:8fa209ef18ac53dea0c47cf8d6f4e92c907565a4971bee413c1772e314a251fa",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/configuration.json"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/encoding_qwen4.py"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/generation_config.json"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00001-of-00010.safetensors",
+   "size": 4098971510,
+   "address": "sha256:331fe00829615ea76915c6235c75504ea78b23f521a8ba36c30b2e396aa7247b",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00001-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00002-of-00010.safetensors",
+   "size": 3632867787,
+   "address": "sha256:670d512e2c355676429c4ca09dfeec067b62eba0a5e2dcb9fac2647795a9f1e2",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00002-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00003-of-00010.safetensors",
+   "size": 3627251066,
+   "address": "sha256:94740220a1356debd93eaafd9171628b9cc9603dfa3b1e36c47dc92e9a8a4f5b",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00003-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00004-of-00010.safetensors",
+   "size": 3662818588,
+   "address": "sha256:cad2e1f4b958fb8a29b1b9a3a7dfce3cf673bebe5ae50ec98a4b0ef6a32642ff",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00004-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00005-of-00010.safetensors",
+   "size": 4126636155,
+   "address": "sha256:9bd3d68274af9e707c9477b4da186c95177f59e0d95d2d025b83ae37a1c62d1b",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00005-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00006-of-00010.safetensors",
+   "size": 3266582952,
+   "address": "sha256:d0ead7647cb7b33aee7ad08c765b636f967b6988d93fbee52d56a66ab08cd2ad",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00006-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00007-of-00010.safetensors",
+   "size": 3600097760,
+   "address": "sha256:42635f59fdcaca437694d17fc55da3c7905decf3f0b90389f2ed5b75ed59185a",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00007-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00008-of-00010.safetensors",
+   "size": 3600097784,
+   "address": "sha256:620333e010d7ac9b4f8c9c1207c41998c8f0ea84628c8f6f95d06b40dc7aedd4",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00008-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00009-of-00010.safetensors",
+   "size": 3600097798,
+   "address": "sha256:53e725f2e9ebcb29aa7f55a894a4b2e530324afaf8506d7ff757d2c63dda9702",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00009-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model-00010-of-00010.safetensors",
+   "size": 2000054368,
+   "address": "sha256:42dc939609d004b5d5bbcedb7eaf0b2f9cc0957044284083ec864640e70fa60e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model-00010-of-00010.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/model.safetensors.index.json",
+   "size": 351516,
+   "hub_etag": "gitsha1:d88c8d0b1b17f9633c340513da305d34604c8396",
+   "address": "sha256:c82c2ea9f0d3a77790c7938f4cff4f91118cb4b1d4051fbc77ea60c84fc3de9c",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/model.safetensors.index.json"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/preprocessor_config.json",
+   "size": 476,
+   "hub_etag": "gitsha1:5193406987c561d139035b002868f738fa857545",
+   "address": "sha256:87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/preprocessor_config.json"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/processing_qwen4.py"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/processor_config.json",
+   "size": 132,
+   "hub_etag": "gitsha1:dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+   "address": "sha256:7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/processor_config.json"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/qwen4_detector.py"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/tiktoken.model"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/tokenization_qwen4.py"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/tokenizer_config.json"
+  },
+  {
+   "path": "MLX/oQ4e-mtp/video_preprocessor_config.json",
+   "size": 471,
+   "hub_etag": "gitsha1:99c30fc9460d75518770fbbb0f3804d77f671896",
+   "address": "sha256:c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ4e-mtp/video_preprocessor_config.json"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/LICENSE"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/README-tokenizer.md",
+   "size": 7431,
+   "hub_etag": "gitsha1:109b640233124ac245ae381c287fe2cbb6dbda92",
+   "address": "sha256:2470b1f6cfb53ba6315270c97cf290e8cd5458a491cc5cd5a47c64709428df75",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/README-tokenizer.md"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/SHA256SUMS",
+   "size": 2865,
+   "hub_etag": "gitsha1:f9f8e608f5791370d571546d8476a0e41c239b65",
+   "address": "sha256:2643c169cd246ec1d06488c3d6d32626b682b4d0713bb6798178767f8d3fa042",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/SHA256SUMS"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/chat_template.jinja",
+   "size": 11897,
+   "hub_etag": "gitsha1:b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+   "address": "sha256:33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/chat_template.jinja"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/config.json",
+   "size": 220021,
+   "hub_etag": "gitsha1:99a0201614a26cb728772f16c0a956678d118b2c",
+   "address": "sha256:6e5869cf4228aea9a796d57f4b0de3eef7292367aa88404d3e3d1ee57574139b",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/config.json"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/configuration.json",
+   "size": 29,
+   "hub_etag": "gitsha1:d2e70990713c4a50ee19edb60b99d85c658bea95",
+   "address": "sha256:8fa209ef18ac53dea0c47cf8d6f4e92c907565a4971bee413c1772e314a251fa",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/configuration.json"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/encoding_qwen4.py"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/generation_config.json"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00001-of-00015.safetensors",
+   "size": 3293660104,
+   "address": "sha256:0fbe227c4c4c23e966d0486c46f59a6025b9c70fd1ad1836845fea9e95bc0473",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00001-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00002-of-00015.safetensors",
+   "size": 3925876119,
+   "address": "sha256:7cf61ded180b834a279afeb05145b6eaadabd68941a54fe59e82070d1c4b3993",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00002-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00003-of-00015.safetensors",
+   "size": 3934855146,
+   "address": "sha256:463bb00ee93a6ce4889b8fee5b0717c48085270aa1898388bac92af3b3c1765e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00003-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00004-of-00015.safetensors",
+   "size": 3929221906,
+   "address": "sha256:ef8ab5683ac35aed8f7e9752c9e1066c70ffad54beb9e36ef1768bbdad06bada",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00004-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00005-of-00015.safetensors",
+   "size": 3926941400,
+   "address": "sha256:0283e1b85ff2eb607b964f62dd3af0bd48255b36d4d0b8850fc063fd207ad9be",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00005-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00006-of-00015.safetensors",
+   "size": 3964839046,
+   "address": "sha256:0578c4146616d9c5c801d92c2c704130a3ea1cc18d06aaa44f24db6fa1bc1fed",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00006-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00007-of-00015.safetensors",
+   "size": 2617302586,
+   "address": "sha256:a85fbe0b39e461ebfd0d7c3e775913f57f0f58c68051c0466aafc4c0560fd625",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00007-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00008-of-00015.safetensors",
+   "size": 4115582970,
+   "address": "sha256:4d69ff7b8df3541e78434eb3a1fa354c6cbec68d703bf633188119cfbb872c3c",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00008-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00009-of-00015.safetensors",
+   "size": 1088377951,
+   "address": "sha256:0a043eeb5da339b6d82c8a6cf99593a5f95c37a6c9812d6c78537060ee8e38d0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00009-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00010-of-00015.safetensors",
+   "size": 3360086676,
+   "address": "sha256:d6a17e75ef0dab2b812d6bca22cb4641d8523295d5b3e8d839da0e6c58faf4ea",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00010-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00011-of-00015.safetensors",
+   "size": 3360086694,
+   "address": "sha256:cf2c5bdeeaad23bdbf91596cdcebc55d354e971014addc6933baef1daeef531d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00011-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00012-of-00015.safetensors",
+   "size": 3360086700,
+   "address": "sha256:e3a9f9403b028752db071ae645744b458ab82f518d07a632af3f738880551942",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00012-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00013-of-00015.safetensors",
+   "size": 3360086678,
+   "address": "sha256:aaf74488a7d637b9f5fc0dabfe56f0ec10f2c1c084d9b4d4be91add52f264348",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00013-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00014-of-00015.safetensors",
+   "size": 3360086758,
+   "address": "sha256:820b7ddf9dfa2384857ea2e20b5b3a6f146cae848d013216725f27d1d90af2fd",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00014-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model-00015-of-00015.safetensors",
+   "size": 1120028916,
+   "address": "sha256:6dad75c8766b986bb8e9a8c2b16330ddc4733008913c625749c9817f45a118ec",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model-00015-of-00015.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/model.safetensors.index.json",
+   "size": 351516,
+   "hub_etag": "gitsha1:b5658ce493d79dfb8ad5caeaaade89a3d877091e",
+   "address": "sha256:5cb632646cb844ee91c68ad4f553496f4682a02ecb866fb22e8ab607c441fb1c",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/model.safetensors.index.json"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/preprocessor_config.json",
+   "size": 476,
+   "hub_etag": "gitsha1:5193406987c561d139035b002868f738fa857545",
+   "address": "sha256:87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/preprocessor_config.json"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/processing_qwen4.py"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/processor_config.json",
+   "size": 132,
+   "hub_etag": "gitsha1:dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+   "address": "sha256:7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/processor_config.json"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/qwen4_detector.py"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/tiktoken.model"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/tokenization_qwen4.py"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/tokenizer_config.json"
+  },
+  {
+   "path": "MLX/oQ6e-mtp/video_preprocessor_config.json",
+   "size": 471,
+   "hub_etag": "gitsha1:99c30fc9460d75518770fbbb0f3804d77f671896",
+   "address": "sha256:c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/MLX/oQ6e-mtp/video_preprocessor_config.json"
+  },
+  {
+   "path": "NVFP4-NInfer/Qwen4-35B-A3B-Agentic387-NVFP4.ninfer",
+   "size": 33775386628,
+   "address": "sha256:7c81e99fb0942eda1d3c0af6be23130e85f3fac5a4aea386515ef86d8674a0d0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/NVFP4-NInfer/Qwen4-35B-A3B-Agentic387-NVFP4.ninfer"
+  },
+  {
+   "path": "NVFP4-NInfer/Qwen4-35B-A3B-Agentic387-NVFP4.ninfer.conversion.json",
+   "size": 4160587,
+   "hub_etag": "gitsha1:aaafe44820ed7fefcc29c387d34637cd8614fab4",
+   "address": "sha256:91cc3e5ab4b2f63a2828ffbe7d63c79895182f66df89b37fac567121abaab207",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/NVFP4-NInfer/Qwen4-35B-A3B-Agentic387-NVFP4.ninfer.conversion.json"
+  },
+  {
+   "path": "NVFP4-NInfer/Qwen4-35B-A3B-Agentic387-ninferall-v4.ninfer",
+   "size": 44079701248,
+   "address": "sha256:ab8a32e88ba85f770b3ef98fe5d2f005f89cd7d63f8a459e7d91c19ea753274e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/NVFP4-NInfer/Qwen4-35B-A3B-Agentic387-ninferall-v4.ninfer"
+  },
+  {
+   "path": "NVFP4-NInfer/Qwen4-35B-A3B-Agentic387-ninferall-v4.ninfer.conversion.json",
+   "size": 6437336,
+   "hub_etag": "gitsha1:491895b8dd01c167bcd717fd814737c7d4428088",
+   "address": "sha256:599bfb226410046bad81a4388db648df201350bdef4180e1e3502575c22d4c3b",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/NVFP4-NInfer/Qwen4-35B-A3B-Agentic387-ninferall-v4.ninfer.conversion.json"
+  },
+  {
+   "path": "NVFP4-NInfer/README.md",
+   "size": 1012,
+   "hub_etag": "gitsha1:c70d7f8195eb853e85bec0fd6a2eec763f4bbdaf",
+   "address": "sha256:fa832b4092800ae54c72e82ea4ed15f8d12932d168bf7f732357d1a8d9d0006e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/NVFP4-NInfer/README.md"
+  },
+  {
+   "path": "NVFP4-NInfer/SHA256SUMS",
+   "size": 215,
+   "hub_etag": "gitsha1:bded93efcdecb03122be77931d3bf253784c2349",
+   "address": "sha256:970294b5e65d5234625455f462fb6b3c912a32f9ebe68fe9abf91a2c412cc01e",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/NVFP4-NInfer/SHA256SUMS"
+  },
+  {
+   "path": "README.md",
+   "size": 62657,
+   "hub_etag": "gitsha1:9490652ee158f1d2e6dcf6d413a3eb16b99389a9",
+   "address": "sha256:a70d0af464761d6eefd889bb585b3cfc7418f7985fb904c35482512915c8dd90",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/README.md"
+  },
+  {
+   "path": "adapter.pt",
+   "size": 42532903,
+   "address": "sha256:08ed6472af8430d9455bc75e2ad63567a43df5a6d0782a9f2baf2f04284a2a2e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/adapter.pt"
+  },
+  {
+   "path": "adapter_manifest.json",
+   "size": 554,
+   "hub_etag": "gitsha1:e30eabc2586c10e2dced2c9ab886763e4f0d0805",
+   "address": "sha256:0ac7e800ce07717f1b19129cf708f2ed471e669f04acf6403861b2e4ffbcf06a",
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/adapter_manifest.json"
+  },
+  {
+   "path": "assets/agentic387-engine-crossover-en.png",
+   "size": 883186,
+   "address": "sha256:2d143ae3dd169e50808c62e9ac18e4735864c0a0f4c6f195d8f473bdd0fde062",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/assets/agentic387-engine-crossover-en.png"
+  },
+  {
+   "path": "assets/agentic387-engine-crossover-zh.png",
+   "size": 900276,
+   "address": "sha256:ad0f76f0d48925ab49f6f4c77960bc56dcfc92b8990e3e1bd991cf4875b50eae",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/assets/agentic387-engine-crossover-zh.png"
+  },
+  {
+   "path": "assets/agentic387-quant-matrix-en.png",
+   "size": 1041238,
+   "address": "sha256:38aa7172465cf61ad8fa3d1ffda4461ed156abd0c54461ffb988ad1e74a67e3b",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/assets/agentic387-quant-matrix-en.png"
+  },
+  {
+   "path": "assets/agentic387-quant-matrix-zh.png",
+   "size": 1097165,
+   "address": "sha256:f44f8957f6d248be12e70c650476bee696459526c31de6e74dae72382525a58c",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/assets/agentic387-quant-matrix-zh.png"
+  },
+  {
+   "path": "assets/header-agentic387-lineage-en.png",
+   "size": 701945,
+   "address": "sha256:d5f1d9eddf51d69fd0ab385402e49b7fd69bdc2a7ff97227582a4a5d9a808ed1",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/assets/header-agentic387-lineage-en.png"
+  },
+  {
+   "path": "assets/header-agentic387-lineage-zh.png",
+   "size": 736816,
+   "address": "sha256:ed14f8490b701324b786e088705ea422782e03b2322b3ffcba7c4adf77f1301e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Qwen4-35B-A3B-Agentic387/resolve/9990a2fa480e504f6d139f1c5685a1bca15d00b0/assets/header-agentic387-lineage-zh.png"
+  }
+ ]
+}

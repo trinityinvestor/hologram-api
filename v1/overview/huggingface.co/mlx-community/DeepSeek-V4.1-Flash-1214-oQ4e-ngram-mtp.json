@@ -4,7 +4,7 @@
   "revision": "8dcf1c38117b3cdcc7acbe2602848a732f1af33e",
   "manifest": "blake3:8d16ce9d27ad4b2f254b26b4043e16fddf3722b1cb7b33897c823a77ffd4b593",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/mlx-community/DeepSeek-V4.1-Flash-1214-oQ4e-ngram-mtp",
     "readme": "file:README.md@sha256:49845e2edf17cc69d037f7d1fe70a1d11851ab226232be82750cabec88671422",
@@ -95,11 +95,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 21,
+      "value": 28,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1768,
+      "value": 6944,
       "source": "api:downloadsAllTime"
     }
   },
@@ -152,12 +152,14 @@
   "family": {
     "children": {
       "value": {
+        "Merged": 1,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "merge": 1,
         "finetune": 1
       },
       "source": "api:childrenModelCount"

@@ -4,7 +4,7 @@
   "revision": "9c2ebb27470d3dec2ad7ab727727e40d142c7213",
   "manifest": "blake3:9d124d39a7c8ccdd43c9089b614ef5c4bf4f0a62eef4eb05d5351584d5245943",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/perplexity-ai/pplx-decider-v1.3",
     "readme": "file:README.md@sha256:e2a1b4e4c54b270343685e9bf4d72b7dbc8b5b66659a86a526a46871e0201d8a",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 92,
+      "value": 97,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6282,
+      "value": 8527,
       "source": "api:downloadsAllTime"
     }
   },
@@ -128,6 +128,38 @@
       "source": "file:config.json@sha256:687f20bf493b8ee787dadaf338cf6df644dad44e32bcd2c3677a47c6c213d8b3#vision_config"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "artemsnegirev/razvilka",
+        "task": "short_text",
+        "value": 91.7007,
+        "date": "2026-12-21T21:57:15.000Z",
+        "verified": false,
+        "source": "https://github.com/ai-forever/FRIDA/blob/2ffa799f858f64edbc09508bf287a40e830864b8/benchmarks/razvilka/results/pplx_decider_v13/default.jsonl",
+        "notes": "Top-1 accuracy (%). 674/735 correct, 735/735 answered. BF16, reference Decider with fast=False and locate=False. Model revision 1e8da83870a39a7213293b152d895c69ca8182e1."
+      },
+      {
+        "dataset": "artemsnegirev/razvilka",
+        "task": "long_text",
+        "value": 73.9735,
+        "date": "2026-12-21T21:57:15.000Z",
+        "verified": false,
+        "source": "https://github.com/ai-forever/FRIDA/blob/2ffa799f858f64edbc09508bf287a40e830864b8/benchmarks/razvilka/results/pplx_decider_v13/long_text.jsonl",
+        "notes": "Top-1 accuracy (%). 3405/4603 correct, 4603/4603 answered. BF16, reference Decider with fast=False and locate=False. Model revision 1e8da83870a39a7213293b152d895c69ca8182e1."
+      },
+      {
+        "dataset": "artemsnegirev/razvilka",
+        "task": "image",
+        "value": 78.8089,
+        "date": "2026-12-21T21:57:15.000Z",
+        "verified": false,
+        "source": "https://github.com/ai-forever/FRIDA/blob/2ffa799f858f64edbc09508bf287a40e830864b8/benchmarks/razvilka/results/pplx_decider_v13/image.jsonl",
+        "notes": "Top-1 accuracy (%). 3176/4030 correct, 4030/4030 answered. BF16, reference Decider with fast=False and locate=False. Model revision 1e8da83870a39a7213293b152d895c69ca8182e1."
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
@@ -144,10 +176,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "hotchpotch/S1MB-leaderboard",
-        "charlielin0121/ollama"
+        "charlielin0121/ollama",
+        "SilverElixir/Lumen"
       ]
     },
     "source": "api:spaces"

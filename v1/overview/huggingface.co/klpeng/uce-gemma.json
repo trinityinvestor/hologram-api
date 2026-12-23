@@ -1,0 +1,61 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "klpeng/uce-gemma",
+  "revision": "250b1e7efac4fc1ff47532fa998bb753738daa73",
+  "manifest": "blake3:514b00c221ff01087dfea3c7a4f52d43ea019bac302b86725791475e0f4982e1",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/klpeng/uce-gemma",
+    "readme": "file:README.md@sha256:cb338be5762e59e078508bde577e030df43046681f3763a1618b4f2e772fe042",
+    "config": "file:config.json@sha256:0afe4df71068609df746586fa0506ed0f3a5bd1405c260ef58484aebe543ae24"
+  },
+  "summary": {
+    "value": "UCE Gemma uses EmbeddingGemma 2 to map text into a sparse binary vector over 62,311 concepts with associated natural language labels (e.g., \"Healthcare and medical topics\" or \"Graph coloring and chromatic properties\").",
+    "source": "file:README.md@sha256:cb338be5762e59e078508bde577e030df43046681f3763a1618b4f2e772fe042"
+  },
+  "glance": {
+    "architecture": {
+      "value": "Uce Gemma",
+      "source": "file:config.json@sha256:0afe4df71068609df746586fa0506ed0f3a5bd1405c260ef58484aebe543ae24#model_type"
+    },
+    "architecture_id": {
+      "value": "uce_gemma",
+      "source": "file:config.json@sha256:0afe4df71068609df746586fa0506ed0f3a5bd1405c260ef58484aebe543ae24#model_type"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "google/embeddinggemma-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 30,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 65,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

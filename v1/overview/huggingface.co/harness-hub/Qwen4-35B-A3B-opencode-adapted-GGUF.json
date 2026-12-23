@@ -1,0 +1,85 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "harness-hub/Qwen4-35B-A3B-opencode-adapted-GGUF",
+  "revision": "6e800e5b94bb875a54fd02e0df755878f1d93841",
+  "manifest": "blake3:040f3a39ea6b3e7adf3b8a6362e2089a6b95f4b4dbba80ebc614cd74b2edfe2e",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/harness-hub/Qwen4-35B-A3B-opencode-adapted-GGUF",
+    "readme": "file:README.md@sha256:fec7e5c690d9bdcebbc629e6b703989d3c7a1ac3ad58096f9927500336bf0cad"
+  },
+  "summary": {
+    "value": "The GGUF version of harness-hub/Qwen4-35B-A3B-opencode-adapted, a LoRA adapter trained with reinforcement learning inside OpenCode on Qwen/Qwen4-35B-A3B, merged into the base weights for llama.cpp. One file works at every reasoning effort: low, high and xhigh.",
+    "source": "file:README.md@sha256:fec7e5c690d9bdcebbc629e6b703989d3c7a1ac3ad58096f9927500336bf0cad"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 6881280,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "harness-hub/Qwen4-35B-A3B-opencode-adapted"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "LiquidAI/LFM3-VL-2B-DSpark-GGUF",
+  "revision": "72de8b7c68c5d25a7e08ec09ffaf38033d5f8575",
+  "manifest": "blake3:d770a00a5f8991da23ead4c0137a0eefd691ecc84e5fdcebaa61b67210cd050f",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/LiquidAI/LFM3-VL-2B-DSpark-GGUF",
+    "readme": "file:README.md@sha256:b781538f7ff7e3ae6f03a9f27eb84913c99256215a770843dccd1816810ec84d"
+  },
+  "summary": {
+    "value": "We provide this DSpark drafter for LFM3-VL-2B as a GGUF for llama.cpp, as an alternative to LFM3-VL-2B-DFlash2 for devices with less compute, such as Apple M4 chips.",
+    "source": "file:README.md@sha256:b781538f7ff7e3ae6f03a9f27eb84913c99256215a770843dccd1816810ec84d"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 327708161,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dflash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dflash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 128000,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LiquidAI/LFM3-VL-2B-DSpark"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 484,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.00514",
+        "title": "LFM3 Technical Report",
+        "first_author": "Mayank Agarwal",
+        "authors": 61,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

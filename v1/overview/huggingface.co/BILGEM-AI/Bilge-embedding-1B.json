@@ -1,16 +1,16 @@
 {
   "format": "hologram.overview/v1",
   "name": "BILGEM-AI/Bilge-embedding-1B",
-  "revision": "fe80faa4a8fbf0844916e9e6933da7984f9ec229",
+  "revision": "6bbb99d95649c27e6787f6fb1e54c2d059a3c41c",
   "addressed": false,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/BILGEM-AI/Bilge-embedding-1B",
-    "readme": "file:README.md@sha256:135ef9dd0e67d3af8763ec920d21731656a84f6f2800e2ef6c50ed303d1135cc"
+    "readme": "file:README.md@sha256:7a48c206f95adffdf6c7f0041186eccf610f0fc1967344ebc904fd172b663913"
   },
   "summary": {
     "value": "Bilge-embedding-1B is a Turkish-first text-embedding model. It is built on a checkpoint of BİLGE-1B decoder language model, which is built by TÜBİTAK BİLGEM.",
-    "source": "file:README.md@sha256:135ef9dd0e67d3af8763ec920d21731656a84f6f2800e2ef6c50ed303d1135cc"
+    "source": "file:README.md@sha256:7a48c206f95adffdf6c7f0041186eccf610f0fc1967344ebc904fd172b663913"
   },
   "glance": {
     "task": {
@@ -72,15 +72,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-14",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 348,
+      "value": 354,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4549,
+      "value": 4693,
       "source": "api:downloadsAllTime"
     }
   },
@@ -89,7 +89,7 @@
       "value": {
         "Adapter": 4,
         "Quantized": 36,
-        "Fine tuned": 7
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
@@ -97,7 +97,7 @@
       "value": {
         "adapter": 4,
         "quantized": 36,
-        "finetune": 7
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
     }

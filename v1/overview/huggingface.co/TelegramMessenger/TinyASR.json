@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "TelegramMessenger/TinyASR",
-  "revision": "444b8ff30da9237f4b0e9532bf483d158dde40cb",
-  "manifest": "blake3:7d1da6570a62b68cb72ea4dceba42ecea66525d844aa3714e1a9d4d67d3f910e",
+  "revision": "7a22af6ecb5b28aab96afb92be6b528b079a4d7d",
+  "manifest": "blake3:99bbd74e8c6a7e7eae82ffb152ce9b5f20483483e71c20d74328241e8c6fc4c9",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/TelegramMessenger/TinyASR",
-    "readme": "file:README.md@sha256:181fd138ec15a9820fcb7652ac3227e7193899a8dfddadd3969bb8187676d988"
+    "readme": "file:README.md@sha256:fa7c1ded63cafef46632eb214c69eaf91e11cff86e46129d56595aa4066e6aba"
   },
   "summary": {
     "value": "tinyasr is a lightweight speech recognition library and collection of quantized INT4 models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size (30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
-    "source": "file:README.md@sha256:181fd138ec15a9820fcb7652ac3227e7193899a8dfddadd3969bb8187676d988"
+    "source": "file:README.md@sha256:fa7c1ded63cafef46632eb214c69eaf91e11cff86e46129d56595aa4066e6aba"
   },
   "glance": {
     "task": {
@@ -127,16 +127,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-17",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 18,
+      "value": 59,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

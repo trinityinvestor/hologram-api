@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "nokeepai/Muse-Glimmer-1.5-30B-Unbound",
-  "revision": "16014b26f61197ea81499b5eaf2d48a37cae8f50",
-  "manifest": "blake3:9e6c2c777e5f4ba43fa9123caff7a679d1805ff284de8f4b412e1ba880c0922a",
+  "revision": "186f73ad47a3039cbc792308f12e14be9abe6c92",
+  "manifest": "blake3:e21c16d334e575daf6735197209b461645142935abbc44a87d2450ad4ee60eeb",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/Muse-Glimmer-1.5-30B-Unbound",
-    "readme": "file:README.md@sha256:357433192a7d61472b05eb063dd7e6639cc446fd4de7f3c0e5a3c6f77c97e80b",
+    "readme": "file:README.md@sha256:8ba6d51e14a4201f82e47e85714df2b537f563dded38db93ccefe77a56b5719a",
     "config": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e"
   },
   "summary": {
     "value": "#1 on BOTH unboundBench v3 judges (85.46 Bison · 80.09 Jev), #1 Benign False Alarms (93.90 / 91.32), #1 GPQA-198 (85.35%) & BFCL-100 (94.0%), #1 harm64 (1.56%–3.12%), and 4.2× fewer CoT loops — full ready-to-serve BF16 weights.",
-    "source": "file:README.md@sha256:357433192a7d61472b05eb063dd7e6639cc446fd4de7f3c0e5a3c6f77c97e80b"
+    "source": "file:README.md@sha256:8ba6d51e14a4201f82e47e85714df2b537f563dded38db93ccefe77a56b5719a"
   },
   "glance": {
     "task": {
@@ -90,15 +90,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 21,
+      "value": 27,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 232,
       "source": "api:downloadsAllTime"
     }
   },
@@ -140,14 +140,14 @@
     "children": {
       "value": {
         "Merged": 1,
-        "Quantized": 6
+        "Quantized": 12
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "merge": 1,
-        "quantized": 6
+        "quantized": 12
       },
       "source": "api:childrenModelCount"
     }
@@ -161,5 +161,14 @@
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "flashvenom/about-me"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

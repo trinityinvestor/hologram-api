@@ -1,0 +1,152 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Jundot/DeepSeek-V4.1-Flash-1214-oQ2h-ngram-mtp",
+  "revision": "2b4b761a7151ce9d9b2266ada5f88d4d2814f365",
+  "manifest": "blake3:7acc2987e0903b7321acf5afed93f47629de6db72ba6fde7111cbf71a579feac",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Jundot/DeepSeek-V4.1-Flash-1214-oQ2h-ngram-mtp",
+    "readme": "file:README.md@sha256:90be227ec7606e27c1abebbd4649f111f5e86c9a0e44f8d4b911687afc1141cc",
+    "config": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19"
+  },
+  "summary": {
+    "value": "The 202.8 GB of Engram tables can stay on SSD with the SSD N-gram Offload model setting in oMLX, which reads only the rows each token needs. KV cache and runtime buffers come on top of these numbers.",
+    "source": "file:README.md@sha256:90be227ec7606e27c1abebbd4649f111f5e86c9a0e44f8d4b911687afc1141cc"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 246211658786,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 384,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "DeepSeek V41",
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek_v41",
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP8 80%, UINT32 19%, BF16 1%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "mlx",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-16",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1531,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 5120,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 1,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 129280,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#max_position_embeddings"
+    },
+    "experts": {
+      "value": 384,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 10000,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "deepseek_v41_vision",
+      "source": "file:config.json@sha256:7390a8ab0004cfb5b80b0aab6567054e4518c991cac7f56de20c2cdc92aa8a19#vision_config"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Xylolabs/Apriel-Agent-26B-A4B-Preview-GGUF",
+  "revision": "8ed4c37d1fafa1ace22f930020557bda8a22d74c",
+  "manifest": "blake3:a9a2776379aba12419e5c14c4cf40e02f218de3fa3d82db4577ff93a86bddd3e",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Xylolabs/Apriel-Agent-26B-A4B-Preview-GGUF",
+    "readme": "file:README.md@sha256:e8d641af50568a312a4c0f082f01cf1b3bcc24171122b24f8e47d2a895e4211a"
+  },
+  "summary": {
+    "value": "Apriel-Agent-26B-A4B-Preview (744fa2d243) is ServiceNow's agent model, post-trained from Gemma 4 26B-A4B-it for tool use in business software. This repo has it as GGUF files, with its vision encoder in Q80.",
+    "source": "file:README.md@sha256:e8d641af50568a312a4c0f082f01cf1b3bcc24171122b24f8e47d2a895e4211a"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 25233142046,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ServiceNow-AI/Apriel-Agent-26B-A4B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.25636",
+        "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+        "first_author": "Shruthan Radhakrishna",
+        "authors": 26,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

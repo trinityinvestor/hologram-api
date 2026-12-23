@@ -1,0 +1,108 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "LessThanThreeAI/Inkling-2-Mini-Humanlike-Chat-GGUF",
+  "revision": "222b42452c5717e6ffd94c7bbd4b75b6b2e7fef5",
+  "manifest": "blake3:1938ef8d1d4dbf8901a5ae1c501d279fb812c89aa81aa7d90fd04b7cf8418847",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/LessThanThreeAI/Inkling-2-Mini-Humanlike-Chat-GGUF",
+    "readme": "file:README.md@sha256:d6c0ee4f4a1c7d08546a6f4bf4a43d9ed1ad4b50f45d9cf2be90c7721da70a27"
+  },
+  "summary": {
+    "value": "A 26.4B total / 3.4B active looped MoE that texts like a person, calls tools reliably, and fits on a single 16 GB GPU. No system prompt needed.",
+    "source": "file:README.md@sha256:d6c0ee4f4a1c7d08546a6f4bf4a43d9ed1ad4b50f45d9cf2be90c7721da70a27"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26070385152,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 524288,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "ru"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "thinkingmachines/Inkling-2-Mini-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2342,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "LessThanThreeAI/Inkling-2-Mini-Humanlike-Chat"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

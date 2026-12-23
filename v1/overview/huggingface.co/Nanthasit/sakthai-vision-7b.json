@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Nanthasit/sakthai-vision-7b",
-  "revision": "648786fb1991e248ea9cb7b91729e50951126bb4",
-  "manifest": "blake3:69283999cff5224a205537278ed41b797e5abf5175df1546e41a353a994dcdc3",
+  "revision": "d36ecbf8b2fc7e4ddcc8ae5f556f2a926eebab94",
+  "manifest": "blake3:6801787081e985e5060647d1edc73286dbc20972f25c79e2d9419a110bdd906e",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/Nanthasit/sakthai-vision-7b",
-    "readme": "file:README.md@sha256:96bc45e0057567bc6126623d719dd17f4d56664853ea9f36e47364b71491e7a7"
+    "readme": "file:README.md@sha256:aba78a7d67e8dff09a71de18c7382b2e5202d899526ccde05125bdbc06418b6a"
   },
   "summary": {
-    "value": "⭐ Recommended SakThai models — one pick per size · AST = BFCL v3 Non-Live AST (external, 1,240 rows) · live leaderboard",
-    "source": "file:README.md@sha256:96bc45e0057567bc6126623d719dd17f4d56664853ea9f36e47364b71491e7a7"
+    "value": "This repo packages LLaVA-1.5-7B for llama.cpp, so it can answer questions about images on your own computer. It is not a SakThai fine-tune.",
+    "source": "file:README.md@sha256:aba78a7d67e8dff09a71de18c7382b2e5202d899526ccde05125bdbc06418b6a"
   },
   "glance": {
     "task": {
@@ -52,23 +52,19 @@
       "source": "api:safetensors|gguf"
     },
     "library": {
-      "value": "transformers",
+      "value": "gguf",
       "source": "api:library_name"
     },
     "license": {
       "value": {
-        "id": "apache-2.0",
-        "name": "Apache 2.0",
-        "commercial": "yes",
-        "note": "Permissive, with patent grant"
+        "id": "llama2",
+        "name": "llama2"
       },
       "source": "api:cardData.license"
     },
     "languages": {
       "value": [
-        "en",
-        "th",
-        "zh"
+        "en"
       ],
       "source": "api:cardData.language"
     },
@@ -76,7 +72,7 @@
       "value": {
         "relation": "Quantized from",
         "models": [
-          "Qwen/Qwen2-VL-2B-Instruct"
+          "llava-hf/llava-1.5-7b-hf"
         ]
       },
       "source": "api:baseModels"
@@ -86,7 +82,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
@@ -97,51 +93,5 @@
       "value": 6275,
       "source": "api:downloadsAllTime"
     }
-  },
-  "benchmarks": {
-    "value": [
-      {
-        "dataset": "SakThai Bench v2",
-        "task": "Screenshot Parsing Accuracy",
-        "value": 0.92,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "SakThai Bench v2",
-        "task": "Tool Grounding F1",
-        "value": 0.88,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "SakThai Bench v2",
-        "task": "OCR-heavy Accuracy",
-        "value": 0.78,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "SakThai Bench v2",
-        "task": "Visual Q&A Accuracy",
-        "value": 0.84,
-        "verified": false,
-        "source": "model card"
-      }
-    ],
-    "source": "api:evalResults"
-  },
-  "run": {
-    "auto_model": {
-      "value": "AutoModel",
-      "source": "api:transformersInfo.auto_model"
-    }
-  },
-  "datasets": {
-    "value": [
-      "Nanthasit/sakthai-combined-v7",
-      "Nanthasit/sakthai-bench-v2"
-    ],
-    "source": "api:cardData.datasets"
   }
 }

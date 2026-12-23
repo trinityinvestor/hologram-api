@@ -1,610 +1,603 @@
 {
  "name": "OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED",
  "substrate": "huggingface.co",
- "revision": "1f79f5bc11d20afb449fc2fb4840cd3cf804e46c",
- "manifest": "blake3:bbe763af689dcccb1d999231ad5067bb2ada9c2141aab026f22f715b2c267946",
+ "revision": "f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202",
+ "manifest": "blake3:659d37151f44591737e00b3be5151319f093f6a5ce9ba5cdd7fb3fa4a3970b1b",
  "files": [
   {
    "path": ".gitattributes",
    "size": 1604,
    "hub_etag": "gitsha1:325304855d25230900fa21ff9c314ce8729617bf",
    "address": "sha256:54069b819281ccc79645e6ae7c49d9ccb5f34aa44710a33ecb2fdfe094c433b8",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/.gitattributes"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/.gitattributes"
   },
   {
    "path": "LICENSE",
-   "size": 13361,
-   "hub_etag": "gitsha1:0765d73f6bfbac63ee6ee583825a211711c8cfd1",
-   "address": "sha256:64d47091337c864fb5a4133bba0cb7c081cc40c4f494a445f5959b7f34a8a86d",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/LICENSE"
+   "size": 1064,
+   "hub_etag": "gitsha1:d42fae903e9fa07f3e8edb0db00a8d905ba49560",
+   "address": "sha256:1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/LICENSE"
   },
   {
    "path": "README.md",
-   "size": 7198,
-   "hub_etag": "gitsha1:da35d383b995698b1d60fad86a2709f850b97330",
-   "address": "sha256:4e5ab0954c4d3b91dfb18dadf17afe06313ca24a48a65c013299a5f609b76667",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/README.md"
-  },
-  {
-   "path": "RELEASE_RECORD.md",
-   "size": 2390,
-   "hub_etag": "gitsha1:3a6005d12e88464a7385053a956da55daa3b2b0b",
-   "address": "sha256:aec9bbcd0dce4fde4c9ac56d9ad595ad57d34a78b245789c2ef719d048e9a4af",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/RELEASE_RECORD.md"
+   "size": 6795,
+   "hub_etag": "gitsha1:1145b779aa71c8e55ce4e12f2da7e80e9d5ccb41",
+   "address": "sha256:d993afb162447cead7704586f5ef39a03885b33172e0de6b4b990a19c8f7c0cf",
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/README.md"
   },
   {
    "path": "assets/dsv41_pareto.png",
    "size": 243913,
    "address": "sha256:53ec0bf0ac208bce6575d0964900487cd1896142415c289e7e12776f5a57d258",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/assets/dsv41_pareto.png"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/assets/dsv41_pareto.png"
   },
   {
    "path": "chat_template.jinja",
    "size": 17077,
    "hub_etag": "gitsha1:5498381d08fde2c6fcec130b64e887be3643e99d",
    "address": "sha256:fdcec095c496ddd4f7bf5272d906814a2f59c781a9a5075feefa6eae337b9910",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/chat_template.jinja"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/chat_template.jinja"
   },
   {
    "path": "config.json",
    "size": 3311,
    "hub_etag": "gitsha1:09917a9139b22d5bf8be52132787f435147b1020",
    "address": "sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/config.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/config.json"
   },
   {
    "path": "encoding/README.md",
    "size": 12901,
    "hub_etag": "gitsha1:b3955ccca330bf04885a5033d2eeb88fcd965cfc",
    "address": "sha256:f1d7b98f9968bccf38f8c97237eec4c10a3a8f9ad2592063b8db14cd6e26e4ed",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/README.md"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/README.md"
   },
   {
    "path": "encoding/encoding.py",
    "size": 43858,
    "hub_etag": "gitsha1:0aad41765a1828cdb11b0fe80e3cb80fd335b8ea",
    "address": "sha256:bd194ea0bb5f65f0ceb16d9c7264edcc78e7abfee39b3722d943813626c5487f",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/encoding.py"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/encoding.py"
   },
   {
    "path": "encoding/test_encoding.py",
    "size": 24139,
    "hub_etag": "gitsha1:6106636596920bf30b1a0a99179c34016794cacf",
    "address": "sha256:df2ac146c17a2fcab17143a3fa7b756a4b272f3b6eb9f6d92ca2a4d9252c2058",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/test_encoding.py"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/test_encoding.py"
   },
   {
    "path": "encoding/tests/test_input_1.json",
    "size": 2761,
    "hub_etag": "gitsha1:c7435727e24c5f7b5cf28b470cf03814101eb37a",
    "address": "sha256:6a5a86694e47169c8f0c9243a7e24cc5db05447be0d3d3a9891034e913c518de",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_input_1.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_input_1.json"
   },
   {
    "path": "encoding/tests/test_input_2.json",
    "size": 527,
    "hub_etag": "gitsha1:132bb05a51e79204324f160cfde2880b5d0077ba",
    "address": "sha256:fd985cda88e8640b8e2404d8e659f7006cad204eb41f73c9e6662b1f218c01aa",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_input_2.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_input_2.json"
   },
   {
    "path": "encoding/tests/test_input_3.json",
    "size": 2554,
    "hub_etag": "gitsha1:6d2612113c71fb9a897255ec694b7b8a41d0432b",
    "address": "sha256:4207613f15c79b95ad92074bdb8b2b81c5ce9cfdf15b7a67f58ded6bb3ec4fa5",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_input_3.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_input_3.json"
   },
   {
    "path": "encoding/tests/test_input_4.json",
    "size": 712,
    "hub_etag": "gitsha1:86cd1f0a68075a412654ea10f9558c69162b271a",
    "address": "sha256:4c3890a7bc042ec6396d98d024a39a73cdcffbe1d0253e852da0c35e65296f3e",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_input_4.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_input_4.json"
   },
   {
    "path": "encoding/tests/test_input_5.json",
    "size": 1143,
    "hub_etag": "gitsha1:2a2fa6a89e8118e896ec47abcc5bda30789e6532",
    "address": "sha256:88289b0aac8d650aa55c4ffeb392818fff3a0ac83c2293ddfd90546804d5e5c4",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_input_5.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_input_5.json"
   },
   {
    "path": "encoding/tests/test_output_1.txt",
    "size": 2476,
    "hub_etag": "gitsha1:3dc9bfe936d251bf69f6db738d1302bfa8c4c705",
    "address": "sha256:91f79aa955717b414a82aabfb38bcd83ab5a998bd47db89d2a26338e8d3de550",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_output_1.txt"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_output_1.txt"
   },
   {
    "path": "encoding/tests/test_output_2.txt",
    "size": 294,
    "hub_etag": "gitsha1:78eb6be5de6f3cda7c5065b3c3bd01bac28ef1dc",
    "address": "sha256:9fa162587b73ab9b315be5c88d433f9e0e681b4b36926952f289099ed9bc1dab",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_output_2.txt"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_output_2.txt"
   },
   {
    "path": "encoding/tests/test_output_3.txt",
    "size": 2481,
    "hub_etag": "gitsha1:90b2b6b74beaa471dfbbba1d7e7a5eb88c9e7da0",
    "address": "sha256:cf2b801d0738c88abb691bf4a096000c0e0737faab8a54a4ba5243c5513a3711",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_output_3.txt"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_output_3.txt"
   },
   {
    "path": "encoding/tests/test_output_4.txt",
    "size": 574,
    "hub_etag": "gitsha1:efad296eb4ff95754f322476db4d26e72682a586",
    "address": "sha256:94433b68370dcc69fa61efc5011b5d0e28685e4716fee1ee77fbbfc0c9935b54",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_output_4.txt"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_output_4.txt"
   },
   {
    "path": "encoding/tests/test_output_5.txt",
    "size": 408,
    "hub_etag": "gitsha1:a130bcc2c5682c94b6fd5194def54209f1794939",
    "address": "sha256:4d673091746553d1cb2e40a3fc01dc09a7c53c40627096a3e49c97a269a81f64",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/encoding/tests/test_output_5.txt"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/encoding/tests/test_output_5.txt"
   },
   {
    "path": "inference/README.md",
    "size": 2029,
    "hub_etag": "gitsha1:e0b1d6ddfb4ab06a0dc9b4542826e6d7aa07a77c",
    "address": "sha256:2834402823199ee24e9a42bdf36a0fc6daf94448f444cb062c042a057a798f1c",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/README.md"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/README.md"
   },
   {
    "path": "inference/config.json",
    "size": 1982,
    "hub_etag": "gitsha1:7a915cc69e21abbc6d7fb939cef5d09c72aa0d24",
    "address": "sha256:2e84f45cf1dac8c7fcbb200e96667d4b913275690668ed496f24c7747207a809",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/config.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/config.json"
   },
   {
    "path": "inference/convert.py",
    "size": 9458,
    "hub_etag": "gitsha1:61bd2943648920ce599c4c86dc9bf6316e152fe8",
    "address": "sha256:035028340479145594a81d6084a8424e57363adf83c0d5983914783d95614d76",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/convert.py"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/convert.py"
   },
   {
    "path": "inference/engram.py",
    "size": 8138,
    "hub_etag": "gitsha1:a36bc6c6b8cbf2d3dbac850863c23b55a7ecb5c7",
    "address": "sha256:11f35ecbead8150c35aa002b3d180ef290b05a25afe883a11884f94d476d3897",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/engram.py"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/engram.py"
   },
   {
    "path": "inference/examples/example.txt",
    "size": 332,
    "hub_etag": "gitsha1:9200d36c90f601c0648ee23279abbb29b2228f13",
    "address": "sha256:8456a2f1d5a15b7aa1f697567e34f79af0522fb694df7ac789dae9853fff165d",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/examples/example.txt"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/examples/example.txt"
   },
   {
    "path": "inference/examples/example_harmony.json",
    "size": 2156,
    "hub_etag": "gitsha1:fae1c2608f8e5b980fcc9dc311cda8e345ecde1c",
    "address": "sha256:44ae84a3cbd360b1b8d303ed4006756afb77e5d014c4abb7c61ff9b9a094f6ea",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/examples/example_harmony.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/examples/example_harmony.json"
   },
   {
    "path": "inference/examples/images/carrots.jpeg",
    "size": 212495,
    "address": "sha256:5df896a4a07e127281c60fc957f8b3d73f4735b3258a0bf762b4383557f8fa9a",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/examples/images/carrots.jpeg"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/examples/images/carrots.jpeg"
   },
   {
    "path": "inference/examples/images/corn.jpeg",
    "size": 56122,
    "address": "sha256:251fe7ad58f44db139a6af5ed489e027eca93ae60878b83f3e709c7d6f0112a1",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/examples/images/corn.jpeg"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/examples/images/corn.jpeg"
   },
   {
    "path": "inference/generate.py",
    "size": 8781,
    "hub_etag": "gitsha1:f33a09951cefea7584d477101a3dc50cb053cb79",
    "address": "sha256:6ebc1484a2d5506255d1111687b7f1c27a3ff8434319d074be4dc1ece3088a80",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/generate.py"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/generate.py"
   },
   {
    "path": "inference/image_processor.py",
    "size": 7927,
    "hub_etag": "gitsha1:b7ae3ba9e157af2d89c2efb3da54293bc44b52df",
    "address": "sha256:a7879f4e2459d35f23f6aa61d6eaa8d287e8a7c501bfe304864237b18ed2efe6",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/image_processor.py"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/image_processor.py"
   },
   {
    "path": "inference/kernel.py",
    "size": 23790,
    "hub_etag": "gitsha1:6fa7bd5aafbe1bc62887080963cc9fdd838d89f5",
    "address": "sha256:1236c3507019ed176f5dba5e04bcea58867cf654818c6cf138ed4845398c2455",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/kernel.py"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/kernel.py"
   },
   {
    "path": "inference/model.py",
    "size": 61669,
    "hub_etag": "gitsha1:46cc8310bb64852f3c36c9cc5dd13d47acabf6ee",
    "address": "sha256:e5decd76fe70fd56ef2f10124d245c6f64fb6a0003cc9068a1d3182a168b8d2d",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/model.py"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/model.py"
   },
   {
    "path": "inference/requirements.txt",
    "size": 98,
    "hub_etag": "gitsha1:0ac24b86509757adc25e0d7518b16fffbf81a5b1",
    "address": "sha256:be82bcd5775ccf8361ddd22cac53ef7b3b83434697fc3c61c75870450fb9437e",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/requirements.txt"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/requirements.txt"
   },
   {
    "path": "inference/run.sh",
    "size": 1759,
    "hub_etag": "gitsha1:e2d52080a88d3053d963bac4bba75116ce73aed4",
    "address": "sha256:91eddd7895f9fcd9bace53c21128c506e741e770f3c1a02464eff51f60401dfb",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/run.sh"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/run.sh"
   },
   {
    "path": "inference/vision.py",
    "size": 4457,
    "hub_etag": "gitsha1:77af0bdef9f4649edebac2876cd1df50a147ce98",
    "address": "sha256:5d49edc196a4ef22384abe76d35a40098cbe1e74b586c8f66a2edff4f076b26c",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/inference/vision.py"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/inference/vision.py"
   },
   {
    "path": "model-00001-of-00048.safetensors",
    "size": 148030088,
    "address": "sha256:17a6baca72a616b1de7f0764b0a28795d8478f4e87542b98a3255916963afab5",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00001-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00001-of-00048.safetensors"
   },
   {
    "path": "model-00002-of-00048.safetensors",
    "size": 1323858272,
    "address": "sha256:c388fc7b24d9ebb91ce7867ddb3209aa3f198313b0db24f9f393ede6f1b9ada6",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00002-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00002-of-00048.safetensors"
   },
   {
    "path": "model-00003-of-00048.safetensors",
    "size": 7415462408,
    "address": "sha256:d21bd1bb0ff01b653ff96d485b87cde9ad04d1d79dd9b601deb4a8c6ab3e9eab",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00003-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00003-of-00048.safetensors"
   },
   {
    "path": "model-00004-of-00048.safetensors",
    "size": 7415462408,
    "address": "sha256:df9647aaa1024f208a66fd2cbdab56988667a95570400642f5d89a79d5adc941",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00004-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00004-of-00048.safetensors"
   },
   {
    "path": "model-00005-of-00048.safetensors",
    "size": 7431657144,
    "address": "sha256:a9e7c1cb22dbd26e8445bbd0eca09fcfc3aa7b18da6ec61a12f7ff27fa7dd1d9",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00005-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00005-of-00048.safetensors"
   },
   {
    "path": "model-00006-of-00048.safetensors",
    "size": 7415462408,
    "address": "sha256:49d6fa14c06071d4cddd2968172b786c748f803ea0077e60123c257552153111",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00006-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00006-of-00048.safetensors"
   },
   {
    "path": "model-00007-of-00048.safetensors",
    "size": 7415462408,
    "address": "sha256:35b724ce3b1b892b623b4f12905d82a0334d823db60c631ff8473d574fe32d7b",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00007-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00007-of-00048.safetensors"
   },
   {
    "path": "model-00008-of-00048.safetensors",
    "size": 7415462408,
    "address": "sha256:d48a9f1e7bcbf5e3ea84cdfa5aea50f294dce0b940d4c886045db6edebee2854",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00008-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00008-of-00048.safetensors"
   },
   {
    "path": "model-00009-of-00048.safetensors",
    "size": 7415462408,
    "address": "sha256:3abbfa827334ceff204f34b96068d67f0495a08e0b9f3262229d90d9b9dc2ab7",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00009-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00009-of-00048.safetensors"
   },
   {
    "path": "model-00010-of-00048.safetensors",
    "size": 7415462408,
    "address": "sha256:dc7810691df8e6e93b3a64da50ca5d97ad4319b3bb846871a6dae1d487e3e7fa",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00010-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00010-of-00048.safetensors"
   },
   {
    "path": "model-00011-of-00048.safetensors",
    "size": 7431657144,
    "address": "sha256:42b2c850a4b2c4f8fb790d7c150d523858e27908608d2cf281ea89b860f45c55",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00011-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00011-of-00048.safetensors"
   },
   {
    "path": "model-00012-of-00048.safetensors",
    "size": 7415462408,
    "address": "sha256:925b1d3f21afff97d876a001ddaa1aee5dc0ea6e1aac9bd74ad02f6caf4a9997",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00012-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00012-of-00048.safetensors"
   },
   {
    "path": "model-00013-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:728739416bb7a1683b9b22cbd422bc9f0f134650cf9ba0ee0144e138709b0ae1",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00013-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00013-of-00048.safetensors"
   },
   {
    "path": "model-00014-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:91116316988650ee5450466fdd5b83cb46b460907c2f4ec2ce8075730cf17247",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00014-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00014-of-00048.safetensors"
   },
   {
    "path": "model-00015-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:fdbafd4c87aa935637598e31bcd08410155e9b1f3788ace39180ce76c4d1989f",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00015-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00015-of-00048.safetensors"
   },
   {
    "path": "model-00016-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:8202a59917ffe2aa144e7a85fca7f2aa010bbef6b498a0315cd2cfad8eb39195",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00016-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00016-of-00048.safetensors"
   },
   {
    "path": "model-00017-of-00048.safetensors",
    "size": 7431659496,
    "address": "sha256:6136d0d1ff79ab0a92338eaa7b3ae117393b923c90fa7b9ac73590f2c11c528f",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00017-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00017-of-00048.safetensors"
   },
   {
    "path": "model-00018-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:e66e119895f751158e55d61ec489e6b29daf5146c715376759678c2c366245f5",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00018-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00018-of-00048.safetensors"
   },
   {
    "path": "model-00019-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:4d8bb651d9148e5b9367f0c45c6e20135fa7235eaca6d3cda37ffab2b693215e",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00019-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00019-of-00048.safetensors"
   },
   {
    "path": "model-00020-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:6d5ce7aed1681068c435cb396e6dead53c9224200aed8728d9fa5daa0ce29920",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00020-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00020-of-00048.safetensors"
   },
   {
    "path": "model-00021-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:9a17dad3d2c752ac95f3126c9571f8403d0fcf98d9711b298c709b184e2345ff",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00021-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00021-of-00048.safetensors"
   },
   {
    "path": "model-00022-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:5fe6ad6748c2bb0e3802e26b3134f79353d2191dd02f038d137e1ee49fefd83b",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00022-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00022-of-00048.safetensors"
   },
   {
    "path": "model-00023-of-00048.safetensors",
    "size": 7426416464,
    "address": "sha256:0126668f2e755580c7ce1ad0ec444aec36ad857ecda35896ba6df696301bab1e",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00023-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00023-of-00048.safetensors"
   },
   {
    "path": "model-00024-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:d3d5b2c8a94fbaf9836a7942a11468d5490770faf82ffb88bec931b825a5eb7b",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00024-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00024-of-00048.safetensors"
   },
   {
    "path": "model-00025-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:8fe8f1fff2015b98437fefcbcc5e65e5da97a45315cefa92ad97c309caeb83aa",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00025-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00025-of-00048.safetensors"
   },
   {
    "path": "model-00026-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:93efda4628e1c9bc0871bb609d03789401eabb8ba1381b854ec2e3a25c7faffa",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00026-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00026-of-00048.safetensors"
   },
   {
    "path": "model-00027-of-00048.safetensors",
    "size": 7421040776,
    "address": "sha256:eb7b16a16402c2b13cde78bd8b59003ca60707fdf92499a4190a603e60e8d221",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00027-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00027-of-00048.safetensors"
   },
   {
    "path": "model-00028-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:310812b2cb1ddee9b9e1ea645396cf4a4d5dd31f0adcb61bc1be41b4813df5a1",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00028-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00028-of-00048.safetensors"
   },
   {
    "path": "model-00029-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:803c0614782ffc55155b6f3072add8451896c7d0b3a35848edda300a70e056fd",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00029-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00029-of-00048.safetensors"
   },
   {
    "path": "model-00030-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:09a67713dc08737f7cf6643820b8670aeb97bafd897865b05016574dc6ba68fa",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00030-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00030-of-00048.safetensors"
   },
   {
    "path": "model-00031-of-00048.safetensors",
    "size": 7421040776,
    "address": "sha256:36a6a89b58713b80f1ab5f05136bed93f0b9ce94939db6a0da640217ff5f27d0",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00031-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00031-of-00048.safetensors"
   },
   {
    "path": "model-00032-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:9ea82c416cd184bceb1ad71bdd40244d1070589d24840dc6093ba37f48112629",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00032-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00032-of-00048.safetensors"
   },
   {
    "path": "model-00033-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:5114f1891d9b48f54b7c38288143ff9970403837288002c3974a24bb100cd27d",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00033-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00033-of-00048.safetensors"
   },
   {
    "path": "model-00034-of-00048.safetensors",
    "size": 7415464752,
    "address": "sha256:928a821913c81f16c35498dfa6f3d6e95f3045744b591f52b002ac53cc22b856",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00034-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00034-of-00048.safetensors"
   },
   {
    "path": "model-00035-of-00048.safetensors",
    "size": 7395337384,
    "address": "sha256:4db50a730352e82e2565c6fbc3fcc8b2e0c69f12b575b89e801aff7df5569d66",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00035-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00035-of-00048.safetensors"
   },
   {
    "path": "model-00036-of-00048.safetensors",
    "size": 7389761368,
    "address": "sha256:0b2449c1ff7d3c23ba5a0cf7d2e36167814ce02b1e799f2ece453d2cb6de932c",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00036-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00036-of-00048.safetensors"
   },
   {
    "path": "model-00037-of-00048.safetensors",
    "size": 7389761368,
    "address": "sha256:681394f8793134db0257aa87762e5bf463de2f5d7c4e5038f3a1864d7367478e",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00037-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00037-of-00048.safetensors"
   },
   {
    "path": "model-00038-of-00048.safetensors",
    "size": 7389761368,
    "address": "sha256:be41d9ded3583aef1a87207ff48ddb44c9cc5bd684152acf99581296cb566ad2",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00038-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00038-of-00048.safetensors"
   },
   {
    "path": "model-00039-of-00048.safetensors",
    "size": 7395337384,
    "address": "sha256:ab1a029bf679da77f80af2f0b3bcbee8cda6a196f171aee3228a137148d8f4e5",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00039-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00039-of-00048.safetensors"
   },
   {
    "path": "model-00040-of-00048.safetensors",
    "size": 7389761368,
    "address": "sha256:c076a25785bae87abf1cafee939e6293fec65e8549c760b55d46a4c3615255e0",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00040-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00040-of-00048.safetensors"
   },
   {
    "path": "model-00041-of-00048.safetensors",
    "size": 7389761368,
    "address": "sha256:82473753c993e85bc17a76730f9bed85d531120f1f2475d564d598ecd242a3a4",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00041-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00041-of-00048.safetensors"
   },
   {
    "path": "model-00042-of-00048.safetensors",
    "size": 7389761368,
    "address": "sha256:1d9546ffab4ac8b39922631256e04e736f15cf1597d5b2145044301de7ec8d8d",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00042-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00042-of-00048.safetensors"
   },
   {
    "path": "model-00043-of-00048.safetensors",
    "size": 1323837624,
    "address": "sha256:b4e76f2633be5a759435bc72dca9caad1e7c52cdae4208c8723ae0cd60dcf55b",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00043-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00043-of-00048.safetensors"
   },
   {
    "path": "model-00044-of-00048.safetensors",
    "size": 2652728736,
    "address": "sha256:bcd15715bae3ddf00fd24d85e3291785a61de8bedaf987edc0ee44c7ca70baf1",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00044-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00044-of-00048.safetensors"
   },
   {
    "path": "model-00045-of-00048.safetensors",
    "size": 2573998176,
    "address": "sha256:03776448a589f3c54040c13992d6861c9a97863c06f9e3e1e6594bc789b51d6e",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00045-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00045-of-00048.safetensors"
   },
   {
    "path": "model-00046-of-00048.safetensors",
    "size": 2706402896,
    "address": "sha256:2e165d944b2cbec1792e8187f938c2e14fdb4e8e38c6361b989050702e1914d1",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00046-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00046-of-00048.safetensors"
   },
   {
    "path": "model-00047-of-00048.safetensors",
    "size": 101535150936,
    "address": "sha256:d2f2b00b1913d0c508acee1c04051c648ce9dcf4e0328702fc5f0ed4d14dc7bf",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00047-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00047-of-00048.safetensors"
   },
   {
    "path": "model-00048-of-00048.safetensors",
    "size": 101537926640,
    "address": "sha256:56f2a0e34e77d02ced3a9a25569283b1836dd0480faeb5c26811d9fdb70e9ead",
    "weights": true,
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model-00048-of-00048.safetensors"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model-00048-of-00048.safetensors"
   },
   {
    "path": "model.safetensors.index.json",
    "size": 7470294,
    "hub_etag": "gitsha1:7c538bca9818b46aadcfd97986417d1848ac1d7f",
    "address": "sha256:defec104573adef334cdd62afa003f4b939dbfdd5b027c1b429b040a6972e05e",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/model.safetensors.index.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/model.safetensors.index.json"
   },
   {
    "path": "tokenizer.json",
    "size": 6367257,
    "hub_etag": "gitsha1:6a15814dd25c934028034531da744c689f87ff21",
    "address": "sha256:c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/tokenizer.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/tokenizer.json"
   },
   {
    "path": "tokenizer_config.json",
    "size": 801,
    "hub_etag": "gitsha1:f3dad388a2bbfd6a8605bd02754acd86d9ca5112",
    "address": "sha256:6ac8c8dc065ed118161d02dd532749ae3f52c243deac27872134fae2f50d8547",
-   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/1f79f5bc11d20afb449fc2fb4840cd3cf804e46c/tokenizer_config.json"
+   "url": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED/resolve/f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202/tokenizer_config.json"
   }
  ]
 }

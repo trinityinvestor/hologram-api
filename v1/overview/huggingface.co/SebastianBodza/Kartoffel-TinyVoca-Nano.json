@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "SebastianBodza/Kartoffel-TinyVoca-Nano",
-  "revision": "dc84c1909ae87a8a4de0e0917d86004180c36f91",
-  "manifest": "blake3:0e82f9150c425cc51732734392f73913438e9d56d010df47b0acb9117760cbc8",
+  "revision": "0b6c9a376f761762029929a8f6fadaf3b8062ef9",
+  "manifest": "blake3:cb49252ef62b7e11ec5df07bed93e35baf7cdf356c4b8a6a8a6356d1f8615287",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/SebastianBodza/Kartoffel-TinyVoca-Nano",
-    "readme": "file:README.md@sha256:bc64216a8b54753ac37da7453910286a19c910a70ce3a93837bfaeb6a6930866",
+    "readme": "file:README.md@sha256:217c4525a01f6ea1cd564cb8816b10f5a77b2a462a38829a1aac5b7612d61ed4",
     "config": "file:config.json@sha256:ca6caaf9190668cce61acb58a4c2c378d7ea82353f2ef539f125cd376a0df867"
   },
   "summary": {
-    "value": "v0.3.1 is a longer training run of the same 6.80M-parameter (25.97 MB) non-autoregressive German TTS as v0.3, on more data. Same architecture, same API, same speed (15× realtime on 1 CPU thread).",
-    "source": "file:README.md@sha256:bc64216a8b54753ac37da7453910286a19c910a70ce3a93837bfaeb6a6930866"
+    "value": "v0.3.3 adds emotion control to v0.3.1: neutral, angry, happy, sad, with adjustable strength. Same architecture, same vocoder, and existing code keeps working.",
+    "source": "file:README.md@sha256:217c4525a01f6ea1cd564cb8816b10f5a77b2a462a38829a1aac5b7612d61ed4"
   },
   "glance": {
     "task": {
@@ -32,7 +32,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 6799144,
+      "value": 6840488,
       "source": "api:safetensors.total"
     },
     "precision": {
@@ -67,7 +67,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
@@ -75,7 +75,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 669,
+      "value": 751,
       "source": "api:downloadsAllTime"
     }
   },

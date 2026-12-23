@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "TheDrummer/Amuse-Glummer-30B-v1",
-  "revision": "f8071edb48fcfb743a9ccabe611e2ca1ea737213",
-  "manifest": "blake3:92b5bb7f87d2b8cd0ac1a153f83a085cc2cc73d77c6f1fc0e3b17fd2f5bbb01c",
+  "revision": "87351e68960c2f0c47ee14df277b868c0cd5c784",
+  "manifest": "blake3:b1cc3f9d6a1658d52f6fb2b1a37bace8d0401cb243f09d0b43d912f26449aa67",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/TheDrummer/Amuse-Glummer-30B-v1",
-    "readme": "file:README.md@sha256:76d2d5849ca177974c520608ac1e37d22bb5d6d54f983f014f41e48daf6e5805",
+    "readme": "file:README.md@sha256:8a8bd8ed91fc9697e08c7dbec98a3ca2adda5bceeed10219fa217002d310fdc9",
     "config": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e"
   },
   "summary": {
     "value": "🙏 Thank you to everyone who subscribed through Patreon. Your support helps me chug along in this brave new world.",
-    "source": "file:README.md@sha256:76d2d5849ca177974c520608ac1e37d22bb5d6d54f983f014f41e48daf6e5805"
+    "source": "file:README.md@sha256:8a8bd8ed91fc9697e08c7dbec98a3ca2adda5bceeed10219fa217002d310fdc9"
   },
   "glance": {
     "parameters": {
@@ -53,15 +53,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 55,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 52,
       "source": "api:downloadsAllTime"
     }
   },
@@ -103,14 +103,16 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 5
+        "Quantized": 12,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 5
+        "quantized": 12,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

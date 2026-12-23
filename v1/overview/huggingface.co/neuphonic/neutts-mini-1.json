@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "neuphonic/neutts-mini-1",
+  "revision": "0d00c58515ae2063ef41a9781a64005a0bab6ed0",
+  "addressed": false,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/neuphonic/neutts-mini-1",
+    "readme": "file:README.md@sha256:a34b26e98c6478070f48a5e8b0d245856ab803cd1f19a9ebe4260699ef4f97fa"
+  },
+  "summary": {
+    "value": "NeuTTS Mini 1 is a small text-to-speech model that runs on your own device: phones, laptops and servers. It speaks nine languages, streams its audio while the rest of the sentence is still being made, gives the time of each word, and clones a voice from a few seconds of audio, all on the device.",
+    "source": "file:README.md@sha256:a34b26e98c6478070f48a5e8b0d245856ab803cd1f19a9ebe4260699ef4f97fa"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 37043409,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Minitts",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "minitts",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "pt",
+        "it",
+        "ko",
+        "zh",
+        "ja"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-15",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 56,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 355,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "hf-audio/open_tts_leaderboard",
+        "neuphonic/neutts-mini-1"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "ffa33efdfe409c5e035febe52e3dfada49459ee3",
   "manifest": "blake3:46ccafaee708366fe0bc4eeacb291ea6715b5119c92bf4216dbad6eeb1494cd9",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
     "readme": "file:README.md@sha256:90acc0a67eda17b64d158861d5b15637edac06345a39b23763a1db6efb82ce88",
@@ -79,11 +79,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 286,
+      "value": 334,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 92267,
+      "value": 121833,
       "source": "api:downloadsAllTime"
     }
   },
@@ -133,23 +133,24 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 1
+        "Quantized": 1,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 1
+        "quantized": 1,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 1,
       "top": [
-        "VIDraft/AI-Model-Market",
         "ridloabelian/quant-reality-checker"
       ]
     },

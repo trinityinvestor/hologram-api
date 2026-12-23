@@ -1,0 +1,104 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "InternScience/Sage-A1.5-27B-Q8_0-GGUF",
+  "revision": "772ec45a14e4f744dd43061581399ecbb45dd5fc",
+  "manifest": "blake3:0ed0aada0717d6050e5d6366e2766b9e85ee757bbe1175e5a2d1d3b9543a54d1",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/InternScience/Sage-A1.5-27B-Q8_0-GGUF",
+    "readme": "file:README.md@sha256:df420e79d2f4629a513a4dbd02ebd3d682a55ad99e2caba22e3e69fe5dfe446b"
+  },
+  "summary": {
+    "value": "Sage-A1.5-27B is a dense, 27-billion-parameter model from Shanghai AI Laboratory for scientific tasks that require multiple steps of research, analysis, and verification. It builds on Qwen3.8-27B and Sage-A1.5.",
+    "source": "file:README.md@sha256:df420e79d2f4629a513a4dbd02ebd3d682a55ad99e2caba22e3e69fe5dfe446b"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27320697856,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "InternScience/Sage-A1.5-27B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 57,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2610.28578",
+        "title": "Sage-A1.5: From Long-Horizon Execution to Scientific Exploration with Capability Composition",
+        "first_author": "Wenjie Lou",
+        "authors": 99,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

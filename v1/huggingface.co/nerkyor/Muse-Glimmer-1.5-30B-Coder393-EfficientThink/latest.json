@@ -1,0 +1,1422 @@
+{
+ "name": "nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink",
+ "substrate": "huggingface.co",
+ "revision": "6710dbce7351941db362b0681d14bc46046312ba",
+ "manifest": "blake3:e62de451a51959f2dc3e29ba3874027ead01bda630f788240bd5dbd5e713809f",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 3494,
+   "hub_etag": "gitsha1:c157bdd533d4b362f0bd009345a63ee0e3bd190e",
+   "address": "sha256:0661bd493d99d5fdf6ae06d258c4f31308a1674dd9ee1ed1cdd007d33f7d9516",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/.gitattributes"
+  },
+  {
+   "path": "BF16/DFlash-2/LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/DFlash-2/LICENSE"
+  },
+  {
+   "path": "BF16/DFlash-2/config.json",
+   "size": 1173,
+   "hub_etag": "gitsha1:243fe24c7aef7599f28188d6f3226f8e83a8742b",
+   "address": "sha256:95cc5118840ab82671bce4f68b05d670b27794a1c7eedc4fdfe15e39a404f92c",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/DFlash-2/config.json"
+  },
+  {
+   "path": "BF16/DFlash-2/model.safetensors",
+   "size": 5544328424,
+   "address": "sha256:8efd4ed1bdafd9f0b606a58a5c6d7fe36ae56cc0b64989140a0c5f1a8cbeecfa",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/DFlash-2/model.safetensors"
+  },
+  {
+   "path": "BF16/SHA256SUMS",
+   "size": 2141,
+   "hub_etag": "gitsha1:49ed375dd26d656e9321ad41e6bfc7f692e1408e",
+   "address": "sha256:e78663de494014c0e985e81746fa8dbb6fe43227af3e3a91bda5abd53d1372dd",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/SHA256SUMS"
+  },
+  {
+   "path": "BF16/chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/chat_template.jinja"
+  },
+  {
+   "path": "BF16/config.json",
+   "size": 5178,
+   "hub_etag": "gitsha1:bf4c6ed2aacca2cf239865b22bbe34ec0d017b6b",
+   "address": "sha256:7e438b19163a4b1a620e2f54e87512bb799abd24f662555d1047ce395746cf3e",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/config.json"
+  },
+  {
+   "path": "BF16/configuration.json",
+   "size": 76,
+   "hub_etag": "gitsha1:4aef15d79587e2c2f94406aff8bb628352a3b7ad",
+   "address": "sha256:7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/configuration.json"
+  },
+  {
+   "path": "BF16/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/generation_config.json"
+  },
+  {
+   "path": "BF16/model-00001-of-00012.safetensors",
+   "size": 2689663104,
+   "address": "sha256:92cbecd24438599fc8600ded73eb185ed89abc1dc4fb92d8613cbc9ae98bdcb9",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00001-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00002-of-00012.safetensors",
+   "size": 5157085800,
+   "address": "sha256:1d15e673de476fc9d27e17b7d1cb744f242407625bbe9d8e8c85c8f2e6fdfb74",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00002-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00003-of-00012.safetensors",
+   "size": 5275714584,
+   "address": "sha256:f747db7926cd7baed88d0b14545e7ec453261ef47d130c8eed3dcfb1788fd852",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00003-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00004-of-00012.safetensors",
+   "size": 5105266576,
+   "address": "sha256:8d8b752ef248d0da926e849fa02c66390ac2a326978db6b49e3611ede8346181",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00004-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00005-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:e322d15502c3ce76a9e431090787d9dc2913751a72608689162df943adf77641",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00005-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00006-of-00012.safetensors",
+   "size": 5275714656,
+   "address": "sha256:13be3fad58255d6a40f0a0eb3788d1644b1d27d95dc35f64a047d701a480c457",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00006-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00007-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:de2e4172ad7726d9419f235b08088fc0f1297d59a761bdb3ec5e38827e11c1ba",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00007-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00008-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:3a724ad5d31f7eadc580102f246e7251a131d4ce44a0233a44d8731cff52fd23",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00008-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00009-of-00012.safetensors",
+   "size": 5275714656,
+   "address": "sha256:7e286660286464778847366df669d01b7970e2041c28854adbbe5551c9b393a0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00009-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00010-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:7c46c8a648b3d9d3b2c8cb662a5369b04f4e764df10238abe079d72f4dd806b2",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00010-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00011-of-00012.safetensors",
+   "size": 5105266600,
+   "address": "sha256:3704d951ad1fbad6c671136bc8c7e2fd79c75ccdf30c24661a23a1b888f5c445",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00011-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model-00012-of-00012.safetensors",
+   "size": 5247940376,
+   "address": "sha256:234e31492b391e3f879b6f3b5be956a7762c96b221bd951514104fe690a4170d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model-00012-of-00012.safetensors"
+  },
+  {
+   "path": "BF16/model.safetensors.index.json",
+   "size": 132636,
+   "hub_etag": "gitsha1:c705e74bf742efe7c4f610056b7311da20cbc2bf",
+   "address": "sha256:4f2dfe74a36e18dc6ce8f2a45e9c44eb4bd513d689a37c0c17c0385add651780",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/model.safetensors.index.json"
+  },
+  {
+   "path": "BF16/processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/processor_config.json"
+  },
+  {
+   "path": "BF16/tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/tokenizer.json"
+  },
+  {
+   "path": "BF16/tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/BF16/tokenizer_config.json"
+  },
+  {
+   "path": "FP8/DFlash-2/LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/DFlash-2/LICENSE"
+  },
+  {
+   "path": "FP8/DFlash-2/config.json",
+   "size": 1173,
+   "hub_etag": "gitsha1:243fe24c7aef7599f28188d6f3226f8e83a8742b",
+   "address": "sha256:95cc5118840ab82671bce4f68b05d670b27794a1c7eedc4fdfe15e39a404f92c",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/DFlash-2/config.json"
+  },
+  {
+   "path": "FP8/DFlash-2/model.safetensors",
+   "size": 5544328424,
+   "address": "sha256:8efd4ed1bdafd9f0b606a58a5c6d7fe36ae56cc0b64989140a0c5f1a8cbeecfa",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/DFlash-2/model.safetensors"
+  },
+  {
+   "path": "FP8/SHA256SUMS",
+   "size": 2226,
+   "hub_etag": "gitsha1:9be6ece1880d6811677dd981c19c9165298f0090",
+   "address": "sha256:e7dc7ab511bed43a3d6cd7b0df2989d934828c8f0b5bd989105bc95c8158d16d",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/SHA256SUMS"
+  },
+  {
+   "path": "FP8/chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/chat_template.jinja"
+  },
+  {
+   "path": "FP8/config.json",
+   "size": 24622,
+   "hub_etag": "gitsha1:573970b472b38d36702344e82830dcdbdc11fa31",
+   "address": "sha256:c1fa103e05c20be9989743710c92d961027d6f73635e3429d1780f14427b9519",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/config.json"
+  },
+  {
+   "path": "FP8/configuration.json",
+   "size": 76,
+   "hub_etag": "gitsha1:4aef15d79587e2c2f94406aff8bb628352a3b7ad",
+   "address": "sha256:7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/configuration.json"
+  },
+  {
+   "path": "FP8/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/generation_config.json"
+  },
+  {
+   "path": "FP8/model-00001-of-00012.safetensors",
+   "size": 2689663104,
+   "address": "sha256:92cbecd24438599fc8600ded73eb185ed89abc1dc4fb92d8613cbc9ae98bdcb9",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00001-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00002-of-00012.safetensors",
+   "size": 3923739672,
+   "address": "sha256:2f6b38cf453422cfc79be85087bc33953053f58fd97d1c1f2c08dfe907b10488",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00002-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00003-of-00012.safetensors",
+   "size": 2638671456,
+   "address": "sha256:4db429122edffd8ed90f64d2a74d54a0af94d02c9948f74a94766b68e07cde0a",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00003-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00004-of-00012.safetensors",
+   "size": 2553398856,
+   "address": "sha256:38c4ddfd97055581718544fe9472827cc1784385e3ae5c0e3d9f7feb47cbfbd9",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00004-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00005-of-00012.safetensors",
+   "size": 2553398888,
+   "address": "sha256:a0a081b11c58d887b70ba727cdb451b0e51fb4b009c9b6343fea910e97b4ffd3",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00005-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00006-of-00012.safetensors",
+   "size": 2638671568,
+   "address": "sha256:505819aa554c8a73f0ce805ffb26f6a1c3a1932e87a198701b0e86632f21a931",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00006-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00007-of-00012.safetensors",
+   "size": 2553398896,
+   "address": "sha256:5dfa510e4cbd422588816af6fe260aed257cfb71f5adf744517163a942d1c9a2",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00007-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00008-of-00012.safetensors",
+   "size": 2553398888,
+   "address": "sha256:3b56b4a441da2e2b4e7ccae6a390183325785ce219450dfc3e8414a4485bbe19",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00008-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00009-of-00012.safetensors",
+   "size": 2638671568,
+   "address": "sha256:6947dffbf75984e6ed3e4d24748661e58572ca88521b5bb6dc173d5146e44aca",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00009-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00010-of-00012.safetensors",
+   "size": 2553398896,
+   "address": "sha256:f5ff4bbe2eccd5061395a3adc9d25e46b29525701e5d49ab9ec6f2aae85b6469",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00010-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00011-of-00012.safetensors",
+   "size": 2553398888,
+   "address": "sha256:b09728ce410f0b6c862f3834096e5d51e8b235f7fee473b584561f35b82d45e8",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00011-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model-00012-of-00012.safetensors",
+   "size": 4546091560,
+   "address": "sha256:6bd3c535b31356a92253074d5e2dccce6219ba15e2e2b38eac649f9ecc6969ac",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model-00012-of-00012.safetensors"
+  },
+  {
+   "path": "FP8/model.safetensors.index.json",
+   "size": 177069,
+   "hub_etag": "gitsha1:e038c21e9d36d021d68e771d695370260e18b438",
+   "address": "sha256:b1b3461acc2aa0a0744d079a545e9533f3fd9a7fd768c26754445f9179e84a62",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/model.safetensors.index.json"
+  },
+  {
+   "path": "FP8/processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/processor_config.json"
+  },
+  {
+   "path": "FP8/quant_metrics.json",
+   "size": 195,
+   "hub_etag": "gitsha1:5b6f583a817c430ec2c2050f865f4635d956ed7d",
+   "address": "sha256:720d91610ee8e5a9bb270343495e757d91ea3da9844f8b555eddd25aa2c9ab2f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/quant_metrics.json"
+  },
+  {
+   "path": "FP8/tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/tokenizer.json"
+  },
+  {
+   "path": "FP8/tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/FP8/tokenizer_config.json"
+  },
+  {
+   "path": "GGUF/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q3_LynnStyle.gguf",
+   "size": 13813944800,
+   "address": "sha256:1425c4a8e8d669d87ec4451d8b06bb1598520755a55861068d934ad4b7b5941b",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/GGUF/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q3_LynnStyle.gguf"
+  },
+  {
+   "path": "GGUF/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q4_LynnStyle.gguf",
+   "size": 17896096224,
+   "address": "sha256:3f71bbb85326060aa1885aae7bd95e945887a7a11f3bdfd2a29c707173776896",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/GGUF/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q4_LynnStyle.gguf"
+  },
+  {
+   "path": "GGUF/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q6_K.gguf",
+   "size": 23493366240,
+   "address": "sha256:381fef6753825b5292db98ca4854e0083446b73319bb3a3dac14f3c0b08f5f60",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/GGUF/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q6_K.gguf"
+  },
+  {
+   "path": "GGUF/Muse-Glimmer-1.5-30B-Coder393-EfficientThink.imatrix",
+   "size": 26804704,
+   "address": "sha256:6fb1f556e0bbd731e0f12b152f57270ad56a502fc1640991d217001867243bcd",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/GGUF/Muse-Glimmer-1.5-30B-Coder393-EfficientThink.imatrix"
+  },
+  {
+   "path": "GGUF/SHA256SUMS",
+   "size": 874,
+   "hub_etag": "gitsha1:a1b3f18e46a48a268f0c34dedca842b6de0bde21",
+   "address": "sha256:859f798cfaf36c180346b68578f949f284bb7ac531396f8396b262e48a91f1e6",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/GGUF/SHA256SUMS"
+  },
+  {
+   "path": "GGUF/dflash-Muse-Glimmer-1.5-30B-Coder393-Assistant-Q4_K_M.gguf",
+   "size": 1645665408,
+   "address": "sha256:d1fb0c783b4859961f260d5da91bf69d919725929d5977957e5d76c364259b01",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/GGUF/dflash-Muse-Glimmer-1.5-30B-Coder393-Assistant-Q4_K_M.gguf"
+  },
+  {
+   "path": "GGUF/dflash-Muse-Glimmer-1.5-30B-Coder393-Assistant-Q8_0.gguf",
+   "size": 2959525632,
+   "address": "sha256:847fc8b8c01d60cd4ec91938dcb0e1e8d84a86669430ad468ff20124cb00c417",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/GGUF/dflash-Muse-Glimmer-1.5-30B-Coder393-Assistant-Q8_0.gguf"
+  },
+  {
+   "path": "GGUF/mmproj-Muse-Glimmer-1.5-30B-Coder393-EfficientThink-BF16.gguf",
+   "size": 3852786656,
+   "address": "sha256:8a79196fe6269079386f28dd730cb1eb095e91c1547b4067abc14042b56d67d8",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/GGUF/mmproj-Muse-Glimmer-1.5-30B-Coder393-EfficientThink-BF16.gguf"
+  },
+  {
+   "path": "INT8/DFlash-2/LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/DFlash-2/LICENSE"
+  },
+  {
+   "path": "INT8/DFlash-2/config.json",
+   "size": 1173,
+   "hub_etag": "gitsha1:243fe24c7aef7599f28188d6f3226f8e83a8742b",
+   "address": "sha256:95cc5118840ab82671bce4f68b05d670b27794a1c7eedc4fdfe15e39a404f92c",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/DFlash-2/config.json"
+  },
+  {
+   "path": "INT8/DFlash-2/model.safetensors",
+   "size": 5544328424,
+   "address": "sha256:8efd4ed1bdafd9f0b606a58a5c6d7fe36ae56cc0b64989140a0c5f1a8cbeecfa",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/DFlash-2/model.safetensors"
+  },
+  {
+   "path": "INT8/SHA256SUMS",
+   "size": 2338,
+   "hub_etag": "gitsha1:098dc0144c8e10f401941fe47565943af4dfe1c5",
+   "address": "sha256:51a8a5a981146be27a4b4ed3029ebaa2ac421839201221cbf3e877d5509161c7",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/SHA256SUMS"
+  },
+  {
+   "path": "INT8/chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/chat_template.jinja"
+  },
+  {
+   "path": "INT8/config.json",
+   "size": 5963,
+   "hub_etag": "gitsha1:ed57835f0d856ad68d39ea5a61678b7008556ab6",
+   "address": "sha256:ac334f4b2d09ec7418b6b4a9f96847ebf4e3fafae219554436ae8dfef6628aaf",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/config.json"
+  },
+  {
+   "path": "INT8/config.sglang_w8a8_int8.json",
+   "size": 5450,
+   "hub_etag": "gitsha1:7c278cd025aa0004bd4605d24e0b5c5c503ab2b2",
+   "address": "sha256:50217f9216722162388bab2468b8c53e4858bfc5983baa5a751e6d8a3de9d386",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/config.sglang_w8a8_int8.json"
+  },
+  {
+   "path": "INT8/config.vllm_compressed_tensors.json",
+   "size": 5963,
+   "hub_etag": "gitsha1:ed57835f0d856ad68d39ea5a61678b7008556ab6",
+   "address": "sha256:ac334f4b2d09ec7418b6b4a9f96847ebf4e3fafae219554436ae8dfef6628aaf",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/config.vllm_compressed_tensors.json"
+  },
+  {
+   "path": "INT8/configuration.json",
+   "size": 76,
+   "hub_etag": "gitsha1:4aef15d79587e2c2f94406aff8bb628352a3b7ad",
+   "address": "sha256:7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/configuration.json"
+  },
+  {
+   "path": "INT8/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/generation_config.json"
+  },
+  {
+   "path": "INT8/model-00001-of-00012.safetensors",
+   "size": 2689663104,
+   "address": "sha256:92cbecd24438599fc8600ded73eb185ed89abc1dc4fb92d8613cbc9ae98bdcb9",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00001-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00002-of-00012.safetensors",
+   "size": 3924040456,
+   "address": "sha256:6cf9fd6a40e72bc4c8d770ed8170a8a20a6dc238265b1a2d07f5e2871a5ca2fb",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00002-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00003-of-00012.safetensors",
+   "size": 2639407544,
+   "address": "sha256:41427f3986ddf155da1c348a5b9fa6c9ee5ba669bf36162433636e58516b8898",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00003-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00004-of-00012.safetensors",
+   "size": 2554041080,
+   "address": "sha256:cf27648c311e35190fcf89c4d8b59728fc8cfbbde7e9901a34883bc2f9207d71",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00004-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00005-of-00012.safetensors",
+   "size": 2554094368,
+   "address": "sha256:54f162de35332d70d4ff3e4a62a3a2dccde31568d5376422a45892c8cfc99567",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00005-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00006-of-00012.safetensors",
+   "size": 2639407664,
+   "address": "sha256:ceb1d1d16422ae9200f9a720d6c71488b6a95094c1faaa6dcc77d24fcf7e1904",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00006-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00007-of-00012.safetensors",
+   "size": 2554041120,
+   "address": "sha256:1f186c0ca31c1182d778d27b8c2b05aa7b83c8010f39d6af924563ffe1967e28",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00007-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00008-of-00012.safetensors",
+   "size": 2554094368,
+   "address": "sha256:b4edd022960086b574e1755fb237792e58280fa4faa5ef26120632ade05759c7",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00008-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00009-of-00012.safetensors",
+   "size": 2639407664,
+   "address": "sha256:5d57b2d483a346ebb125cc50b20da2c428dcb5211e5ec980d4da60f7a6593f56",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00009-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00010-of-00012.safetensors",
+   "size": 2554041120,
+   "address": "sha256:e36cc1b9eec37e5f6d52d777b5e2c49ce2fcfc3cb9ae7af1d20e71d589e31709",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00010-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00011-of-00012.safetensors",
+   "size": 2554094368,
+   "address": "sha256:19160ad8c73442a912f28feb05cf6c43bb808c8c160e2e76e628aae52b16443e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00011-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model-00012-of-00012.safetensors",
+   "size": 4546309184,
+   "address": "sha256:80b697e6c3f65431ee6e2adca22a32d6b52cad2c0e13ce933ce7420da9ca7c65",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model-00012-of-00012.safetensors"
+  },
+  {
+   "path": "INT8/model.safetensors.index.json",
+   "size": 175405,
+   "hub_etag": "gitsha1:1cd46dcee8c3dc416a26d32f1e2b77d7934edac7",
+   "address": "sha256:c5ee08bb497b397443b06bcd73aae23eed882a49cf7e1519ea53ebe2fe999233",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/model.safetensors.index.json"
+  },
+  {
+   "path": "INT8/processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/processor_config.json"
+  },
+  {
+   "path": "INT8/tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/tokenizer.json"
+  },
+  {
+   "path": "INT8/tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/INT8/tokenizer_config.json"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/LICENSE"
+  },
+  {
+   "path": "MLX/mlx_tier_metrics.json",
+   "size": 578,
+   "hub_etag": "gitsha1:527ea876e1c49aecd5c465281a3ad476632d1b3d",
+   "address": "sha256:acc06f09bdcfd74512e147a379b0e1729d3c3026bf49c1fd4249dd42cc4d0a58",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/mlx_tier_metrics.json"
+  },
+  {
+   "path": "MLX/oQ3e/SHA256SUMS",
+   "size": 1185,
+   "hub_etag": "gitsha1:8301678abc5918c7fea2caaf27e7e8b7c9f921a5",
+   "address": "sha256:7487f8a454fa836bbbe69fc7e397693502198a45c6a2c00af7e36d02ccc9e84d",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/SHA256SUMS"
+  },
+  {
+   "path": "MLX/oQ3e/chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/chat_template.jinja"
+  },
+  {
+   "path": "MLX/oQ3e/config.json",
+   "size": 49340,
+   "hub_etag": "gitsha1:b26b6af335efaf0b32a3fd2f2dfe05e6db2f3ce8",
+   "address": "sha256:bfa5faae275f8ef906bde480352c3bf31123c98b5bfc878b5a6464420fbc2941",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/config.json"
+  },
+  {
+   "path": "MLX/oQ3e/configuration.json",
+   "size": 76,
+   "hub_etag": "gitsha1:4aef15d79587e2c2f94406aff8bb628352a3b7ad",
+   "address": "sha256:7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/configuration.json"
+  },
+  {
+   "path": "MLX/oQ3e/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/generation_config.json"
+  },
+  {
+   "path": "MLX/oQ3e/mlx_tier_metrics.json",
+   "size": 163,
+   "hub_etag": "gitsha1:8d1a22664005dc89e60dcb041be5b05ea822f88e",
+   "address": "sha256:8b67567997f6ab50a320787888c327a948a96f653ffebba9807d8d198e2a6504",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/mlx_tier_metrics.json"
+  },
+  {
+   "path": "MLX/oQ3e/model-00001-of-00005.safetensors",
+   "size": 4181576280,
+   "address": "sha256:2b98ad90b3bd337732ef93378c9ae9c93973b3b928b0021bb24af218a04df0d6",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/model-00001-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e/model-00002-of-00005.safetensors",
+   "size": 4158415560,
+   "address": "sha256:ee0f673a58043eabc50c3f0bb11fb9e4aba9380981550191678ec6cb5109e546",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/model-00002-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e/model-00003-of-00005.safetensors",
+   "size": 4189078384,
+   "address": "sha256:bd7d51c043c471d148741bdc6109d1428f0d02893f4bf9d0a9dd81f020224de4",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/model-00003-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e/model-00004-of-00005.safetensors",
+   "size": 4178903520,
+   "address": "sha256:b6dd4c397ccd551e62f00f401a6e6d0928b1ea8c9c8d42a9a3ad14252148a7af",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/model-00004-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e/model-00005-of-00005.safetensors",
+   "size": 552112888,
+   "address": "sha256:4a4f01c1215afb92e5fe5a321da00fedd072bc2351f93c1fdf15428bf5536461",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/model-00005-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ3e/model.safetensors.index.json",
+   "size": 208677,
+   "hub_etag": "gitsha1:06f805283fd0ab3cf2db45e5bfafccb34d7e99e2",
+   "address": "sha256:dfec8e7b76a177dbe00291f509c0d91ef77b5552fbeb73098a34cacba598c983",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/model.safetensors.index.json"
+  },
+  {
+   "path": "MLX/oQ3e/processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/processor_config.json"
+  },
+  {
+   "path": "MLX/oQ3e/tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/tokenizer.json"
+  },
+  {
+   "path": "MLX/oQ3e/tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ3e/tokenizer_config.json"
+  },
+  {
+   "path": "MLX/oQ4e/SHA256SUMS",
+   "size": 1185,
+   "hub_etag": "gitsha1:f582418647f5968b1ea8df54c04767d219b21ace",
+   "address": "sha256:af04d7df14c4e8eec3e98d8fd4a49ecdfce9d66526212a1e72679d369f705e46",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/SHA256SUMS"
+  },
+  {
+   "path": "MLX/oQ4e/chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/chat_template.jinja"
+  },
+  {
+   "path": "MLX/oQ4e/config.json",
+   "size": 31452,
+   "hub_etag": "gitsha1:86c1306fe453f70b5c6b295e8f2bd0c057352885",
+   "address": "sha256:b6d8d87d95b09af13c1099ce112e3c4ae8d260810dc7458d5611eb0b6850660c",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/config.json"
+  },
+  {
+   "path": "MLX/oQ4e/configuration.json",
+   "size": 76,
+   "hub_etag": "gitsha1:4aef15d79587e2c2f94406aff8bb628352a3b7ad",
+   "address": "sha256:7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/configuration.json"
+  },
+  {
+   "path": "MLX/oQ4e/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/generation_config.json"
+  },
+  {
+   "path": "MLX/oQ4e/mlx_tier_metrics.json",
+   "size": 163,
+   "hub_etag": "gitsha1:74618a8d142bc5c625c1e8879a48eeede0d9499f",
+   "address": "sha256:d8064b2e3beefeea0c1b45f0b83964204f7ae2ec868f4ebd85730de301e69fb7",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/mlx_tier_metrics.json"
+  },
+  {
+   "path": "MLX/oQ4e/model-00001-of-00005.safetensors",
+   "size": 4158456040,
+   "address": "sha256:0c57b58fa3cafb0f382efd2b873acb0299f975eb9763a1ab16308de2cf27f037",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/model-00001-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e/model-00002-of-00005.safetensors",
+   "size": 4182043152,
+   "address": "sha256:b3fd95e806e01a77de8d947b123316bfb658b9322274e227422f74f3e23fd182",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/model-00002-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e/model-00003-of-00005.safetensors",
+   "size": 4136945440,
+   "address": "sha256:d5bc92b60f850acc2d96328babff14cac7905148a14e7fff04f833ea7d67485d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/model-00003-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e/model-00004-of-00005.safetensors",
+   "size": 4198861144,
+   "address": "sha256:26eca9f75fb4f5fc0e43afeeb3e1f848b14c8337cac24d560d0189ecb8db08dd",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/model-00004-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e/model-00005-of-00005.safetensors",
+   "size": 3882441696,
+   "address": "sha256:d4ca272b9b38de8176978cd3c728b8454019a06ca15ac9d5533e0933e4e3dae0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/model-00005-of-00005.safetensors"
+  },
+  {
+   "path": "MLX/oQ4e/model.safetensors.index.json",
+   "size": 208677,
+   "hub_etag": "gitsha1:a42f89e48527f8d3a2e13c331a6a29cde61f4fb2",
+   "address": "sha256:b7d6ba599705f8f5134409635e21a78aaa5b97d0db146eddc2d20e5f9beeed38",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/model.safetensors.index.json"
+  },
+  {
+   "path": "MLX/oQ4e/processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/processor_config.json"
+  },
+  {
+   "path": "MLX/oQ4e/tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/tokenizer.json"
+  },
+  {
+   "path": "MLX/oQ4e/tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ4e/tokenizer_config.json"
+  },
+  {
+   "path": "MLX/oQ6e/SHA256SUMS",
+   "size": 1383,
+   "hub_etag": "gitsha1:b59b75c60af871c464d956660e07eecee36b3ffa",
+   "address": "sha256:e48be6b2edc721a2ecab8c766645743785cf4b411000e07f41d09a23381f663a",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/SHA256SUMS"
+  },
+  {
+   "path": "MLX/oQ6e/chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/chat_template.jinja"
+  },
+  {
+   "path": "MLX/oQ6e/config.json",
+   "size": 31452,
+   "hub_etag": "gitsha1:1ada89e77a59586b5c75c9218e8d48d21a169a83",
+   "address": "sha256:770705f1739567b7431c82b553871e41bcd3b0f24750685d457e7be1261609bc",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/config.json"
+  },
+  {
+   "path": "MLX/oQ6e/configuration.json",
+   "size": 76,
+   "hub_etag": "gitsha1:4aef15d79587e2c2f94406aff8bb628352a3b7ad",
+   "address": "sha256:7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/configuration.json"
+  },
+  {
+   "path": "MLX/oQ6e/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/generation_config.json"
+  },
+  {
+   "path": "MLX/oQ6e/mlx_tier_metrics.json",
+   "size": 162,
+   "hub_etag": "gitsha1:d885dc449c499f1eb63f904d04ac6fbed62386b7",
+   "address": "sha256:cd2b61a5e45eaf8cb7b890090c20f07aeb3712212e34b2ac4677c637e8caf4a8",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/mlx_tier_metrics.json"
+  },
+  {
+   "path": "MLX/oQ6e/model-00001-of-00007.safetensors",
+   "size": 4157642376,
+   "address": "sha256:cb6cb4628d36c147a4fa5aec080d0bc02b8b404f849e82db1baa6e7bc4a5eda0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/model-00001-of-00007.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e/model-00002-of-00007.safetensors",
+   "size": 4063760880,
+   "address": "sha256:5f89dec930bc84d189edb0d4ac486559dd6ae6e8bfae017b0961f003722de208",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/model-00002-of-00007.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e/model-00003-of-00007.safetensors",
+   "size": 4183397944,
+   "address": "sha256:3601d1de7a8cc009651fc5834ea6dec101529f92a4db015c1b7f55c39804ce04",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/model-00003-of-00007.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e/model-00004-of-00007.safetensors",
+   "size": 4147431520,
+   "address": "sha256:8f7a38f959fe05fc53572e7db52893f973a7b231d2c455473ba16e572eda1ab0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/model-00004-of-00007.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e/model-00005-of-00007.safetensors",
+   "size": 4180791296,
+   "address": "sha256:3b1f209ea1db696571f0250924c4a87837d0034aec94ced5c1ddb4336f2bb38c",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/model-00005-of-00007.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e/model-00006-of-00007.safetensors",
+   "size": 4179013888,
+   "address": "sha256:a6c6a1fe87c0dae06cd1441a673ca99d23b91da29d1d3cf3fc5247095cd388cd",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/model-00006-of-00007.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e/model-00007-of-00007.safetensors",
+   "size": 3316604568,
+   "address": "sha256:290c0d40cb34619b96bf9f1911a1ebcb21e9a4668d19e5cc4e38b72c295619d6",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/model-00007-of-00007.safetensors"
+  },
+  {
+   "path": "MLX/oQ6e/model.safetensors.index.json",
+   "size": 208677,
+   "hub_etag": "gitsha1:987ed060e7b114a3487d28295df4dc49717a4397",
+   "address": "sha256:a2ba0d8a54c27de2713612fb396f011a2fcb69a63446e3475bb385307b2aec9f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/model.safetensors.index.json"
+  },
+  {
+   "path": "MLX/oQ6e/processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/processor_config.json"
+  },
+  {
+   "path": "MLX/oQ6e/tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/tokenizer.json"
+  },
+  {
+   "path": "MLX/oQ6e/tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/MLX/oQ6e/tokenizer_config.json"
+  },
+  {
+   "path": "NInfer/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q3_LynnStyle.ninfer",
+   "size": 19277325568,
+   "address": "sha256:275cbe558c1586b122d9016118ef01fa957aaa48049bbfb251d80fdc624567ce",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NInfer/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q3_LynnStyle.ninfer"
+  },
+  {
+   "path": "NInfer/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q3_LynnStyle.ninfer.conversion.json",
+   "size": 570941,
+   "address": "sha256:6f95112f810bd28e43731632ed12a6321936781abde0799503f6a3f5598a1fd3",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NInfer/Muse-Glimmer-1.5-30B-Coder393-EfficientThink-Q3_LynnStyle.ninfer.conversion.json"
+  },
+  {
+   "path": "NInfer/README.md",
+   "size": 4509,
+   "hub_etag": "gitsha1:e199de099f4c1bc6166ce213479291df25d5b2cd",
+   "address": "sha256:0a0580356f27980128f3764222a27c4efff5f2c8bd55173910f90212be2d60b2",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NInfer/README.md"
+  },
+  {
+   "path": "NInfer/SHA256SUMS",
+   "size": 354,
+   "hub_etag": "gitsha1:4b755ee9e6f84679c02ac5ae852d562f15b10cf2",
+   "address": "sha256:fe818f7e2715b4ed0a9da5d067703567218643f9e7f6bb078339b7023bab9ba5",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NInfer/SHA256SUMS"
+  },
+  {
+   "path": "NVFP4-W4A16/DFlash-2/LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/DFlash-2/LICENSE"
+  },
+  {
+   "path": "NVFP4-W4A16/DFlash-2/config.json",
+   "size": 1173,
+   "hub_etag": "gitsha1:243fe24c7aef7599f28188d6f3226f8e83a8742b",
+   "address": "sha256:95cc5118840ab82671bce4f68b05d670b27794a1c7eedc4fdfe15e39a404f92c",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/DFlash-2/config.json"
+  },
+  {
+   "path": "NVFP4-W4A16/DFlash-2/model.safetensors",
+   "size": 5544328424,
+   "address": "sha256:8efd4ed1bdafd9f0b606a58a5c6d7fe36ae56cc0b64989140a0c5f1a8cbeecfa",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/DFlash-2/model.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A16/SHA256SUMS",
+   "size": 1732,
+   "hub_etag": "gitsha1:6602b43903fcbaccd98d0cabcfd8dfda090d0089",
+   "address": "sha256:0d8d4c2eabb59c2e3bf6cea7c7574b398a30f320842a7687ea337172da33a930",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/SHA256SUMS"
+  },
+  {
+   "path": "NVFP4-W4A16/chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/chat_template.jinja"
+  },
+  {
+   "path": "NVFP4-W4A16/config.json",
+   "size": 58852,
+   "hub_etag": "gitsha1:60d2a20bc7db4be8035e93f15f83810565ca4a60",
+   "address": "sha256:2bfd00f5efe37bcba9864bb6f3265934eb1861c56671c37325e765c1629a6b07",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/config.json"
+  },
+  {
+   "path": "NVFP4-W4A16/configuration.json",
+   "size": 76,
+   "hub_etag": "gitsha1:4aef15d79587e2c2f94406aff8bb628352a3b7ad",
+   "address": "sha256:7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/configuration.json"
+  },
+  {
+   "path": "NVFP4-W4A16/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/generation_config.json"
+  },
+  {
+   "path": "NVFP4-W4A16/hf_quant_config.json",
+   "size": 53706,
+   "hub_etag": "gitsha1:4c1c3824182477d11740df4ef975a5e406fa3daa",
+   "address": "sha256:d1fdf42a2f2ea866e5ed7b65db5036a827a9d0cebfd72c3483023caa248b7577",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/hf_quant_config.json"
+  },
+  {
+   "path": "NVFP4-W4A16/model-00001-of-00007.safetensors",
+   "size": 2689663072,
+   "address": "sha256:41240c4da286d682b966d4fb1cf333b73f21804e4fb8fabebead22dfa55d1be0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/model-00001-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A16/model-00002-of-00007.safetensors",
+   "size": 3984104160,
+   "address": "sha256:bd13b7df7241b247633200e757863c869bb6ce02c783ab9062f1bedba65f43cf",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/model-00002-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A16/model-00003-of-00007.safetensors",
+   "size": 3947610372,
+   "address": "sha256:c4b2777ee703112165d9462d7a591a6e378e1bdf896abdf966b143dfbf248c63",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/model-00003-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A16/model-00004-of-00007.safetensors",
+   "size": 3949446640,
+   "address": "sha256:0fb16e1d62e8810f256c9156cab0334add4858c5384c2d520de1d2097b06e76d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/model-00004-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A16/model-00005-of-00007.safetensors",
+   "size": 3996937412,
+   "address": "sha256:837d17b0bfe0463d0ddca8db7f75e712e65d07b75d69395b0a58ee21d18fdd01",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/model-00005-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A16/model-00006-of-00007.safetensors",
+   "size": 3996937436,
+   "address": "sha256:ab07312449c906eedf6e45106c512146e763924eb155585a372fe2b40f1926f6",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/model-00006-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A16/model-00007-of-00007.safetensors",
+   "size": 2755256740,
+   "address": "sha256:a8e63ab5dc230e6a30994bc49b167dd7b46ef54f1369ca322192a21e86d110ce",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/model-00007-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A16/model.safetensors.index.json",
+   "size": 192378,
+   "hub_etag": "gitsha1:95276de5570b51c4dc511b28e47606b61814f9b4",
+   "address": "sha256:bd82695aabd896ac819d48e8bdf35f479cf354610f389897586ddc8cabeab532",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/model.safetensors.index.json"
+  },
+  {
+   "path": "NVFP4-W4A16/processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/processor_config.json"
+  },
+  {
+   "path": "NVFP4-W4A16/quant_metrics.json",
+   "size": 19670,
+   "hub_etag": "gitsha1:c7468e9da727161ef3d929b153650de8e1dfd156",
+   "address": "sha256:063464eff23d0dd0ec1b539d91701e04a3f55f36352c19dbdeee8324ddec9010",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/quant_metrics.json"
+  },
+  {
+   "path": "NVFP4-W4A16/tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/tokenizer.json"
+  },
+  {
+   "path": "NVFP4-W4A16/tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A16/tokenizer_config.json"
+  },
+  {
+   "path": "NVFP4-W4A4/DFlash-2/LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/DFlash-2/LICENSE"
+  },
+  {
+   "path": "NVFP4-W4A4/DFlash-2/config.json",
+   "size": 1173,
+   "hub_etag": "gitsha1:243fe24c7aef7599f28188d6f3226f8e83a8742b",
+   "address": "sha256:95cc5118840ab82671bce4f68b05d670b27794a1c7eedc4fdfe15e39a404f92c",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/DFlash-2/config.json"
+  },
+  {
+   "path": "NVFP4-W4A4/DFlash-2/model.safetensors",
+   "size": 5544328424,
+   "address": "sha256:8efd4ed1bdafd9f0b606a58a5c6d7fe36ae56cc0b64989140a0c5f1a8cbeecfa",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/DFlash-2/model.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A4/SHA256SUMS",
+   "size": 1818,
+   "hub_etag": "gitsha1:a7f26d25e38e8c5b7c8d819d709505440a6dbb80",
+   "address": "sha256:d8d3dae55d483b34231530f497af4700c6d0cac4faa37380365f01db4d9d872a",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/SHA256SUMS"
+  },
+  {
+   "path": "NVFP4-W4A4/chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/chat_template.jinja"
+  },
+  {
+   "path": "NVFP4-W4A4/config.json",
+   "size": 57917,
+   "hub_etag": "gitsha1:7464aaa344ad940ece4ef948a8b7b776c1b5cf70",
+   "address": "sha256:9876c1e96ebf17f3fd38ba99f1cb9d9003df91cc760cd45afde24144e703c832",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/config.json"
+  },
+  {
+   "path": "NVFP4-W4A4/configuration.json",
+   "size": 76,
+   "hub_etag": "gitsha1:4aef15d79587e2c2f94406aff8bb628352a3b7ad",
+   "address": "sha256:7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/configuration.json"
+  },
+  {
+   "path": "NVFP4-W4A4/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/generation_config.json"
+  },
+  {
+   "path": "NVFP4-W4A4/hf_quant_config.json",
+   "size": 52770,
+   "hub_etag": "gitsha1:4f803348b5052028693d19d3fc4273e35867afac",
+   "address": "sha256:3d14889490716f9e3837812f4b0b8eeab197ef530e318e3d45c6e61bd992fb29",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/hf_quant_config.json"
+  },
+  {
+   "path": "NVFP4-W4A4/model-00001-of-00007.safetensors",
+   "size": 2689663072,
+   "address": "sha256:41240c4da286d682b966d4fb1cf333b73f21804e4fb8fabebead22dfa55d1be0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/model-00001-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A4/model-00002-of-00007.safetensors",
+   "size": 3984104160,
+   "address": "sha256:bd13b7df7241b247633200e757863c869bb6ce02c783ab9062f1bedba65f43cf",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/model-00002-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A4/model-00003-of-00007.safetensors",
+   "size": 3947612872,
+   "address": "sha256:2700e63bf5f2939b4bc9b1f031dd6856033ff0370ad3e22f9e8d6f3207a03e59",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/model-00003-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A4/model-00004-of-00007.safetensors",
+   "size": 3949452816,
+   "address": "sha256:32bf289089a94b0eede6bc880a957ef518909e66d700234616a00c5d2d01a030",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/model-00004-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A4/model-00005-of-00007.safetensors",
+   "size": 3996943776,
+   "address": "sha256:e87224bc08cab28ee828320594b2c6d4b82aa016bfa6b3bf9f5f477e0f6922dc",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/model-00005-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A4/model-00006-of-00007.safetensors",
+   "size": 3996943784,
+   "address": "sha256:3a00f40bbbb66b0814568a787045a8d6f7279a6700ccea9d92020debff5fd82b",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/model-00006-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A4/model-00007-of-00007.safetensors",
+   "size": 2755261096,
+   "address": "sha256:daf51ef1c591e5093deafae2820179e63e448f0af3b516ac926a9bbb5e158815",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/model-00007-of-00007.safetensors"
+  },
+  {
+   "path": "NVFP4-W4A4/model.safetensors.index.json",
+   "size": 207844,
+   "hub_etag": "gitsha1:905ec1f6a747095b2b92350aaa0944ce1f46db01",
+   "address": "sha256:c5aae5e346486e869d55fa59f7a61e6bb7dcdbec995113d3def40fe0739a65c7",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/model.safetensors.index.json"
+  },
+  {
+   "path": "NVFP4-W4A4/processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/processor_config.json"
+  },
+  {
+   "path": "NVFP4-W4A4/quant_metrics.json",
+   "size": 19663,
+   "hub_etag": "gitsha1:a9fc656c9ca2001b39b0d5d39a73fb292fb338fd",
+   "address": "sha256:c867ef95532dd6ca1378531b44474f17b3387aac7f095eb6f08d3e4ba0678cb9",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/quant_metrics.json"
+  },
+  {
+   "path": "NVFP4-W4A4/tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/tokenizer.json"
+  },
+  {
+   "path": "NVFP4-W4A4/tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/NVFP4-W4A4/tokenizer_config.json"
+  },
+  {
+   "path": "README.md",
+   "size": 97716,
+   "hub_etag": "gitsha1:b9b350cb2ada45aef0e1be745d5bddb4f2cd5d5c",
+   "address": "sha256:4d10e75e5730dd1ba43fd341bb9719f9654709c486b05b979a5ac01bf7cfe404",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/README.md"
+  },
+  {
+   "path": "USAGE_POLICY.md",
+   "size": 5238,
+   "hub_etag": "gitsha1:10bbe6ff834157c48f0edfefa68ce29a50a95e88",
+   "address": "sha256:d04f6dc1bba1bdef906c089b0e1b773dbdcc2189165f8ee776ba8f54081056af",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/USAGE_POLICY.md"
+  },
+  {
+   "path": "assets/coder393-engine-tps-en.png",
+   "size": 988001,
+   "address": "sha256:be14be818350ae1e2e4c0e9d8f350760f71b4eee630fe3d1bad2581245ccd658",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/coder393-engine-tps-en.png"
+  },
+  {
+   "path": "assets/coder393-engine-tps-zh.png",
+   "size": 1054749,
+   "address": "sha256:756fd1d55d507fa14a770e819b2e8abdca2e176be7b62f5c051e36717367a6d3",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/coder393-engine-tps-zh.png"
+  },
+  {
+   "path": "assets/coder393-quant-matrix-en.png",
+   "size": 1175041,
+   "address": "sha256:087942b1067e565654ce428b33a1fbb4d27c14e3da56e2b2e8eb9b3e0a9ca6ca",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/coder393-quant-matrix-en.png"
+  },
+  {
+   "path": "assets/coder393-quant-matrix-zh.png",
+   "size": 1270324,
+   "address": "sha256:cc7fc33dff20ac017b7a37d0d3132febb604d95542809002bb3f549efa027a25",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/coder393-quant-matrix-zh.png"
+  },
+  {
+   "path": "assets/header-coder393-lineage-en.png",
+   "size": 798053,
+   "address": "sha256:a47fe10d7d486bd46ed22847d96e3af12f5818c973a1483a5ca9fe9d4b427fb1",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/header-coder393-lineage-en.png"
+  },
+  {
+   "path": "assets/header-coder393-lineage-zh.png",
+   "size": 833376,
+   "address": "sha256:859a11a32539a8e60949a1a96cd28e1207661b2935cfab98d1c3fbfb784f8a5f",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/header-coder393-lineage-zh.png"
+  },
+  {
+   "path": "assets/showcase/02_pelican_bicycle_interactive_js.html",
+   "size": 39896,
+   "hub_etag": "gitsha1:e64678f0cf5c4bf56e54ad532aaff76da9004b7e",
+   "address": "sha256:12e1bef4b3400a28c20c7df1187311319b01be4d1138b581527122149cbef6b0",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/02_pelican_bicycle_interactive_js.html"
+  },
+  {
+   "path": "assets/showcase/02_pelican_bicycle_interactive_js.png",
+   "size": 1326715,
+   "address": "sha256:9005e8eeb94ac1ca7332e09eed2bd2fa07e23f010ea79f9f8396ff0085f0e48e",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/02_pelican_bicycle_interactive_js.png"
+  },
+  {
+   "path": "assets/showcase/03_spinning_hexagon_balls_physics.html",
+   "size": 23341,
+   "hub_etag": "gitsha1:4fb62bf9e32e8d6a1955dd33314c64c6f2c014e0",
+   "address": "sha256:7624332dfa68c7f936c6bfc9ac24af051cf714b0c80748357b24252628f9d022",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/03_spinning_hexagon_balls_physics.html"
+  },
+  {
+   "path": "assets/showcase/03_spinning_hexagon_balls_physics.png",
+   "size": 1845967,
+   "address": "sha256:110660740f68247a3feb91a416b742c1a85462dfbbdf5b215295e39438eff4a2",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/03_spinning_hexagon_balls_physics.png"
+  },
+  {
+   "path": "assets/showcase/04_cyberpunk_neon_breakout_game.html",
+   "size": 36431,
+   "hub_etag": "gitsha1:33992d5acc0ff851e6fa99e184b88c103fe233e9",
+   "address": "sha256:68190ee8df456719d5243c9c7a4399659b02deb247f0010b08a445909bad0c9b",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/04_cyberpunk_neon_breakout_game.html"
+  },
+  {
+   "path": "assets/showcase/04_cyberpunk_neon_breakout_game.png",
+   "size": 880483,
+   "address": "sha256:087639eec760948306ba6747e52e48d7c8df9287237f659e135acfeabed9710d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/04_cyberpunk_neon_breakout_game.png"
+  },
+  {
+   "path": "assets/showcase/05_interactive_3d_solar_orrery.html",
+   "size": 44000,
+   "hub_etag": "gitsha1:34c59714189ea15dd4def615a441beb3be147620",
+   "address": "sha256:43b20883770e137416365572dfcb9e5d0c8d6cbc0a7ec5879db303606ed2a8af",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/05_interactive_3d_solar_orrery.html"
+  },
+  {
+   "path": "assets/showcase/05_interactive_3d_solar_orrery.png",
+   "size": 1978497,
+   "address": "sha256:5917efb1c1ec529ccf52e5210a6b577ebd7b07157236f8c12036295995025391",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/05_interactive_3d_solar_orrery.png"
+  },
+  {
+   "path": "assets/showcase/bilibili_demo_videos/act1_pelican_bicycle_demo_1080p60.mp4",
+   "size": 14379968,
+   "address": "sha256:8b24d9b3fd4773386b405979bbf680c0f6f9d5a2dafb5e7511ba59eb3a3816b0",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/bilibili_demo_videos/act1_pelican_bicycle_demo_1080p60.mp4"
+  },
+  {
+   "path": "assets/showcase/bilibili_demo_videos/act2_neon_breakout_demo_1080p60.mp4",
+   "size": 5915961,
+   "address": "sha256:dab6452755483b55b82b534148dc31136a396da4583369110ffd2b643ae5c7cb",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/bilibili_demo_videos/act2_neon_breakout_demo_1080p60.mp4"
+  },
+  {
+   "path": "assets/showcase/bilibili_demo_videos/act3_solar_orrery_3d_demo_1080p60.mp4",
+   "size": 13834647,
+   "address": "sha256:c365d6d3e879e73d1e7266ae739faf3c08a4f744e006b1790b8654df73e10306",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/bilibili_demo_videos/act3_solar_orrery_3d_demo_1080p60.mp4"
+  },
+  {
+   "path": "assets/showcase/muse30b_guilin_shanshui.png",
+   "size": 2028592,
+   "address": "sha256:e286d07d035f5f9d754efc0a96126b6ba216c570a89e0035178a613fbd1d1ba3",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/muse30b_guilin_shanshui.png"
+  },
+  {
+   "path": "assets/showcase/muse30b_guilin_shanshui.svg",
+   "size": 17331,
+   "hub_etag": "gitsha1:c884a98c21b36a6f6a513c6ddfa5aa610cf278ea",
+   "address": "sha256:bb8b3db8d083678aee12df5872c793f310a68e352d40441f8efd896acc1f0e42",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/muse30b_guilin_shanshui.svg"
+  },
+  {
+   "path": "assets/showcase/muse30b_pelican_bicycle.png",
+   "size": 400814,
+   "address": "sha256:49f836659995137fcfba1abf146375af9c31c0223fa25af206486b4dd272f56d",
+   "weights": true,
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/muse30b_pelican_bicycle.png"
+  },
+  {
+   "path": "assets/showcase/muse30b_pelican_bicycle.svg",
+   "size": 19655,
+   "hub_etag": "gitsha1:79bb5cb65fdbbe1f47f3b66ba2307528673893b0",
+   "address": "sha256:51d957807aa3b5a243a9910b8c2a2534f00e96dfe2cc986a2fd4425063a6e6cb",
+   "url": "https://huggingface.co/nerkyor/Muse-Glimmer-1.5-30B-Coder393-EfficientThink/resolve/6710dbce7351941db362b0681d14bc46046312ba/assets/showcase/muse30b_pelican_bicycle.svg"
+  }
+ ]
+}

@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "nokeepai/Inkling-2-Mini-Unbound-GGUF",
-  "revision": "6b0dba38f61bee699689542ec2a9a82750f04341",
-  "manifest": "blake3:c2d7389866113163f17d0c665b24b3583fec1bce10b7c64d578fb91fc51b5c4b",
+  "revision": "d17a44cc7bc77ec31a1b0eae0234341b3bd5da56",
+  "manifest": "blake3:cf08b4956276ef1bba5c393dd55a67ffef75a105039ca4b3af668a724c51ee8e",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/Inkling-2-Mini-Unbound-GGUF",
-    "readme": "file:README.md@sha256:0151a1f1208d1c6b6bf8be60fcf15bf5612e66ea2a531aecbfa0e11a2d3c432f"
+    "readme": "file:README.md@sha256:eaf277affa853126664b6a0fb1e7876d9b3fad93efc6af4bddbc466cb6cc2408"
   },
   "summary": {
     "value": "Run an uncensored Inkling 2 Mini on your own computer, with llama.cpp, LM Studio or Ollama.",
-    "source": "file:README.md@sha256:0151a1f1208d1c6b6bf8be60fcf15bf5612e66ea2a531aecbfa0e11a2d3c432f"
+    "source": "file:README.md@sha256:eaf277affa853126664b6a0fb1e7876d9b3fad93efc6af4bddbc466cb6cc2408"
   },
   "glance": {
     "task": {
@@ -78,16 +78,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-29",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 233,
+      "value": 238,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 587560,
+      "value": 671558,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

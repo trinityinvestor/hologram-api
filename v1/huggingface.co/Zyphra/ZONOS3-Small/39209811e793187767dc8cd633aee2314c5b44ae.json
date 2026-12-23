@@ -1,0 +1,1016 @@
+{
+ "name": "Zyphra/ZONOS3-Small",
+ "substrate": "huggingface.co",
+ "revision": "39209811e793187767dc8cd633aee2314c5b44ae",
+ "manifest": "blake3:7770c8fbfefa321e5ec9b42c43b2473b36e497bfedf83b9588c5bb69c4749607",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1986,
+   "hub_etag": "gitsha1:781ed24ecbf263a8f8373aef68b4e86d77ff1cd6",
+   "address": "sha256:6d702feac3d5de97564f7bebbfbcf7239c3720de202dfe081f1fad1033f056da",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11357,
+   "hub_etag": "gitsha1:261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "address": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 27074,
+   "hub_etag": "gitsha1:0ef2f5a33ac96d956f712c1b3a181287a514570d",
+   "address": "sha256:4abf00ae0332996c208abedff6c332163733c979ebf21a6c071c660ec5d9bfb5",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/README.md"
+  },
+  {
+   "path": "assets/zonos3_small_asr_multilingual.webp",
+   "size": 154390,
+   "address": "sha256:f7dbcea4ed06b2df5c6fce1b355414792dfb388b319d469f2bf1740847135c1c",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/assets/zonos3_small_asr_multilingual.webp"
+  },
+  {
+   "path": "assets/zonos3_small_audio_understanding.webp",
+   "size": 106610,
+   "address": "sha256:1f7365aed781ba2f604232c900ba05d03cb5016ab11ea1ea76c213a8a6f6cfd3",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/assets/zonos3_small_audio_understanding.webp"
+  },
+  {
+   "path": "assets/zonos3_small_tts.webp",
+   "size": 107032,
+   "address": "sha256:e98ce9e604725dc2d2dadc20e4a9c89d0f4684f9e4b8c8a4d9fbfeed968a6ce5",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/assets/zonos3_small_tts.webp"
+  },
+  {
+   "path": "autoencoder/generator.pt",
+   "size": 7960678580,
+   "address": "sha256:1cedeb12d7d964026c0a16afc32abd1de23dc484533111f24c950775f1941172",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/autoencoder/generator.pt"
+  },
+  {
+   "path": "autoencoder/heads/full_mr/config_full_unfreezeall_mr.json",
+   "size": 14550,
+   "hub_etag": "gitsha1:eef32b35fe355330fc3d10dfae54a4a04153e242",
+   "address": "sha256:1c74d0e6a9db32660d50ed95530fd0d7e0419f71d47b9592679eca9c0f7e9db8",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/autoencoder/heads/full_mr/config_full_unfreezeall_mr.json"
+  },
+  {
+   "path": "autoencoder/heads/full_mr/step_0050000.pt",
+   "size": 4012158125,
+   "address": "sha256:5428d5ebbea4cbf4022285c9714d48d238adc7cc7109de1ce814392698378d12",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/autoencoder/heads/full_mr/step_0050000.pt"
+  },
+  {
+   "path": "autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json",
+   "size": 15264,
+   "hub_etag": "gitsha1:42cdec29d6ebb1492e9df2970c06045e16ff768d",
+   "address": "sha256:2d1105b5db39849c1b942833613444f6de6c7193f8ecdd76c94fddf2b257434e",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json"
+  },
+  {
+   "path": "autoencoder/heads/keep2_plain/step_0050000.pt",
+   "size": 518512313,
+   "address": "sha256:6663489698f40f3e01b9bab816939c9ae176f85cba76ab641736353d5ce5c3c0",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/autoencoder/heads/keep2_plain/step_0050000.pt"
+  },
+  {
+   "path": "autoencoder/hybrid_10cb.json",
+   "size": 1518,
+   "hub_etag": "gitsha1:8dbd07f0dff8d67f291be9a60f7701073ef02c8b",
+   "address": "sha256:05323ec27214f16978a25150d2a81a0dbc80eeb0a9c374a3de37f2ccb8ec93b8",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/autoencoder/hybrid_10cb.json"
+  },
+  {
+   "path": "autoencoder/teacher/config.json",
+   "size": 1863,
+   "hub_etag": "gitsha1:b5ed54e0eb10e51eb3806abf71e78aac16a5cc58",
+   "address": "sha256:d0af3f09a07e0456958b93e03f0ac91825fbe2f5ac0ca76e9ba18729027d4b21",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/autoencoder/teacher/config.json"
+  },
+  {
+   "path": "autoencoder/teacher/model.safetensors",
+   "size": 774162368,
+   "address": "sha256:a15182741d6ee3cd780b8b830f49fa6b7fcce383655d451970841b24114767a5",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/autoencoder/teacher/model.safetensors"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 4108,
+   "hub_etag": "gitsha1:a256423c212cead09afd463da97524cee2d4f1ca",
+   "address": "sha256:3667e46f50484aabb166506de848241f7f2bcf2851af37dc471cbe5aa2dc2a90",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 4678,
+   "hub_etag": "gitsha1:481430aabea43313880094885d39327cce7b5818",
+   "address": "sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 467,
+   "hub_etag": "gitsha1:70ae262f50da59e92d053a2c8861916d7efed678",
+   "address": "sha256:f79c2b99486bc63010345277853d97953c6a84d022adc114e98978a7cc91caa9",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/generation_config.json"
+  },
+  {
+   "path": "gguf/backbone-q4_0.gguf",
+   "size": 35588743744,
+   "address": "sha256:c6704fd635212e40fea80ea8c99a054922999a807e61e22a4cf2094e3940114f",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/gguf/backbone-q4_0.gguf"
+  },
+  {
+   "path": "gguf/backbone-q8_0.gguf",
+   "size": 65158586944,
+   "address": "sha256:e4d40b57c260e4f8eebf0f280f0aefa9ff0e2c4a6c001b0a6e01a6f3844e897e",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/gguf/backbone-q8_0.gguf"
+  },
+  {
+   "path": "gguf/refcomp.gguf",
+   "size": 510290176,
+   "address": "sha256:3f0f93ecb689da55b2fd32ef549e2ca80c507913f920ad21ed6900e78be2b60a",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/gguf/refcomp.gguf"
+  },
+  {
+   "path": "gguf/wave-encoder.gguf",
+   "size": 436806688,
+   "address": "sha256:62454c2dc0c4ef99ca41d32a14ef22646781b6c13f4eb29855592682a85a8fd9",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/gguf/wave-encoder.gguf"
+  },
+  {
+   "path": "gguf/zac.gguf",
+   "size": 2199903264,
+   "address": "sha256:9dc8e29cb681dae320bd77329c0f7a39806ad5de6c231ad111adab1a1f6774d8",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/gguf/zac.gguf"
+  },
+  {
+   "path": "lm/zonos3/model.safetensors",
+   "size": 37742308638,
+   "address": "sha256:acf762a194e0e43f3d48cc7711d1252beaee1feef95974d08bd205db595da37d",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/lm/zonos3/model.safetensors"
+  },
+  {
+   "path": "lm/zonos3/params.json",
+   "size": 3034,
+   "hub_etag": "gitsha1:2ff2cb5ad0ee86f03243c3776b59738f6d1219c0",
+   "address": "sha256:6a41421049cd3e5b18456448a1179ca5998451889797a825497ee391549287b3",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/lm/zonos3/params.json"
+  },
+  {
+   "path": "lm/zonos3/refcomp_dequantizer.pt",
+   "size": 55340587,
+   "address": "sha256:4406cd489388c94dcabbdf7f1c11e88ce7b370f1fa28262c005c2d7de85e29db",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/lm/zonos3/refcomp_dequantizer.pt"
+  },
+  {
+   "path": "lm/zonos3/tokenizer/superbpe_35000_40960.json",
+   "size": 3036237,
+   "hub_etag": "gitsha1:790ce1b4d9ce620f7b3131b735d46ff4c2ec4cc0",
+   "address": "sha256:f0f1e9302ab55ce285973fa7a6da08ac993a64900bdf7156e4eb685add8b3705",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/lm/zonos3/tokenizer/superbpe_35000_40960.json"
+  },
+  {
+   "path": "lm/zonos3/wave_encoder.safetensors",
+   "size": 434546944,
+   "address": "sha256:06f57d47de576fbefbd38049e9e811ec3ed43f9c1431b67b43b5d1b0bb2fbd00",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/lm/zonos3/wave_encoder.safetensors"
+  },
+  {
+   "path": "model-00001-of-00095.safetensors",
+   "size": 463137704,
+   "address": "sha256:de944de25e0d258e18b8b98ed8e4988b31eea79a909fdb0a9a8dd4531bd7a7a0",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00001-of-00095.safetensors"
+  },
+  {
+   "path": "model-00002-of-00095.safetensors",
+   "size": 1677721752,
+   "address": "sha256:4a9be0cc7ba92c9675fa9089b50f326a328f656068e20fc099f2f17b320de63e",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00002-of-00095.safetensors"
+  },
+  {
+   "path": "model-00003-of-00095.safetensors",
+   "size": 910018152,
+   "address": "sha256:6ccbf02489e122a8d8884c76aed071fca364ac6855aa014b0ecb3f51f5c0c741",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00003-of-00095.safetensors"
+  },
+  {
+   "path": "model-00004-of-00095.safetensors",
+   "size": 1677721752,
+   "address": "sha256:9d4944a044b739cbd672cc10bf37ac0c1885516b3182ee46462a938e0becccb1",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00004-of-00095.safetensors"
+  },
+  {
+   "path": "model-00005-of-00095.safetensors",
+   "size": 894108360,
+   "address": "sha256:895cbddfd8551ba1826efd11d7fdf9a27a152ee5728ad1b80a150dbd300b37f7",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00005-of-00095.safetensors"
+  },
+  {
+   "path": "model-00006-of-00095.safetensors",
+   "size": 1677721752,
+   "address": "sha256:f006934d79afbb8543754202c5ad81c5e1c62c592e427f1316699600369af1b3",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00006-of-00095.safetensors"
+  },
+  {
+   "path": "model-00007-of-00095.safetensors",
+   "size": 910018152,
+   "address": "sha256:94ed81f556a46d0773e4ce469ea95d4e9ccccad25d1ddbaa3a41c58bd2fdc300",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00007-of-00095.safetensors"
+  },
+  {
+   "path": "model-00008-of-00095.safetensors",
+   "size": 1677721752,
+   "address": "sha256:f99ac80f673a5be39adfc835d2cf72efea6abb34918d877f87e9c4be6ab44c5c",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00008-of-00095.safetensors"
+  },
+  {
+   "path": "model-00009-of-00095.safetensors",
+   "size": 910018152,
+   "address": "sha256:ec1d807b04bbd90aa17b9a214fbc748857fa9392914d5a94fff78fc410699b7c",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00009-of-00095.safetensors"
+  },
+  {
+   "path": "model-00010-of-00095.safetensors",
+   "size": 1677721752,
+   "address": "sha256:b762daddd6b89ec8d58da2566b79f9017c3d61231c2fc8655422297ef7df2b42",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00010-of-00095.safetensors"
+  },
+  {
+   "path": "model-00011-of-00095.safetensors",
+   "size": 910018152,
+   "address": "sha256:2897b73dd2284e39d7f227641e7cd52e7c234b78272fa601db249b61cf51a137",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00011-of-00095.safetensors"
+  },
+  {
+   "path": "model-00012-of-00095.safetensors",
+   "size": 1677721752,
+   "address": "sha256:bbfeafe1866143738c6fe0266d3d6891a4a76bec94f5e95cc47209761f965c9d",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00012-of-00095.safetensors"
+  },
+  {
+   "path": "model-00013-of-00095.safetensors",
+   "size": 894108360,
+   "address": "sha256:62a6f6dc97f699e557fb379957e82c356d232bb1e225ee5962f2b27a5e08ff30",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00013-of-00095.safetensors"
+  },
+  {
+   "path": "model-00014-of-00095.safetensors",
+   "size": 1677721752,
+   "address": "sha256:0918019defca01c8881ecf81fb10f39a7b2c563e4e6f7adc874765f669ed4945",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00014-of-00095.safetensors"
+  },
+  {
+   "path": "model-00015-of-00095.safetensors",
+   "size": 910018152,
+   "address": "sha256:40d215e8b93c5813edc1c68af655bd61f8c35b2bb2c645ab8923b260088bbc1c",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00015-of-00095.safetensors"
+  },
+  {
+   "path": "model-00016-of-00095.safetensors",
+   "size": 1677721752,
+   "address": "sha256:d7db48725a0316af5ea3f74f8943fa2c8287e8e3ee9ccf836220fbf181a2ec51",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00016-of-00095.safetensors"
+  },
+  {
+   "path": "model-00017-of-00095.safetensors",
+   "size": 910018152,
+   "address": "sha256:52ee2e8b83f49806cc777a0c5e01aa05cdd1e46b0cbf8dba76bfe16cb5cf2cd8",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00017-of-00095.safetensors"
+  },
+  {
+   "path": "model-00018-of-00095.safetensors",
+   "size": 1677721752,
+   "address": "sha256:7662c1d83aade3af36dfff415767082362749e2845b4405cf06dcbe4df4be6ce",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00018-of-00095.safetensors"
+  },
+  {
+   "path": "model-00019-of-00095.safetensors",
+   "size": 910018160,
+   "address": "sha256:7f0c4a7a1e0d1154a6871d90b8649ca67bf1347137558679691066a34bb4e647",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00019-of-00095.safetensors"
+  },
+  {
+   "path": "model-00020-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:08aeaf9332fd2cc4405889a98041c5c777eb2eab4ead4c394eb1559ab355c960",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00020-of-00095.safetensors"
+  },
+  {
+   "path": "model-00021-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:ca338a316b3b036fe75efc8bffd2cac7b38f6613606d72cd50965ca6cd70ecd9",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00021-of-00095.safetensors"
+  },
+  {
+   "path": "model-00022-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:024cc5eddfd79a1332641c52e5776ad9036e28afc92e692e8124d7e65b92e45d",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00022-of-00095.safetensors"
+  },
+  {
+   "path": "model-00023-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:581fd8eacaff3850760a26e0e42bd3b82c0ff2fae0e6afc0a8a15a12527e7cab",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00023-of-00095.safetensors"
+  },
+  {
+   "path": "model-00024-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:cd1216c02096b4ee348ffc844623080075676fff045b8d73dc8d321952314b11",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00024-of-00095.safetensors"
+  },
+  {
+   "path": "model-00025-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:e4156a3da45ff32c5ec59b09b5c01e1b13fe307573218e8681019e82577eb754",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00025-of-00095.safetensors"
+  },
+  {
+   "path": "model-00026-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:f47ec38779e3f0f35fc430b00499dc47e9adf0191c2520e29c6dc4bac569aad7",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00026-of-00095.safetensors"
+  },
+  {
+   "path": "model-00027-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:6d5a9a9f5e13dfe7cb7eeddf7e4d710e47c2b66f3547928f9fb89f868479199c",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00027-of-00095.safetensors"
+  },
+  {
+   "path": "model-00028-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:24ef9f531b2c83320b49105f6589895f1fd9286e7634bb0a70e2c3433af80ded",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00028-of-00095.safetensors"
+  },
+  {
+   "path": "model-00029-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:bc1944b5e8806e8accc22b8ba4b2a950e907c4662bd394dd4b46361b833cf91f",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00029-of-00095.safetensors"
+  },
+  {
+   "path": "model-00030-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:d1ce68f7deb7c1045f057516c8331bb433532694b0f63cbfd7fcd0db9c30cf39",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00030-of-00095.safetensors"
+  },
+  {
+   "path": "model-00031-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:ab0f052d921ffa6d3af86bb74d5e10404f0f3513742727b64567ebbf8f67ded3",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00031-of-00095.safetensors"
+  },
+  {
+   "path": "model-00032-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:cb1910ffc216706c2e1345b0cd59a1d72a8be98cdbcc5cc5a364b8d89b70778e",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00032-of-00095.safetensors"
+  },
+  {
+   "path": "model-00033-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:100a86cde7902f7bfe217a06c7b66d28d752983ebe550b3acfe816200342785a",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00033-of-00095.safetensors"
+  },
+  {
+   "path": "model-00034-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:e8c9c0f97ad618554639a480d569cbb9e311ea42d06c9732d4bf8ea1344af053",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00034-of-00095.safetensors"
+  },
+  {
+   "path": "model-00035-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:1d1e6db7c37fd752f82fcca21558f916c2b421cc3dea7af7f375ab2dde774876",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00035-of-00095.safetensors"
+  },
+  {
+   "path": "model-00036-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:944d19de8bf995ebad89e8a9cae6e4216643a483c6f331f97ac2b4576fb4c972",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00036-of-00095.safetensors"
+  },
+  {
+   "path": "model-00037-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:26f0a0d0973ed95a7fe174000ad584ccc28e2235a46bed6877914a2d4873ee24",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00037-of-00095.safetensors"
+  },
+  {
+   "path": "model-00038-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:0a5e36809d4e1012b5a86fd276421949f9b92cbadb6e04f9b06a980f97d804d3",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00038-of-00095.safetensors"
+  },
+  {
+   "path": "model-00039-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:e2dafb18812f5a135cb191e960c394b5d5b967d1b478b3c82a4f57c5476801ed",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00039-of-00095.safetensors"
+  },
+  {
+   "path": "model-00040-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:35044ef75ef0ad4da72e19ebdd25f3ee5f9342e5969977f56526c36f25897be0",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00040-of-00095.safetensors"
+  },
+  {
+   "path": "model-00041-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:d0ad7892aaec9a376fe83b1eef964b6f975cfb2f0789093e121dbdb3a243e26d",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00041-of-00095.safetensors"
+  },
+  {
+   "path": "model-00042-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:cf621ca9521f91cb37b6e8040ca282cc9209844064d04b103bf0948c9811b65d",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00042-of-00095.safetensors"
+  },
+  {
+   "path": "model-00043-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:ad48d23da30e232569844fc607524cb16a33b7b838884ef7fdac9b06e0bd658b",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00043-of-00095.safetensors"
+  },
+  {
+   "path": "model-00044-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:219bacf2c7c3dd664594201725ed9e666bd393d6ba0d99f5c28b853914565d7b",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00044-of-00095.safetensors"
+  },
+  {
+   "path": "model-00045-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:3790ec463857f53295693ce527c67d326e273292e3fbf5a22f87a7475b56abd9",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00045-of-00095.safetensors"
+  },
+  {
+   "path": "model-00046-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:109fc1cd35f77aa93ef99bd9af73d491b4404a7354ce629f24edcd7db99b41ec",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00046-of-00095.safetensors"
+  },
+  {
+   "path": "model-00047-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:65e2eae33aa44f0acca1bb0ccfa38e73456282716a6f06943e5f73038e2e3614",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00047-of-00095.safetensors"
+  },
+  {
+   "path": "model-00048-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:adf77a89faa9f9bfafad13162cf03a5ebc128b0feefe8ac0a99beda0b99fafa8",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00048-of-00095.safetensors"
+  },
+  {
+   "path": "model-00049-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:8790702808556df7635fbe66cade37ac6a7368132bc5f92df47cd61ee157477a",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00049-of-00095.safetensors"
+  },
+  {
+   "path": "model-00050-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:0174e1c458c46cdb21aeba83a884869898ad7f872efd364b1b39321267f6c18f",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00050-of-00095.safetensors"
+  },
+  {
+   "path": "model-00051-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:bcc3e1dc52916395c6a293c8b5ee0ad1dccd7342fae5ce636a0da1ff69aacd72",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00051-of-00095.safetensors"
+  },
+  {
+   "path": "model-00052-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:2ae4c545f31ccbe590bff5fc700ac5a4abd32e1c17bc85906a8c29d6d7ee6499",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00052-of-00095.safetensors"
+  },
+  {
+   "path": "model-00053-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:50b577806722841177c91f1d875feb268752db5370d42467d45c737be720f6cd",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00053-of-00095.safetensors"
+  },
+  {
+   "path": "model-00054-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:9aa4c5fdccfc27ddc0f1e992880dfd58f136b72439f8e2be0fa9b0a8c76fbe97",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00054-of-00095.safetensors"
+  },
+  {
+   "path": "model-00055-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:2d387667f1677da8c3e012bd552a884f7367d29c351b1300638d9f0a28d47e3b",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00055-of-00095.safetensors"
+  },
+  {
+   "path": "model-00056-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:6405df375c485c53c7c2748d8f7a6716a25ae2d8d8cc5789b544fcecccce688f",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00056-of-00095.safetensors"
+  },
+  {
+   "path": "model-00057-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:0f136a04845569a543d9ab03e4288196d791fb3a199d6f37f4349096cde9d9c2",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00057-of-00095.safetensors"
+  },
+  {
+   "path": "model-00058-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:a68a5b62bef8b2ea721927ad17d6e1900d561e342101a0d1bfc6e99d3773aec4",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00058-of-00095.safetensors"
+  },
+  {
+   "path": "model-00059-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:0264c474d100ab87f11f56a42cbfd1960ef1aabebe6dbb3f1435c9c5cd1c8d15",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00059-of-00095.safetensors"
+  },
+  {
+   "path": "model-00060-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:0d0a96f656a56cb3c10360faaedac6764c7a322ab7063f0726eddcf31163e783",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00060-of-00095.safetensors"
+  },
+  {
+   "path": "model-00061-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:5a3a0f544ca7be656798ed37969c091b9f763927c5ed0d460d15f024b7f216c3",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00061-of-00095.safetensors"
+  },
+  {
+   "path": "model-00062-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:58862c42ab29f7ea0af141ee264d1f90cbe0a2c6b429d910a6f964f2b902d6a5",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00062-of-00095.safetensors"
+  },
+  {
+   "path": "model-00063-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:5fa2c76ed3556d02c3e3b3ab75629bef5fd7fef316148dbb86d38db48f3ea603",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00063-of-00095.safetensors"
+  },
+  {
+   "path": "model-00064-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:806708f0bc92376aef6792592cf27a2fb8cf409d629be9d2a54cd0baf859073b",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00064-of-00095.safetensors"
+  },
+  {
+   "path": "model-00065-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:b84702b85f2f4b99af638dd4355eb2f6ceb27854761ae8fa082d6d92896989e6",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00065-of-00095.safetensors"
+  },
+  {
+   "path": "model-00066-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:18f21ffae795e671862839468481e6c32229d8d3370b4d9738c412a927376374",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00066-of-00095.safetensors"
+  },
+  {
+   "path": "model-00067-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:ec7d633ed28562f4c32ef10ab3bd90401858825ce0d547e1bfde55a1a1ef2475",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00067-of-00095.safetensors"
+  },
+  {
+   "path": "model-00068-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:7d08e5999263b8883adaf1e4cfe86bfd8e64d6b535183b4143bb1be7342fa517",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00068-of-00095.safetensors"
+  },
+  {
+   "path": "model-00069-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:3735f3147ea86499f73dfda8910092e8eb5bdb17737add5dc3ad83af540eeca9",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00069-of-00095.safetensors"
+  },
+  {
+   "path": "model-00070-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:2616ffaf320d382fe2a04773c8564ba3682a038a288f4b66f1f3514193cb404a",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00070-of-00095.safetensors"
+  },
+  {
+   "path": "model-00071-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:7c730b26eceb0c5b0115d1de4769eda3045e3d884605a12b228be0570cead345",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00071-of-00095.safetensors"
+  },
+  {
+   "path": "model-00072-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:84a0bd6f30ad0d2992556bdb6fe5c34b15ef441d4ee29f246e32af76ae59d8b9",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00072-of-00095.safetensors"
+  },
+  {
+   "path": "model-00073-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:fa8a8015cf504037d82252a2b1b973eedcb56a755c32a652126cf6125add9558",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00073-of-00095.safetensors"
+  },
+  {
+   "path": "model-00074-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:e1e0bed204649f6046411f8789918c33cc3b2c36394524deeea24d735c655d98",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00074-of-00095.safetensors"
+  },
+  {
+   "path": "model-00075-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:f7b39c99fbe76c9a54025509bec80bcc77bf125f920c0a1297b111e99bfdd615",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00075-of-00095.safetensors"
+  },
+  {
+   "path": "model-00076-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:c27bd6926f13bd202928ed2fa087f03770a54d13c6c1b266878f7bcf45810de9",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00076-of-00095.safetensors"
+  },
+  {
+   "path": "model-00077-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:63bb3777bf636fa67f0d4acd798823ad13c0aee7b5bd80a28a85ef0b11da2555",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00077-of-00095.safetensors"
+  },
+  {
+   "path": "model-00078-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:5dab091c3533d3e524ccb2b355e41f1e609777791032c8f19c6cdd69af3572ca",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00078-of-00095.safetensors"
+  },
+  {
+   "path": "model-00079-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:6eed5d0cc5acbd71c0b102cc689d6b9fbc223914c3d9d365f425a44220421540",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00079-of-00095.safetensors"
+  },
+  {
+   "path": "model-00080-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:d0a4e53ac41c6f3c68a8ed648968b40cb925931f4e2845f8957d895cf296fb54",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00080-of-00095.safetensors"
+  },
+  {
+   "path": "model-00081-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:fc34e64c20d1c8162e082d8dc421233cfb3a42117045dc6952c2d71fd1570fe8",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00081-of-00095.safetensors"
+  },
+  {
+   "path": "model-00082-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:90d6bc5be8eb1cc903c0f4a362e22aafc13371519ebd6008134a6c103e53e3e8",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00082-of-00095.safetensors"
+  },
+  {
+   "path": "model-00083-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:3ba2cab0726a987caf41574b8925109db164dea6433c03dd49410140b0de8918",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00083-of-00095.safetensors"
+  },
+  {
+   "path": "model-00084-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:6473cb4074dbaadfcb27ae8a517389d3ce423d76d5a57e71afced8b9329ae206",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00084-of-00095.safetensors"
+  },
+  {
+   "path": "model-00085-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:7778534677ab07d3758c9b7d092b409b3cae957c536108697088e5a1da1c0043",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00085-of-00095.safetensors"
+  },
+  {
+   "path": "model-00086-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:71e08ffb3417a62944dc45ebed6d60f8d2ba80c28dc7cab92b1de9b19acb23e7",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00086-of-00095.safetensors"
+  },
+  {
+   "path": "model-00087-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:8624e0c6bbddd5dad37ad2742da25431748436c54549e8cec035915dd8dbbad1",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00087-of-00095.safetensors"
+  },
+  {
+   "path": "model-00088-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:910e6211c0b1c6f58e6932dd6fa5cd2a304328b3bdb321fa223ab61082bb8a5b",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00088-of-00095.safetensors"
+  },
+  {
+   "path": "model-00089-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:fee773936245e4f9cf81be892f48ff7ce3721241c5bbd9a8ebcd85589299e200",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00089-of-00095.safetensors"
+  },
+  {
+   "path": "model-00090-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:3763d6a7b0627a8e29521f6993e32a53a5b036eb331bbdab24be399f3d07fa25",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00090-of-00095.safetensors"
+  },
+  {
+   "path": "model-00091-of-00095.safetensors",
+   "size": 910018168,
+   "address": "sha256:7119b63aed5d257dab019403cde28e6cb929b3d5cc5b89e9304b529e44c65507",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00091-of-00095.safetensors"
+  },
+  {
+   "path": "model-00092-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:d7a4751bb8be1b4faa91a1b255e0b0f323c5f36ab3dc77e27a0924336784a578",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00092-of-00095.safetensors"
+  },
+  {
+   "path": "model-00093-of-00095.safetensors",
+   "size": 894108376,
+   "address": "sha256:8de4623fad86ab2f3a2ee1b50261b52c508fa75a651a494b6b81c92fcc16b354",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00093-of-00095.safetensors"
+  },
+  {
+   "path": "model-00094-of-00095.safetensors",
+   "size": 1677721760,
+   "address": "sha256:f350c88406a1a8b40eccef8c254d8c4875a3365827c700086f20173e05acae0a",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00094-of-00095.safetensors"
+  },
+  {
+   "path": "model-00095-of-00095.safetensors",
+   "size": 2209544848,
+   "address": "sha256:796037b93a182623efd7be086087aafa9356748609dd06f2cfbef2b10ed6321c",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model-00095-of-00095.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 96165,
+   "hub_etag": "gitsha1:eb47a859a6e8cfdcbf7d0b5c547402a2af84426b",
+   "address": "sha256:5dc94b9f66241752248823a0354fd47e5294ec371e1587d0e0377078705be7e6",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/model.safetensors.index.json"
+  },
+  {
+   "path": "nvfp4_cast_report.json",
+   "size": 387,
+   "hub_etag": "gitsha1:192f96068477488a81dc2621b0822a7c40dd0c33",
+   "address": "sha256:ccb6ae70fcb462c1da1d65cf0bb4f7ff5fd1168e83dc4f2fd03a8b178c155462",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/nvfp4_cast_report.json"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1253,
+   "hub_etag": "gitsha1:e52fc0b011b2daf18891a0a94f8c0b6e2ac5e876",
+   "address": "sha256:453a08c8be688b6eb69e331baaaf6719fd29bb7a53b227138c4293275b5bacaa",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/processor_config.json"
+  },
+  {
+   "path": "registries/codec_registry.json",
+   "size": 1973,
+   "hub_etag": "gitsha1:22b627ee6692f1a479545f84afb341e72498c102",
+   "address": "sha256:f81f45918529db5da75e4b59cb9dea09e6f0639b8255f4f07e091618d5894424",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/registries/codec_registry.json"
+  },
+  {
+   "path": "registries/codec_registry_keep2_plain.json",
+   "size": 2087,
+   "hub_etag": "gitsha1:b95d5b16c4c47513d984c59235615cd3861f7412",
+   "address": "sha256:eb46b5a77420fdd27e425ca2c40893a09d3673557a9425e6a534813a01878b63",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/registries/codec_registry_keep2_plain.json"
+  },
+  {
+   "path": "registries/silence_frame_opus_dual_3n_600k_sched600k_r4096_step600000.json",
+   "size": 584,
+   "hub_etag": "gitsha1:1d594f016c4875b9d3680628b196debb6f390632",
+   "address": "sha256:2d4a93fc1f374302e0dbada23bb4924b0763ca7d51cec70b9696bab129099542",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/registries/silence_frame_opus_dual_3n_600k_sched600k_r4096_step600000.json"
+  },
+  {
+   "path": "registries/speaker_encoder_registry.json",
+   "size": 1954,
+   "hub_etag": "gitsha1:8c784df64ed630c83384c697f045457d39009b9d",
+   "address": "sha256:74cf7e77171b0f6634d1e0ae0e2fd43ff9bce04fbc05e9a9a30b09e5fa9a0756",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/registries/speaker_encoder_registry.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 3066207,
+   "hub_etag": "gitsha1:b09368e38c985af909e83646d426914aab8b1c57",
+   "address": "sha256:4972bf686629ca65b6ed256287faaa203345d692032f309309ced968afad1857",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 341,
+   "hub_etag": "gitsha1:8e41f72fd068ab78e5b604837292620c802c33a7",
+   "address": "sha256:b3fff421fe4835a08b246fa62d8377257b7ce530f354695ed5155a77718d709b",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/tokenizer_config.json"
+  },
+  {
+   "path": "wave_encoder.safetensors",
+   "size": 434546944,
+   "address": "sha256:59e3e9aeb0978e8eed388aabc32d673c6d8481ab62c2bc67258fce3bcebc9897",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/wave_encoder.safetensors"
+  },
+  {
+   "path": "zonos3/codec_decoder.safetensors",
+   "size": 2068482408,
+   "address": "sha256:fc8b916bd804883220e50869bb0ae53c651e8a594abcb4d1e69abf8303bd9d63",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/codec_decoder.safetensors"
+  },
+  {
+   "path": "zonos3/codec_encoder.safetensors",
+   "size": 2020492872,
+   "address": "sha256:e7333f5e164961aa36a119519a437e74031b72e63e0a9e330aa80567d4ca7d6e",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/codec_encoder.safetensors"
+  },
+  {
+   "path": "zonos3/config.json",
+   "size": 4400,
+   "hub_etag": "gitsha1:9c5ad57001a09468017fb497f65d0c23e2b2b2ef",
+   "address": "sha256:ccbc5366c5fbaa0d576da37acb229890c6a5ab6df33f8f2f6fa79811a5cfdfee",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/config.json"
+  },
+  {
+   "path": "zonos3/lm_dense.safetensors",
+   "size": 3968405376,
+   "address": "sha256:b888f9bf12401d7739606c40b887c3cd3b5b20736b7e7b5b0cb85b46da963a59",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/lm_dense.safetensors"
+  },
+  {
+   "path": "zonos3/lm_experts_bf16.safetensors",
+   "size": 118279381344,
+   "address": "sha256:b8511a73f4fecd5b7c34635e0068d6e57ff30a240a7d42f26693c90b72c5cc3e",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/lm_experts_bf16.safetensors"
+  },
+  {
+   "path": "zonos3/lm_experts_nvfp4.safetensors",
+   "size": 33266197248,
+   "address": "sha256:edbeae92973f10e14c4434a88ebd7be10fd12a552d032cf3af10b97507f58592",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/lm_experts_nvfp4.safetensors"
+  },
+  {
+   "path": "zonos3/lm_experts_q8.safetensors",
+   "size": 59416920304,
+   "address": "sha256:96679426f32e0249e3acc98b957a02d4dac63aab7ccefa63f22bb6142596304d",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/lm_experts_q8.safetensors"
+  },
+  {
+   "path": "zonos3/manifest.json",
+   "size": 1357,
+   "hub_etag": "gitsha1:5ad9fc5b8766a2e33a6a349841a1c2af6424180a",
+   "address": "sha256:6729c53c9c0623a711f0fd231b953f5fe9e93ee79382b1f56303a76eb301fbb0",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/manifest.json"
+  },
+  {
+   "path": "zonos3/refcomp.safetensors",
+   "size": 565619552,
+   "address": "sha256:93b39480106cb6f61f00534dc0a81f2cbbdb840f7b07807cae4d7d5cd1ca7509",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/refcomp.safetensors"
+  },
+  {
+   "path": "zonos3/teacher.safetensors",
+   "size": 774714600,
+   "address": "sha256:c2492fc08a848d823fc9b76285b105cdb617b41a4e378a1c7d1a6c3a7aef1262",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/teacher.safetensors"
+  },
+  {
+   "path": "zonos3/tokenizer.json",
+   "size": 3036237,
+   "hub_etag": "gitsha1:790ce1b4d9ce620f7b3131b735d46ff4c2ec4cc0",
+   "address": "sha256:f0f1e9302ab55ce285973fa7a6da08ac993a64900bdf7156e4eb685add8b3705",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/tokenizer.json"
+  },
+  {
+   "path": "zonos3/wave_encoder.safetensors",
+   "size": 434546944,
+   "address": "sha256:59e3e9aeb0978e8eed388aabc32d673c6d8481ab62c2bc67258fce3bcebc9897",
+   "weights": true,
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small/resolve/39209811e793187767dc8cd633aee2314c5b44ae/zonos3/wave_encoder.safetensors"
+  }
+ ]
+}

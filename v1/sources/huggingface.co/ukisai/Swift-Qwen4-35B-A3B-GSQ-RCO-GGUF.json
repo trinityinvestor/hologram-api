@@ -1,18 +1,18 @@
 {
   "name": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
-  "manifest": "blake3:c7235ac384d248e23485fedc745db27caa7a8a3e03e4e545321ea1a8ac3aede1",
-  "revision": "7c3e26bf91a5d7614306330505bbfb381cc55022",
-  "checked": "2026-12-22",
+  "manifest": "blake3:ac6f9523e2f8eeca78c6555d4c524c13fe920c152de87f33839c69226d80eada",
+  "revision": "1f20032ba72973b5c9d87926d2de50c83b406dd4",
+  "checked": "2026-12-23",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "page": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "files": 22,
-      "identical": 22,
-      "weights": 12,
-      "weights_identical": 12
+      "files": 34,
+      "identical": 34,
+      "weights": 20,
+      "weights_identical": 20
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,26 @@
       "repo": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "page": "https://modelscope.cn/models/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "resolve": "https://modelscope.cn/models/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF/resolve/master/",
-      "files": 22,
-      "identical": 21,
-      "weights": 12,
+      "files": 34,
+      "identical": 19,
+      "weights": 20,
       "weights_identical": 12,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "SHA256SUMS",
+        "Swift-Qwen4-35B-A3B-GSQ-RCO-Q3_K-00001-of-00002.gguf",
+        "Swift-Qwen4-35B-A3B-GSQ-RCO-Q3_K-00002-of-00002.gguf",
+        "Swift-Qwen4-35B-A3B-GSQ-RCO-Q3_K_XL-00001-of-00002.gguf",
+        "Swift-Qwen4-35B-A3B-GSQ-RCO-Q3_K_XL-00002-of-00002.gguf",
+        "Swift-Qwen4-35B-A3B-GSQ-RCO-Q3_K_XXS-00001-of-00002.gguf",
+        "Swift-Qwen4-35B-A3B-GSQ-RCO-Q3_K_XXS-00002-of-00002.gguf",
+        "Swift-Qwen4-35B-A3B-GSQ-RCO-Q4_K_S-00001-of-00002.gguf",
+        "Swift-Qwen4-35B-A3B-GSQ-RCO-Q4_K_S-00002-of-00002.gguf",
+        "tensor-allocation/Qwen4-35B-A3B-GSQ-RCO-Q3_K.rco-allocation.txt",
+        "tensor-allocation/Qwen4-35B-A3B-GSQ-RCO-Q3_K_XL.rco-allocation.txt",
+        "tensor-allocation/Qwen4-35B-A3B-GSQ-RCO-Q3_K_XXS.rco-allocation.txt",
+        "tensor-allocation/Qwen4-35B-A3B-GSQ-RCO-Q4_K_S.rco-allocation.txt"
       ]
     }
   ]

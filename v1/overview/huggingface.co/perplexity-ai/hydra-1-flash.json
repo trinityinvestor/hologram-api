@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "perplexity-ai/hydra-1-flash",
-  "revision": "0932da0b01300e77c6e7fdbe536d16ab147b2a9f",
-  "manifest": "blake3:02b83b62d80d70c925d635be72e45135c72cfbb9783c00857f9a9dc0fcc48015",
+  "revision": "02cce39a617fd3aff4d5dfe307e9d51d48fb88de",
+  "manifest": "blake3:f434db07120f05155d246a6e0dcdf01a23d506facbf3c5d7ced054974a7db9bf",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/perplexity-ai/hydra-1-flash",
-    "readme": "file:README.md@sha256:fa935e7ee833c4029239d0ae16a6c5e503690ec99a9172ab08418ef1c889c1f9",
+    "readme": "file:README.md@sha256:96e46f6110800fbd91113e6979c818e0528f75476aab1b45241d6a0c077d922a",
     "config": "file:config.json@sha256:bb8f01c42cb92a52ca72e65afb4d5bd8d11aef083cd210e8de25dfb904f23e9f"
   },
   "summary": {
     "value": "Perplexity Hydra 1 Flash is a 321B-parameter MoE model (8 of 288 experts active per token) post-trained from GLM-5.3-Flash with large-scale asynchronous reinforcement learning for single-agent and multi-agent web research.",
-    "source": "file:README.md@sha256:fa935e7ee833c4029239d0ae16a6c5e503690ec99a9172ab08418ef1c889c1f9"
+    "source": "file:README.md@sha256:96e46f6110800fbd91113e6979c818e0528f75476aab1b45241d6a0c077d922a"
   },
   "glance": {
     "task": {
@@ -86,15 +86,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 33,
+      "value": 320,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2,
+      "value": 1698,
       "source": "api:downloadsAllTime"
     }
   },
@@ -147,17 +147,38 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1,
+        "Quantized": 17,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1,
+        "quantized": 17,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.35149",
+        "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+        "first_author": "Arnav Gudibande",
+        "authors": 10,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

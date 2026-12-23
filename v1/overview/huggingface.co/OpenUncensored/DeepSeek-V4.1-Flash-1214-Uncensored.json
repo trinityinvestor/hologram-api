@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-  "revision": "fd9ada7b1790658c30f1b930e5bcff3ca2d0a409",
-  "manifest": "blake3:d9466b41e84f27f86d4f910043adab9ce452eedfa665e91c5852bed827be361c",
+  "revision": "2d1d634fd464e987ab41fbe4ce073468192d064b",
+  "manifest": "blake3:c5ab1a907aa0f78ee18458b616b914107ff28745a2fefdb5be032b8e332e5317",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-    "readme": "file:README.md@sha256:cee02f556ebe81e80de92533cafa7b460034c8e07cd7914325c0a1fdb24fd6eb",
+    "readme": "file:README.md@sha256:e3ec007afb704b0b07a79ef0fa47da38d000770fde4a6afa0fdb4090262fdab1",
     "config": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
   },
   "summary": {
     "value": "Live now on OpenUncensored API at 250+ tps and the cheapest price",
-    "source": "file:README.md@sha256:cee02f556ebe81e80de92533cafa7b460034c8e07cd7914325c0a1fdb24fd6eb"
+    "source": "file:README.md@sha256:e3ec007afb704b0b07a79ef0fa47da38d000770fde4a6afa0fdb4090262fdab1"
   },
   "glance": {
     "task": {
@@ -91,15 +91,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-15",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 374,
+      "value": 851,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1966,
+      "value": 9185,
       "source": "api:downloadsAllTime"
     }
   },
@@ -156,14 +156,16 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 7,
+        "Adapter": 1,
+        "Quantized": 18,
         "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 7,
+        "adapter": 1,
+        "quantized": 18,
         "finetune": 2
       },
       "source": "api:childrenModelCount"
@@ -177,9 +179,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 4,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Sketchytv/DeepSeek-V4.1-Flash-1214-Uncensored-Demo",
+        "slizesc/deepseek-v41-flash-uncensored-demo"
       ]
     },
     "source": "api:spaces"

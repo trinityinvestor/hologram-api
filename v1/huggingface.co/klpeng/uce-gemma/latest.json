@@ -1,0 +1,225 @@
+{
+ "name": "klpeng/uce-gemma",
+ "substrate": "huggingface.co",
+ "revision": "250b1e7efac4fc1ff47532fa998bb753738daa73",
+ "manifest": "blake3:514b00c221ff01087dfea3c7a4f52d43ea019bac302b86725791475e0f4982e1",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 272,
+   "hub_etag": "gitsha1:212f0584e051c7c29aecc65c13a2bc57a4b90c35",
+   "address": "sha256:ee742bd0a0f41d6d43e90a5bc98f6c49545da00715cc4cd13c15f15134601fb2",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/.gitattributes"
+  },
+  {
+   "path": ".gitignore",
+   "size": 27,
+   "hub_etag": "gitsha1:f5d125428fd7d0f9c4d74e9d5ee3dbdcfeab06e2",
+   "address": "sha256:97727d08ab3f0ea008b915c5596db6495162065a42d9fef0e174f36429197064",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/.gitignore"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/LICENSE"
+  },
+  {
+   "path": "MODEL_CARD.md",
+   "size": 32066,
+   "hub_etag": "gitsha1:3afad5cb67519ac4843ab912f29feab78698ee26",
+   "address": "sha256:b40c70198e5b3bae4b582d1405aeac0747cff221b73edeaa8e882e0b4887a361",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/MODEL_CARD.md"
+  },
+  {
+   "path": "NOTICE",
+   "size": 738,
+   "hub_etag": "gitsha1:a54bbef2b91b31addfbea21a5ee0662fc349b9ca",
+   "address": "sha256:3c2e4d5db92b8a8d4f1d50635e1b671811e66c8fa17412d28419a121bed540ce",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 8105,
+   "hub_etag": "gitsha1:dac499368e7253c0bd0aee9d94f8bd75fd5073c5",
+   "address": "sha256:cb338be5762e59e078508bde577e030df43046681f3763a1618b4f2e772fe042",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 2538,
+   "hub_etag": "gitsha1:e756b15e090133df9b7366b75dc32676bc2c8fff",
+   "address": "sha256:4ed7a998c049b69c4321d9931b96e2d7e874399f4f2d199345c97841616a49e2",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/SHA256SUMS"
+  },
+  {
+   "path": "_model.py",
+   "size": 18165,
+   "hub_etag": "gitsha1:55a2f8e9265c3c83e5f2e00bacfe35f7e3d88bcc",
+   "address": "sha256:41a21a3e83353be4bb5cbc35394076fedaa64e9d7aa53c0ffa3eb214418bfd15",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/_model.py"
+  },
+  {
+   "path": "categories.json",
+   "size": 1012,
+   "hub_etag": "gitsha1:0f9e6a8b53fd3b8ff4c728742f19356c548b257f",
+   "address": "sha256:c0e315f69ba132f269b252513210d893cb856232e74e3d43d1b57e2f42e26823",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/categories.json"
+  },
+  {
+   "path": "concept_metadata.py",
+   "size": 5597,
+   "hub_etag": "gitsha1:c0340a26f29c24d33038ef447b0c642cd505e678",
+   "address": "sha256:81ff5e47e4eb521a59283a3ca7987f484bcf9cf3e1901b9494483d58795fd87f",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/concept_metadata.py"
+  },
+  {
+   "path": "config.json",
+   "size": 2861,
+   "hub_etag": "gitsha1:7a0f0b37c86e1ce2e186cd65c6541eed2d03655c",
+   "address": "sha256:0afe4df71068609df746586fa0506ed0f3a5bd1405c260ef58484aebe543ae24",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/config.json"
+  },
+  {
+   "path": "encoder.safetensors",
+   "size": 191668820,
+   "address": "sha256:507cae4b1a87e2977cfe16a42b7dfdf7382a9e9a87dd41218ff01746d6b41199",
+   "weights": true,
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/encoder.safetensors"
+  },
+  {
+   "path": "example_outputs.json",
+   "size": 15343,
+   "hub_etag": "gitsha1:610ef57360f0421ae4f43ab196155dcf25bb1171",
+   "address": "sha256:f591836a15ec51e742817f1f884ba1df6881be1fe882c2c8c4bdcc999784c41f",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/example_outputs.json"
+  },
+  {
+   "path": "fidelities.csv",
+   "size": 1369550,
+   "hub_etag": "gitsha1:a50afbf3b0a98d096e9a9d3b7ca837d48667382e",
+   "address": "sha256:f94a34d21da8353c80efd22eb2607fd07ed934f69bd8112b54a6cae3f2df75e0",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/fidelities.csv"
+  },
+  {
+   "path": "fidelities.json",
+   "size": 899,
+   "hub_etag": "gitsha1:8e0179fcc0c7feee8489a861240446e049fea840",
+   "address": "sha256:7a1f81deb3769c60744b6fbaaa33cb9a4f9779768bbe2df0aee69ceb1b76e899",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/fidelities.json"
+  },
+  {
+   "path": "fidelity_summary.json",
+   "size": 152,
+   "hub_etag": "gitsha1:2507703adcbdd60b0e393e739abaedee84a1c279",
+   "address": "sha256:8eadd1ec4d638d9fd36e0181f2c7c2595777b62d744615708592a8ae7e796e65",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/fidelity_summary.json"
+  },
+  {
+   "path": "gemma_embedder/config.json",
+   "size": 1818,
+   "hub_etag": "gitsha1:5d1d46f6338a4a0f61d05ec72f057bc71dc8ed7f",
+   "address": "sha256:56e5c13095a2893237a73c0dbcb85390aad49dec5a057349e9add60621cb2850",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/gemma_embedder/config.json"
+  },
+  {
+   "path": "gemma_embedder/model.safetensors",
+   "size": 542050256,
+   "address": "sha256:6ea747ffa2874be5a2143e5a8947d950efde1cf9c506ffc8812c859618615759",
+   "weights": true,
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/gemma_embedder/model.safetensors"
+  },
+  {
+   "path": "gemma_embedder/tokenizer.json",
+   "size": 32170510,
+   "address": "sha256:4d777ef5bdc1aa36227abdfb77c3e49e7b9c892d16e1b6bda41c393504828be4",
+   "weights": true,
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/gemma_embedder/tokenizer.json"
+  },
+  {
+   "path": "gemma_embedder/tokenizer.model",
+   "size": 4689013,
+   "address": "sha256:e594c8a90eb08d8bda498ff4747977dc827ae0c3c56b5c0d41a605a22d02ef03",
+   "weights": true,
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/gemma_embedder/tokenizer.model"
+  },
+  {
+   "path": "gemma_embedder/tokenizer_config.json",
+   "size": 1550,
+   "hub_etag": "gitsha1:3bd23e65d76e029dc33bd9b6f1c3977b44da936b",
+   "address": "sha256:da75e6d7b70664992ad75e35a89a9a4cc4638f003546454b2743f5f5c34ee77c",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/gemma_embedder/tokenizer_config.json"
+  },
+  {
+   "path": "labels.csv",
+   "size": 30605764,
+   "address": "sha256:31dcdc4d261a8f541be4f38b041471cc973e4e5823c2f90fad8eb8e7ceb5f84e",
+   "weights": true,
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/labels.csv"
+  },
+  {
+   "path": "package_provenance.json",
+   "size": 543,
+   "hub_etag": "gitsha1:81f4506f18524d710a0e8a9b6d45b5a5d3676b87",
+   "address": "sha256:e9c1a9d6fcd02b7b2a5fd5f8d25f422ecd57e2f31e202201ded16b235f93e173",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/package_provenance.json"
+  },
+  {
+   "path": "prevalences.csv",
+   "size": 2629211,
+   "hub_etag": "gitsha1:5cf4d8833c1e61c8ec59cbf38e81de6f75746a78",
+   "address": "sha256:a86012464e93f1a2076196e3d2819454cb03513d1e49366b85beaddcbf957ae6",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/prevalences.csv"
+  },
+  {
+   "path": "prevalences.json",
+   "size": 2043,
+   "hub_etag": "gitsha1:0fb01d46463d8dba92503979ae83a9be439ab2e9",
+   "address": "sha256:449ba7f150940d88bed46d7ecea446e052a5b0b9655bf2f6b7cc793ed459e8e9",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/prevalences.json"
+  },
+  {
+   "path": "prevalences.npz",
+   "size": 345825,
+   "address": "sha256:ffebb99b1bb652dbf77eb117ab5756922d862a26984847fd91ff7cbba2dc9a42",
+   "weights": true,
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/prevalences.npz"
+  },
+  {
+   "path": "previous_ids.csv",
+   "size": 1474151,
+   "hub_etag": "gitsha1:778b3c70a54f5529d895e493593518529d888116",
+   "address": "sha256:e7ce17ce0f2ba6f19939a0d90d9c2b87457b38999630f9027219e066209200bd",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/previous_ids.csv"
+  },
+  {
+   "path": "release_verification.json",
+   "size": 527,
+   "hub_etag": "gitsha1:b297cfda7668cfd7a4d61e70e2132a3719c6bef6",
+   "address": "sha256:bcc22385294172a6dc5cd8f476ce85c08a814d6478b7d057a3f620fdb6765156",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/release_verification.json"
+  },
+  {
+   "path": "requirements-metadata.txt",
+   "size": 22,
+   "hub_etag": "gitsha1:0eb18ef4af6a652dfddc1c46f2f9dc236939c74f",
+   "address": "sha256:29383dfe29e30c7b4a5de020dfcacdc753fecfb1ccb929c7a18f01c329a755eb",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/requirements-metadata.txt"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 86,
+   "hub_etag": "gitsha1:dcedc1edcca9a600420d3fb9cabdb97a87c9e104",
+   "address": "sha256:9ae649d3fe4f7d761633425e0e282f5c65329398f8ed89e97a0cfbf5a0713561",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/requirements.txt"
+  },
+  {
+   "path": "uce_gemma.py",
+   "size": 677,
+   "hub_etag": "gitsha1:bef479e09e291f9c030a9ef0ac54f7a000028c64",
+   "address": "sha256:efc9349a80e887b31987e2b4ec8109f94cba0e228579197619068a157bf7ea0e",
+   "url": "https://huggingface.co/klpeng/uce-gemma/resolve/250b1e7efac4fc1ff47532fa998bb753738daa73/uce_gemma.py"
+  }
+ ]
+}

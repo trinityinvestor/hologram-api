@@ -4,7 +4,7 @@
   "revision": "a27c8b9172695616e3bfe398a56b00e039ae946d",
   "manifest": "blake3:3509453d38af370a3b59d1a5907b71ad51d9cf4f3df433b697eed7240ce7fc80",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/Sandflow/dust-research-v1-9b",
     "readme": "file:README.md@sha256:83c5cdb2fc47a7d6b0fd8517ecb7b14e11a2f939cc2cc10682e84fb2dfa50cc4",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 113,
+      "value": 525,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 12,
+      "value": 4215,
       "source": "api:downloadsAllTime"
     }
   },
@@ -132,15 +132,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 9,
-        "Fine tuned": 2
+        "Quantized": 17,
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 9,
-        "finetune": 2
+        "quantized": 17,
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }
@@ -169,10 +169,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
+        "VIDraft/AI-Model-Market",
         "hugging-apps/dust-image-to-3d",
-        "VIDraft/AI-Model-Market"
+        "sp8/dust-9b"
       ]
     },
     "source": "api:spaces"

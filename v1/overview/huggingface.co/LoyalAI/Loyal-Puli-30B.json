@@ -1,0 +1,138 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "LoyalAI/Loyal-Puli-30B",
+  "revision": "4050012f91e3fb088446b4938b4fbb3553564bc0",
+  "manifest": "blake3:bf399f715139e2250dcfc338b5d6a420b9b9eed75ffa067d2942fa6c5f2c0906",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/LoyalAI/Loyal-Puli-30B",
+    "readme": "file:README.md@sha256:bdabbf40dfbf68a6320190b45977e0046590b151bbe7addca483fdcdb4410441",
+    "config": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14"
+  },
+  "summary": {
+    "value": "27.85B parameters · 131K context · Ternary weights · Thinking and tool calls · Text only · First checkpoint",
+    "source": "file:README.md@sha256:bdabbf40dfbf68a6320190b45977e0046590b151bbe7addca483fdcdb4410441"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#model_type"
+    },
+    "architecture_id": {
+      "value": "muse_glimmer",
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#max_position_embeddings"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "meta-models/Muse-Glimmer-30B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 50,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 52,
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 6656,
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 202048,
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#vocab_size"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "muse_glimmer_vision",
+      "source": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "paulccg/which-gguf"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

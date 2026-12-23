@@ -1,16 +1,16 @@
 {
   "name": "Xylolabs/medgemma-2-26B-A4B-it-GGUF",
-  "manifest": "blake3:0ffce5cbed923f43761ebc066a94bbd32568c7178f3a7f582d92f86bb3e2dcb3",
-  "revision": "b6285d71fb6c7c3cafb95be97e7a15c7c65e2694",
-  "checked": "2026-12-22",
+  "manifest": "blake3:2b52e6e1ff69fff87109c53df48fa90cb4ba328b734df0666e1291c7c9d9fe66",
+  "revision": "34714c9942400a49f36fa9268cb4c09b07b8814b",
+  "checked": "2026-12-23",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Xylolabs/medgemma-2-26B-A4B-it-GGUF",
       "page": "https://huggingface.co/Xylolabs/medgemma-2-26B-A4B-it-GGUF",
-      "files": 21,
-      "identical": 21,
+      "files": 23,
+      "identical": 23,
       "weights": 15,
       "weights_identical": 15
     },
@@ -20,15 +20,17 @@
       "repo": "Xylolabs/medgemma-2-26B-A4B-it-GGUF",
       "page": "https://modelscope.cn/models/Xylolabs/medgemma-2-26B-A4B-it-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/medgemma-2-26B-A4B-it-GGUF/resolve/master/",
-      "files": 21,
+      "files": 23,
       "identical": 17,
       "weights": 15,
-      "weights_identical": 13,
+      "weights_identical": 15,
       "missing": [
         ".gitattributes",
+        "LICENSE",
         "MANIFEST",
-        "accuracy-mean-kl-dark.png",
-        "accuracy-top1-dark.png"
+        "NOTICE",
+        "PROHIBITED_USE_POLICY.md",
+        "README.md"
       ]
     }
   ]

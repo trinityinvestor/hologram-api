@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "0xref/dust-research-v1-9b-FiskQ-GGUF",
+  "revision": "a57ef0c871b3e53cb2a692680593b47890cf7bf0",
+  "manifest": "blake3:ec6e3f0426b78d010041a94ee71d029414216772ac0bf92ece936bf84865fa56",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/0xref/dust-research-v1-9b-FiskQ-GGUF",
+    "readme": "file:README.md@sha256:13e6d2812c041889641007ff00a5196cb039ce5d53a47e63da6e5885e2fac3a4"
+  },
+  "summary": {
+    "value": "Stock llama.cpp GGUF quants of Sandflow/dust-research-v1-9b (Qwen3.5-9B multimodal), including pure K-quants, compact IQ quants, a native Blackwell NVFP4 tier, and the lossless BF16 vision projector (mmproj).",
+    "source": "file:README.md@sha256:13e6d2812c041889641007ff00a5196cb039ce5d53a47e63da6e5885e2fac3a4"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8953803264,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Sandflow/dust-research-v1-9b"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 7148,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "10a92129ae8185c0b46404e72b6130b127465824",
   "manifest": "blake3:a5ee81caacc677d22fa5f2d24178de54e43a68736affbac3acae83b786ae1f01",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/llamaindex/OCRia-nano",
     "readme": "file:README.md@sha256:b3a971c840d677b3b41788bb60761fa4fc1d4b7c7b846f9b8573f75efda4585b",
@@ -57,24 +57,24 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 783,
+      "value": 923,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 55372,
+      "value": 76398,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 1
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 1
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -93,11 +93,11 @@
   },
   "spaces": {
     "value": {
-      "count": 10,
+      "count": 9,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "finebooks/bhl-ocr-leaderboard",
-        "llamaindex/ocria-nano-1"
+        "llamaindex/ocria-nano-1",
+        "haseeb/ocria-nano-1-browser",
+        "finebooks/bhl-ocr-leaderboard"
       ]
     },
     "source": "api:spaces"

@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "tencent/Qwen4-35B-A3B-DSpine2-b8",
-  "revision": "52c91fbb36fb9e9e6de6300869b931fd9b18c97e",
-  "manifest": "blake3:b4650d0be8a4fc64068727eb03181d10ed2d7be92b5b71e4e4192f55725997bc",
+  "revision": "e7ec19cd8be5e94168ba24c5403c9edcafe2aff4",
+  "manifest": "blake3:ec6294ba27adc273ea1b95443353823728a2cd8cf7f30a6ed1ee40cdc4764b80",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Qwen4-35B-A3B-DSpine2-b8",
-    "readme": "file:README.md@sha256:95361025b6be53d2875520678420594459619f68054ebdfcf019280573c895d8",
+    "readme": "file:README.md@sha256:a346ad2ad312eb6055cab6558fa843741ea54ebd6128663bf140a612f353619d",
     "config": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742"
   },
   "summary": {
     "value": "DSpine2 is a 0.6B draft model trained on 128K-token sequences for speculative decoding with Qwen4-35B-A3B. Each 8-token block pairs one anchor token with seven draft proposals.",
-    "source": "file:README.md@sha256:95361025b6be53d2875520678420594459619f68054ebdfcf019280573c895d8"
+    "source": "file:README.md@sha256:a346ad2ad312eb6055cab6558fa843741ea54ebd6128663bf140a612f353619d"
   },
   "glance": {
     "task": {
@@ -69,15 +69,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-18",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 17,
+      "value": 31,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 14,
+      "value": 4957,
       "source": "api:downloadsAllTime"
     }
   },
@@ -118,12 +118,14 @@
   "family": {
     "children": {
       "value": {
+        "Quantized": 1,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "quantized": 1,
         "finetune": 1
       },
       "source": "api:childrenModelCount"

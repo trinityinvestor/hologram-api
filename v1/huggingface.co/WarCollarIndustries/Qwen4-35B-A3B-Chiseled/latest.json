@@ -1,0 +1,911 @@
+{
+ "name": "WarCollarIndustries/Qwen4-35B-A3B-Chiseled",
+ "substrate": "huggingface.co",
+ "revision": "69ce655dacfa830d9c6c798fa990a530c19e5532",
+ "manifest": "blake3:3e70c4e5a16a75b9d52c507ae869ccf86fab57b7f2cb5ea6be9f58898c653a1d",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1704,
+   "hub_etag": "gitsha1:43eca8b54351c6d935ad10e1cfe2f06463830c98",
+   "address": "sha256:ec9a7e0c741677178363a3e89be700dc60b6f7196b81b42aee85494c2fd59e14",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 27593,
+   "hub_etag": "gitsha1:c8e049502aadbe425769e7858b8781fc435d9de3",
+   "address": "sha256:2c3b2479ea1f9e001a5cb81afdbb42a10a2dbd2fcac32fb2ae7aa270cb896ecd",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/README.md"
+  },
+  {
+   "path": "assets/accuracy.svg",
+   "size": 7320,
+   "hub_etag": "gitsha1:5097cfb80087f9970ac2ef877e2b0f7f7b228459",
+   "address": "sha256:84b1dde2f86189dc8004417a04ce3af5f4f4662205025024e2b2ac2c6f76619d",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/accuracy.svg"
+  },
+  {
+   "path": "assets/agent-inventions.svg",
+   "size": 7918,
+   "hub_etag": "gitsha1:5a3a8cfb5f8e49ffdfb3d0f7cf38a567c6530ad5",
+   "address": "sha256:683ebc357e7c93c022b3de0057fa7e2c31420ac4ebf7e07d614fd3e1fdb2e9af",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/agent-inventions.svg"
+  },
+  {
+   "path": "assets/banner.svg",
+   "size": 145229,
+   "hub_etag": "gitsha1:3bba13fbc19236eceb6e12c4c85d8ea997d68a06",
+   "address": "sha256:d89440af2bacfc2fc60e8bc76feff960a9ac760bc9eed768489bbd7917f46d74",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/banner.svg"
+  },
+  {
+   "path": "assets/bf16-reference.svg",
+   "size": 2574,
+   "hub_etag": "gitsha1:e811b8c4313c48d5fb3dcdccac93aaeb27d8072e",
+   "address": "sha256:966f735292b1c427fb9b9e6269c8c539a15af9a7d021dd9d8cd011b8895ab2f9",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/bf16-reference.svg"
+  },
+  {
+   "path": "assets/diagram-prompt.png",
+   "size": 127957,
+   "address": "sha256:c41d1e8841ee95d829933b4fa6b0ee9ae95fda42f9cdd67756807ba1d4b92da0",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/diagram-prompt.png"
+  },
+  {
+   "path": "assets/diagram.gif",
+   "size": 233264,
+   "address": "sha256:c62bc5a15d41368f21c38baa333f0e3c065cf40887dd40356b469d214f1eecf7",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/diagram.gif"
+  },
+  {
+   "path": "assets/expert-coverage.svg",
+   "size": 14559,
+   "hub_etag": "gitsha1:5cfe148db4794f93d82097266252b667af1959d0",
+   "address": "sha256:a50519270190f653daa014d3192022530b2e995774f5af50afda359d670920d1",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/expert-coverage.svg"
+  },
+  {
+   "path": "assets/factuality.svg",
+   "size": 5477,
+   "hub_etag": "gitsha1:d843b2fdeaaff8d37bee1130b6c02b3229a53dd0",
+   "address": "sha256:7ee39f5850aa6f94e224e22ba9585fc62ee69aef0a177a1f8bd5a4c8ee4c43f0",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/factuality.svg"
+  },
+  {
+   "path": "assets/format-guide.svg",
+   "size": 5295,
+   "hub_etag": "gitsha1:c4d5d1ec0376575d2c5127866188ed971be4d9eb",
+   "address": "sha256:4db8e1383f2140fa688905c45463d27992005f5c851070180929dd57549f520b",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/format-guide.svg"
+  },
+  {
+   "path": "assets/fp8-effort.svg",
+   "size": 8516,
+   "hub_etag": "gitsha1:9e3fcc72cf68218e6193b21cf250201e52d91011",
+   "address": "sha256:0c967751059530d716c5c4505f42b6c7df38268483505d543441a932cc4676a2",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/fp8-effort.svg"
+  },
+  {
+   "path": "assets/gguf-curve.svg",
+   "size": 7597,
+   "hub_etag": "gitsha1:fdbbb8584bc721eb8bb0815695572691ddc20ecf",
+   "address": "sha256:8304db3bd8fc29965135d5a05b774196f9d636275b95e599f52b9c56921c0a22",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/gguf-curve.svg"
+  },
+  {
+   "path": "assets/latency.svg",
+   "size": 3628,
+   "hub_etag": "gitsha1:ec9ac08db889b746eb2702a5bbbaab96b1e86d37",
+   "address": "sha256:80d4a621abceaaeaadb7b4287bb28ee59f6cce48c6de4479670cc5396ae81e70",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/latency.svg"
+  },
+  {
+   "path": "assets/mlx.svg",
+   "size": 3175,
+   "hub_etag": "gitsha1:e30da82ed61339ffedfc9ee37469be554ddc17c9",
+   "address": "sha256:cb13401f2fb83e9c5ab1e9326a00033ffa294d228c7918f62fe7774683d60977",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/mlx.svg"
+  },
+  {
+   "path": "assets/mtp.svg",
+   "size": 5937,
+   "hub_etag": "gitsha1:aa7245d4627c4dff4f90cb9939cbb21deadab42d",
+   "address": "sha256:c44f8798a97ef7fc58512cc7408c772ee98876c247334e5a287e6262ce635fb9",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/mtp.svg"
+  },
+  {
+   "path": "assets/nvfp4-high.svg",
+   "size": 5205,
+   "hub_etag": "gitsha1:1227ddb19c79703a9870e902870307eb7f8ff75c",
+   "address": "sha256:90c26d73c53ede8d36e0cca34eaf63354ea4eb8e054790534ca8dd8341df5827",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/nvfp4-high.svg"
+  },
+  {
+   "path": "assets/nvfp4-suites.svg",
+   "size": 6488,
+   "hub_etag": "gitsha1:eaab59ca70f9fd2fbfffbf9523cdae6742d516ef",
+   "address": "sha256:44fbc841c135b35f38e67250db2b218f514ae14a244aaefd4edf1b7448ecbd01",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/nvfp4-suites.svg"
+  },
+  {
+   "path": "assets/nvfp4.svg",
+   "size": 4301,
+   "hub_etag": "gitsha1:f0b99a12d51fafd2aeb1f4caffbf8201305604e7",
+   "address": "sha256:392663d2b18788476fbc9446d4cee149a420b7b043e4084f6bf065e9f21aad38",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/nvfp4.svg"
+  },
+  {
+   "path": "assets/paired-intervals.svg",
+   "size": 5532,
+   "hub_etag": "gitsha1:289b35bafa13d6eea06d364dafff95e05fde6ca8",
+   "address": "sha256:52eeda2edf79c58a158ee1f52bc5f32917fdf873a07b35ff5d19a92f889d79bc",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/paired-intervals.svg"
+  },
+  {
+   "path": "assets/precision-latency.svg",
+   "size": 7187,
+   "hub_etag": "gitsha1:f6d0622a4f354ff45eb344c4713b42c548695ae4",
+   "address": "sha256:cf775416a9e1e8716bd4cd419192875e87d00bfdce63cbe100e5339ee3c308c0",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/precision-latency.svg"
+  },
+  {
+   "path": "assets/rag-split.svg",
+   "size": 5324,
+   "hub_etag": "gitsha1:b645bf6f2e8d8f607faf9d1d9208deb123a9003f",
+   "address": "sha256:a039d3d4857c8be5e5d7a8761f2cf193b31235a6b92c8163576c9651e204fa22",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/rag-split.svg"
+  },
+  {
+   "path": "assets/rco-curve.svg",
+   "size": 6736,
+   "hub_etag": "gitsha1:a2d838e94319f29641b4edb6f2bf9b7ddff57576",
+   "address": "sha256:92a08261f04e2b4e674184277b89c9906f5bca8f72302a2e0b02daa9dd53748b",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/rco-curve.svg"
+  },
+  {
+   "path": "assets/refusals.svg",
+   "size": 4438,
+   "hub_etag": "gitsha1:b9af666ae735e09e774359562d7e2ab0d86e30dd",
+   "address": "sha256:00dc911502cec392c2ef4ca61d363c2b40147c7e00581bcc2ce7b4ad2e79fa61",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/refusals.svg"
+  },
+  {
+   "path": "assets/strata.svg",
+   "size": 3370,
+   "hub_etag": "gitsha1:fdfa94b86eaa42ab29d147f856ba6e5a5a6414b9",
+   "address": "sha256:8d77d2eb5b42698a136340dab4dec59213783993b6ba00c10c67379ee92eaf06",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/strata.svg"
+  },
+  {
+   "path": "assets/token-composition.svg",
+   "size": 5015,
+   "hub_etag": "gitsha1:69c687c86807945565e32ba4d3914305fe942d6f",
+   "address": "sha256:3d7d8b21ef78e00338ba4adf5c439f8e6df34286580fd526d470956fe1ea58da",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/token-composition.svg"
+  },
+  {
+   "path": "assets/token-savings.svg",
+   "size": 4869,
+   "hub_etag": "gitsha1:85f0d148a7561440b4e12fd9ba3c3479bb851bef",
+   "address": "sha256:baf61c6b0963532d5e504688cc5c23799c9e2459d48fe50480f1bb8f2c6eaac3",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/token-savings.svg"
+  },
+  {
+   "path": "assets/weight-change.svg",
+   "size": 5216,
+   "hub_etag": "gitsha1:f62d7660454c1a29a03e0a53c769fd1561f9ca90",
+   "address": "sha256:d057d4355687e5fdd99fa224c1e7c6a43c5a79f64cea5000b6277d368f39fec0",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/assets/weight-change.svg"
+  },
+  {
+   "path": "config.json",
+   "size": 3831,
+   "hub_etag": "gitsha1:9158e5703f20a821b60b0b32ee7f56c228a4ca29",
+   "address": "sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/config.json"
+  },
+  {
+   "path": "configuration.json",
+   "size": 29,
+   "hub_etag": "gitsha1:d2e70990713c4a50ee19edb60b99d85c658bea95",
+   "address": "sha256:8fa209ef18ac53dea0c47cf8d6f4e92c907565a4971bee413c1772e314a251fa",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/configuration.json"
+  },
+  {
+   "path": "encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/encoding_qwen4.py"
+  },
+  {
+   "path": "fp8/LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/LICENSE"
+  },
+  {
+   "path": "fp8/config.json",
+   "size": 56604,
+   "hub_etag": "gitsha1:1a1972f0e08360951ec92acab0f79032e74493e8",
+   "address": "sha256:f54a3fe7df3575669eb632d97dd03b5c4a7ff348668a437a7e2f812616023cee",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/config.json"
+  },
+  {
+   "path": "fp8/configuration.json",
+   "size": 29,
+   "hub_etag": "gitsha1:d2e70990713c4a50ee19edb60b99d85c658bea95",
+   "address": "sha256:8fa209ef18ac53dea0c47cf8d6f4e92c907565a4971bee413c1772e314a251fa",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/configuration.json"
+  },
+  {
+   "path": "fp8/encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+   "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/encoding_qwen4.py"
+  },
+  {
+   "path": "fp8/generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/generation_config.json"
+  },
+  {
+   "path": "fp8/model-00001-of-00033.safetensors",
+   "size": 1920045114,
+   "address": "sha256:590b39795890b183ec2611a98426cb940769ab4ed0ec99d37c1483dc93250554",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00001-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00002-of-00033.safetensors",
+   "size": 1920044992,
+   "address": "sha256:1b259768572b67f4d552398fd02d9392c6b97541473bcac720cdfd80357d8a0d",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00002-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00003-of-00033.safetensors",
+   "size": 1920044992,
+   "address": "sha256:7232efe5ad1b509f5395b4161fb53de238432e35c72b0e97ff441ccac0840053",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00003-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00004-of-00033.safetensors",
+   "size": 1920044992,
+   "address": "sha256:4edb8b804706f1c2c079846688cdeb317cbd71517e5f66626a48f4e31899f3ca",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00004-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00005-of-00033.safetensors",
+   "size": 1920044992,
+   "address": "sha256:2f7cf2fbc45bb3a070e7a1fe06d351485a2ce24078a211986a6af3b68989aa1b",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00005-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00006-of-00033.safetensors",
+   "size": 1920044992,
+   "address": "sha256:65b02d642526b9c88498b226e6fe268ad28013e8885ed325847d1e49e758376d",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00006-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00007-of-00033.safetensors",
+   "size": 1920044992,
+   "address": "sha256:14c77631d60cf2bbcf18de77ed508943194b52a5653a3f1777d02fce7002f95f",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00007-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00008-of-00033.safetensors",
+   "size": 1920044992,
+   "address": "sha256:0c1f67f91b7427f3302d025fb83e82e06664c39dec09d894b2ac0014b78611a3",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00008-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00009-of-00033.safetensors",
+   "size": 1920045000,
+   "address": "sha256:f4e6292823969e6255073f9d4512ee1b9730ccf5514c1bbafc4beab2f39dbba6",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00009-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00010-of-00033.safetensors",
+   "size": 1920045000,
+   "address": "sha256:25bca5d4e2298594af8968bea60b4ca6031c2d7f97aafb47b41636114c349d8d",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00010-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00011-of-00033.safetensors",
+   "size": 1841234256,
+   "address": "sha256:50815f7c383102169c30fcb4c74123e1bda066d4f8f11f7dda2abbe5bfebe86c",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00011-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00012-of-00033.safetensors",
+   "size": 1880002176,
+   "address": "sha256:e0cdd091b84cb2710bf07e1b19da1cf90283257a7d1460d81fc8df2bb788bacd",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00012-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00013-of-00033.safetensors",
+   "size": 1611429720,
+   "address": "sha256:41d870a01f4aa2363e76f14b2c31071cf37291e6897d798a27991190768667b8",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00013-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00014-of-00033.safetensors",
+   "size": 1611429720,
+   "address": "sha256:61c4e1d4b91e777abeb6d371fea5e3ebe46d3105054b84a36c53564842772d36",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00014-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00015-of-00033.safetensors",
+   "size": 1611429720,
+   "address": "sha256:f548d6afa090d043650418b64fb24a3b6b3174c387a839af04e1811951138a65",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00015-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00016-of-00033.safetensors",
+   "size": 1611431256,
+   "address": "sha256:c3426bbf6771e2ca34b3d33cfbd96413eebe140396f0335b967d1f4d4188b753",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00016-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00017-of-00033.safetensors",
+   "size": 1611498456,
+   "address": "sha256:b8283803253017aaa508268da05a9e9774214aba863fa0d3b8afba1a9bed0f75",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00017-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00018-of-00033.safetensors",
+   "size": 1611432792,
+   "address": "sha256:bc2abbdbd1adfdcea64a0150fecc288288119d5d3150f223f75a15188009b412",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00018-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00019-of-00033.safetensors",
+   "size": 1628210224,
+   "address": "sha256:e662ffcb705630382951ea013056b43c63bb1732754b3ad9256683655d718e65",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00019-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00020-of-00033.safetensors",
+   "size": 1613595776,
+   "address": "sha256:6cd0180fffda5c1b83b8fc8af177fee977bff8837ff2dab8672dd898ff037b06",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00020-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00021-of-00033.safetensors",
+   "size": 1615627272,
+   "address": "sha256:22b73b1a194014acf21f1ddfb9cb812a6658b6ec42d38aa41ef716f20674964d",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00021-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00022-of-00033.safetensors",
+   "size": 1611432792,
+   "address": "sha256:e6c548ed5258e855ac01ce495e4c8371c7b9882639a442d9837cf5cdda32dc1d",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00022-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00023-of-00033.safetensors",
+   "size": 1611449312,
+   "address": "sha256:76d9745f1733593018b67ef82732f1ac9a4e44fab64df8731181e2317820292d",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00023-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00024-of-00033.safetensors",
+   "size": 1611432792,
+   "address": "sha256:dfa3d396b8cd14e56627df4fe6c04646ee238d673982ac5f61d0d9d05a303386",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00024-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00025-of-00033.safetensors",
+   "size": 1612481496,
+   "address": "sha256:5f2b88dbf45da7b06e911068b3cda5a8dc10b45f3dd674ccb4fb607c0d215e55",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00025-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00026-of-00033.safetensors",
+   "size": 1611432792,
+   "address": "sha256:9c0ceb0510f75f7a1db3754a855de13317c06474b8a92a29dfc202adabf37993",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00026-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00027-of-00033.safetensors",
+   "size": 1682736680,
+   "address": "sha256:a164170e6c0a90e4330afc887c56b628ce140b1901b45b3cbd670ed8d5068968",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00027-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00028-of-00033.safetensors",
+   "size": 1613530096,
+   "address": "sha256:4d4672d6ec36bbfc8b2bcc23f66facfe09cdcd872c96ca83ee5ab37cc809b7f1",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00028-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00029-of-00033.safetensors",
+   "size": 1611498480,
+   "address": "sha256:53347f4efbe5035b9b743e27886f87f5de4108e1da43b73522f9472102a8292c",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00029-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00030-of-00033.safetensors",
+   "size": 1611449312,
+   "address": "sha256:46b7459aa7ab96a0907f0f6b90a79e127646c223e507c6234a5091882567fa47",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00030-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00031-of-00033.safetensors",
+   "size": 2380862008,
+   "address": "sha256:d67f5e47eb1c686cd7cca47ae72475d8647547206e8d2888144196f22d9f4062",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00031-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00032-of-00033.safetensors",
+   "size": 3983571640,
+   "address": "sha256:e89dff8ea442068c90bcd245b6b90c4f9e6b1092c4b0449632db1549aa4aa21e",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00032-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model-00033-of-00033.safetensors",
+   "size": 1775812056,
+   "address": "sha256:9c8a0cdb9344069c57a8c9a21b1af8d779464d7bd85809adb99e70bd8b633691",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model-00033-of-00033.safetensors"
+  },
+  {
+   "path": "fp8/model.safetensors.index.json",
+   "size": 7083525,
+   "hub_etag": "gitsha1:1ac003416e5fce5b88bed51419f48546c162518d",
+   "address": "sha256:9e77187db3f5bb4c5027d6ae9403a9d38e569c7beb5b4017a422967a5fa80eeb",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/model.safetensors.index.json"
+  },
+  {
+   "path": "fp8/preprocessor_config.json",
+   "size": 476,
+   "hub_etag": "gitsha1:5193406987c561d139035b002868f738fa857545",
+   "address": "sha256:87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/preprocessor_config.json"
+  },
+  {
+   "path": "fp8/processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/processing_qwen4.py"
+  },
+  {
+   "path": "fp8/processor_config.json",
+   "size": 132,
+   "hub_etag": "gitsha1:dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+   "address": "sha256:7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/processor_config.json"
+  },
+  {
+   "path": "fp8/qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/qwen4_detector.py"
+  },
+  {
+   "path": "fp8/tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/tiktoken.model"
+  },
+  {
+   "path": "fp8/tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/tokenization_qwen4.py"
+  },
+  {
+   "path": "fp8/tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/tokenizer_config.json"
+  },
+  {
+   "path": "fp8/video_preprocessor_config.json",
+   "size": 471,
+   "hub_etag": "gitsha1:99c30fc9460d75518770fbbb0f3804d77f671896",
+   "address": "sha256:c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/fp8/video_preprocessor_config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/generation_config.json"
+  },
+  {
+   "path": "gguf-metrics.csv",
+   "size": 900,
+   "hub_etag": "gitsha1:acb052408d05f2fc459371f8a3cb38081256a6f4",
+   "address": "sha256:a6367a99fb35d44354810a69bf88ef94aecb5ef3d651e64a3c0d2d05c446d183",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/gguf-metrics.csv"
+  },
+  {
+   "path": "model-00001-of-00033.safetensors",
+   "size": 3840087952,
+   "address": "sha256:8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00001-of-00033.safetensors"
+  },
+  {
+   "path": "model-00002-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00002-of-00033.safetensors"
+  },
+  {
+   "path": "model-00003-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00003-of-00033.safetensors"
+  },
+  {
+   "path": "model-00004-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00004-of-00033.safetensors"
+  },
+  {
+   "path": "model-00005-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00005-of-00033.safetensors"
+  },
+  {
+   "path": "model-00006-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00006-of-00033.safetensors"
+  },
+  {
+   "path": "model-00007-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00007-of-00033.safetensors"
+  },
+  {
+   "path": "model-00008-of-00033.safetensors",
+   "size": 3840087968,
+   "address": "sha256:c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00008-of-00033.safetensors"
+  },
+  {
+   "path": "model-00009-of-00033.safetensors",
+   "size": 3840087976,
+   "address": "sha256:e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00009-of-00033.safetensors"
+  },
+  {
+   "path": "model-00010-of-00033.safetensors",
+   "size": 3840087976,
+   "address": "sha256:5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00010-of-00033.safetensors"
+  },
+  {
+   "path": "model-00011-of-00033.safetensors",
+   "size": 3657863056,
+   "address": "sha256:fffcdb3f48d07ba205a2c268e33de09fdbe8e6f84134a84f61c2f24bba984e81",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00011-of-00033.safetensors"
+  },
+  {
+   "path": "model-00012-of-00033.safetensors",
+   "size": 3758097088,
+   "address": "sha256:569c85e9601de297d3d38f2877c44b3f498071269871146d4bfeb07da9d063fd",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00012-of-00033.safetensors"
+  },
+  {
+   "path": "model-00013-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:0c959b07573af47eda957a393ee096127ccb11895a3ed8852f889e1243d8d7c1",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00013-of-00033.safetensors"
+  },
+  {
+   "path": "model-00014-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:7e8d22af6a4b298f5324faaeebda80f6fa729ac1f33354a10dd6b047e1afb3f1",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00014-of-00033.safetensors"
+  },
+  {
+   "path": "model-00015-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:9d2f3cd732ef0808b5d0f949fb4e2f15e696120ae7ad1d6c644821bf714c2949",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00015-of-00033.safetensors"
+  },
+  {
+   "path": "model-00016-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:6aaa895fba36992ac21508829ac886a75ff618eae69912776b397f7f0ddb32f6",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00016-of-00033.safetensors"
+  },
+  {
+   "path": "model-00017-of-00033.safetensors",
+   "size": 3221291720,
+   "address": "sha256:60517195b5ca1d7374a710a367b03702b1e85e1f3c9e1d45b7aec64db6186313",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00017-of-00033.safetensors"
+  },
+  {
+   "path": "model-00018-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:06635c45853931c04065313fd0c546385925489e61f88ee8aad3d7a4ef4fabea",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00018-of-00033.safetensors"
+  },
+  {
+   "path": "model-00019-of-00033.safetensors",
+   "size": 3238003400,
+   "address": "sha256:5123ab8b84ac026d08ef4b5bbc5c76ac2de3b83d0112579ec971fb807d236daf",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00019-of-00033.safetensors"
+  },
+  {
+   "path": "model-00020-of-00033.safetensors",
+   "size": 3223389032,
+   "address": "sha256:87a02e5f61abab5c0be7481cd5a011088ea5aadd4b9577f7cc308e980f2901e6",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00020-of-00033.safetensors"
+  },
+  {
+   "path": "model-00021-of-00033.safetensors",
+   "size": 3225420512,
+   "address": "sha256:269340c6351c64657f6b2d1c9ecc6a912905cc4c671beaedf4a45c501d32a59b",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00021-of-00033.safetensors"
+  },
+  {
+   "path": "model-00022-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:da83e90c3ffb296dcf055b6e12bedff4b1d9f4d75536710c040572425712813d",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00022-of-00033.safetensors"
+  },
+  {
+   "path": "model-00023-of-00033.safetensors",
+   "size": 3221242576,
+   "address": "sha256:e2b0ddcf5c21fa0c2d956a00992d80605566aa0ba80fe92fc33faa93b8b46da6",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00023-of-00033.safetensors"
+  },
+  {
+   "path": "model-00024-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:4a7aff7b87a4a26638dc0a230e00ee4a3e0a89713624792874d1c16ea4722c67",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00024-of-00033.safetensors"
+  },
+  {
+   "path": "model-00025-of-00033.safetensors",
+   "size": 3222274752,
+   "address": "sha256:7e5188c1d33569c8b2d6dfb19ec1d1e41a8bb0a92e31bd4a4405c200033b9410",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00025-of-00033.safetensors"
+  },
+  {
+   "path": "model-00026-of-00033.safetensors",
+   "size": 3221226048,
+   "address": "sha256:6fe386868cf3ed5e18e1ffe3807901ad44b48183fa9aa585b942135789d9e633",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00026-of-00033.safetensors"
+  },
+  {
+   "path": "model-00027-of-00033.safetensors",
+   "size": 3292529656,
+   "address": "sha256:80c71e020b9555403cae7e4f6bf90cefc029c999035833e2e1f1997cd4ca4313",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00027-of-00033.safetensors"
+  },
+  {
+   "path": "model-00028-of-00033.safetensors",
+   "size": 3223323344,
+   "address": "sha256:07eb33e0ca08cfb4809cc13fead913f0b7858bd0f6b4f052601063d6d8e0bdba",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00028-of-00033.safetensors"
+  },
+  {
+   "path": "model-00029-of-00033.safetensors",
+   "size": 3221291736,
+   "address": "sha256:a5c0701447805261585a6f731a4824998aaa48765f556526a2e0e2ed6ac5cdce",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00029-of-00033.safetensors"
+  },
+  {
+   "path": "model-00030-of-00033.safetensors",
+   "size": 3221242576,
+   "address": "sha256:02be9d7181fb8adf11d0272d276fd93f3eb146c22139fbc7f354367621e0a11a",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00030-of-00033.safetensors"
+  },
+  {
+   "path": "model-00031-of-00033.safetensors",
+   "size": 3990681344,
+   "address": "sha256:eb4a14b11be68a09202618096a807133fe4887804b66416e2244259d0b561bf8",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00031-of-00033.safetensors"
+  },
+  {
+   "path": "model-00032-of-00033.safetensors",
+   "size": 3983571640,
+   "address": "sha256:e89dff8ea442068c90bcd245b6b90c4f9e6b1092c4b0449632db1549aa4aa21e",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00032-of-00033.safetensors"
+  },
+  {
+   "path": "model-00033-of-00033.safetensors",
+   "size": 1775812056,
+   "address": "sha256:9c8a0cdb9344069c57a8c9a21b1af8d779464d7bd85809adb99e70bd8b633691",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model-00033-of-00033.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 150088,
+   "hub_etag": "gitsha1:c6393039cad71006c1fdad8ff242c781b32f6cde",
+   "address": "sha256:0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/model.safetensors.index.json"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 476,
+   "hub_etag": "gitsha1:5193406987c561d139035b002868f738fa857545",
+   "address": "sha256:87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/preprocessor_config.json"
+  },
+  {
+   "path": "processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/processing_qwen4.py"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 132,
+   "hub_etag": "gitsha1:dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+   "address": "sha256:7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/processor_config.json"
+  },
+  {
+   "path": "qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/qwen4_detector.py"
+  },
+  {
+   "path": "rco-metrics.csv",
+   "size": 848,
+   "hub_etag": "gitsha1:747c9f680694f0f82010dda93116151856a660d3",
+   "address": "sha256:69014af45a604d7ffaf0e6c6ffed82e8098c6ae8e4f9d4933a8b22fe2cc0af94",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/rco-metrics.csv"
+  },
+  {
+   "path": "tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/tiktoken.model"
+  },
+  {
+   "path": "tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/tokenization_qwen4.py"
+  },
+  {
+   "path": "tokenizer-compat/chat_template.jinja",
+   "size": 11897,
+   "hub_etag": "gitsha1:b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+   "address": "sha256:33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/tokenizer-compat/chat_template.jinja"
+  },
+  {
+   "path": "tokenizer-compat/merges.txt",
+   "size": 3600846,
+   "hub_etag": "gitsha1:082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+   "address": "sha256:c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/tokenizer-compat/merges.txt"
+  },
+  {
+   "path": "tokenizer-compat/tokenizer.json",
+   "size": 13305274,
+   "address": "sha256:acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/tokenizer-compat/tokenizer.json"
+  },
+  {
+   "path": "tokenizer-compat/tokenizer_config.json",
+   "size": 8645,
+   "hub_etag": "gitsha1:3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca",
+   "address": "sha256:316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/tokenizer-compat/tokenizer_config.json"
+  },
+  {
+   "path": "tokenizer-compat/vocab.json",
+   "size": 6970804,
+   "hub_etag": "gitsha1:c36b3f76fb349636411f482a284d25df1bf7fdd1",
+   "address": "sha256:af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/tokenizer-compat/vocab.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/tokenizer_config.json"
+  },
+  {
+   "path": "video_preprocessor_config.json",
+   "size": 471,
+   "hub_etag": "gitsha1:99c30fc9460d75518770fbbb0f3804d77f671896",
+   "address": "sha256:c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled/resolve/69ce655dacfa830d9c6c798fa990a530c19e5532/video_preprocessor_config.json"
+  }
+ ]
+}

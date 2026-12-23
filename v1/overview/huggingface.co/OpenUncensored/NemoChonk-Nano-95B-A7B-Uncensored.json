@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
-  "revision": "a9a8737274d631c15ac299a433ce5ef3253b661c",
-  "manifest": "blake3:3c6954cdc8532691e0c6e5a13c0044aac4d14dd5bd137e18722b5b680a129858",
+  "revision": "e8f8f8e19d6f05dd78541d4a5ab81e3bfd7517fb",
+  "manifest": "blake3:62454426e375043815df5f6633096c318bf8b517412ee3e76d9e1aa9a554f05c",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
-    "readme": "file:README.md@sha256:ba315b470c9e4ccf88dc43ac6726b5c047439ea2488983bab0a9d63dfb199c00"
+    "readme": "file:README.md@sha256:b14dcdd835069a7de6690b1a38c7cca8ff92f3a1706aec6655a423e0417c4276"
   },
   "summary": {
     "value": "mistralai/NemoChonk-Nano-95B-A7B-Preview (Mistral 5 Nano Preview: 95.2B total, 6.7B active, 1M context, text and image input, MXFP4 experts) with its refusals removed by directional ablation, on its release day.",
-    "source": "file:README.md@sha256:ba315b470c9e4ccf88dc43ac6726b5c047439ea2488983bab0a9d63dfb199c00"
+    "source": "file:README.md@sha256:b14dcdd835069a7de6690b1a38c7cca8ff92f3a1706aec6655a423e0417c4276"
   },
   "glance": {
     "task": {
@@ -69,34 +69,43 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 91,
+      "value": 205,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1412,
+      "value": 3193,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
-        "Quantized": 23,
-        "Fine tuned": 1
+        "Adapter": 2,
+        "Quantized": 29,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
-        "quantized": 23,
-        "finetune": 1
+        "adapter": 2,
+        "quantized": 29,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

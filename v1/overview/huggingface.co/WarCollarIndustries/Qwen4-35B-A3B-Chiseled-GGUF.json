@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "WarCollarIndustries/Qwen4-35B-A3B-Chiseled-GGUF",
+  "revision": "fe4d689e171e4c850a91ddecef7be25fe462c224",
+  "manifest": "blake3:71978abb70b6b76f28eafab6997a4d59d82987326be6a1de59e41a709786ba71",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-GGUF",
+    "readme": "file:README.md@sha256:d089410e07f68984d9904f45ff66ed5db23ffd8f1aac747abd2dfa1e1d6867fd"
+  },
+  "summary": {
+    "value": "GGUF · RCO · About · Benchmarks · Safetensors · NVFP4 · MLX · Strata",
+    "source": "file:README.md@sha256:d089410e07f68984d9904f45ff66ed5db23ffd8f1aac747abd2dfa1e1d6867fd"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "WarCollarIndustries/Qwen4-35B-A3B-Chiseled"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 13461,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

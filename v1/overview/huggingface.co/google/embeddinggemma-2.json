@@ -4,7 +4,7 @@
   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
   "manifest": "blake3:5e3c1832127a0ce5a57d5fd2e3159e1e20a419034766547c036353b0a7ab280d",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/embeddinggemma-2",
     "readme": "file:README.md@sha256:2c058c304c68221f1de80979594036eff3972b2bce686bb7b0f43621a6b0b011",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 3357,
+      "value": 3393,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 986772,
+      "value": 1045006,
       "source": "api:downloadsAllTime"
     }
   },
@@ -128,19 +128,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 11,
+        "Adapter": 12,
         "Merged": 2,
-        "Quantized": 171,
-        "Fine tuned": 232
+        "Quantized": 178,
+        "Fine tuned": 250
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 11,
+        "adapter": 12,
         "merge": 2,
-        "quantized": 171,
-        "finetune": 232
+        "quantized": 178,
+        "finetune": 250
       },
       "source": "api:childrenModelCount"
     }
@@ -171,7 +171,7 @@
         "id": "2610.37364",
         "title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations",
         "first_author": "Henrique Schechter Vera",
-        "authors": 73,
+        "authors": 77,
         "year": "2026"
       }
     ],
@@ -179,11 +179,11 @@
   },
   "spaces": {
     "value": {
-      "count": 65,
+      "count": 68,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "ibm-granite/granite-embedding-748m-vision-r2",
-        "google/embedding-draw-challenge"
+        "MTEB-BR/leaderboard",
+        "bigberty/haiti-archives-api"
       ]
     },
     "source": "api:spaces"

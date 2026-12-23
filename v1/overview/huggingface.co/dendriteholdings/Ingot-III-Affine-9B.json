@@ -1,0 +1,83 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dendriteholdings/Ingot-III-Affine-9B",
+  "revision": "14d5bd5f01a53cd22ee80c9c3b775549e939ad90",
+  "manifest": "blake3:f1c92897a0d07a1f79b7f17ae5058412e613ef83f38eeae9961c6ba3ce021e79",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dendriteholdings/Ingot-III-Affine-9B",
+    "readme": "file:README.md@sha256:26927f42dedafa5e9da8f666ccd5e781bd7c1214fa254151d90babbf5f79daa7"
+  },
+  "summary": {
+    "value": "A public mirror of a model that won on Ingot, a Bittensor subnet where miners quantize a fixed teacher model and the validator crowns the copy that stays closest to it.",
+    "source": "file:README.md@sha256:26927f42dedafa5e9da8f666ccd5e781bd7c1214fa254151d90babbf5f79daa7"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8953803264,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "dendriteholdings/Affine-9B-head"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 523989,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

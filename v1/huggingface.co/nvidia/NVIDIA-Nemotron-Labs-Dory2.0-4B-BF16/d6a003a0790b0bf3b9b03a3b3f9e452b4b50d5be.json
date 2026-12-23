@@ -1,0 +1,155 @@
+{
+ "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+ "substrate": "huggingface.co",
+ "revision": "d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be",
+ "manifest": "blake3:d1f72731aca07f978cc7228326a71803707fd6dc0e4f8e31ec146cd3767db469",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1570,
+   "hub_etag": "gitsha1:52373fe24473b1aa44333d318f578ae6bf04b49b",
+   "address": "sha256:34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 75453,
+   "hub_etag": "gitsha1:b9e365a2e000c2030f982ae8c38cc849b4477b1f",
+   "address": "sha256:4ea414881133b638b64a690976320c070fd39eae96aa31fa939844f46661b778",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/README.md"
+  },
+  {
+   "path": "bias.md",
+   "size": 3255,
+   "hub_etag": "gitsha1:caf8e80adedd56b3941a6b762e3c197734a025f2",
+   "address": "sha256:7ea8961cbac3020f4972aa034770a8e5921a45f733edf27250aa6e2a94b84aaf",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/bias.md"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 10152,
+   "hub_etag": "gitsha1:7afbeb759a6786de17cde07485f9c2db387fd94d",
+   "address": "sha256:82753bef5cedc4932c1ed509b5c9a12be680fd86d1adb65bc3f7398d11c8eebc",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 1843,
+   "hub_etag": "gitsha1:d4016244792cf6c7bf382f2571ca0334f28643a0",
+   "address": "sha256:7fb26c7c33532b8274c150c00b412e771c2d8cd051cf92dbd269efbda3ee8105",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/config.json"
+  },
+  {
+   "path": "dory_arch_overview.png",
+   "size": 103231,
+   "address": "sha256:8054fdf25057264e9d25148bcdeca977f0d214b46fc9b56747e44bc5bb69c6fb",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/dory_arch_overview.png"
+  },
+  {
+   "path": "dory_benchmark_table.png",
+   "size": 468677,
+   "address": "sha256:8d998d965329f35e9ac8913dd75a535ba406cd52eec78061948ffb64c4ed1650",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/dory_benchmark_table.png"
+  },
+  {
+   "path": "dory_cost_per_solved_task.png",
+   "size": 128263,
+   "address": "sha256:409eff51a9f9f81a62170bd262f6d8b1e36680072ddbe19667eddab44123fef2",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/dory_cost_per_solved_task.png"
+  },
+  {
+   "path": "dory_lastloop_kv_cache.png",
+   "size": 118505,
+   "address": "sha256:1851c5a800f9688abeb0f55711fae5a1ebb3e7d593bb0ce5d319c785280787fc",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/dory_lastloop_kv_cache.png"
+  },
+  {
+   "path": "dory_logo.jpeg",
+   "size": 1339848,
+   "address": "sha256:e498f041a398c27fcf49cf0a7a2f461f8ebde5b28bc2f6609c470bd206b568cc",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/dory_logo.jpeg"
+  },
+  {
+   "path": "dory_tokens_reasoning.png",
+   "size": 40712,
+   "hub_etag": "gitsha1:017e5ca6ade4b6e8ac719eea953b34700fcf93f7",
+   "address": "sha256:b0bbf53e11646f01fcc9d202efda7f00e673dc2a10b2d8c32715fd66d917aee0",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/dory_tokens_reasoning.png"
+  },
+  {
+   "path": "explainability.md",
+   "size": 2792,
+   "hub_etag": "gitsha1:cbd57896481d4f4f4518cf87c06f3aa7fb113f5f",
+   "address": "sha256:7da612a34849d67a7ebde8f2b9d05825dd8a4173891823388e0e88ce66f26834",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/explainability.md"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 145,
+   "hub_etag": "gitsha1:10b407fb0580d71fb13339ae6a7de9c90425c9e2",
+   "address": "sha256:a6bd505cb66d4a5a24150c04d73123c6782e2dcde32288a1f306acdab23ff196",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/generation_config.json"
+  },
+  {
+   "path": "model-00001-of-00002.safetensors",
+   "size": 5344557240,
+   "address": "sha256:70f5fb2adc2f8669d6911e2c8c0cc727cd71d9de1add331210d93b37776a04d5",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/model-00001-of-00002.safetensors"
+  },
+  {
+   "path": "model-00002-of-00002.safetensors",
+   "size": 2887939272,
+   "address": "sha256:8c114c5b2c4ea0a2b40894339b61589da09624ce678a693e006e6163cd5da478",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/model-00002-of-00002.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 66029,
+   "hub_etag": "gitsha1:cf3be80fa5eab13ebc524d6a6b8cbe7b45a81eac",
+   "address": "sha256:5af39daa3a27f1f9faa1f59aa29c1780faf7e579b9ccaf734714b713e878c23f",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/model.safetensors.index.json"
+  },
+  {
+   "path": "privacy.md",
+   "size": 918,
+   "hub_etag": "gitsha1:e7217d812997cf72c22f6d50cb659a01b0081737",
+   "address": "sha256:2b6798c5e35302995ea90fe512139ed98db9564bba6af6d7e0a4fe3a68160d39",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/privacy.md"
+  },
+  {
+   "path": "safety.md",
+   "size": 2172,
+   "hub_etag": "gitsha1:83876fb822f211219edbbb721018500ec1ff5388",
+   "address": "sha256:283e22b78b596dee816b0c89c321908d610fa523b686b0377cc6c363da0d262a",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/safety.md"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 563,
+   "hub_etag": "gitsha1:0451f37912edb7f8a4bf04d77eef13f6130f0515",
+   "address": "sha256:e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/special_tokens_map.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 17077484,
+   "address": "sha256:623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 177209,
+   "hub_etag": "gitsha1:c96e5ad00986bfa0b666d4bc425666f1c51d6d1b",
+   "address": "sha256:10f93eabcb9b1602fbb991d6308e787ce1df28ee9cd7a1c6d1e8c3f338b957bc",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/resolve/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/tokenizer_config.json"
+  }
+ ]
+}

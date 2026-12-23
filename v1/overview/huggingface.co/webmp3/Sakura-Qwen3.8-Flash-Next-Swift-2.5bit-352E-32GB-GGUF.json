@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "webmp3/Sakura-Qwen3.8-Flash-Next-Swift-2.5bit-352E-32GB-GGUF",
-  "revision": "a8379a7094aafd06747527dd5581240a3e615121",
-  "manifest": "blake3:149e5644e0371b02a53acbdd4641b8b45b82fca87436fc60d922dcb9c6c737df",
+  "revision": "783c2d7a51dc32b9977098675d66dae8a6731d7a",
+  "manifest": "blake3:3046db248eb88fc2522f113b62296a3dcd461e1294f1dfaf5a3a6e4605d09dd4",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/webmp3/Sakura-Qwen3.8-Flash-Next-Swift-2.5bit-352E-32GB-GGUF",
-    "readme": "file:README.md@sha256:390465175ced621bb1181f790cd0373b633213159a05252c786ac7828c3c76f3"
+    "readme": "file:README.md@sha256:bf1fe2076940fd695af3daeb798d538c534d1d8d967d175ce28c646b7f1f7994"
   },
   "summary": {
     "value": "An experimental expert-pruned GGUF of UkisAI's Swift 1.5 fine-tune of Qwen3.8-Flash-Next: 352 of 512 routed experts per layer kept (chosen on German + English routing), the rest cut out of the about 2.5-bit (IQ2XS, GSQ-RCO) quantization without re-quantizing. Size 53.08 GiB in two shards.",
-    "source": "file:README.md@sha256:390465175ced621bb1181f790cd0373b633213159a05252c786ac7828c3c76f3"
+    "source": "file:README.md@sha256:bf1fe2076940fd695af3daeb798d538c534d1d8d967d175ce28c646b7f1f7994"
   },
   "glance": {
     "task": {
@@ -82,7 +82,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-10-08",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
@@ -90,7 +90,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3708,
+      "value": 3727,
       "source": "api:downloadsAllTime"
     }
   }

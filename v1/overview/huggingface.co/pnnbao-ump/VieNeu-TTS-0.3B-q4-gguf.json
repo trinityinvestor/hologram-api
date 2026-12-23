@@ -1,0 +1,112 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "pnnbao-ump/VieNeu-TTS-0.3B-q4-gguf",
+  "revision": "48821655ae8e7c390bd6f91e0e63127b6f9ecd16",
+  "manifest": "blake3:87b55fb8b34f5e5890898eaa3e6648e34b6b66e52fc94698a14af646f564ceb4",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/pnnbao-ump/VieNeu-TTS-0.3B-q4-gguf",
+    "readme": "file:README.md@sha256:dfebde13d7fdecfae333a9084e81c6f2601a6007824cf684a105ab842f77f666"
+  },
+  "summary": {
+    "value": "VieNeu-TTS-0.3B-Q4-0-GGUF is a Q40 quantized version of VieNeu-TTS-0.3B. This model is specifically optimized to run directly on the CPU, providing extremely fast speech synthesis without the need for a dedicated GPU.",
+    "source": "file:README.md@sha256:dfebde13d7fdecfae333a9084e81c6f2601a6007824cf684a105ab842f77f666"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 294201088,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 4096,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "vi"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "pnnbao-ump/VieNeu-TTS-0.3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-01-08",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-05",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 7,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1077216,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "pnnbao-ump/VieNeu-TTS-1000h",
+      "pnnbao-ump/VieNeu-TTS-140h"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 6,
+      "top": [
+        "TuThien/bmtts",
+        "HuuDatLego/VieNeu-TTS-v2-Turbo",
+        "nguyenduchuyiu/tts"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

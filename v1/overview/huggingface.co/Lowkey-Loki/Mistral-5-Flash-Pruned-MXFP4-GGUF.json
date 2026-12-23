@@ -1,0 +1,87 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Lowkey-Loki/Mistral-5-Flash-Pruned-MXFP4-GGUF",
+  "revision": "9dfc3884008c4bf25b013f0e28c6a68db8f4072e",
+  "manifest": "blake3:c8853628869f9a4677b590287522b162cf06df7f9a2e25ee739cd4e95b1c2072",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Lowkey-Loki/Mistral-5-Flash-Pruned-MXFP4-GGUF",
+    "readme": "file:README.md@sha256:b52a5ec04cd7bc82ffb76f0077b52511d226841ed363d4275cbf086a949a004b"
+  },
+  "summary": {
+    "value": "A lossless 5-shard mistral5 GGUF conversion of TTGAI/NemoChonk-Flash-422B-A24B-MXFP4-MXFP8-1xB300 (revision ad015955), itself a dead-neuron-pruned MXFP4 + MXFP8 derivative of mistralai/NemoChonk-Flash-422B-A24B-Preview (revision 418b84aa), paired with the lossless BF16 Pixtral vision encoder…",
+    "source": "file:README.md@sha256:b52a5ec04cd7bc82ffb76f0077b52511d226841ed363d4275cbf086a949a004b"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 364921439531,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Mistral 5",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "mistral5",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "TTGAI/NemoChonk-Flash-422B-A24B-MXFP4-MXFP8-1xB300"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

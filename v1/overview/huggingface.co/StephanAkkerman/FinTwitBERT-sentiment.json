@@ -1,0 +1,179 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "StephanAkkerman/FinTwitBERT-sentiment",
+  "revision": "da059da3b3bbcb43f9ed1aeb5ae61644010c7e1e",
+  "manifest": "blake3:d0d80dfb038f5bea1e032e7d47fc40f6884569f4c71db94a6965246775335f08",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/StephanAkkerman/FinTwitBERT-sentiment",
+    "readme": "file:README.md@sha256:519e2a555ac6f7456982ff2d1d00564892967bd1e7530dc6349183ab76b8c826",
+    "config": "file:config.json@sha256:0ef169371714881d4e9b871def7cf1a10d02d579c8b1b46faaea394399b9dad2"
+  },
+  "summary": {
+    "value": "FinTwitBERT-sentiment is a finetuned model for classifying the sentiment of financial tweets. It uses FinTwitBERT as a base model, which has been pre-trained on 10 million financial tweets.",
+    "source": "file:README.md@sha256:519e2a555ac6f7456982ff2d1d00564892967bd1e7530dc6349183ab76b8c826"
+  },
+  "glance": {
+    "task": {
+      "value": "Text classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 109755651,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "BERT",
+      "source": "file:config.json@sha256:0ef169371714881d4e9b871def7cf1a10d02d579c8b1b46faaea394399b9dad2#model_type"
+    },
+    "architecture_id": {
+      "value": "bert",
+      "source": "file:config.json@sha256:0ef169371714881d4e9b871def7cf1a10d02d579c8b1b46faaea394399b9dad2#model_type"
+    },
+    "context": {
+      "value": 512,
+      "source": "file:config.json@sha256:0ef169371714881d4e9b871def7cf1a10d02d579c8b1b46faaea394399b9dad2#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "StephanAkkerman/FinTwitBERT"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2023-12-13",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2024-02-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 31,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1377067,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 12,
+      "source": "file:config.json@sha256:0ef169371714881d4e9b871def7cf1a10d02d579c8b1b46faaea394399b9dad2#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:0ef169371714881d4e9b871def7cf1a10d02d579c8b1b46faaea394399b9dad2#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:0ef169371714881d4e9b871def7cf1a10d02d579c8b1b46faaea394399b9dad2#num_attention_heads"
+    },
+    "vocab": {
+      "value": 30875,
+      "source": "file:config.json@sha256:0ef169371714881d4e9b871def7cf1a10d02d579c8b1b46faaea394399b9dad2#vocab_size"
+    },
+    "context": {
+      "value": 512,
+      "source": "file:config.json@sha256:0ef169371714881d4e9b871def7cf1a10d02d579c8b1b46faaea394399b9dad2#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSequenceClassification",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "text-classification"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "datasets": {
+    "value": [
+      "TimKoornstra/financial-tweets-sentiment",
+      "TimKoornstra/synthetic-financial-tweets-sentiment"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 12,
+      "top": [
+        "Really-amin/Datasourceforcryptocurrency-2",
+        "ckharche/ProfitBook",
+        "Really-amin/Datasourceforcryptocurrency"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

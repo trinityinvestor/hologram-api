@@ -4,7 +4,7 @@
   "revision": "0750406588815b19857082c9c05c7ba4ba05ce21",
   "manifest": "blake3:bb821e582243b82491f0ef7577134736671b317bc2872bd7551497c77b22ba1b",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced",
     "readme": "file:README.md@sha256:9f4cdc9a256a291909c628552efa76d1bacc393ae1b196b8fe2cc6dccd6741db"
@@ -86,26 +86,37 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 48,
+      "value": 301,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6665,
+      "value": 851030,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Quantized": 4,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "quantized": 4,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

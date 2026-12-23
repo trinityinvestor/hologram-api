@@ -1,0 +1,50 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "superiilab/Sii-LFM3-1.7B-AtomicChat-Uncensored-AD-Q4_K_M",
+  "revision": "2c78f4d71f6d3de0c96b2c78158ec5bb506b335a",
+  "manifest": "blake3:4f283857c298438d4f37ad98db1984e8237fd4d1fa8de08e391ff923ea776d26",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/superiilab/Sii-LFM3-1.7B-AtomicChat-Uncensored-AD-Q4_K_M",
+    "readme": "file:README.md@sha256:09cbca194a557eb9d397ea9f3ff5e1d217504404f72122248c0d54b621ab87d5"
+  },
+  "summary": {
+    "value": "194.70 MB with the matching base. This signed Sii Capsule reconstructs the exact GGUF file from AtomicChat/LFM3-1.7B-Uncensored-GGUF.",
+    "source": "file:README.md@sha256:09cbca194a557eb9d397ea9f3ff5e1d217504404f72122248c0d54b621ab87d5"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AtomicChat/LFM3-1.7B-Uncensored-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

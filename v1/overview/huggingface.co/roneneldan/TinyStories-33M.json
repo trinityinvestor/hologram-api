@@ -1,0 +1,144 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "roneneldan/TinyStories-33M",
+  "revision": "2ad0a164221b7c4d21cac7c46aec74f6f98dbfc8",
+  "manifest": "blake3:8c85735a967e74761e9d67e4c07b2a41933d23536b3b49b19dedb41282325a00",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/roneneldan/TinyStories-33M",
+    "readme": "file:README.md@sha256:fc83bee88b4e87b67d3e81e676843b008e5063536f8c50d6e194d6df2968be26",
+    "config": "file:config.json@sha256:c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94"
+  },
+  "summary": {
+    "value": "TinyStories-33M is a GPT Neo model for text generation by roneneldan, released May 2023.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "GPT Neo",
+      "source": "file:config.json@sha256:c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94#model_type"
+    },
+    "architecture_id": {
+      "value": "gpt_neo",
+      "source": "file:config.json@sha256:c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94#model_type"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94#max_position_embeddings"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "released": {
+      "value": "2023-05-12",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2024-08-12",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 115,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1382963,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 4,
+      "source": "file:config.json@sha256:c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94#num_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94#num_heads"
+    },
+    "vocab": {
+      "value": 50257,
+      "source": "file:config.json@sha256:c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94#vocab_size"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 13,
+        "Fine tuned": 12
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 13,
+        "finetune": 12
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2305.07759",
+        "title": "TinyStories: How Small Can Language Models Be and Still Speak Coherent English?",
+        "first_author": "Ronen Eldan",
+        "authors": 2,
+        "year": "2023"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "roneneldan/TinyStories"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 14,
+      "top": [
+        "cifkao/context-probing",
+        "dpunj/roneneldan-TinyStories-33M",
+        "mshook/simple-trafo-mech-int"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

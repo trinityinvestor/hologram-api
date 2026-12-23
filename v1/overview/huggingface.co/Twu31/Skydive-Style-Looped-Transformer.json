@@ -1,0 +1,66 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Twu31/Skydive-Style-Looped-Transformer",
+  "revision": "d298dd6056f87c498d12dde53d6d34937410c9fc",
+  "manifest": "blake3:1ff2dbe44eee93209ea05f8f5b4fc7d85f5802785778188a4e0209718d73b153",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Twu31/Skydive-Style-Looped-Transformer",
+    "readme": "file:README.md@sha256:07a87ecb319ee35aabdf97e8dd4f8fcebc9bf18e5bc70576188dbd9fcdb84efa",
+    "config": "file:config.json@sha256:721aa2cc30977fa131ec0f6fdef16b781d6163258417757d3daa3ea250b53ce3"
+  },
+  "summary": {
+    "value": "SkyWiggle is a Skydive-style desktop agent for Windows and Mac. Its visual policy uses a Looped Transformer to choose the next action on your CPU.",
+    "source": "file:README.md@sha256:07a87ecb319ee35aabdf97e8dd4f8fcebc9bf18e5bc70576188dbd9fcdb84efa"
+  },
+  "glance": {
+    "parameters": {
+      "value": 252065,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 30,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "hidden": {
+      "value": 24,
+      "source": "file:config.json@sha256:721aa2cc30977fa131ec0f6fdef16b781d6163258417757d3daa3ea250b53ce3#hidden_size"
+    },
+    "heads": {
+      "value": 3,
+      "source": "file:config.json@sha256:721aa2cc30977fa131ec0f6fdef16b781d6163258417757d3daa3ea250b53ce3#num_heads"
+    }
+  }
+}

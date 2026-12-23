@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "roman220220/Dory2.0-4B-GGUF-jang-imatrix",
+  "revision": "99981a8c473b70c7e733f17cd68c3eedaa1c7c25",
+  "manifest": "blake3:a2a5b6ed27b1e454add57f44f5dc397ed771d82f1c88116feb0b8551777c702f",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/roman220220/Dory2.0-4B-GGUF-jang-imatrix",
+    "readme": "file:README.md@sha256:63c8348dd6da0e7ea4b32ebe08af3b6dc61339d756eff20cfc3713525c6cf71a"
+  },
+  "summary": {
+    "value": "NVIDIA's Dory 2.0 4B is a looped model: a shared block of 24 layers runs one to four times per token. More loops give better answers and shorter reasoning, from the same weights.",
+    "source": "file:README.md@sha256:63c8348dd6da0e7ea4b32ebe08af3b6dc61339d756eff20cfc3713525c6cf71a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

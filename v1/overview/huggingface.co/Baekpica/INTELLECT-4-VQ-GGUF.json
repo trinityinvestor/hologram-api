@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Baekpica/INTELLECT-4-VQ-GGUF",
+  "revision": "6ec8852aa43686843cea264b47344dd4e55c540e",
+  "manifest": "blake3:a0dc586b0c6e6007a8a5657c1403c22338b719332d1ddd2696c3083096b2d6ef",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Baekpica/INTELLECT-4-VQ-GGUF",
+    "readme": "file:README.md@sha256:8c4d270037ba2c924382b11618ce01edcae0216e4d5b3f4654f1b4abab2fbc4b"
+  },
+  "summary": {
+    "value": "Prime Intellect's 284B-A13B INTELLECT-4, a reasoning model post-trained from DeepSeek-V4-Flash-Base for long agentic work, sized for one 128 GB DGX Spark.",
+    "source": "file:README.md@sha256:8c4d270037ba2c924382b11618ce01edcae0216e4d5b3f4654f1b4abab2fbc4b"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "PrimeIntellect/INTELLECT-4"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.35428",
+        "title": "Intellect-4",
+        "first_author": "Prime Intellect Team",
+        "authors": 37,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

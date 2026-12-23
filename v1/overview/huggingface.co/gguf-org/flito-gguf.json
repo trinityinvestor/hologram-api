@@ -1,0 +1,66 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "gguf-org/flito-gguf",
+  "revision": "062d7214691d2058e4fd397063c40edcc6bfbb8e",
+  "manifest": "blake3:87b5fdbd65ea784fc0192a106115bc564ad3188a4dd8c7958503c6d9e941204a",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/gguf-org/flito-gguf",
+    "readme": "file:README.md@sha256:474d7d30f237dc82648f6570f1c99fa9e4c912e909dd31a46d38bb9e634ebf7f"
+  },
+  "summary": {
+    "value": "internal trimmer (Large default mesh: at 512; set to 256, given a quarter size output)",
+    "source": "file:README.md@sha256:474d7d30f237dc82648f6570f1c99fa9e4c912e909dd31a46d38bb9e634ebf7f"
+  },
+  "glance": {
+    "parameters": {
+      "value": 1248763529,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Pig",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "pig",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apple-amlr",
+        "name": "apple-amlr"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "apple/FLiTo"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2509,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

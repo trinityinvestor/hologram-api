@@ -1,0 +1,116 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "thekosmix/kids-scroll-models",
+  "revision": "a8ae47f3523dfcad8f4445af31700c952510445f",
+  "manifest": "blake3:84d33727769fbaa60c6dd0ebc47faa8ac72ce2b396ee21955662a3430fc411a3",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/thekosmix/kids-scroll-models",
+    "readme": "file:README.md@sha256:2e5c7e1d5b5939ef53490f1b6f36231e52f14abd13a8ef5a198f8d9cc048bdab"
+  },
+  "summary": {
+    "value": "This repository hosts the on-device story generation model (story-model.gguf) and WebAssembly runtime (wllama.wasm) used by Kids Scroll — a lightweight, offline-first Progressive Web App (PWA) designed for toddlers and young children.",
+    "source": "file:README.md@sha256:2e5c7e1d5b5939ef53490f1b6f36231e52f14abd13a8ef5a198f8d9cc048bdab"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 24407712,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Llama",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "llama",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 128,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "roneneldan/TinyStories-33M"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-08-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-08-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1802,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2305.07759",
+        "title": "TinyStories: How Small Can Language Models Be and Still Speak Coherent English?",
+        "first_author": "Ronen Eldan",
+        "authors": 2,
+        "year": "2023"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "roneneldan/TinyStories"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

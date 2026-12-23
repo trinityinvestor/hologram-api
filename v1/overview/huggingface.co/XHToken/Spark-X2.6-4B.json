@@ -4,7 +4,7 @@
   "revision": "12ccdad6047e5a42fc84915b73ec854b50b6cba5",
   "manifest": "blake3:387dc4b03ae3b82bce1ceee63dbc89712bee5a0b047f72a7d3e640057861821c",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/XHToken/Spark-X2.6-4B",
     "readme": "file:README.md@sha256:3f6fa124ab21c59669d3526114c49c40d26d0eafee33a9fc9fbc2795415d24ee",
@@ -93,11 +93,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1047,
+      "value": 1063,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 54168,
+      "value": 56477,
       "source": "api:downloadsAllTime"
     }
   },
@@ -134,16 +134,18 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 5,
-        "Quantized": 81,
+        "Adapter": 8,
+        "Quantized": 82,
+        "drafter": 2,
         "Fine tuned": 33
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 5,
-        "quantized": 81,
+        "adapter": 8,
+        "quantized": 82,
+        "drafter": 2,
         "finetune": 33
       },
       "source": "api:childrenModelCount"

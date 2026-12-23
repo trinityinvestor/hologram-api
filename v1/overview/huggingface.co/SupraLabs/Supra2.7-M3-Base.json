@@ -1,0 +1,122 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "SupraLabs/Supra2.7-M3-Base",
+  "revision": "e0a5a08269e57c8b1f4e8d017f9dcae1e38e90f2",
+  "manifest": "blake3:b0bf2e366ad436f172d657e91976c749bee5ced5e80674821462fa9fa3daf12f",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/SupraLabs/Supra2.7-M3-Base",
+    "readme": "file:README.md@sha256:c414e13dcb3887165039ad597334d0a67e7c1ab4a97db0bb0cd7828a4197982b",
+    "config": "file:config.json@sha256:27d5c8fcee0d8d64e2d743a7fda75f40ccf3c9d7203917f904c2c3c8f420e0a5"
+  },
+  "summary": {
+    "value": "A Mamba-3 SISO language model: 12 blocks, width 768, dstate 128, 102,114,624 parameters, trained on 24.1B tokens at 262,144-token context. Pure state-space (no attention layers), fixed 9 MiB recurrent state at any context length.",
+    "source": "file:README.md@sha256:c414e13dcb3887165039ad597334d0a67e7c1ab4a97db0bb0cd7828a4197982b"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 102114624,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Mamba 3 Siso",
+      "source": "file:config.json@sha256:27d5c8fcee0d8d64e2d743a7fda75f40ccf3c9d7203917f904c2c3c8f420e0a5#model_type"
+    },
+    "architecture_id": {
+      "value": "mamba3_siso",
+      "source": "file:config.json@sha256:27d5c8fcee0d8d64e2d743a7fda75f40ccf3c9d7203917f904c2c3c8f420e0a5#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:27d5c8fcee0d8d64e2d743a7fda75f40ccf3c9d7203917f904c2c3c8f420e0a5#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 23,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 12,
+      "source": "file:config.json@sha256:27d5c8fcee0d8d64e2d743a7fda75f40ccf3c9d7203917f904c2c3c8f420e0a5#n_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:27d5c8fcee0d8d64e2d743a7fda75f40ccf3c9d7203917f904c2c3c8f420e0a5#d_model"
+    },
+    "vocab": {
+      "value": 4100,
+      "source": "file:config.json@sha256:27d5c8fcee0d8d64e2d743a7fda75f40ccf3c9d7203917f904c2c3c8f420e0a5#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:27d5c8fcee0d8d64e2d743a7fda75f40ccf3c9d7203917f904c2c3c8f420e0a5#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:27d5c8fcee0d8d64e2d743a7fda75f40ccf3c9d7203917f904c2c3c8f420e0a5#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

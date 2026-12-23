@@ -1,0 +1,393 @@
+{
+ "name": "WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata",
+ "substrate": "huggingface.co",
+ "revision": "89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c",
+ "manifest": "blake3:8ec8a6a538b9cf90fac1c169d9624a8fb5cc66cc9fce8b32e56d9438a0ed2e1d",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1866,
+   "hub_etag": "gitsha1:6c9a349c63a303a67f01de5169e13df461f6ab00",
+   "address": "sha256:8bdd009c6ede4a46c11bc5a44fc1dd703043c1fb09b18263c20f2b89626469ea",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/LICENSE"
+  },
+  {
+   "path": "Qwen4-35B-A3B-Chiseled-PLE-FP8.gguf",
+   "size": 20480459104,
+   "address": "sha256:d3a5dfbd71e73f20165828dbac189be0e635326d5c5192b5b941244c74b6f6de",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/Qwen4-35B-A3B-Chiseled-PLE-FP8.gguf"
+  },
+  {
+   "path": "Qwen4-35B-A3B-Chiseled-Q4_K_M-trunk40.gguf",
+   "size": 21440795552,
+   "address": "sha256:a25b239f42fe6ad82145db9ab9200b543c3513db4adfd02d21ad5a37e55b19e5",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/Qwen4-35B-A3B-Chiseled-Q4_K_M-trunk40.gguf"
+  },
+  {
+   "path": "Qwen4-35B-A3B-Chiseled-RCO4.5-trunk40.gguf",
+   "size": 20437598112,
+   "address": "sha256:7b2d1e85b12bfff83754da2e539c3e4e871a6556bcc3860cea45974bb75110a3",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/Qwen4-35B-A3B-Chiseled-RCO4.5-trunk40.gguf"
+  },
+  {
+   "path": "README.md",
+   "size": 27558,
+   "hub_etag": "gitsha1:d1ab56bef253709aec6528ebfb75518c84f6c62d",
+   "address": "sha256:3b31016182f726c4843960e51b41b33d5bc87ee89b5e4f0cbcbd5f72ac95f159",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/README.md"
+  },
+  {
+   "path": "assets/accuracy.svg",
+   "size": 7376,
+   "hub_etag": "gitsha1:2b4a8b2f91d4e61a0b5464ae471460269c093480",
+   "address": "sha256:83010eb6262c44843d601b8da70f9d99da7732dab575f24b936d26c692c99c61",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/accuracy.svg"
+  },
+  {
+   "path": "assets/agent-inventions.svg",
+   "size": 7974,
+   "hub_etag": "gitsha1:427e49c452c79801233398606587ddf8f874a67e",
+   "address": "sha256:e0dcfec24044619f019f092c34e74e502f0419751eaeed79c4896d3072deff94",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/agent-inventions.svg"
+  },
+  {
+   "path": "assets/banner.svg",
+   "size": 143018,
+   "hub_etag": "gitsha1:a78c79e6c95f18d1dfaa0c651921554c98540cf3",
+   "address": "sha256:a52886290084caa5a9fcc370bb9bf35f3bb261c7ec9af8d25c458e46deb55413",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/banner.svg"
+  },
+  {
+   "path": "assets/bf16-reference.svg",
+   "size": 2574,
+   "hub_etag": "gitsha1:e811b8c4313c48d5fb3dcdccac93aaeb27d8072e",
+   "address": "sha256:966f735292b1c427fb9b9e6269c8c539a15af9a7d021dd9d8cd011b8895ab2f9",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/bf16-reference.svg"
+  },
+  {
+   "path": "assets/diagram-prompt.png",
+   "size": 127957,
+   "address": "sha256:c41d1e8841ee95d829933b4fa6b0ee9ae95fda42f9cdd67756807ba1d4b92da0",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/diagram-prompt.png"
+  },
+  {
+   "path": "assets/diagram.gif",
+   "size": 233264,
+   "address": "sha256:c62bc5a15d41368f21c38baa333f0e3c065cf40887dd40356b469d214f1eecf7",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/diagram.gif"
+  },
+  {
+   "path": "assets/expert-coverage.svg",
+   "size": 14559,
+   "hub_etag": "gitsha1:5cfe148db4794f93d82097266252b667af1959d0",
+   "address": "sha256:a50519270190f653daa014d3192022530b2e995774f5af50afda359d670920d1",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/expert-coverage.svg"
+  },
+  {
+   "path": "assets/factuality.svg",
+   "size": 5518,
+   "hub_etag": "gitsha1:76966ce80453d5159ad33d017506786ca873bfa8",
+   "address": "sha256:1b69721d49f38f6dbd6296f51c114ac2d03765365106f903a1d241ce7d2c3772",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/factuality.svg"
+  },
+  {
+   "path": "assets/format-guide.svg",
+   "size": 5295,
+   "hub_etag": "gitsha1:c4d5d1ec0376575d2c5127866188ed971be4d9eb",
+   "address": "sha256:4db8e1383f2140fa688905c45463d27992005f5c851070180929dd57549f520b",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/format-guide.svg"
+  },
+  {
+   "path": "assets/fp8-effort.svg",
+   "size": 8577,
+   "hub_etag": "gitsha1:202eb27df656ff3c43a3c69bb8619289913de5e3",
+   "address": "sha256:a533f9222cd2371efa7a56e3717a1cb732ec402c9d5b35f81cc5cbcaaa475ff2",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/fp8-effort.svg"
+  },
+  {
+   "path": "assets/gguf-curve.svg",
+   "size": 7597,
+   "hub_etag": "gitsha1:fdbbb8584bc721eb8bb0815695572691ddc20ecf",
+   "address": "sha256:8304db3bd8fc29965135d5a05b774196f9d636275b95e599f52b9c56921c0a22",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/gguf-curve.svg"
+  },
+  {
+   "path": "assets/latency.svg",
+   "size": 3653,
+   "hub_etag": "gitsha1:4a1d955f420bc47eadbff404e849f4d66d69a75d",
+   "address": "sha256:a575effa3788e104a081dcc2269931a518f36ff44a0c613018f2941918a38bef",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/latency.svg"
+  },
+  {
+   "path": "assets/mlx.svg",
+   "size": 3175,
+   "hub_etag": "gitsha1:e30da82ed61339ffedfc9ee37469be554ddc17c9",
+   "address": "sha256:cb13401f2fb83e9c5ab1e9326a00033ffa294d228c7918f62fe7774683d60977",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/mlx.svg"
+  },
+  {
+   "path": "assets/mtp.svg",
+   "size": 5981,
+   "hub_etag": "gitsha1:a5e8fafdf1e36140f5208290ed2c36ad612af75a",
+   "address": "sha256:47a3f97e0d54286359849b2a73e52a6ab7adf65871fc9030d5eeaf1828b4a9b1",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/mtp.svg"
+  },
+  {
+   "path": "assets/nvfp4-high.svg",
+   "size": 5205,
+   "hub_etag": "gitsha1:1227ddb19c79703a9870e902870307eb7f8ff75c",
+   "address": "sha256:90c26d73c53ede8d36e0cca34eaf63354ea4eb8e054790534ca8dd8341df5827",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/nvfp4-high.svg"
+  },
+  {
+   "path": "assets/nvfp4-suites.svg",
+   "size": 6488,
+   "hub_etag": "gitsha1:eaab59ca70f9fd2fbfffbf9523cdae6742d516ef",
+   "address": "sha256:44fbc841c135b35f38e67250db2b218f514ae14a244aaefd4edf1b7448ecbd01",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/nvfp4-suites.svg"
+  },
+  {
+   "path": "assets/nvfp4.svg",
+   "size": 4301,
+   "hub_etag": "gitsha1:f0b99a12d51fafd2aeb1f4caffbf8201305604e7",
+   "address": "sha256:392663d2b18788476fbc9446d4cee149a420b7b043e4084f6bf065e9f21aad38",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/nvfp4.svg"
+  },
+  {
+   "path": "assets/paired-intervals.svg",
+   "size": 5570,
+   "hub_etag": "gitsha1:392c39a2e8286f87284a12af1369ea312666ab93",
+   "address": "sha256:399707940f44539eea8f67daf2e9c717faa0183ca6ffa0e243f7b86676818ad3",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/paired-intervals.svg"
+  },
+  {
+   "path": "assets/precision-latency.svg",
+   "size": 7187,
+   "hub_etag": "gitsha1:f6d0622a4f354ff45eb344c4713b42c548695ae4",
+   "address": "sha256:cf775416a9e1e8716bd4cd419192875e87d00bfdce63cbe100e5339ee3c308c0",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/precision-latency.svg"
+  },
+  {
+   "path": "assets/rag-split.svg",
+   "size": 5361,
+   "hub_etag": "gitsha1:914c7d8d2a0faa978efc0fc39d0d31e2395e1d18",
+   "address": "sha256:3639429f5344466c10682a3863484868f1dc495e9bd7aa1aedcc8698427dfb0a",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/rag-split.svg"
+  },
+  {
+   "path": "assets/rco-curve.svg",
+   "size": 6736,
+   "hub_etag": "gitsha1:a2d838e94319f29641b4edb6f2bf9b7ddff57576",
+   "address": "sha256:92a08261f04e2b4e674184277b89c9906f5bca8f72302a2e0b02daa9dd53748b",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/rco-curve.svg"
+  },
+  {
+   "path": "assets/refusals.svg",
+   "size": 4469,
+   "hub_etag": "gitsha1:7b9c05866eb49360db314c1f0910ebe40ab85dd5",
+   "address": "sha256:adf5379d4102cef83326a87cde8a8f1b4fcea64193d4c079547ea09f9c83add9",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/refusals.svg"
+  },
+  {
+   "path": "assets/strata.svg",
+   "size": 3370,
+   "hub_etag": "gitsha1:fdfa94b86eaa42ab29d147f856ba6e5a5a6414b9",
+   "address": "sha256:8d77d2eb5b42698a136340dab4dec59213783993b6ba00c10c67379ee92eaf06",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/strata.svg"
+  },
+  {
+   "path": "assets/token-composition.svg",
+   "size": 5052,
+   "hub_etag": "gitsha1:d3d179aa343a269eaa10b09130ac56109a1b546a",
+   "address": "sha256:e1a9e28244dd01f20c5a6035266a3c291676f93dd7747ee1c791fbaaadfe67e1",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/token-composition.svg"
+  },
+  {
+   "path": "assets/token-savings.svg",
+   "size": 4903,
+   "hub_etag": "gitsha1:97bb2e7d618b48b99804af4508e4e6e55c20c791",
+   "address": "sha256:9770d5ae09dc666a73efe172552f6728feada89583de42b78c3eea45946936e7",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/token-savings.svg"
+  },
+  {
+   "path": "assets/weight-change.svg",
+   "size": 5256,
+   "hub_etag": "gitsha1:3f0a66a0fc0cebd3045cc26a80b7297a058a40ee",
+   "address": "sha256:4a625c8c56bc2bf484204b5c20512e423988c76ea70ccffe95c2fd0012259fa8",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/assets/weight-change.svg"
+  },
+  {
+   "path": "expert-profile.bin",
+   "size": 81944,
+   "address": "sha256:2d2b771dcf90d3a9d56b0ebb4180717eade94adbf4392308dfe90782040a292c",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/expert-profile.bin"
+  },
+  {
+   "path": "gguf-metrics.csv",
+   "size": 900,
+   "hub_etag": "gitsha1:acb052408d05f2fc459371f8a3cb38081256a6f4",
+   "address": "sha256:a6367a99fb35d44354810a69bf88ef94aecb5ef3d651e64a3c0d2d05c446d183",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/gguf-metrics.csv"
+  },
+  {
+   "path": "pack-Q4_K_M/compat-bf16.json",
+   "size": 32649,
+   "hub_etag": "gitsha1:5360596c739f3695f2eb98862425a3b0fbd50d52",
+   "address": "sha256:2b4c6c61a9cfd30905b320be9b52ff6ea4f3081acab2a379e4d19ea520ae406c",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/compat-bf16.json"
+  },
+  {
+   "path": "pack-Q4_K_M/conversions.json",
+   "size": 140114,
+   "hub_etag": "gitsha1:52b10b40d0eac6c6e73efdb79bf0f76bccf39d98",
+   "address": "sha256:4c946fb73f859c3c2e48fd0cb8e422f07e4aea14a6a049fad6638fb18c25d340",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/conversions.json"
+  },
+  {
+   "path": "pack-Q4_K_M/dense.bin",
+   "size": 809652736,
+   "address": "sha256:e545eb527cbdff5654f22e09b4a65fa119d50000cdf888272b396066768df7a2",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/dense.bin"
+  },
+  {
+   "path": "pack-Q4_K_M/index.txt",
+   "size": 77181,
+   "hub_etag": "gitsha1:d2d68922e51600c2feb287a23b6f094e61da4a92",
+   "address": "sha256:fd85c7e489866279b05faf674f0d0410a643f411fa73d4dd4afa3d75632e6217",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/index.txt"
+  },
+  {
+   "path": "pack-Q4_K_M/native_experts.txt",
+   "size": 2734,
+   "hub_etag": "gitsha1:6f9fb13c2aced5270b5f7674764c464876813b73",
+   "address": "sha256:7ed564d5f7774850c97808dc47beebf6f9bdc97fe009bb3f7121c762a696c670",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/native_experts.txt"
+  },
+  {
+   "path": "pack-Q4_K_M/tokenizer/chat_template.jinja",
+   "size": 11670,
+   "hub_etag": "gitsha1:4dada88856f447abf65ec4b2367af98e68ade2e9",
+   "address": "sha256:fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/tokenizer/chat_template.jinja"
+  },
+  {
+   "path": "pack-Q4_K_M/tokenizer/merges.txt",
+   "size": 3353258,
+   "hub_etag": "gitsha1:8a3e6bda772e39bf37ee230954da5fd472ad2e01",
+   "address": "sha256:4ba698529766c7a2f5052083ea10cdf2485577f5237a332ee291054eb11e3332",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/tokenizer/merges.txt"
+  },
+  {
+   "path": "pack-Q4_K_M/tokenizer/token_type.json",
+   "size": 744960,
+   "hub_etag": "gitsha1:70046acd33ff6950d598fa35f463b92547f80c15",
+   "address": "sha256:4b6efcb1612066847b5ad7522d44908d311484f022bd521f470daa621c29db36",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/tokenizer/token_type.json"
+  },
+  {
+   "path": "pack-Q4_K_M/tokenizer/tokenizer.json",
+   "size": 523,
+   "hub_etag": "gitsha1:ea062a0d329f557759533890ee01879a8d5f502e",
+   "address": "sha256:c931255288f4b36a41a5dab6e5d764c139fd9b69e29711c6cef1839369b986d2",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/tokenizer/tokenizer.json"
+  },
+  {
+   "path": "pack-Q4_K_M/tokenizer/vocab.json",
+   "size": 5737005,
+   "hub_etag": "gitsha1:5104e655af5680f9c7b56da25c71eccb4e860a6a",
+   "address": "sha256:4ba64f0332abcfb0b600b7df1537d1e836e68009d5fb7cdb77339738dc6365c4",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-Q4_K_M/tokenizer/vocab.json"
+  },
+  {
+   "path": "pack-RCO4.5/compat-bf16.json",
+   "size": 26084,
+   "hub_etag": "gitsha1:3d0b96a8d614a7e1c79fbd4715511477fb343684",
+   "address": "sha256:9a3bb19b9b9726f844561a015505b6c87dd9f248c9711a3018db058b1876476a",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/compat-bf16.json"
+  },
+  {
+   "path": "pack-RCO4.5/conversions.json",
+   "size": 117122,
+   "hub_etag": "gitsha1:030b9cd7979a9302bcd07a660032fb02019c351c",
+   "address": "sha256:89339e6b66855b3df1562eba59ac7b763d4df0e8367010db9816affa27f01141",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/conversions.json"
+  },
+  {
+   "path": "pack-RCO4.5/dense.bin",
+   "size": 1868714496,
+   "address": "sha256:e2333f6a66198671136202d4969b9e9e50909a43119037ff5d17f27269c24f42",
+   "weights": true,
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/dense.bin"
+  },
+  {
+   "path": "pack-RCO4.5/index.txt",
+   "size": 79265,
+   "hub_etag": "gitsha1:63dc4b22a974c7766410fa4bff2843d9dbfe6a63",
+   "address": "sha256:c7b93407c1ce364b814c367338771c0cac80fe87fe05793aa23a2dd9730d9391",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/index.txt"
+  },
+  {
+   "path": "pack-RCO4.5/native_experts.txt",
+   "size": 2730,
+   "hub_etag": "gitsha1:1a737fb7a51637cbf938f6f38ba31e978ef39548",
+   "address": "sha256:523332e5a093c6992379d34a95952c8801ea09bec3ae6da773cb54db30ed747f",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/native_experts.txt"
+  },
+  {
+   "path": "pack-RCO4.5/tokenizer/chat_template.jinja",
+   "size": 11670,
+   "hub_etag": "gitsha1:4dada88856f447abf65ec4b2367af98e68ade2e9",
+   "address": "sha256:fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/tokenizer/chat_template.jinja"
+  },
+  {
+   "path": "pack-RCO4.5/tokenizer/merges.txt",
+   "size": 3353258,
+   "hub_etag": "gitsha1:8a3e6bda772e39bf37ee230954da5fd472ad2e01",
+   "address": "sha256:4ba698529766c7a2f5052083ea10cdf2485577f5237a332ee291054eb11e3332",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/tokenizer/merges.txt"
+  },
+  {
+   "path": "pack-RCO4.5/tokenizer/token_type.json",
+   "size": 744960,
+   "hub_etag": "gitsha1:70046acd33ff6950d598fa35f463b92547f80c15",
+   "address": "sha256:4b6efcb1612066847b5ad7522d44908d311484f022bd521f470daa621c29db36",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/tokenizer/token_type.json"
+  },
+  {
+   "path": "pack-RCO4.5/tokenizer/tokenizer.json",
+   "size": 523,
+   "hub_etag": "gitsha1:ea062a0d329f557759533890ee01879a8d5f502e",
+   "address": "sha256:c931255288f4b36a41a5dab6e5d764c139fd9b69e29711c6cef1839369b986d2",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/tokenizer/tokenizer.json"
+  },
+  {
+   "path": "pack-RCO4.5/tokenizer/vocab.json",
+   "size": 5737005,
+   "hub_etag": "gitsha1:5104e655af5680f9c7b56da25c71eccb4e860a6a",
+   "address": "sha256:4ba64f0332abcfb0b600b7df1537d1e836e68009d5fb7cdb77339738dc6365c4",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/pack-RCO4.5/tokenizer/vocab.json"
+  },
+  {
+   "path": "rco-metrics.csv",
+   "size": 848,
+   "hub_etag": "gitsha1:747c9f680694f0f82010dda93116151856a660d3",
+   "address": "sha256:69014af45a604d7ffaf0e6c6ffed82e8098c6ae8e4f9d4933a8b22fe2cc0af94",
+   "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled-Strata/resolve/89e2322c6f80a2c1b2d48853bee85a37a4f5ab7c/rco-metrics.csv"
+  }
+ ]
+}

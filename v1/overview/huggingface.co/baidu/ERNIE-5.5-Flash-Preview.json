@@ -4,7 +4,7 @@
   "revision": "32b76b6af10728554292bfc0f53e5dbb827109b4",
   "manifest": "blake3:d19a059301018ed1afeaf8bb7d4df4bfbd4353220d32c4df6ce52e7efd00f5bb",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/baidu/ERNIE-5.5-Flash-Preview",
     "readme": "file:README.md@sha256:331044aa8749d3c7df1c1f73ecd469c94357a18730ce8164956af7dbf9ebd0a9",
@@ -101,11 +101,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 445,
+      "value": 438,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 26638,
+      "value": 29966,
       "source": "api:downloadsAllTime"
     }
   },
@@ -231,14 +231,16 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 30,
+        "Quantized": 29,
+        "drafter": 1,
         "Fine tuned": 10
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 30,
+        "quantized": 29,
+        "drafter": 1,
         "finetune": 10
       },
       "source": "api:childrenModelCount"

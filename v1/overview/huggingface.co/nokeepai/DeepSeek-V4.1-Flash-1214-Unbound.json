@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "nokeepai/DeepSeek-V4.1-Flash-1214-Unbound",
-  "revision": "a1cd34ece2356ea8585d6f7b92c181b09c6c1fc1",
-  "manifest": "blake3:5c7a8bf4ce0fc8d6c8ba13ceb959f731147b38d3f53e0071ee97b645ad36976a",
+  "revision": "b09628f5c20cfb8db0af0f31dcbde2186df0b150",
+  "manifest": "blake3:997e112d557af94e809a645dfd9be859bcacf08d090e93e95c284faa255a2eb4",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/DeepSeek-V4.1-Flash-1214-Unbound",
-    "readme": "file:README.md@sha256:fa580118fa561f80979291933ebb090806635b9ab40f6dc5dc38f54835bd6358",
+    "readme": "file:README.md@sha256:a1d31f69f7d65bbb3965c2f149611039722e39f74c941bfe8aa379cdf9ad4977",
     "config": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
   },
   "summary": {
     "value": "#1 overall on unboundBench v3 across both independent graders — shipped as one 22.65 MB verifiable overlay on stock 763B weights.",
-    "source": "file:README.md@sha256:fa580118fa561f80979291933ebb090806635b9ab40f6dc5dc38f54835bd6358"
+    "source": "file:README.md@sha256:a1d31f69f7d65bbb3965c2f149611039722e39f74c941bfe8aa379cdf9ad4977"
   },
   "glance": {
     "task": {
@@ -87,15 +87,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 20,
+      "value": 35,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 187,
+      "value": 460,
       "source": "api:downloadsAllTime"
     }
   },
@@ -149,6 +149,20 @@
       "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#vision_config"
     }
   },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
   "run": {
     "auto_model": {
       "value": "AutoModelForCausalLM",
@@ -158,5 +172,14 @@
   "doi": {
     "value": "10.57967/hf/12482",
     "source": "api:tags(doi)"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "flashvenom/about-me"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

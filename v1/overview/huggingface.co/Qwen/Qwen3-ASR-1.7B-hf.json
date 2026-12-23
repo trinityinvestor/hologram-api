@@ -4,7 +4,7 @@
   "revision": "bcd2b5b7f32b480ab5790554cfa8347f246a14f3",
   "manifest": "blake3:34c9bc4876519b82da72e1a29a8f272c4dfeea685a7f5efe6616c95805a2a472",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-ASR-1.7B-hf",
     "readme": "file:README.md@sha256:427b9a6a4a32477e9df8790ef92f5cbcde790ee148ee5dd8c36f77d9556998a2",
@@ -112,11 +112,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 177,
+      "value": 180,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1512440,
+      "value": 1571998,
       "source": "api:downloadsAllTime"
     }
   },
@@ -157,17 +157,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 17,
+        "Adapter": 18,
         "Quantized": 17,
-        "Fine tuned": 29
+        "drafter": 3,
+        "Fine tuned": 28
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 17,
+        "adapter": 18,
         "quantized": 17,
-        "finetune": 29
+        "drafter": 3,
+        "finetune": 28
       },
       "source": "api:childrenModelCount"
     }

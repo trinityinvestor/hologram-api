@@ -1,25 +1,26 @@
 {
   "format": "hologram.overview/v1",
   "name": "netprojects/Qwen4-35B-A3B-pi-adapted-GGUF",
-  "revision": "0e22a9ab9c1ee3a978416a3bc03e253509f357bb",
-  "manifest": "blake3:8cad631e986202e93e66f379ea61b5333882e5508b6b1fd053b1a3cbf96218bc",
+  "revision": "4e449295555c9d7ade3a0481d35de5ac7bf89807",
+  "manifest": "blake3:3fd3a551f666647912b9de0ecd886336eb6942354ac33c1314bbcfdc797b543d",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/netprojects/Qwen4-35B-A3B-pi-adapted-GGUF",
-    "readme": "file:README.md@sha256:96150ed28195b483e6d28f89372cc5cafa846e7165dca1d7d981c4f87549ba47"
+    "readme": "file:README.md@sha256:577c3a37488edbda9e6ff3e7bbc35abd407d0f1d4a51298b904fc83fa41ebc30"
   },
   "summary": {
-    "value": "The Harness Hub all-effort Pi adapter is merged into Qwen4 with updated MTP weights. All 40 attention projections were merged in BF16 before quantization.",
-    "source": "file:README.md@sha256:96150ed28195b483e6d28f89372cc5cafa846e7165dca1d7d981c4f87549ba47"
+    "value": "These are GGUF files of Qwen4 35B A3B with Harness Hub's pi adapter merged in, for llama.cpp and the apps built on it. No separate adapter is needed.",
+    "source": "file:README.md@sha256:577c3a37488edbda9e6ff3e7bbc35abd407d0f1d4a51298b904fc83fa41ebc30"
   },
   "glance": {
     "task": {
-      "value": "Text generation",
+      "value": "Vision language",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
+        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -67,7 +68,7 @@
       "value": {
         "relation": "Quantized from",
         "models": [
-          "harness-hub/Qwen4-35B-A3B-pi-adapted-deprecated"
+          "harness-hub/Qwen4-35B-A3B-pi-adapted"
         ]
       },
       "source": "api:baseModels"
@@ -77,7 +78,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-09",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
@@ -85,7 +86,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3161,
+      "value": 4581,
       "source": "api:downloadsAllTime"
     }
   }

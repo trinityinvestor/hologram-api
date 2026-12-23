@@ -4,7 +4,7 @@
   "revision": "f3137f2769ed04a32a8c895e8eafbbb18e7c350b",
   "manifest": "blake3:a13c089535e867ff4ea47950396173ee5cb725788548ccdbd2b85cf40fd74754",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
     "readme": "file:README.md@sha256:af103c3e6193baa46fdeedcbc881586d482f48db5793c6c2a229f1d2d0339e0d"
@@ -81,24 +81,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 120,
+      "value": 123,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 466968,
+      "value": 750235,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 2,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 2,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

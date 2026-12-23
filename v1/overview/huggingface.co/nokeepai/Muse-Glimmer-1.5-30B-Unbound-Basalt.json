@@ -1,16 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "nokeepai/Muse-Glimmer-1.5-30B-Unbound-Basalt",
-  "revision": "f5d207073d250de192b12b13d0a6f67321785c8c",
-  "addressed": false,
-  "generated": "2026-12-22",
+  "revision": "b5f49e8a351b67f5b961952ea68861a00f27796e",
+  "manifest": "blake3:4865654a9b3d1e530b85630ef9710832e713242b8be17e222a4458e303dd31e2",
+  "addressed": true,
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/Muse-Glimmer-1.5-30B-Unbound-Basalt",
-    "readme": "file:README.md@sha256:22b8aa954603a1bbeae3e30620ef007ad46f3a4dafe56c819a1c588d638d2493"
+    "readme": "file:README.md@sha256:c949b84d174afe96b57a90dd5b4749c5d70d99e3fb06e5d9bb576170ac6872eb"
   },
   "summary": {
-    "value": "Uncensored Muse Glimmer 1.5 (30B dense multimodal reasoning model) — packaged in a single self-contained .basalt file for NVIDIA Blackwell GPUs (sm120 / sm121).",
-    "source": "file:README.md@sha256:22b8aa954603a1bbeae3e30620ef007ad46f3a4dafe56c819a1c588d638d2493"
+    "value": "Uncensored Muse Glimmer 1.5 (30B dense multimodal reasoning model) — packaged in single self-contained .basalt files for 12 GB, 16 GB, 24 GB, and 32 GB+ NVIDIA GPUs.",
+    "source": "file:README.md@sha256:c949b84d174afe96b57a90dd5b4749c5d70d99e3fb06e5d9bb576170ac6872eb"
   },
   "glance": {
     "task": {
@@ -61,11 +62,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 49,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 13617,
       "source": "api:downloadsAllTime"
     }
   }

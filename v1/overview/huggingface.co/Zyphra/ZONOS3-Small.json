@@ -1,0 +1,317 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Zyphra/ZONOS3-Small",
+  "revision": "39209811e793187767dc8cd633aee2314c5b44ae",
+  "manifest": "blake3:7770c8fbfefa321e5ec9b42c43b2473b36e497bfedf83b9588c5bb69c4749607",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Zyphra/ZONOS3-Small",
+    "readme": "file:README.md@sha256:4abf00ae0332996c208abedff6c332163733c979ebf21a6c071c660ec5d9bfb5",
+    "config": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c"
+  },
+  "summary": {
+    "value": "ZONOS3-Small is Zyphra's open-source Mixture-of-Experts (MoE) audio-language model with 61 billion total parameters and 3.9 billion active.",
+    "source": "file:README.md@sha256:4abf00ae0332996c208abedff6c332163733c979ebf21a6c071c660ec5d9bfb5"
+  },
+  "glance": {
+    "task": {
+      "value": "Any to any",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 61486914496,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Zonos3 Small",
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#model_type"
+    },
+    "architecture_id": {
+      "value": "zonos3_small",
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#model_type"
+    },
+    "context": {
+      "value": 16384,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "zonos3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "ast",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bo",
+        "br",
+        "bs",
+        "ca",
+        "ceb",
+        "ckb",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "eo",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "ff",
+        "fi",
+        "fil",
+        "fr",
+        "ga",
+        "gl",
+        "gu",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "ht",
+        "hu",
+        "hy",
+        "id",
+        "ig",
+        "is",
+        "it",
+        "ja",
+        "jv",
+        "ka",
+        "kab",
+        "kam",
+        "kea",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "ku",
+        "ky",
+        "la",
+        "lb",
+        "lg",
+        "ln",
+        "lo",
+        "lt",
+        "luo",
+        "lv",
+        "mg",
+        "mhr",
+        "mi",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mt",
+        "my",
+        "nb",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "nso",
+        "ny",
+        "oc",
+        "om",
+        "or",
+        "pa",
+        "pl",
+        "ps",
+        "pt",
+        "ro",
+        "ru",
+        "rw",
+        "sa",
+        "sd",
+        "si",
+        "sk",
+        "sl",
+        "sn",
+        "so",
+        "sq",
+        "sr",
+        "su",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tk",
+        "tl",
+        "tn",
+        "tr",
+        "ts",
+        "tt",
+        "ug",
+        "uk",
+        "umb",
+        "ur",
+        "uz",
+        "vi",
+        "wo",
+        "wuu",
+        "xh",
+        "yi",
+        "yo",
+        "yue",
+        "zh",
+        "zu"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 88,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 213,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 48,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 41089,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#vocab_size"
+    },
+    "context": {
+      "value": 16384,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#tie_word_embeddings"
+    },
+    "audio_encoder": {
+      "value": "zonos3_small_audio_encoder",
+      "source": "file:config.json@sha256:96a365bbb4662be4830a0bf6712b608fd1225610c942e9dd3a06d75dd464882c#audio_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForTextToWaveform",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "datasets": {
+    "value": [
+      "Zyphra/ZONOS3-dataset",
+      "Zyphra/ZONOS3-Omni-Atlas"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 4,
+      "top": [
+        "Zyphra/ZONOS3-Small",
+        "hugging-apps/zonos3-small",
+        "Mike0021/zonos3-small"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

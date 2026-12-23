@@ -1,0 +1,80 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "bartowski/TheDrummer_Amuse-Glummer-30B-v1-GGUF",
+  "revision": "c20906cdf15b622f80157344c99a38199dd31364",
+  "manifest": "blake3:e62de5baab23ecf694f24882cfaece5f4c83d4a5780de7a3c58881874a29413f",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/bartowski/TheDrummer_Amuse-Glummer-30B-v1-GGUF",
+    "readme": "file:README.md@sha256:e6f5e9c941e42eaa4bbd6fd7e4ff46480b6de652b609fb27156737ec73e0d902"
+  },
+  "summary": {
+    "value": "Model details: - Parameter count: 30B (source checkpoint) - Input support: text, image (with mmproj file) - details - Speculative decoding: no - imatrix: yes - details",
+    "source": "file:README.md@sha256:e6f5e9c941e42eaa4bbd6fd7e4ff46480b6de652b609fb27156737ec73e0d902"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "TheDrummer/Amuse-Glummer-30B-v1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 21,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 9743,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

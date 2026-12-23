@@ -1,0 +1,56 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "jamessmhong/DeepSeek-V4.1-Flash-1214-OpenUncensored-Basalt",
+  "revision": "581ff603225e48691128283f6fac325262eaf2b9",
+  "manifest": "blake3:4498c12abc59cb7474975fe309b81122847e349d9c0290059ae38dde44924214",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/jamessmhong/DeepSeek-V4.1-Flash-1214-OpenUncensored-Basalt",
+    "readme": "file:README.md@sha256:0b2ab7bcbfb5774c4d943ecd6faa5ec0d5705798c4581e52408da14f99e3d76b"
+  },
+  "summary": {
+    "value": "Self-contained uncensored .basalt model packs for Basalt, combining the official OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored refusal-ablation residual writers (62 dense projections stored in full Q80 precision so low-bit expert quantization never re-introduces refusals) with the 1214 Q80 DSpark speculative…",
+    "source": "file:README.md@sha256:0b2ab7bcbfb5774c4d943ecd6faa5ec0d5705798c4581e52408da14f99e3d76b"
+  },
+  "glance": {
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-15",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 10,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 388070,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

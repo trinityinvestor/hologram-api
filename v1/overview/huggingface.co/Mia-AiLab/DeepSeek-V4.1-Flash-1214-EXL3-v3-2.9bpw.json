@@ -4,7 +4,7 @@
   "revision": "deadcf390b3057d7d4b359ba26dc42fb9a071635",
   "manifest": "blake3:2948b73751767fbab3d07fd2218e504765406ec69b3860136cafc6abe29d037b",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw",
     "readme": "file:README.md@sha256:34ef7b934c6353920e8ca408b339c33225b8648ba070d58a836068b129dbdad1",
@@ -102,11 +102,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 94,
+      "value": 330,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1905,
+      "value": 8836,
       "source": "api:downloadsAllTime"
     }
   },
@@ -163,26 +163,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1,
+        "Quantized": 5,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1,
+        "quantized": 5,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
-  },
-  "spaces": {
-    "value": {
-      "count": 1,
-      "top": [
-        "VIDraft/AI-Model-Market"
-      ]
-    },
-    "source": "api:spaces"
   }
 }

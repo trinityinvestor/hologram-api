@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "ecogpt/humanizer-v195b-nvfp4",
-  "revision": "518343b92cff8929cbd05f6b4b25ff67f1ffd59a",
-  "manifest": "blake3:8441c47c07d125218cecfe44cbf95ba37c97f05ea6b217a02d7d870a26db3966",
+  "revision": "fb5eaad37379b6f07dc9f24ce1e7e96f7669f9eb",
+  "manifest": "blake3:fefb5114229e39ceae888a814ad77d797267aa56e3cb81716d1c42232eadae05",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/ecogpt/humanizer-v195b-nvfp4",
-    "readme": "file:README.md@sha256:ba3607442bdb1f9043924d8f4e1d7fd37d5f090fdcb854f22f29208034111019",
+    "readme": "file:README.md@sha256:f57d407aaa2498cc3f9fe6474c910f2cb0df9dabf989b03831a946a9f000d9d4",
     "config": "file:config.json@sha256:f74873ce31724b6309c355a981a4e41531f5349b6abe5a6d6b8b651686043d40"
   },
   "summary": {
-    "value": "EcoGPT Humanizer v195b (nvfp4-ptq) is a 122.6B dense (122.6B total / 122.6B active — standard dense Transformer, not MoE) one-shot writing humanizer fine-tuned from mistralai/Mistral-Large-Instruct-2411 by Karsten Palmer (@karsten-ml) for EcoGPT and compressed with an Unsloth-Dynamic-2.0-style Blackwell…",
-    "source": "file:README.md@sha256:ba3607442bdb1f9043924d8f4e1d7fd37d5f090fdcb854f22f29208034111019"
+    "value": "EcoHuman-1 (nvfp4-ptq) is a 122.6B dense (122.6B total / 122.6B active — standard dense Transformer, not MoE) one-shot writing humanizer fine-tuned from mistralai/Mistral-Large-Instruct-2411 by Karsten Palmer (@karsten-ml) for EcoGPT and compressed with an Unsloth-Dynamic-2.0-style Blackwell mixed-precision recipe…",
+    "source": "file:README.md@sha256:f57d407aaa2498cc3f9fe6474c910f2cb0df9dabf989b03831a946a9f000d9d4"
   },
   "glance": {
     "task": {
@@ -82,15 +82,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 32,
+      "value": 55,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 10,
+      "value": 650,
       "source": "api:downloadsAllTime"
     }
   },
@@ -127,5 +127,14 @@
       "value": "compressed-tensors",
       "source": "file:config.json@sha256:f74873ce31724b6309c355a981a4e41531f5349b6abe5a6d6b8b651686043d40#quantization_config"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

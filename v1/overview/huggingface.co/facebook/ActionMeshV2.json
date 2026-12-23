@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "facebook/ActionMeshV2",
-  "revision": "d0f256c0a93793548ccaf161bd32991d4a3b49fc",
-  "manifest": "blake3:b9441e4eba26e0d3b19ea829c422ed4aede1030ce2f93fa42f2edf4e4b11c037",
+  "revision": "72506f48bfa2f7179dd31c2f8cca6eafd29d113c",
+  "manifest": "blake3:6c270115d5a46f703b40625e338d50dfb4ecd28c49b20ca578b5735df3cca252",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/facebook/ActionMeshV2",
-    "readme": "file:README.md@sha256:68930d82a76b705a78f554fb5bd71d7c390b5eb07d283183009d5ed7b6a9cd65",
+    "readme": "file:README.md@sha256:efe2acc0f07cd0b0d1f8c20bad36337bfed0053ad56e922d7dd8b0c12bbbee6d",
     "config": "file:config.json@sha256:ae58a096e2dbac9bb7eedcd933a7b214dc49e4c1a0388fed52529923c788520c"
   },
   "summary": {
     "value": "ActionMeshV2 animates a 3D asset, a mesh or 3D Gaussians, so that it follows the motion of a video. It factorizes the asset into a fixed identity and 128 deformation nodes, and generates only the motion of the nodes, which scales to long videos.",
-    "source": "file:README.md@sha256:68930d82a76b705a78f554fb5bd71d7c390b5eb07d283183009d5ed7b6a9cd65"
+    "source": "file:README.md@sha256:efe2acc0f07cd0b0d1f8c20bad36337bfed0053ad56e922d7dd8b0c12bbbee6d"
   },
   "glance": {
     "task": {
@@ -45,15 +45,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 152,
+      "value": 206,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 51,
+      "value": 819,
       "source": "api:downloadsAllTime"
     }
   },

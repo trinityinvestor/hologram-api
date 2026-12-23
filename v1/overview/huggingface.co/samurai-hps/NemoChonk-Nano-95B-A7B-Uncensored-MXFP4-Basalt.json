@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt",
+  "revision": "69b312ca995061614b5727211a4f8d3ac8fb228c",
+  "manifest": "blake3:cf02026edab94cc0be91d76b2a56779457b8b6a3c42f206983b3e25f998b72c0",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt",
+    "readme": "file:README.md@sha256:3649d71bf48bc570c7d17fc6906e2357a1004cce817b9960cec2c81e6bf8600b"
+  },
+  "summary": {
+    "value": "A native Basalt pack of OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored. That checkpoint is Mistral 5 Nano Preview (95.2B total, 6.7B active) with refusals removed by directional ablation.",
+    "source": "file:README.md@sha256:3649d71bf48bc570c7d17fc6906e2357a1004cce817b9960cec2c81e6bf8600b"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 21,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 121547,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

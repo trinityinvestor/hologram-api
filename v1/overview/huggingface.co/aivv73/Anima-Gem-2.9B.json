@@ -1,0 +1,113 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "aivv73/Anima-Gem-2.9B",
+  "revision": "7c9168dc94e6934c6f6f4bb3e5bbd090770056ca",
+  "manifest": "blake3:a0c6bd077466941ecd053e546f702e0ee3d6755e30f17fd2afa5c58104dcf503",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/aivv73/Anima-Gem-2.9B",
+    "readme": "file:README.md@sha256:ccf2880e8ca745f47507039119e50ac958079fc44a9a6f8cda6b93bb565e0c0a"
+  },
+  "summary": {
+    "value": "Pure 2D Japanese Pixiv anime post-training family on the 40-layer Anima-2.9B architecture (CosmosTransformer3DModel + Qwen3-0.6B + AnimaLLMAdapter + Wan VAE).",
+    "source": "file:README.md@sha256:ccf2880e8ca745f47507039119e50ac958079fc44a9a6f8cda6b93bb565e0c0a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "diffusion-single-file",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Gazingstars123/Anima-2.9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 24,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 20088,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2507.12142",
+        "title": "RiemannLoRA: A Unified Riemannian Framework for Ambiguity-Free LoRA Optimization",
+        "first_author": "Vladimir Bogachev",
+        "authors": 7,
+        "year": "2025"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Kanameishi/ImageGen"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

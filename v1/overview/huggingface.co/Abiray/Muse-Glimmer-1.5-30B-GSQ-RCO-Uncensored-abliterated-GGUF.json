@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Abiray/Muse-Glimmer-1.5-30B-GSQ-RCO-Uncensored-abliterated-GGUF",
+  "revision": "3de5cb57d6fb522daac554b738b898a65dd9864f",
+  "manifest": "blake3:42699df2263a7b3bc3f6d06c083be183bf547662422680c042886362f533c918",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Abiray/Muse-Glimmer-1.5-30B-GSQ-RCO-Uncensored-abliterated-GGUF",
+    "readme": "file:README.md@sha256:586c9cce8dc997e34884e74b78431b35a8cbc88a49684fc80748c67c48338461"
+  },
+  "summary": {
+    "value": "Weight-modified uncensored GGUF builds of meta-models/Muse-Glimmer-1.5-30B, combining the non-uniform GSQ-RCO quantization grids from ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF with the rank-1 abliterated residual writers from OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored.",
+    "source": "file:README.md@sha256:586c9cce8dc997e34884e74b78431b35a8cbc88a49684fc80748c67c48338461"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 9,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

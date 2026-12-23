@@ -1,16 +1,16 @@
 {
   "name": "TelegramMessenger/TinyASR",
-  "manifest": "blake3:7d1da6570a62b68cb72ea4dceba42ecea66525d844aa3714e1a9d4d67d3f910e",
-  "revision": "444b8ff30da9237f4b0e9532bf483d158dde40cb",
-  "checked": "2026-12-22",
+  "manifest": "blake3:99bbd74e8c6a7e7eae82ffb152ce9b5f20483483e71c20d74328241e8c6fc4c9",
+  "revision": "7a22af6ecb5b28aab96afb92be6b528b079a4d7d",
+  "checked": "2026-12-23",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "TelegramMessenger/TinyASR",
       "page": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "files": 386,
-      "identical": 386,
+      "files": 387,
+      "identical": 387,
       "weights": 141,
       "weights_identical": 141
     },
@@ -20,12 +20,14 @@
       "repo": "TelegramMessenger/TinyASR",
       "page": "https://modelscope.cn/models/TelegramMessenger/TinyASR",
       "resolve": "https://modelscope.cn/models/TelegramMessenger/TinyASR/resolve/master/",
-      "files": 386,
-      "identical": 385,
+      "files": 387,
+      "identical": 384,
       "weights": 141,
       "weights_identical": 141,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "benchmark.svg"
       ]
     }
   ]

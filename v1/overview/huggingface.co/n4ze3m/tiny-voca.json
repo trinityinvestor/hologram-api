@@ -4,7 +4,7 @@
   "revision": "5fe06641d0afecb3c04bc9faca2cf64d9b2b1600",
   "manifest": "blake3:8823113fbba2f16112e85657f7464ec3ae537654f704bce4b0cd1fd4ce2d6750",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/n4ze3m/tiny-voca",
     "readme": "file:README.md@sha256:19c74d856df32cfff2296f689d1b7f96cebed4ea05a6504a3566ffb5c1ff88fc",
@@ -59,7 +59,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 44972,
+      "value": 56353,
       "source": "api:downloadsAllTime"
     }
   },
@@ -67,14 +67,14 @@
     "children": {
       "value": {
         "Quantized": 15,
-        "Fine tuned": 7
+        "Fine tuned": 8
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 15,
-        "finetune": 7
+        "finetune": 8
       },
       "source": "api:childrenModelCount"
     }
@@ -87,11 +87,11 @@
   },
   "spaces": {
     "value": {
-      "count": 27,
+      "count": 30,
       "top": [
         "hf-audio/open_tts_leaderboard",
-        "oddadmix/tiny-voca-english",
-        "n4ze3m/tiny-voca-studio"
+        "oddadmix/voca-arabic",
+        "wite-tech/clarvia-tts-tiny"
       ]
     },
     "source": "api:spaces"

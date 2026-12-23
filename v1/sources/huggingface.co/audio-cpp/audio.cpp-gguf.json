@@ -1,18 +1,18 @@
 {
   "name": "audio-cpp/audio.cpp-gguf",
-  "manifest": "blake3:5d685eee1f4737944aa1dc4c03b58b9c3679566763eb3c6cadfb9989732600da",
-  "revision": "3992b70f14da9eea86d85097c0105619177096c2",
-  "checked": "2026-12-22",
+  "manifest": "blake3:95e2937c6910d61db8b111918bf47cf4d7b80e17b1f2cdebc97ce8f5475572e4",
+  "revision": "11e3c47bb075d56ca5ecce2a71efd10a912188a9",
+  "checked": "2026-12-23",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "audio-cpp/audio.cpp-gguf",
       "page": "https://huggingface.co/audio-cpp/audio.cpp-gguf",
-      "files": 643,
-      "identical": 643,
-      "weights": 524,
-      "weights_identical": 524
+      "files": 666,
+      "identical": 666,
+      "weights": 535,
+      "weights_identical": 535
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,37 @@
       "repo": "audio-cpp/audio.cpp-gguf",
       "page": "https://modelscope.cn/models/audio-cpp/audio.cpp-gguf",
       "resolve": "https://modelscope.cn/models/audio-cpp/audio.cpp-gguf/resolve/master/",
-      "files": 643,
-      "identical": 642,
-      "weights": 524,
-      "weights_identical": 524,
+      "files": 666,
+      "identical": 640,
+      "weights": 535,
+      "weights_identical": 523,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "Gradium-Phonon-GGUF/40m-de/LICENSE",
+        "Gradium-Phonon-GGUF/40m-de/README.md",
+        "Gradium-Phonon-GGUF/40m-de/UPSTREAM.md",
+        "Gradium-Phonon-GGUF/40m-de/default-voice.safetensors",
+        "Gradium-Phonon-GGUF/40m-de/phonon-40m-de-q8_0.gguf",
+        "Gradium-Phonon-GGUF/40m-en/LICENSE",
+        "Gradium-Phonon-GGUF/40m-en/README.md",
+        "Gradium-Phonon-GGUF/40m-en/UPSTREAM.md",
+        "Gradium-Phonon-GGUF/40m-en/default-voice.safetensors",
+        "Gradium-Phonon-GGUF/40m-en/phonon-40m-en-q8_0.gguf",
+        "Gradium-Phonon-GGUF/40m-es/LICENSE",
+        "Gradium-Phonon-GGUF/40m-es/README.md",
+        "Gradium-Phonon-GGUF/40m-es/UPSTREAM.md",
+        "Gradium-Phonon-GGUF/40m-es/default-voice.safetensors",
+        "Gradium-Phonon-GGUF/40m-es/phonon-40m-es-q8_0.gguf",
+        "Gradium-Phonon-GGUF/40m-pt/LICENSE",
+        "Gradium-Phonon-GGUF/40m-pt/README.md",
+        "Gradium-Phonon-GGUF/40m-pt/UPSTREAM.md",
+        "Gradium-Phonon-GGUF/40m-pt/default-voice.safetensors",
+        "Gradium-Phonon-GGUF/40m-pt/phonon-40m-pt-q8_0.gguf",
+        "Gradium-Phonon-GGUF/README.md",
+        "Supertonic-3-GGUF/supertonic-3-q8_0.gguf",
+        "VoXtream3-GGUF/voxtream3-f16.gguf",
+        "VoXtream3-GGUF/voxtream3-native.gguf",
+        "VoXtream3-GGUF/voxtream3-q8_0.gguf"
       ]
     }
   ]

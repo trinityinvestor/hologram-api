@@ -4,7 +4,7 @@
   "revision": "55a158458c48806f745b01dc5112ec418991bf88",
   "manifest": "blake3:6526ca0acbfbbbaf7537774e7f66ea7525011472ba8a19f413607480c4d8bd58",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/StillDeadcode/qwen4-35b-a3b-iqr-v4",
     "readme": "file:README.md@sha256:9c6c251dbb0c9604525951ebae9439a947dfc49bf0a2b90589be82de29fff9b6"
@@ -30,6 +30,10 @@
         "text"
       ],
       "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "radiance",
+      "source": "api:library_name"
     },
     "license": {
       "value": {
@@ -58,7 +62,7 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 58,
+      "value": 77,
       "source": "api:likes"
     },
     "downloads_all_time": {

@@ -1,0 +1,197 @@
+{
+ "name": "0xMagnus/Looped-DeepSeek-V4.1-Flash-1214",
+ "substrate": "huggingface.co",
+ "revision": "6f869ec5cbde21527b6e0b90abc17cdbf73b33f1",
+ "manifest": "blake3:6e7a89b7598832fc6d8e04b2f512270e27e90ea43bdc72dadc7343004386f7ca",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1767,
+   "hub_etag": "gitsha1:82ac3a5171548234776057aed3f3d76e809b9c4d",
+   "address": "sha256:a0842ad599ecc8ad4b602a4bcf84bb1f98a2441cda69bd4796a95cff6e9ebc00",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 1065,
+   "hub_etag": "gitsha1:1a8d7febf6952b88364a3fca723d761ed9135b18",
+   "address": "sha256:97ae0122340880ca22131ddc028b8dcf83d791d08ee53d7f2f1df0b1f2202730",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 26159,
+   "hub_etag": "gitsha1:b32a5b1f6d9735cfc19e2191fece409222950e55",
+   "address": "sha256:7ef3bcdfd4fe2841f33ae5d9ff4f12e07058de52fbbfbdda8b4a7382f7c05ce9",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/README.md"
+  },
+  {
+   "path": "RESEARCH_LOG.md",
+   "size": 124943,
+   "hub_etag": "gitsha1:b479cd05b484d33dd3da9d1daf855681d0aeb354",
+   "address": "sha256:fabf20d86bb854af9eed527b359f20a6ea2b97b69812d9fb782afe91e40af738",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/RESEARCH_LOG.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 2227,
+   "hub_etag": "gitsha1:98bca4138e0cc64bf55d5ddc5072c974f39f936c",
+   "address": "sha256:83ebe4ba3062b91ed17c2eccc39692f9ce9f10103904de9f90abcbaa15e18a08",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/SHA256SUMS"
+  },
+  {
+   "path": "assets/cover-looped-v2.png",
+   "size": 1216485,
+   "address": "sha256:b07e747c7ccbd27827b7d121ed2b23fb3bb5d83bb533dd709815a7c0de29d592",
+   "weights": true,
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/assets/cover-looped-v2.png"
+  },
+  {
+   "path": "assets/fig1-scorecard.png",
+   "size": 515934,
+   "address": "sha256:2a99e9dccfe96b0187af40ce69cb23c536ed8126aea8b5e7d05b25abd6cec187",
+   "weights": true,
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/assets/fig1-scorecard.png"
+  },
+  {
+   "path": "assets/fig2-speed.png",
+   "size": 534127,
+   "address": "sha256:08555d192c14b72845d71818b386e586f8bde1b1f9c95478661a90eb418f5b3a",
+   "weights": true,
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/assets/fig2-speed.png"
+  },
+  {
+   "path": "assets/fig3-architecture.png",
+   "size": 479350,
+   "address": "sha256:17b78e0fc99e022f5f510122234ae42d0db147069e3e49a8d37a6caae83c3fc1",
+   "weights": true,
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/assets/fig3-architecture.png"
+  },
+  {
+   "path": "coda/adapter.safetensors",
+   "size": 31364966,
+   "address": "sha256:3519e1934e35110e2adea3777549150dee8976d15014a3f4d3a18e894f9c6d54",
+   "weights": true,
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/coda/adapter.safetensors"
+  },
+  {
+   "path": "coda/adapter_config.json",
+   "size": 899,
+   "hub_etag": "gitsha1:9b70776b0f2235884f42516a71241f01978589c4",
+   "address": "sha256:73100c30f6d6eba0a6472874e1b16065be0e16356f0848dc78acb9f4dd114b78",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/coda/adapter_config.json"
+  },
+  {
+   "path": "core/adapter.safetensors",
+   "size": 94094980,
+   "address": "sha256:0f0d52cd2678a7253cac90779e9f06472a2ab646bbbfe440f3a1a8e457c22ba8",
+   "weights": true,
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/core/adapter.safetensors"
+  },
+  {
+   "path": "core/adapter_config.json",
+   "size": 963,
+   "hub_etag": "gitsha1:1ff06c6598701ca4419ff8cacd9030bc3b02e6c0",
+   "address": "sha256:86f3eadd3ab786cab6b4f04f4aaae6d05f497bcc8195dc9c2938a58bd92a8387",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/core/adapter_config.json"
+  },
+  {
+   "path": "entry.safetensors",
+   "size": 16057610,
+   "address": "sha256:79133c2636cb1238c7d3f1b79330761039ca3f367f7ab9c7d2379548a58a0c60",
+   "weights": true,
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/entry.safetensors"
+  },
+  {
+   "path": "halt_head.safetensors",
+   "size": 10473,
+   "address": "sha256:c6c84731c89d80a09557a759607bfc4d357a6164424b98095894f0d51477b71c",
+   "weights": true,
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/halt_head.safetensors"
+  },
+  {
+   "path": "loop.json",
+   "size": 1968,
+   "hub_etag": "gitsha1:61ab2200e26b9ef8635f369f289a2ff2ed94b92b",
+   "address": "sha256:32e33f7d6df470efaf90ae095fdd28b0e351be578646d7319d592081c7f15d11",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/loop.json"
+  },
+  {
+   "path": "orth_receipt.json",
+   "size": 7822,
+   "hub_etag": "gitsha1:4d4b97d65c4923f6d9161b6b80714ab0f2be8fb6",
+   "address": "sha256:889b2e4f7a3023984e4e1ec36d91f0cc4ddc85d41a7f5a806985bde0e88c5aba",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/orth_receipt.json"
+  },
+  {
+   "path": "runtime/Dockerfile",
+   "size": 943,
+   "hub_etag": "gitsha1:40f7de638d5c0033401c56c3715b9c5cd9d59841",
+   "address": "sha256:9c740f250b74f5e6fcd92a1f9701485997504ffa36de30a669a4aaae33e892bb",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/Dockerfile"
+  },
+  {
+   "path": "runtime/spark-ds41f-loop.example.json",
+   "size": 2624,
+   "hub_etag": "gitsha1:cb40803684159e3ed0e79fe8748b8fd63a376398",
+   "address": "sha256:7e2f15bfb34b79615ff564f59726b9b149ac2095d28906c18641314488e77097",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/spark-ds41f-loop.example.json"
+  },
+  {
+   "path": "runtime/vllm_loop_next/DESIGN_NEXT.md",
+   "size": 16718,
+   "hub_etag": "gitsha1:b275d15078d159b211d94248f2e825fe6fd22b39",
+   "address": "sha256:7d0f72f05ffd857439ee2b231244007e5c8655a11f58a4781b1f13c91f6b23c2",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/vllm_loop_next/DESIGN_NEXT.md"
+  },
+  {
+   "path": "runtime/vllm_loop_next/dsv41_loop/__init__.py",
+   "size": 1518,
+   "hub_etag": "gitsha1:bd6c86bacf070862a93d1cce3b55c003a5a2f9e3",
+   "address": "sha256:6da7f59f570d57730304edc075bc64cd824bea5f4427e51ab64b9d4a6fbee772",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/vllm_loop_next/dsv41_loop/__init__.py"
+  },
+  {
+   "path": "runtime/vllm_loop_next/dsv41_loop/math_ops.py",
+   "size": 46969,
+   "hub_etag": "gitsha1:23012a0400effa14e91f40ae083fda7928dea08b",
+   "address": "sha256:c53d6b488c1a675b5caf0d973dcd54e54465607fd1799dc3c69ceea4f0185dfa",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/vllm_loop_next/dsv41_loop/math_ops.py"
+  },
+  {
+   "path": "runtime/vllm_loop_next/dsv41_loop/phase_gate.py",
+   "size": 39092,
+   "hub_etag": "gitsha1:ff92c5ed8c99fdcbab2e82b9d853f2d6f96152ca",
+   "address": "sha256:00a95a3ae1e113fcd9f6103d1a6d9509159e619187ec472baf84fc7a269bb37e",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/vllm_loop_next/dsv41_loop/phase_gate.py"
+  },
+  {
+   "path": "runtime/vllm_loop_next/dsv41_loop/plugin.py",
+   "size": 57375,
+   "hub_etag": "gitsha1:43fb8c04083177f51fde9bdfdf249d28a41fe49c",
+   "address": "sha256:2bf5eeba7b7a22747c08d94e26b725bdf384975c613d3b3b75e46ee3eaa86a83",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/vllm_loop_next/dsv41_loop/plugin.py"
+  },
+  {
+   "path": "runtime/vllm_loop_next/dsv41_loop/sm121_tilelang.py",
+   "size": 68326,
+   "hub_etag": "gitsha1:30d62f56ae106d8b47b813d03e94413637deb0be",
+   "address": "sha256:588a2bb5737de2a9c52a40e81294a557e4abc689e33e577fad2680dfec8afbc3",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/vllm_loop_next/dsv41_loop/sm121_tilelang.py"
+  },
+  {
+   "path": "runtime/vllm_loop_next/pyproject.toml",
+   "size": 395,
+   "hub_etag": "gitsha1:851cd583888c83c12be4e85186505a1cc3360380",
+   "address": "sha256:1631b31ddc63b31e678d90249f223c3022ac817761468e71c91669b7ddad4cba",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/vllm_loop_next/pyproject.toml"
+  },
+  {
+   "path": "runtime/vllm_loop_next/tests/test_vllm_loop_next.py",
+   "size": 57066,
+   "hub_etag": "gitsha1:46723868a53f613f6a03f2c1c24a33d203538736",
+   "address": "sha256:36e40659ddae3fde706f6e7b08330a1416f7c467e02632dd8d1d0f1e1bf047c2",
+   "url": "https://huggingface.co/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214/resolve/6f869ec5cbde21527b6e0b90abc17cdbf73b33f1/runtime/vllm_loop_next/tests/test_vllm_loop_next.py"
+  }
+ ]
+}

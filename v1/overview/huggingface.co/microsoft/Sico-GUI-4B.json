@@ -4,7 +4,7 @@
   "revision": "957a5a826427f933853282d9ae7a0bfe83120ada",
   "manifest": "blake3:87215cb182ef4c788a2ea69783ad8e46a4652734b05e27c73dee5f9cc6520311",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/microsoft/Sico-GUI-4B",
     "readme": "file:README.md@sha256:df18deeda8cb1111f50567555bc4fe22ec007d70cddf232f66cf65db05426317",
@@ -93,11 +93,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 85,
+      "value": 94,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2942,
+      "value": 4072,
       "source": "api:downloadsAllTime"
     }
   },
@@ -138,13 +138,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 12
+        "Quantized": 17,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 12
+        "quantized": 17,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

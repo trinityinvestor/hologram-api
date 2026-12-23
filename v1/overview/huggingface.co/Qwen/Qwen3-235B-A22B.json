@@ -4,7 +4,7 @@
   "revision": "8efa61729e24bd65b1d152b5ab5409052aa80e65",
   "manifest": "blake3:89d30fbd710986314f125bd8a212949490074e8d145e163f4c74a76791f58b81",
   "addressed": true,
-  "generated": "2026-12-15",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-235B-A22B",
     "readme": "file:README.md@sha256:30c0bf0d8f2f926d22db64d47bc78cb0790b898742aecfb2e208bad77b190907",
@@ -89,7 +89,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7902860,
+      "value": 7933171,
       "source": "api:downloadsAllTime"
     }
   },
@@ -170,7 +170,8 @@
         "Adapter": 7,
         "Merged": 1,
         "Quantized": 60,
-        "Fine tuned": 41
+        "drafter": 2,
+        "Fine tuned": 39
       },
       "source": "api:childrenModelCount"
     },
@@ -179,7 +180,8 @@
         "adapter": 7,
         "merge": 1,
         "quantized": 60,
-        "finetune": 41
+        "drafter": 2,
+        "finetune": 39
       },
       "source": "api:childrenModelCount"
     }
@@ -218,8 +220,8 @@
       "count": 100,
       "top": [
         "pliny-the-prompter/obliteratus",
-        "trl-lib/how-we-built-asyncgrpotrainer",
-        "enzostvs/qwensite"
+        "HuggingFaceSwarms/scaling-swarms",
+        "Agents-MCP-Hackathon/TinyCodeAgent"
       ]
     },
     "source": "api:spaces"

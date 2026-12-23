@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "gradium/phonon-31m-en",
-  "revision": "0a1604157a6c659480e779361a61f809451d0d49",
-  "manifest": "blake3:9cc186062a472146c13f067b4ba2bde8428305debfdc8624ebd66b387f0443ba",
+  "revision": "a924866d9e6e2ad91fc3c797d3ef28587f021026",
+  "manifest": "blake3:da9b2e46cb63101e4da69add70561ae8bb2671c461868ce7efc7362b1b362f0f",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/gradium/phonon-31m-en",
-    "readme": "file:README.md@sha256:1418939e28d798889abdd73a9d6916ba1d404abc86a415dca2d34001226db681",
+    "readme": "file:README.md@sha256:41f22ca54ceb6c892588d38ce7c886092f88d20c5bc36545ee12f0f7d9ea7ff9",
     "config": "file:config.json@sha256:b5d0f88353638370d94035b7d73d7d6577c0554d78f8d7ecfd40490aae39ae85"
   },
   "summary": {
     "value": "phonon-31m is a text-to-speech model from the Phonon family. It turns text into natural 24 kHz speech in English.",
-    "source": "file:README.md@sha256:1418939e28d798889abdd73a9d6916ba1d404abc86a415dca2d34001226db681"
+    "source": "file:README.md@sha256:41f22ca54ceb6c892588d38ce7c886092f88d20c5bc36545ee12f0f7d9ea7ff9"
   },
   "glance": {
     "task": {
@@ -79,15 +79,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-08",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 219,
+      "value": 231,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 783643,
+      "value": 953927,
       "source": "api:downloadsAllTime"
     }
   },
@@ -120,15 +120,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 27,
-        "Fine tuned": 5
+        "Quantized": 28,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 27,
-        "finetune": 5
+        "quantized": 28,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }
@@ -145,7 +145,7 @@
   },
   "spaces": {
     "value": {
-      "count": 14,
+      "count": 15,
       "top": [
         "hf-audio/open_tts_leaderboard",
         "gradium/phonon",

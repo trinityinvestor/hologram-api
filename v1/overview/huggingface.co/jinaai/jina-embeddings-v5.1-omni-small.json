@@ -1,0 +1,173 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "jinaai/jina-embeddings-v5.1-omni-small",
+  "revision": "63e2bed2240822ec231ee1aef68281d257dda63d",
+  "manifest": "blake3:0bd2d2610b83d4ef3912f795100b6e65f989edbff17aac4d07ad86ae57f15613",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/jinaai/jina-embeddings-v5.1-omni-small",
+    "readme": "file:README.md@sha256:d847b814e3fc366c6617e18229c06b330098258f05ed6ae4fc9db8b4b3df6c9c",
+    "config": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c"
+  },
+  "summary": {
+    "value": "This is the first Jina model produced by our recursive self-improvement (RSI) experiment system. We set the training stages and acceptance rule; the RSI harness selected the data mixtures, objectives and hyperparameters on nano, and the recipe transferred to small unchanged.",
+    "source": "file:README.md@sha256:d847b814e3fc366c6617e18229c06b330098258f05ed6ae4fc9db8b4b3df6c9c"
+  },
+  "glance": {
+    "task": {
+      "value": "Embeddings",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1626268672,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Jina Embeddings V5 Omni",
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#model_type"
+    },
+    "architecture_id": {
+      "value": "jina_embeddings_v5_omni",
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#model_type"
+    },
+    "context": {
+      "value": 32768,
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-11-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 498,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 28,
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 151672,
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#vocab_size"
+    },
+    "context": {
+      "value": 32768,
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "present",
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#vision_config"
+    },
+    "audio_encoder": {
+      "value": "present",
+      "source": "file:config.json@sha256:8074de43ca910f2a1922be18664268a101531813bc41d3a96f80d55695b8749c#audio_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.31221",
+        "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+        "first_author": "Florian Hönicke",
+        "authors": 9,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "MTEB-BR/leaderboard"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

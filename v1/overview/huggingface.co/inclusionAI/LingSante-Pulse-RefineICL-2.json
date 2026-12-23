@@ -1,0 +1,55 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "inclusionAI/LingSante-Pulse-RefineICL-2",
+  "revision": "4794be330fa7b2c8b76c6100ffdc87688f8af3f2",
+  "manifest": "blake3:073b836fb870935516cc5adcedf2da0329dec011afeb663ca080d6735d9be1ec",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/inclusionAI/LingSante-Pulse-RefineICL-2",
+    "readme": "file:README.md@sha256:42679d224c850d6bf0adc8c4884993591f92dd2045a6c6443818185071ea1c38"
+  },
+  "summary": {
+    "value": "RefineICL-2 is a general-purpose tabular foundation model for classification and regression. Give it a table of labeled examples and it predicts class probabilities or continuous values for new rows.",
+    "source": "file:README.md@sha256:42679d224c850d6bf0adc8c4884993591f92dd2045a6c6443818185071ea1c38"
+  },
+  "glance": {
+    "task": {
+      "value": "tabular-classification",
+      "source": "api:pipeline_tag"
+    },
+    "library": {
+      "value": "refineicl",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

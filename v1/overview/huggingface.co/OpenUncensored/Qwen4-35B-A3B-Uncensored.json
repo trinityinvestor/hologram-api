@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
-  "revision": "0b86787a3396095bc19ab2746ac58040ee53cc01",
-  "manifest": "blake3:cee78ac7970f6ab8f60e4972989f03290220643a560015af7b39aaa12f5af7a5",
+  "revision": "4bca3b992a93299a11376a709667af8681d673f7",
+  "manifest": "blake3:cdb5e73dd364adb5aae02ac730e69290df90affbd78c67233951e51793c2ba51",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/Qwen4-35B-A3B-Uncensored",
-    "readme": "file:README.md@sha256:1f6b8e2970a6f8cf0981d473a71592441a4dd09495a00d74840e944aece684fa",
+    "readme": "file:README.md@sha256:82168e9f6935e56c47e18e81550528bb2f0dae7f3d288f22f0aed6954dd8a42c",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
     "value": "Available now on the OpenUncensored API, served from these exact weights on our own GPUs: qwen4-35b-a3b-uncensored (thinking off by default) and qwen4-35b-a3b-uncensored-thinking, with the full 1M context, tool calling and image input.",
-    "source": "file:README.md@sha256:1f6b8e2970a6f8cf0981d473a71592441a4dd09495a00d74840e944aece684fa"
+    "source": "file:README.md@sha256:82168e9f6935e56c47e18e81550528bb2f0dae7f3d288f22f0aed6954dd8a42c"
   },
   "glance": {
     "task": {
@@ -97,15 +97,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-04",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 931,
+      "value": 937,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 21855,
+      "value": 24233,
       "source": "api:downloadsAllTime"
     }
   },
@@ -156,7 +156,7 @@
       "value": {
         "Adapter": 5,
         "Merged": 1,
-        "Quantized": 172,
+        "Quantized": 177,
         "Fine tuned": 28
       },
       "source": "api:childrenModelCount"
@@ -165,7 +165,7 @@
       "value": {
         "adapter": 5,
         "merge": 1,
-        "quantized": 172,
+        "quantized": 177,
         "finetune": 28
       },
       "source": "api:childrenModelCount"
@@ -183,11 +183,11 @@
   },
   "spaces": {
     "value": {
-      "count": 8,
+      "count": 7,
       "top": [
-        "Amano13/qwen4-35b-a3b-uncensored",
         "moaead/ironclad-qwen4-35b-a3b-uncensored",
-        "Mihail7/qwen4-35b-a3b-uncensored"
+        "Mihail7/qwen4-35b-a3b-uncensored",
+        "WurldViber/qwen4-35b-a3b-uncensored"
       ]
     },
     "source": "api:spaces"

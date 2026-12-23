@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "harness-hub/Qwen4-35B-A3B-opencode-adapted",
+  "revision": "2061455faf2a0d76ee08075506418a3b074d443a",
+  "manifest": "blake3:3fd412213f8207e0af5fd353c743d52b381b28008b76210c95cae7025d7bacfb",
+  "addressed": true,
+  "generated": "2026-12-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/harness-hub/Qwen4-35B-A3B-opencode-adapted",
+    "readme": "file:README.md@sha256:4fa9426a24d6c3afbc81e49978e903480ce10cabc602dbac35a46ffd8fe502a8"
+  },
+  "summary": {
+    "value": "A LoRA adapter for Qwen/Qwen4-35B-A3B, made to work as the model behind OpenCode at every reasoning effort: one adapter for low, high and xhigh. It was trained with reinforcement learning in TRL on all three efforts at once, with a length penalty scaled to each effort.",
+    "source": "file:README.md@sha256:4fa9426a24d6c3afbc81e49978e903480ce10cabc602dbac35a46ffd8fe502a8"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "peft",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 25,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1,
+        "Quantized": 7
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1,
+        "quantized": 7
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}
