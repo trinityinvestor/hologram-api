@@ -1,0 +1,1170 @@
+{
+ "name": "inclusionAI/Agent-Venus-35BA3B",
+ "substrate": "huggingface.co",
+ "revision": "f24ab44072b4ab86b52c4c4ea2d2571aaf64b403",
+ "manifest": "blake3:303d574761df99dde74bee481dc7e8841013f56ea54b488b959ecbc7ee097f58",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1636,
+   "hub_etag": "gitsha1:b3997400f5582397193e51bb8f690f82f6bdb219",
+   "address": "sha256:edb7eac434a3e2ee5011c6505690649f889d977802784cfe6c7f8e1af4e545bf",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/LICENSE"
+  },
+  {
+   "path": "README-tokenizer.md",
+   "size": 7641,
+   "hub_etag": "gitsha1:53cb97ee08439ac080e3e51c70f2d8b66766233d",
+   "address": "sha256:8860c6b38a93639bd180d628ab94f3e24237407c7b8164789b6c9c6567b516c1",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/README-tokenizer.md"
+  },
+  {
+   "path": "README.md",
+   "size": 11121,
+   "hub_etag": "gitsha1:4b61470ade35859740bcf47e3dc4050fc68618e9",
+   "address": "sha256:e4e5ce603a2bb90bda5219c7be544185de00cb1a00513e8795d95b7cddb94ab8",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/README.md"
+  },
+  {
+   "path": "README_CN.md",
+   "size": 10902,
+   "hub_etag": "gitsha1:64cbf09be3072520d34ac2f69f4f70b6ce799f78",
+   "address": "sha256:83d2618e7a40c21ea6a1bfdb7293c61d1c59247606a67379230af03260729f0c",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/README_CN.md"
+  },
+  {
+   "path": "assets/agent-venus-overview.png",
+   "size": 584604,
+   "address": "sha256:73a0b05d93344bfc4b58c7a5aac0fe9544782bed75f430ce81c9bb4ec9ce782d",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/assets/agent-venus-overview.png"
+  },
+  {
+   "path": "assets/agent-venus-title.svg",
+   "size": 194567,
+   "hub_etag": "gitsha1:310dbf91ed13d33a553dbe676ff5487c457f3a3d",
+   "address": "sha256:f8b4a2d2291903508823845a55f3d8ba667cc0208852b8c3d74883ad33b21288",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/assets/agent-venus-title.svg"
+  },
+  {
+   "path": "config.json",
+   "size": 3831,
+   "hub_etag": "gitsha1:9158e5703f20a821b60b0b32ee7f56c228a4ca29",
+   "address": "sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/config.json"
+  },
+  {
+   "path": "configuration.json",
+   "size": 29,
+   "hub_etag": "gitsha1:d2e70990713c4a50ee19edb60b99d85c658bea95",
+   "address": "sha256:8fa209ef18ac53dea0c47cf8d6f4e92c907565a4971bee413c1772e314a251fa",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/configuration.json"
+  },
+  {
+   "path": "encoding_qwen4.py",
+   "size": 32745,
+   "hub_etag": "gitsha1:81cd7d2a6d0ed9a79bfd8238971288ef50af7ca6",
+   "address": "sha256:42b29d9090df74f4710bb5d02a0cd27aeaf107d84025f3226f7ef119d625b309",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/encoding_qwen4.py"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/generation_config.json"
+  },
+  {
+   "path": "model-00000-of-00141.safetensors",
+   "size": 5373877736,
+   "address": "sha256:aca921777d7c59e6271793e851490228897a7152dd016c0c3425a4e3c6b1e0c6",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00000-of-00141.safetensors"
+  },
+  {
+   "path": "model-00001-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:d8d44da681a571bdb2ee99fee8439c7a5febdbb38c76d50bf998137eee185583",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00001-of-00141.safetensors"
+  },
+  {
+   "path": "model-00002-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:07c207f23f49f877790239d8742ec08afb1380ff7973ce9f1797dc72e509cf16",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00002-of-00141.safetensors"
+  },
+  {
+   "path": "model-00003-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:d2e6573d1607f4a1e83256c48762a0d22ec588345d3534784074e69ad9b6db4f",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00003-of-00141.safetensors"
+  },
+  {
+   "path": "model-00004-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:e9b9c884fbd658f99374b478ff69fd624d9b3b2084e27de0121c9d50e8ec1646",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00004-of-00141.safetensors"
+  },
+  {
+   "path": "model-00005-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:7797a99936e45ad30240acfa01c7de8c1bad4abedef6d87f9ad9d019a627cd07",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00005-of-00141.safetensors"
+  },
+  {
+   "path": "model-00006-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:ca21ab96f961be889b24268096ba1332bc23f2eca572cb41b005e5fb1dab4baa",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00006-of-00141.safetensors"
+  },
+  {
+   "path": "model-00007-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:b59f3f0ece81580dc97850c6ca71df25726422198e94735158bf9d8d217a9711",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00007-of-00141.safetensors"
+  },
+  {
+   "path": "model-00008-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:20e7735cad57d56f37aac8c9fba33fefcee74a03b68f9da62783f22a98335838",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00008-of-00141.safetensors"
+  },
+  {
+   "path": "model-00009-of-00141.safetensors",
+   "size": 6222111544,
+   "address": "sha256:d23dc9b52683b30a744bb75ef79501238758234be5207a2fa2ef5815bd243de3",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00009-of-00141.safetensors"
+  },
+  {
+   "path": "model-00010-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:65362996a9ccc54347b409f9ddd3db6961b0270ac7f4bbd08aba0e236c96c035",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00010-of-00141.safetensors"
+  },
+  {
+   "path": "model-00011-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:f7f1f8e4abfa40b237a3ab16f98d6d8590d30fa91859cfa48b95f7022adff5df",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00011-of-00141.safetensors"
+  },
+  {
+   "path": "model-00012-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:b60ebfaad37762ec05e520504a75396ffa7b4950ba538d0bba52b6fea6b6d818",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00012-of-00141.safetensors"
+  },
+  {
+   "path": "model-00013-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:622a72debb455d013bb2989ca9cada059b9434f9c261b52129528634c45ab4f0",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00013-of-00141.safetensors"
+  },
+  {
+   "path": "model-00014-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:a065bb626fc089a36181af68bb4386a74616b08c913b6d3340ead2ca09eaf552",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00014-of-00141.safetensors"
+  },
+  {
+   "path": "model-00015-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:971a2e2c3c7fc0035d1e9f545111475def6f92e93c0b60cb9ae0b3c8a4cb1776",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00015-of-00141.safetensors"
+  },
+  {
+   "path": "model-00016-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:1f7ec9b5128cbf3b521dd41cc5967de2c4f1ffdf590159933b5da9935b89a419",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00016-of-00141.safetensors"
+  },
+  {
+   "path": "model-00017-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:e23da8d2dcbe858efcdf50edae1d6c6e2ceebd36d7f0255b746557446a3a6d03",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00017-of-00141.safetensors"
+  },
+  {
+   "path": "model-00018-of-00141.safetensors",
+   "size": 5633597576,
+   "address": "sha256:8c763d95a7ea97f3e56811117442204161d097a42d9fac3f846651e7fa617121",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00018-of-00141.safetensors"
+  },
+  {
+   "path": "model-00019-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:afef47377cc4b23e05d027cee8ffcc3f04f524a7bb8c9e807eba4c59c3c007ec",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00019-of-00141.safetensors"
+  },
+  {
+   "path": "model-00020-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:df29d5917f58ab49e360a5df1bca7461df318b3e3505d9c56801c4ac824deac1",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00020-of-00141.safetensors"
+  },
+  {
+   "path": "model-00021-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:3506557973db211922745c368bba5663406811a87922aeb9c37882dd74aa2c94",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00021-of-00141.safetensors"
+  },
+  {
+   "path": "model-00022-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:ed88acd3984cc89059d263a9bdef5e65febbfe92a486fa48694154b3db365311",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00022-of-00141.safetensors"
+  },
+  {
+   "path": "model-00023-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:d55867a7f26fae13631e6bea385cd697050624a4a670ea1288dfe812a89177a2",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00023-of-00141.safetensors"
+  },
+  {
+   "path": "model-00024-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:479e81136b86c4ae16f19befaa072ea07e9626235b988ef4c148a62895e8aa27",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00024-of-00141.safetensors"
+  },
+  {
+   "path": "model-00025-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:2f45c84719a329fd1940f36cf9a17d54ecd7efa169abb191de8ed5f305f56a48",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00025-of-00141.safetensors"
+  },
+  {
+   "path": "model-00026-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:3b9de53db509de6581a4657355685b46eb3ef910a84190f9a0d59260c98eeabd",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00026-of-00141.safetensors"
+  },
+  {
+   "path": "model-00027-of-00141.safetensors",
+   "size": 6262193728,
+   "address": "sha256:c3aae6c51c3ba3a27c307b8e10e9eb6935e70c65c5116d85404ffe631a39c63d",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00027-of-00141.safetensors"
+  },
+  {
+   "path": "model-00028-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:5f298b9e8f926c68508576c4a87d193ccd06367f75c748c7e761204d18612c54",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00028-of-00141.safetensors"
+  },
+  {
+   "path": "model-00029-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:168907f0b118b3183477bb88d4121361f100e3939e933c816bebc530c452a439",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00029-of-00141.safetensors"
+  },
+  {
+   "path": "model-00030-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:377bbd51356d01397f61f67f1cfd2447507ab93d8992e182af88aa2463ba2373",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00030-of-00141.safetensors"
+  },
+  {
+   "path": "model-00031-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:5b466cf9fea8c724e91bc8da3fa3ed160b20ee6264abd026ef9854e91b49a15a",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00031-of-00141.safetensors"
+  },
+  {
+   "path": "model-00032-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:688a1d0360cc6604ac03e8efe82c44caab8a8fcd51c82e5c984d1ffaea448ed8",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00032-of-00141.safetensors"
+  },
+  {
+   "path": "model-00033-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:708aec78a776146da50d1d85e459558bfcb3fb870a53a379ef6d962067c63c9b",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00033-of-00141.safetensors"
+  },
+  {
+   "path": "model-00034-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:a29551a7a0989345a35d140d4de68068135805ca1ad9af08164d3813192a4d99",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00034-of-00141.safetensors"
+  },
+  {
+   "path": "model-00035-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:752d17b52f9c67f644f60a2539f2fe92dce274dee6df8d060f4c8cbd52b69a6b",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00035-of-00141.safetensors"
+  },
+  {
+   "path": "model-00036-of-00141.safetensors",
+   "size": 5633597648,
+   "address": "sha256:da35e012efa21d99974cb4c086cffd853eb0c3c48ffa79b12609de26f6a9d3c5",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00036-of-00141.safetensors"
+  },
+  {
+   "path": "model-00037-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:c16024c80653c4d1db543492e67b850b821bac5b8c3fe734a2788448c347350b",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00037-of-00141.safetensors"
+  },
+  {
+   "path": "model-00038-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:6724f0bc344894f1171f29f820fa5f19534a0987c50dc537b1414f235cb09906",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00038-of-00141.safetensors"
+  },
+  {
+   "path": "model-00039-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:ef666f26fba6ac0b6ee04a0b23a35be7df4dd3109ee14e4710eda215d95c69fb",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00039-of-00141.safetensors"
+  },
+  {
+   "path": "model-00040-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:d1b0fd3b58fab2f0f23b4315aaa75f69a10ef01b463679acdeb3016814e2d723",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00040-of-00141.safetensors"
+  },
+  {
+   "path": "model-00041-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:3f704bc69d187b66739ef6fa42b9adaa974789a157307236079b059544805fe6",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00041-of-00141.safetensors"
+  },
+  {
+   "path": "model-00042-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:80c74eea8fcabd4076482c704d1d0f56db7467750b9daff7a65120c6e3432b57",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00042-of-00141.safetensors"
+  },
+  {
+   "path": "model-00043-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:3b3cdfcd9248fbbb12b3238783a5b23149ce5043286e99cdd4e3a4761f154c9b",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00043-of-00141.safetensors"
+  },
+  {
+   "path": "model-00044-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:da24a4b612241a0e62dd74d1686c0301ea8f86853ef5055b56c8d4214d3f8714",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00044-of-00141.safetensors"
+  },
+  {
+   "path": "model-00045-of-00141.safetensors",
+   "size": 6262193728,
+   "address": "sha256:7c4acc4d42cbd6469e54104493775929e333db8af27aa01caa7fc693e8c6a7c6",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00045-of-00141.safetensors"
+  },
+  {
+   "path": "model-00046-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:43f95237675aeea43b57f91c0cec7b586dd6bf30bdbd1190a06689346a1c1b4f",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00046-of-00141.safetensors"
+  },
+  {
+   "path": "model-00047-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:79e0a5b1e933a766e8a5d1baf4303aae409852cbd0de8f59b0a3d7df1a2045c6",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00047-of-00141.safetensors"
+  },
+  {
+   "path": "model-00048-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:c6cff67bccbda4de8da6dc79423c60c238ebb832528383d70925bb64547f8f8f",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00048-of-00141.safetensors"
+  },
+  {
+   "path": "model-00049-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:e6ad37cab24b39d7f030bebbda336bd657da6b60d8faebb69cf39996484e19c2",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00049-of-00141.safetensors"
+  },
+  {
+   "path": "model-00050-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:372a9a293c6e64bff4b7b796be0d3d162df6b26793a7746694d3cf1ef76d31ec",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00050-of-00141.safetensors"
+  },
+  {
+   "path": "model-00051-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:218032c75ab2f8b07e36c1573b7852f2e399cf3372e8c5a9950f18b4b4514a78",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00051-of-00141.safetensors"
+  },
+  {
+   "path": "model-00052-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:8e8392ecc7695b9ee6d2ae3be226946ef791e0c0cc71e77238d173c45aad17a5",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00052-of-00141.safetensors"
+  },
+  {
+   "path": "model-00053-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:db7b4d9f9d951c4598a3ab5f45842803a66ca543252b46dd5e12c757f814f710",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00053-of-00141.safetensors"
+  },
+  {
+   "path": "model-00054-of-00141.safetensors",
+   "size": 5643885624,
+   "address": "sha256:8ddb3f0c4cc405d673a759280aebf724fe58b1ae8ab165b7cdb99b45968d00cd",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00054-of-00141.safetensors"
+  },
+  {
+   "path": "model-00055-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:f2973b97dcbcb2454a135d8df663ef985f1443f56c88feda1c306a13dad90389",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00055-of-00141.safetensors"
+  },
+  {
+   "path": "model-00056-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:015ea6f5a8894cb04ad43d28cce11810ec662ec70c346e849e07bc1868e09611",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00056-of-00141.safetensors"
+  },
+  {
+   "path": "model-00057-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:b2c8f926bc01a07cd09bc4ddb29c1794337bfba0549c9fdaa6b051264a77df00",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00057-of-00141.safetensors"
+  },
+  {
+   "path": "model-00058-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:998901e994b9a2592220e5a8ad193b9dab18dad207f57711dea4dafd8d32579f",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00058-of-00141.safetensors"
+  },
+  {
+   "path": "model-00059-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:324eab7676f7fecc04730b0cd5a5479487bd837f55b8d1d8200b181ef2735767",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00059-of-00141.safetensors"
+  },
+  {
+   "path": "model-00060-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:4f6b0ddfdb6f13e7468e554c73dbfaf228429f99a21fef451ff3995c7ee5be6d",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00060-of-00141.safetensors"
+  },
+  {
+   "path": "model-00061-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:36a372dcead66df13d7ca16438917274875910ccaf59a56c9c7b9e06a3a64596",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00061-of-00141.safetensors"
+  },
+  {
+   "path": "model-00062-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:9ec3407d699a60f090f2b1b9c5ad2f588345c80eb6b11409492962a4ab909985",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00062-of-00141.safetensors"
+  },
+  {
+   "path": "model-00063-of-00141.safetensors",
+   "size": 6262193768,
+   "address": "sha256:8715153e3c2f8ef7eee05b98f341b9a43e4b446a9c28ccebfe1556cecebb5a4c",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00063-of-00141.safetensors"
+  },
+  {
+   "path": "model-00064-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:fb996fffbec0fc38e0268a52068376d0a6a6f0d85774904270f63a2fc227f9ae",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00064-of-00141.safetensors"
+  },
+  {
+   "path": "model-00065-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:8a18979c401d22fb990f75c9f01d459ff46b91bb9522c228636eee104943f77f",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00065-of-00141.safetensors"
+  },
+  {
+   "path": "model-00066-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:f3755950b4584951cdc9bddb9087a3eeb2936478baf0d1f0168cfa18d157cff1",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00066-of-00141.safetensors"
+  },
+  {
+   "path": "model-00067-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:a71fd69c45e4788abf331ed8126e3c20e186550a173bc2f048edfd6066c78b3c",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00067-of-00141.safetensors"
+  },
+  {
+   "path": "model-00068-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:1162d722fdc5bbd4812c9c719ff352d3f45689c9260008eaf0fe328cc5da3dbf",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00068-of-00141.safetensors"
+  },
+  {
+   "path": "model-00069-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:6f6b0603a84efda60f68d7cd4cb0307762e70d252313de90e2a024b2e267e399",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00069-of-00141.safetensors"
+  },
+  {
+   "path": "model-00070-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:dd74aff672cedc2f23c521921a1822c8d6a2028a87eb514cc09f699948550ef7",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00070-of-00141.safetensors"
+  },
+  {
+   "path": "model-00071-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:76c58bbee677224a27324390fcdc13a93a9c7be15599a9e69e5bb589900b94af",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00071-of-00141.safetensors"
+  },
+  {
+   "path": "model-00072-of-00141.safetensors",
+   "size": 5633597664,
+   "address": "sha256:617a144ef647a44b6fa7511623cde6a3d2afe99bc618b3d52d5e8fd2282f9b6c",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00072-of-00141.safetensors"
+  },
+  {
+   "path": "model-00073-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:ce7c67b3a50f3b68f33b4b315400bace2f446b3692d9caa0efbe43f72e7cb14a",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00073-of-00141.safetensors"
+  },
+  {
+   "path": "model-00074-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:7e39b5d15ba23cfc9a4751de11a92ad33ba650d7df225eab01287b33f0076a04",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00074-of-00141.safetensors"
+  },
+  {
+   "path": "model-00075-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:76eef4f91fc100c2648da0dddcb147b63b0df1c0eb88096dadea96f7273a37a3",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00075-of-00141.safetensors"
+  },
+  {
+   "path": "model-00076-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:088b4769f34a333bf9775aa24ffc8666f0ce63b78b5e3fccae35ca28cc1ab35f",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00076-of-00141.safetensors"
+  },
+  {
+   "path": "model-00077-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:abc9c2100493fa8f693221eeafff7570756ed40abcfeffb0539e965cac2cb8c1",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00077-of-00141.safetensors"
+  },
+  {
+   "path": "model-00078-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:8f49330c5be9208b72fe4692d8954b1bea760a9be1abc1eb17018ba8233e0967",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00078-of-00141.safetensors"
+  },
+  {
+   "path": "model-00079-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:ce29c0770582ebe7a52e4c2cf9072e9aaffec82fd5eabfd2b278648a0e3a7a4d",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00079-of-00141.safetensors"
+  },
+  {
+   "path": "model-00080-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:f86763e81da5a54fff2b9facc3cb6a1c18a798761a0b560c0004276987cf301e",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00080-of-00141.safetensors"
+  },
+  {
+   "path": "model-00081-of-00141.safetensors",
+   "size": 6262193728,
+   "address": "sha256:05444f714762e52f20248c6bc5e88d6dce84ead0acdcf4d9ac163b40344f37a6",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00081-of-00141.safetensors"
+  },
+  {
+   "path": "model-00082-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:4ed158e3880e736da785c5cdd19b7857095a8d634799a3c38a48696ac998edd1",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00082-of-00141.safetensors"
+  },
+  {
+   "path": "model-00083-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:ecf55cfe45cc6bf49622184c6524f0f65abea197439eb875cc6c28b5e24dc10f",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00083-of-00141.safetensors"
+  },
+  {
+   "path": "model-00084-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:23b1488db65a0cf409c56b4d10739bac3eb7decb1afeb0f027f73b093ff329c7",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00084-of-00141.safetensors"
+  },
+  {
+   "path": "model-00085-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:b6437fc891817cf4be6f9b38741537fe35e9dbab6577681080ce6b8e6f408ff7",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00085-of-00141.safetensors"
+  },
+  {
+   "path": "model-00086-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:c991c91de01cf4a3e540e308992fb765cb20bf578ea190cbd636e9baa70b74b9",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00086-of-00141.safetensors"
+  },
+  {
+   "path": "model-00087-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:e6aa761fc450a429a2bc63a8cdd58b6059ded17445e53d096e3ae04f8f9c64b0",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00087-of-00141.safetensors"
+  },
+  {
+   "path": "model-00088-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:cadd8b7b093168e520efb344ae3ad205ecd83691d8c3f08743869aaaba8697fd",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00088-of-00141.safetensors"
+  },
+  {
+   "path": "model-00089-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:0da67ce984f4bed3391031d8cf62c1dc6326be2feeada4c00921b077aba16e99",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00089-of-00141.safetensors"
+  },
+  {
+   "path": "model-00090-of-00141.safetensors",
+   "size": 5633597648,
+   "address": "sha256:1af2345af564102dc39f60eea91cf2838065fd58b4c0544be2add3173139b8b5",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00090-of-00141.safetensors"
+  },
+  {
+   "path": "model-00091-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:238459f05132e27605a1fa99c22d91e66cd9ed70c2049026a7410ca493bcd67d",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00091-of-00141.safetensors"
+  },
+  {
+   "path": "model-00092-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:5ccb8a4e0a263bc5d542749b23bd9781beeca11d0a329c97d80c0e4e1e05b1dd",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00092-of-00141.safetensors"
+  },
+  {
+   "path": "model-00093-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:299fa273e53e7e4e80f1105c6c60cef08dab19639bbc6de8b0b81545638e2618",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00093-of-00141.safetensors"
+  },
+  {
+   "path": "model-00094-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:1931af161d69ff701f7a6affb1cc824047b2b96d0b36378fc27a68c31eb4e479",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00094-of-00141.safetensors"
+  },
+  {
+   "path": "model-00095-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:f72507f4ab9ca161930f673a7cf34a251d6e7f3b1eb8e09dd63e5414ab9027e5",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00095-of-00141.safetensors"
+  },
+  {
+   "path": "model-00096-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:31b5a81100d85ae8ba9aaa8f57c8da7bf28a18be09dff626e1faf375bcecde1f",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00096-of-00141.safetensors"
+  },
+  {
+   "path": "model-00097-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:a63623f443ef0eae89151b0eaac4b862bb4d87dace022aa7c8d8ac56dab09bca",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00097-of-00141.safetensors"
+  },
+  {
+   "path": "model-00098-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:f147c15d38016ced61001a7ed6090c711dfc2eccc40b2b44d650a70f6aa299d3",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00098-of-00141.safetensors"
+  },
+  {
+   "path": "model-00099-of-00141.safetensors",
+   "size": 6145489304,
+   "address": "sha256:1f737f24bcacf8a2c38a6ab411f67da3d4b62f43334f3dd2a63ab465e48a62c3",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00099-of-00141.safetensors"
+  },
+  {
+   "path": "model-00100-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:558447b3a5ba08320aa291016f8a8aad934872b710a320358d3527f0c44a1224",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00100-of-00141.safetensors"
+  },
+  {
+   "path": "model-00101-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:4c8c4c6dd8dd9871eaf3252a936310201b5bba0c23dc8080caaa5d4f222c12c8",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00101-of-00141.safetensors"
+  },
+  {
+   "path": "model-00102-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:5d43bd2302f6b93f3e9d104a4f20bd5b450799a2ce56a018fd64e4377d62de08",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00102-of-00141.safetensors"
+  },
+  {
+   "path": "model-00103-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:02542a8de5b750203538a1bca331d15339015bfe1e69fab6d2dea91091e3ef55",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00103-of-00141.safetensors"
+  },
+  {
+   "path": "model-00104-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:9e37d7420450b761ef405499ad203125939faf03df7bcb790649d527d815960b",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00104-of-00141.safetensors"
+  },
+  {
+   "path": "model-00105-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:ed88c6e2b41432d1555be6857b86e45677218fda18479afb7a54b26319e90b18",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00105-of-00141.safetensors"
+  },
+  {
+   "path": "model-00106-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:8e4d361063e0014cd2086a0055cd97e26680e2adb22d699d6c2c2f09dc4cddb9",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00106-of-00141.safetensors"
+  },
+  {
+   "path": "model-00107-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:f82b22d6f4a58b10abaa16c5ac0a374eabd71923e0d3302cca73ce73f32ac84e",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00107-of-00141.safetensors"
+  },
+  {
+   "path": "model-00108-of-00141.safetensors",
+   "size": 1717253896,
+   "address": "sha256:65320350c291eab7e8cf65222a4df4b093d939006a0088b555e5ac2a2d22ded2",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00108-of-00141.safetensors"
+  },
+  {
+   "path": "model-00109-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:996216dfc2b57749a6dfa94eb04c10f55f4f7087096dfffbb04323b389892829",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00109-of-00141.safetensors"
+  },
+  {
+   "path": "model-00110-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:555677bbff5138ae7130a5f6d45c056ce9ef3dc1eae636f7c11dd3569ec43b13",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00110-of-00141.safetensors"
+  },
+  {
+   "path": "model-00111-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:1fe8d7d11c9086e5e5e819cf4abc6cd8c68d25491772c5f105bd36ba7778ebba",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00111-of-00141.safetensors"
+  },
+  {
+   "path": "model-00112-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:e32542ebb602d471ef0767d2b6fc1c7be393fdacb346cc1de25235411516e5a9",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00112-of-00141.safetensors"
+  },
+  {
+   "path": "model-00113-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:a5eb2bbdf7f2b6d7d06b5d7dd6c4e9eb6e8167c5c2208601adcc7d72102e6ae8",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00113-of-00141.safetensors"
+  },
+  {
+   "path": "model-00114-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:f4b764d2e4dac401722d0769e674f4389c03e9a10fe1246baa4754700f9ca38d",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00114-of-00141.safetensors"
+  },
+  {
+   "path": "model-00115-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:c1de14de771756281c87523260ef5a1604edaba8f5382dfcee134abaa820c38e",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00115-of-00141.safetensors"
+  },
+  {
+   "path": "model-00116-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:89cdd4d14de6c0084d19518a3b380d0cd3a5c37be56cfff5e03d8e07c499e52a",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00116-of-00141.safetensors"
+  },
+  {
+   "path": "model-00117-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:b48e3c925a934f70741fa9b72ef8fd594b0a505b109d414f8ddffce9982b7448",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00117-of-00141.safetensors"
+  },
+  {
+   "path": "model-00118-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:bb9ee6e8de1c462f29a7c2a350ee0ecacb248b85e79afb0013d570a1392f92cf",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00118-of-00141.safetensors"
+  },
+  {
+   "path": "model-00119-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:f4e3fb92145f1ddcaa0b93442c505b83389e9d06bdf279c3cd3dca634c2e2adf",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00119-of-00141.safetensors"
+  },
+  {
+   "path": "model-00120-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:e93a45b02a31055c4e20d139204627d95237316080f8dff5ddeaa48290b8fc89",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00120-of-00141.safetensors"
+  },
+  {
+   "path": "model-00121-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:a5a8b422c73945cd9a4e6f60e7d360016cbec96a36ff2fccfc9a54970bfd9112",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00121-of-00141.safetensors"
+  },
+  {
+   "path": "model-00122-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:2b98483be9e466b075c4c07330f46f0ef5a065540667371d1ae5060413313952",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00122-of-00141.safetensors"
+  },
+  {
+   "path": "model-00123-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:cfc04c84185d50c0f1add3c96ee7a51f0034d5153704e2eaeee6e2c45fe358e3",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00123-of-00141.safetensors"
+  },
+  {
+   "path": "model-00124-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:2f9cc873dbd469f6ca97ac0bca450ab3247719eb3b3a38081b6508e08bcee6e0",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00124-of-00141.safetensors"
+  },
+  {
+   "path": "model-00125-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:bbdb11738406c63ad240e2ca64d859a63c9a2a75960c1b333dd0cec2cb63f808",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00125-of-00141.safetensors"
+  },
+  {
+   "path": "model-00126-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:8fc7bf337d77803363e8a17d1dd321331a32a46b3c121b62087b85bb3b6733dc",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00126-of-00141.safetensors"
+  },
+  {
+   "path": "model-00127-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:370eb8f4a73833d3edaffd06a075e0899e56ec05bbe062e3f470ba46abd345f4",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00127-of-00141.safetensors"
+  },
+  {
+   "path": "model-00128-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:ceb320dc6382318e6b1d7cf667f863a3371af988abbee3890c56c56061c709ae",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00128-of-00141.safetensors"
+  },
+  {
+   "path": "model-00129-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:493edb7121744c3caee2385f22e5e58f996cd015e720bd70bd7810cecd80ab5f",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00129-of-00141.safetensors"
+  },
+  {
+   "path": "model-00130-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:c9ae75b7cff7f49a01539e18e3691e1f4266c032144cd91a871581b4d1b9ebb1",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00130-of-00141.safetensors"
+  },
+  {
+   "path": "model-00131-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:5a5b6b7471599b96d0eaaad8450adc1569e45265b73bafdb9eba80672563bf2d",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00131-of-00141.safetensors"
+  },
+  {
+   "path": "model-00132-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:01429726cfc8c4c2f557e8730266c30e921ec84cdaf6017e1dd3f4f6f615e8b0",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00132-of-00141.safetensors"
+  },
+  {
+   "path": "model-00133-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:de2f85d612529f4c618477050ff3afb048cb77e6491d7d8fe9bbb644058fda5e",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00133-of-00141.safetensors"
+  },
+  {
+   "path": "model-00134-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:98b587ac7dab99a77221d9c3d1f127c49ae7fa79a6eecc685a5e97aec05fd047",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00134-of-00141.safetensors"
+  },
+  {
+   "path": "model-00135-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:56d5b299073d5cc2cad9ad1c5dc2389bedd0cf7339fb86f28861657c1994cd8b",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00135-of-00141.safetensors"
+  },
+  {
+   "path": "model-00136-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:4c16fddb27fba355d866d7a512534423b40cef0b7aa4efd79b0bc58a36ab3688",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00136-of-00141.safetensors"
+  },
+  {
+   "path": "model-00137-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:2b11866f06b161bbe2ee411c5262f3895676df9b148527fc84c9dec750463e0d",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00137-of-00141.safetensors"
+  },
+  {
+   "path": "model-00138-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:30512cd1058b2708473423a0e575287c6609cf096fa7432c81c1e701a592037d",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00138-of-00141.safetensors"
+  },
+  {
+   "path": "model-00139-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:2d156e7d314cea84756d8e2d48f0f657f62e08c2bb3c3939e503c9f5d1f1831a",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00139-of-00141.safetensors"
+  },
+  {
+   "path": "model-00140-of-00141.safetensors",
+   "size": 320007328,
+   "address": "sha256:0d2e18e2d8e02660711656308163bcd47fa9ad9404a2dc7b1ef0cec4db964a57",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model-00140-of-00141.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 150085,
+   "hub_etag": "gitsha1:457ec7039cdab5f068945cf53dc61b990940bd2c",
+   "address": "sha256:7ee2142fa88230964f06bb75dcf380e5ac212237bd047f81d55b5b9c83b321df",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/model.safetensors.index.json"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 476,
+   "hub_etag": "gitsha1:5193406987c561d139035b002868f738fa857545",
+   "address": "sha256:87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/preprocessor_config.json"
+  },
+  {
+   "path": "processing_qwen4.py",
+   "size": 31336,
+   "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
+   "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/processing_qwen4.py"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 132,
+   "hub_etag": "gitsha1:dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+   "address": "sha256:7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/processor_config.json"
+  },
+  {
+   "path": "qwen4_detector.py",
+   "size": 7781,
+   "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+   "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/qwen4_detector.py"
+  },
+  {
+   "path": "tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/tiktoken.model"
+  },
+  {
+   "path": "tokenization_qwen4.py",
+   "size": 14766,
+   "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+   "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/tokenization_qwen4.py"
+  },
+  {
+   "path": "tokenizer-compat/chat_template.jinja",
+   "size": 11899,
+   "hub_etag": "gitsha1:8c5cbf1bed71c5848d0713cb95417791526f1491",
+   "address": "sha256:f17820a8b73d39297bb9a6e22eb7bb5cdbaa9c9aff9e79866c01a46625dcc95f",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/tokenizer-compat/chat_template.jinja"
+  },
+  {
+   "path": "tokenizer-compat/merges.txt",
+   "size": 3600846,
+   "hub_etag": "gitsha1:082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+   "address": "sha256:c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/tokenizer-compat/merges.txt"
+  },
+  {
+   "path": "tokenizer-compat/tokenizer.json",
+   "size": 13305274,
+   "address": "sha256:acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+   "weights": true,
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/tokenizer-compat/tokenizer.json"
+  },
+  {
+   "path": "tokenizer-compat/tokenizer_config.json",
+   "size": 8645,
+   "hub_etag": "gitsha1:3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca",
+   "address": "sha256:316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/tokenizer-compat/tokenizer_config.json"
+  },
+  {
+   "path": "tokenizer-compat/vocab.json",
+   "size": 6970804,
+   "hub_etag": "gitsha1:c36b3f76fb349636411f482a284d25df1bf7fdd1",
+   "address": "sha256:af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/tokenizer-compat/vocab.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/tokenizer_config.json"
+  },
+  {
+   "path": "video_preprocessor_config.json",
+   "size": 471,
+   "hub_etag": "gitsha1:99c30fc9460d75518770fbbb0f3804d77f671896",
+   "address": "sha256:c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/resolve/f24ab44072b4ab86b52c4c4ea2d2571aaf64b403/video_preprocessor_config.json"
+  }
+ ]
+}

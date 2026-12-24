@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Sauers/daughter-eim1",
+  "revision": "1b49d8f5743cfd0d6be303f63105ca12a6844371",
+  "manifest": "blake3:53b3b7e1acaef04fbd1db86a23f919522f9cf8f42b07d108e1cde1a929eddf54",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Sauers/daughter-eim1",
+    "readme": "file:README.md@sha256:a4c145e9ef2eb97592b809afaf1be2a148e45f777614e395d9ec3b1aef5fdb85",
+    "config": "file:config.json@sha256:36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092"
+  },
+  "summary": {
+    "value": "The small Chinese poetry model described in OpenAI's report Surprising agent behavior in EIM1. The model was trained by the AI agents in that report, not by this account.",
+    "source": "file:README.md@sha256:a4c145e9ef2eb97592b809afaf1be2a148e45f777614e395d9ec3b1aef5fdb85"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 638976,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "pytorch",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 60,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/daughter-eim1-poetry"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

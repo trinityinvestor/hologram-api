@@ -4,7 +4,7 @@
   "revision": "fb4aa7877e13e5fe09ca328713dc1db72a3f93ce",
   "manifest": "blake3:e09e963adf1c09a9e2ae166fa9da127b1a0517991d9de7afec936c21486043a4",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/ibm-granite/granite-switch-4.1-8b",
     "readme": "file:README.md@sha256:359a44a3a003c5ab0257b8b939fcdd04bc026517be29e2a231f657740efa580a",
@@ -32,7 +32,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 8776400896,
+      "value": 9766014976,
       "source": "api:safetensors.total"
     },
     "experts": {
@@ -81,15 +81,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-10-28",
+      "value": "2026-12-18",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 59,
+      "value": 61,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11520,
+      "value": 12614,
       "source": "api:downloadsAllTime"
     }
   },
@@ -134,14 +134,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 5,
+        "Quantized": 7,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 5,
+        "quantized": 7,
         "finetune": 1
       },
       "source": "api:childrenModelCount"

@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "shardiolabs/GLM-5.4-GGUF",
+  "revision": "f454de29e89d310675aac0edbc0a18e380420ff9",
+  "manifest": "blake3:00e0028f2ec378d3983524d88adb59474a09d552b8c9b0909b0c6d15fff92c38",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/shardiolabs/GLM-5.4-GGUF",
+    "readme": "file:README.md@sha256:6f6b2ef24ae5332040fa429f169a9df6e275f0879a770f9b04453761342faf08"
+  },
+  "summary": {
+    "value": "Loop-aware, imatrix-calibrated GGUF quantizations and standalone MTP (Multi-Token Prediction) drafters of zai-org/GLM-5.4 (754B total parameters, 78 physical layers with 28 middle layers blk.26..53 looped 2× → 106 attention and 103 routed MoE passes/token, DSA sparse attention with IndexShare), produced by Shardio…",
+    "source": "file:README.md@sha256:6f6b2ef24ae5332040fa429f169a9df6e275f0879a770f9b04453761342faf08"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 743377032194,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "GLM Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "glm-loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "zai-org/GLM-5.4"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

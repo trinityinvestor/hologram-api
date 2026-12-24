@@ -1,0 +1,104 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AtomicChat/GLM-5.4-GSQ-RCO-GGUF",
+  "revision": "96ebf5c33ea6e22919b36773fefa67a6899b7df6",
+  "manifest": "blake3:7792be93101bf97d41431a21f23cdb830d02f6b964ad4a21a3382cb0868aac47",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AtomicChat/GLM-5.4-GSQ-RCO-GGUF",
+    "readme": "file:README.md@sha256:477ae1c0100b22ead04680af204418999affae2c24f10e80bbbf2a187444ecf7"
+  },
+  "summary": {
+    "value": "On macOS, use shasum -a 256 -c - instead of sha256sum -c -. All five IQ1M files or all six IQ2XXS files must pass.",
+    "source": "file:README.md@sha256:477ae1c0100b22ead04680af204418999affae2c24f10e80bbbf2a187444ecf7"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 743377032194,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "GLM Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "glm-loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "zai-org/GLM-5.4-BF16"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 30,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

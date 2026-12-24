@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Baekpica/INTELLECT-4-VQ-GGUF",
-  "revision": "6ec8852aa43686843cea264b47344dd4e55c540e",
-  "manifest": "blake3:a0dc586b0c6e6007a8a5657c1403c22338b719332d1ddd2696c3083096b2d6ef",
+  "revision": "39c5fdb9114ef85324c4b75cfda7669689012688",
+  "manifest": "blake3:331bdd6c6b498416fbb6a9b3891bff13b096f1a0168048f8d1c0be5d02a05263",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/Baekpica/INTELLECT-4-VQ-GGUF",
-    "readme": "file:README.md@sha256:8c4d270037ba2c924382b11618ce01edcae0216e4d5b3f4654f1b4abab2fbc4b"
+    "readme": "file:README.md@sha256:c9f42f3b93c5e5c6075ecef5919f4223536c22ace90f5fc46ace72c027ea78dd"
   },
   "summary": {
-    "value": "Prime Intellect's 284B-A13B INTELLECT-4, a reasoning model post-trained from DeepSeek-V4-Flash-Base for long agentic work, sized for one 128 GB DGX Spark.",
-    "source": "file:README.md@sha256:8c4d270037ba2c924382b11618ce01edcae0216e4d5b3f4654f1b4abab2fbc4b"
+    "value": "Prime Intellect's 284B-A13B INTELLECT-4, a reasoning model post-trained from DeepSeek-V4-Flash-Base for long agentic work, in 99.9 GB for one 128 GB DGX Spark. On held-out reasoning, answers and tool calls, the converted experts keep the original's most likely next token 94.8% of the time (KL 0.022).",
+    "source": "file:README.md@sha256:c9f42f3b93c5e5c6075ecef5919f4223536c22ace90f5fc46ace72c027ea78dd"
   },
   "glance": {
     "task": {
@@ -29,6 +29,26 @@
         "text"
       ],
       "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 284334567511,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
     },
     "license": {
       "value": {
@@ -59,11 +79,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 0,
+      "value": 2,
       "source": "api:likes"
     },
     "downloads_all_time": {

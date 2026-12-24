@@ -4,7 +4,7 @@
   "revision": "e3042e5f03c61d012b1574a0956bb03b16f464fc",
   "manifest": "blake3:4828b0bc73e5b329c5825a8f3265f86bbe86d017560024eb029c69c5e7db4ceb",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Ling-3.2-flash",
     "readme": "file:README.md@sha256:17f1c36d83972601bf457ba53f3ea2db2253bf3f53cc9138b28484bd5c6848c5",
@@ -61,15 +61,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-08",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 339,
+      "value": 314,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5780,
+      "value": 8563,
       "source": "api:downloadsAllTime"
     }
   },
@@ -166,7 +166,8 @@
       "value": {
         "Adapter": 1,
         "Quantized": 20,
-        "Fine tuned": 5
+        "drafter": 1,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
@@ -174,7 +175,8 @@
       "value": {
         "adapter": 1,
         "quantized": 20,
-        "finetune": 5
+        "drafter": 1,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }

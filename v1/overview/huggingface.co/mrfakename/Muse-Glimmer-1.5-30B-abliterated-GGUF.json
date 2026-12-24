@@ -1,0 +1,85 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mrfakename/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+  "revision": "765cb7ae2727d12af19b7b1ab97ff3bab1cf8e64",
+  "manifest": "blake3:7df1f45d86fb79d04b56e7f28af4bf00127094e047bd2ba449d199cd7779bcfb",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mrfakename/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+    "readme": "file:README.md@sha256:9b05d8d6c8cad2b3eaeeff88f518afb57ec706a85561d11f8d1d9171ceb52ac1"
+  },
+  "summary": {
+    "value": "Huge thanks to Hugging Face for generously sponsoring the compute used to abliterate these models! This was done on HF Jobs, which makes it incredibly easy to run tasks such as these :)",
+    "source": "file:README.md@sha256:9b05d8d6c8cad2b3eaeeff88f518afb57ec706a85561d11f8d1d9171ceb52ac1"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 3887104,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "mrfakename/Muse-Glimmer-1.5-30B-abliterated"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 199033,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

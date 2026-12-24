@@ -1,0 +1,109 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Xylolabs/GLM-5.4-GGUF",
+  "revision": "41be7be2f3c0ea55c90de057e90f6100f6235480",
+  "manifest": "blake3:61e1021f3394127627c73303ecc1a92f17e57156a7de65d5e5a0f7f0dbd6a40f",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Xylolabs/GLM-5.4-GGUF",
+    "readme": "file:README.md@sha256:3f38b1b6051348337b1c5afc620cdc637214aafda07b44e1c0fa1459159228b1"
+  },
+  "summary": {
+    "value": "Z.ai's GLM-5.4 has 754 billion parameters and runs 28 of its 78 layers twice per token. These files for llama.cpp were quantized from its BF16 weights (revision a546af7b52).",
+    "source": "file:README.md@sha256:3f38b1b6051348337b1c5afc620cdc637214aafda07b44e1c0fa1459159228b1"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 743377032194,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "GLM Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "glm-loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "zai-org/GLM-5.4-BF16"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2602.15763",
+        "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+        "first_author": "GLM-5 Team",
+        "authors": 186,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

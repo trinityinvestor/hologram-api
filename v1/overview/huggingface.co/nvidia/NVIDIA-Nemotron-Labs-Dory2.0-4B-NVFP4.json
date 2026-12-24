@@ -1,0 +1,147 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+  "revision": "f022d0a377748caa0442ee6b008d2b7f1113a7d2",
+  "manifest": "blake3:d2138177a8e55b6944517c3e35f7ff5759e7951c379faba31316a351c6d4ed9d",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+    "readme": "file:README.md@sha256:021ce8c7b8d6681d086aa848a9aafb7a86ccc651dd77fc9ddb2a9840452260f6",
+    "config": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d"
+  },
+  "summary": {
+    "value": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4 is a 4B-parameter looped language model developed by NVIDIA.",
+    "source": "file:README.md@sha256:021ce8c7b8d6681d086aa848a9aafb7a86ccc651dd77fc9ddb2a9840452260f6"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 3055869248,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP8 43%, UINT8 42%, BF16 15%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 32,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 339,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 52,
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 3072,
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#hidden_size"
+    },
+    "heads": {
+      "value": 24,
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 131072,
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2610.12582",
+        "title": "One Model to Loop Them All: Elastic Latent Recurrence for Language Models",
+        "first_author": "Faisal Ladhak",
+        "authors": 6,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "nvidia/nemotron-post-training-v3",
+      "nvidia/nemotron-pre-training-datasets"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

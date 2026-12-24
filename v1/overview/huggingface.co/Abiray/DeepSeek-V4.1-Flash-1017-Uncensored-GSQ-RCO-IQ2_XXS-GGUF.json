@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF",
-  "revision": "7cd42ba35d96db00d89feef3582a6e63214a56be",
-  "manifest": "blake3:16fc5a8ad2931138f1d2da356a4c160e9216d8333d23833f92763e88fc9e354a",
+  "revision": "6af3f25653d06e84399c5430ddbf887f99b51d8e",
+  "manifest": "blake3:c7c067c9a4e9a5648d34607861ee1b8490a63b05458479a4f32bf6ee2a97c91f",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF",
-    "readme": "file:README.md@sha256:e4e6f2b49da99244cb34c7f48a36ea7d249125856db1f23a605ecbdd8bc46ba7"
+    "readme": "file:README.md@sha256:e481d42d9030529e624917894869ffc96edd08cae001218aaf9a2e5960a1f297"
   },
   "summary": {
     "value": "This repository provides a standalone, weight-baked abliterated (uncensored) GGUF build of ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF (IQ2XXS).",
-    "source": "file:README.md@sha256:e4e6f2b49da99244cb34c7f48a36ea7d249125856db1f23a605ecbdd8bc46ba7"
+    "source": "file:README.md@sha256:e481d42d9030529e624917894869ffc96edd08cae001218aaf9a2e5960a1f297"
   },
   "glance": {
     "task": {
@@ -29,14 +29,6 @@
         "text"
       ],
       "source": "derived:pipeline_tag"
-    },
-    "parameters": {
-      "value": 196613849600,
-      "source": "api:gguf.total"
-    },
-    "format": {
-      "value": "GGUF",
-      "source": "api:safetensors|gguf"
     },
     "license": {
       "value": {
@@ -61,15 +53,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-10-31",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 159,
+      "value": 160,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 892914,
+      "value": 932447,
       "source": "api:downloadsAllTime"
     }
   },

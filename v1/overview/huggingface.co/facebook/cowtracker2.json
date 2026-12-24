@@ -1,0 +1,76 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "facebook/cowtracker2",
+  "revision": "ba58b873b63bee1ef8193b691232389fb743c4ba",
+  "manifest": "blake3:db1b15ae69491ac169f2ed46876fb3b610b89d06a2a5f44e9b0e829ceb9e8fb8",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/facebook/cowtracker2",
+    "readme": "file:README.md@sha256:55ccddf2c4773d868a870fc16bd340067495be43d0f94ca1989cfe2c6fc0aacc"
+  },
+  "summary": {
+    "value": "CoWTracker2 tracks any set of query points through a video, forward and backward from any frame, at their exact sub-pixel positions. For every point and frame it predicts the 2D position, visibility, confidence, and the motion state: whether the point has moved in the 3D world since the query frame.",
+    "source": "file:README.md@sha256:55ccddf2c4773d868a870fc16bd340067495be43d0f94ca1989cfe2c6fc0aacc"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 29,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.37752",
+        "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
+        "first_author": "Zihang Lai",
+        "authors": 3,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "facebook/cowtracker2"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

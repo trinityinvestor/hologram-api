@@ -4,7 +4,7 @@
   "revision": "3fd38d6f911f669452215168e4f97811acee70f7",
   "manifest": "blake3:aac44f0d9d5c5684d4d0d5bd03bc968aea5cd2bc2b60d3aa1fd4bc311e3c05a3",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/fishaudio/realtime1-mini-atd",
     "readme": "file:README.md@sha256:cfe934c28c9a2699badddab896c2a1508b29f15db82421358a4bd5c6e12ada81",
@@ -99,11 +99,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 121,
+      "value": 347,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1209,
+      "value": 2776,
       "source": "api:downloadsAllTime"
     }
   },
@@ -141,14 +141,14 @@
     "children": {
       "value": {
         "Quantized": 2,
-        "Fine tuned": 1
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 2,
-        "finetune": 1
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
@@ -173,9 +173,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "hysts-webrtc/talk-to-realtime1-mini",
+        "WeReCooking/realtime1-mini-thinker-webgpu"
       ]
     },
     "source": "api:spaces"

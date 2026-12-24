@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "goldhub/YuE2-RS-FTW-4.6B_v2",
-  "revision": "4f1bfe0d4ba892cef4d6e90affce45db2c0dc398",
-  "manifest": "blake3:1c41677873d1950542620b265f21dd1eed048a2ac48044e3068c2e693624306a",
+  "revision": "e83aaaa23bacc1a7b35aa727f97577aebc45cb89",
+  "manifest": "blake3:48fcc14a8592793c210ca9430ed59e6f05ae597a06abc9103b7fd5114666a974",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/goldhub/YuE2-RS-FTW-4.6B_v2",
-    "readme": "file:README.md@sha256:85b62ac950abea762e80a994443e2cd203f57a5265a00e52ea9c4d211baf2828",
+    "readme": "file:README.md@sha256:43bd5b711d4f0452fa2066a411f0c9694626fe05e5050ba3942ef767f2bbee1b",
     "config": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716"
   },
   "summary": {
     "value": "v2 · 13 December 2026. The same 38-layer, 4.64 B-parameter model as v1, trained further and chosen by ear: the finalist of our training run P2.2 v2 (10 December 2026), picked over the twenty songs of the Ring.",
-    "source": "file:README.md@sha256:85b62ac950abea762e80a994443e2cd203f57a5265a00e52ea9c4d211baf2828"
+    "source": "file:README.md@sha256:43bd5b711d4f0452fa2066a411f0c9694626fe05e5050ba3942ef767f2bbee1b"
   },
   "glance": {
     "task": {
@@ -92,15 +92,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 31,
+      "value": 38,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 16167,
+      "value": 21158,
       "source": "api:downloadsAllTime"
     }
   },
@@ -140,9 +140,10 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "goldhub/YuE2-RS-FTW-4.6B-Ring",
+        "eustlb/text-to-audio-models-on-the-hub",
         "goldhub/YuE2-RS-FTW-4.6B-Studio"
       ]
     },

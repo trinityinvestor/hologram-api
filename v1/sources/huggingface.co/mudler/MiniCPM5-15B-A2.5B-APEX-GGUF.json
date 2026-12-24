@@ -2,7 +2,7 @@
   "name": "mudler/MiniCPM5-15B-A2.5B-APEX-GGUF",
   "manifest": "blake3:6565c7ebd42e235db5bc94a43587805273f713074f6ed1ac959c5eda23a4a402",
   "revision": "b958ebf572fc7beec8e5a8b716629089ced85ae4",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,17 @@
       "page": "https://modelscope.cn/models/mudler/MiniCPM5-15B-A2.5B-APEX-GGUF",
       "resolve": "https://modelscope.cn/models/mudler/MiniCPM5-15B-A2.5B-APEX-GGUF/resolve/master/",
       "files": 10,
-      "identical": 9,
+      "identical": 3,
       "weights": 8,
-      "weights_identical": 8,
+      "weights_identical": 3,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "MiniCPM5-15B-A2.5B-APEX-I-Balanced.gguf",
+        "MiniCPM5-15B-A2.5B-APEX-I-Compact.gguf",
+        "MiniCPM5-15B-A2.5B-APEX-I-Mini.gguf",
+        "MiniCPM5-15B-A2.5B-APEX-I-Nano.gguf",
+        "MiniCPM5-15B-A2.5B-APEX-I-Quality.gguf",
+        "README.md"
       ]
     }
   ]

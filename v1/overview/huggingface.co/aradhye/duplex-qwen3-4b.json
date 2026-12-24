@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "aradhye/duplex-qwen3-4b",
+  "revision": "debbe9e3828860dd3eb45b381822976ae3cad58f",
+  "manifest": "blake3:a1df6f996efca461637563d895ebad8eea376bb249e36361dc70c24c05229bf2",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/aradhye/duplex-qwen3-4b",
+    "readme": "file:README.md@sha256:5b6da7318e544981179902c9fb6155ef149184126caf630cd7fa0bdcc3c46ec4",
+    "config": "file:config.json@sha256:dc2dd1c3deae274d957609f61b59fc7b6ac3abceb488059a9eccc102b4bb83e5"
+  },
+  "summary": {
+    "value": "Duplex-Qwen3-4B is built from Qwen/Qwen3-4B-Instruct-2507 and runs on an 80 ms clock. In every frame it reads one token from the other speaker, whose words arrive as they are heard, and writes one token of its own, either a word piece or silence.",
+    "source": "file:README.md@sha256:5b6da7318e544981179902c9fb6155ef149184126caf630cd7fa0bdcc3c46ec4"
+  },
+  "glance": {
+    "library": {
+      "value": "peft",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Qwen/Qwen3-4B-Instruct-2507"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-14",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "aradhye/duplex-conversations",
+      "aradhye/duplex-frames"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

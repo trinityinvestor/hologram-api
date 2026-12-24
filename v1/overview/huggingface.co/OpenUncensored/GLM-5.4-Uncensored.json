@@ -1,0 +1,176 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OpenUncensored/GLM-5.4-Uncensored",
+  "revision": "8d1876f7d50a1fd6bc989d3e51c818c6f7ce47e1",
+  "manifest": "blake3:42a09104b546c50b7bb44faa8c5b2ccce8e38e91838ee17131299c2afa5c8efd",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OpenUncensored/GLM-5.4-Uncensored",
+    "readme": "file:README.md@sha256:9888f5c24a1237179512c36242d0ecb44732e186215413be0f915efbac33e482",
+    "config": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f"
+  },
+  "summary": {
+    "value": "Live now on the OpenUncensored API at 200+ tps and same cost as official GLM API",
+    "source": "file:README.md@sha256:9888f5c24a1237179512c36242d0ecb44732e186215413be0f915efbac33e482"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 753985860610,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "GLM Loop",
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#model_type"
+    },
+    "architecture_id": {
+      "value": "glm_loop",
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP8 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "zai-org/GLM-5.4"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 69,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 78,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 6144,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 154880,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "mxfp8",
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "glm_loop_vision",
+      "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSeq2SeqLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

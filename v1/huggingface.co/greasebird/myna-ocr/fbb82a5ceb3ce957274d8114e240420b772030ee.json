@@ -1,0 +1,428 @@
+{
+ "name": "greasebird/myna-ocr",
+ "substrate": "huggingface.co",
+ "revision": "fbb82a5ceb3ce957274d8114e240420b772030ee",
+ "manifest": "blake3:d01aa062602a309654bac6910d08139734fc3eb003d5ca558620e3a78ee61f6a",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 298,
+   "hub_etag": "gitsha1:02939e1c03d379f78854841a6ef3591446d132dd",
+   "address": "sha256:a6b2b71345e75f4d380502a29840e9d107600e7df21523b7fa9f405ed40b7a50",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/.gitattributes"
+  },
+  {
+   "path": "DATA.md",
+   "size": 6961,
+   "hub_etag": "gitsha1:db11d34451501706860ea84adf6d81380324e96c",
+   "address": "sha256:912351c937848fb5891485267137823b68840826ba33f8c101dd81855d111f56",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/DATA.md"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 2360,
+   "hub_etag": "gitsha1:c031ebd07c96b0a21ec4c2b2db920f00d8351f26",
+   "address": "sha256:34c36b82a93434b672ff6f11fd12e75c85dd8f2fc9479353a2cb28748e51807e",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 9970,
+   "hub_etag": "gitsha1:e2ea138de4983a0022b1df2a2cf2def27644b0f5",
+   "address": "sha256:c24e994cd8c930fa977b08d0dc75c90496592089b32ac8f586eb111676fef492",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/README.md"
+  },
+  {
+   "path": "assets/accuracy_vs_size_dark.png",
+   "size": 121560,
+   "address": "sha256:303c64ee51d856b67a61d65f7d4ec0d6aefa1011c05fc8f2a520ae588cb1a65c",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/assets/accuracy_vs_size_dark.png"
+  },
+  {
+   "path": "assets/accuracy_vs_size_light.png",
+   "size": 123615,
+   "address": "sha256:482150cb85a07b66a348162b898a097a04395a35ff0ff52106e022b935567b3a",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/assets/accuracy_vs_size_light.png"
+  },
+  {
+   "path": "assets/benchmarks_dark.png",
+   "size": 95091,
+   "address": "sha256:a6be3c9a8e0958cbd8417eb9339f1cc70e656a4d33e97717d0f0b87c764a7a13",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/assets/benchmarks_dark.png"
+  },
+  {
+   "path": "assets/benchmarks_light.png",
+   "size": 95931,
+   "address": "sha256:b612291a91e80d991ca6f3b80eb04268c0313a51c386c9aa6fede0b02db59c17",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/assets/benchmarks_light.png"
+  },
+  {
+   "path": "assets/myna_hero.gif",
+   "size": 3818551,
+   "address": "sha256:9e1c00c5b94a58589efc316c8d4c669fc47619e66218d6e1e51c23427ba729dd",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/assets/myna_hero.gif"
+  },
+  {
+   "path": "assets/size_dark.png",
+   "size": 81545,
+   "address": "sha256:70a6bfa03304512591829506fe6212c8463ffe416a9fefa6cebf0c0b5c6295c2",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/assets/size_dark.png"
+  },
+  {
+   "path": "assets/size_light.png",
+   "size": 82948,
+   "address": "sha256:5c14f0b6c88d54dbaa306dbbba9a97ff32897a3acf399ee41608f777122156f1",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/assets/size_light.png"
+  },
+  {
+   "path": "assets/speed_dark.png",
+   "size": 100908,
+   "address": "sha256:7414b4db86184731ccc1aa9eccba7aec0c62e32e8712501d31e93b39d5745b69",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/assets/speed_dark.png"
+  },
+  {
+   "path": "assets/speed_light.png",
+   "size": 102221,
+   "address": "sha256:e1e21dab371478228b29ea6abb24b975da95dda519495017bea2187c8a50831a",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/assets/speed_light.png"
+  },
+  {
+   "path": "charlm_C.npz",
+   "size": 5969258,
+   "address": "sha256:d702d03fd1a6699ad5965be4e4f468e40062a597d8bc3c07f52bb16018b1c3a5",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/charlm_C.npz"
+  },
+  {
+   "path": "config.json",
+   "size": 253,
+   "hub_etag": "gitsha1:251f7f216e574fb575a241f2510bd79e8fadec66",
+   "address": "sha256:75f4ad4d8d8001d1b2452b56066c45aaa86e10c69c4f6ae57c7d5d4893e0183c",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/config.json"
+  },
+  {
+   "path": "det.onnx",
+   "size": 289667,
+   "address": "sha256:2eb4cbd4a7e4bc1b084e5f247663270d04b72d07f2a62f3aa2e175866f5e136a",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/det.onnx"
+  },
+  {
+   "path": "formdet.onnx",
+   "size": 2233605,
+   "address": "sha256:28a60f3dad939480de1468ce7b0666e1e8c8c57c2b005ef8160b42da1e362521",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/formdet.onnx"
+  },
+  {
+   "path": "glyphtree.json",
+   "size": 11743,
+   "hub_etag": "gitsha1:871e1ad08ba4bd48598b93af81c34c8937b362e3",
+   "address": "sha256:d57a10f05a39c982e52f59653d54426d916793b7ce5d31342a07dd3d79d031b0",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/glyphtree.json"
+  },
+  {
+   "path": "glyphtree_mt.onnx",
+   "size": 2579583,
+   "address": "sha256:b764f74ced6f22766199e39554c296081755a025c8cc9fdc6479e341f1fb56a4",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/glyphtree_mt.onnx"
+  },
+  {
+   "path": "glyphtree_scan.json",
+   "size": 11743,
+   "hub_etag": "gitsha1:bdaaa31aae7ba791b23e22153c0135eda5e320e2",
+   "address": "sha256:e085933316e7ac9f29e1dd33e9821d40a644df8e15b14581a8b4417b49c46a5f",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/glyphtree_scan.json"
+  },
+  {
+   "path": "inl_gate.npz",
+   "size": 1792,
+   "address": "sha256:6bd4bd35f35bfea8e014386e20a84ea84f4333ba8bc8df8c874893ef76ff8f7b",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/inl_gate.npz"
+  },
+  {
+   "path": "lexicon_L.lx.common150000.flags.npy",
+   "size": 609160,
+   "address": "sha256:cbe0f83739d4bc9a857312f369b4d5d30a5616146dcd93ca27b54ce3847f8c5f",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/lexicon_L.lx.common150000.flags.npy"
+  },
+  {
+   "path": "lexicon_L.lx.common150000.marisa",
+   "size": 1180256,
+   "address": "sha256:07b133aced2c61862a6315074009343c9a719a2597b6c6d1b53c230c7e82a39c",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/lexicon_L.lx.common150000.marisa"
+  },
+  {
+   "path": "lexicon_L.lx.marisa",
+   "size": 1928464,
+   "address": "sha256:f33c9c5a68b52991f61c78b56e4e86f32f8cac9c30498ecdcb37e1d6fa59d1c0",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/lexicon_L.lx.marisa"
+  },
+  {
+   "path": "lexicon_L.lx.words.fc16.npz",
+   "size": 3558448,
+   "address": "sha256:5dd6faee70030cae6efaee7846bd91644fc9e9300a0e94f160d06558f6e530ea",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/lexicon_L.lx.words.fc16.npz"
+  },
+  {
+   "path": "lexicon_W.marisa",
+   "size": 3251264,
+   "address": "sha256:e6b5ab2bee6daa697909d8ebe30ae939747d4542a39e12ba6833b38ce01a1649",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/lexicon_W.marisa"
+  },
+  {
+   "path": "lexicon_W.words.fc16.npz",
+   "size": 7447864,
+   "address": "sha256:5fa1df0e98ec3eda38e6056ac93fd46d9aa5a2c97085126e31144b3a4c906e76",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/lexicon_W.words.fc16.npz"
+  },
+  {
+   "path": "math_cmds.json",
+   "size": 7678,
+   "hub_etag": "gitsha1:c49abd8a0db5b14a29c1f0cb17cbde5089402f40",
+   "address": "sha256:3fcb5bcbb033c6d3a9673af97e97ec575988877ae8ea4ba98f228a3642d39557",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/math_cmds.json"
+  },
+  {
+   "path": "mathdec.onnx",
+   "size": 2174638,
+   "address": "sha256:4ea0cde29dc83f463ee1455c846f601dc257c954319cf327deed8f9e21d28929",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/mathdec.onnx"
+  },
+  {
+   "path": "mathdet.json",
+   "size": 9964,
+   "hub_etag": "gitsha1:f2a53e8cf3bb7fa2cc79b2c100611a0a6521581a",
+   "address": "sha256:3471dd471e31a4404928c24f00f894e59a499c2d8129485d8f9f277c654bd6b5",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/mathdet.json"
+  },
+  {
+   "path": "mathenc.onnx",
+   "size": 1772988,
+   "address": "sha256:a5dedf384d115ab971671a121cf2fa1583bb44a0535f86f9457067abaf9a390b",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/mathenc.onnx"
+  },
+  {
+   "path": "mathv1.json",
+   "size": 8673,
+   "hub_etag": "gitsha1:5dd210e38823d24ce3b7a9ede777d1176d3eb0c0",
+   "address": "sha256:71dc6fe34f826ec122a377ccd7c0082199d051ae5547195f58fb1a42b4b03329",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/mathv1.json"
+  },
+  {
+   "path": "meta.json",
+   "size": 5594,
+   "hub_etag": "gitsha1:8f63cb0466fabff2b714f95d76293ec0025ef1ce",
+   "address": "sha256:675193e9ca3e08cc2c3d546c7c5b97fef8fcc6b5d111e377108865e32b9e352e",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/meta.json"
+  },
+  {
+   "path": "meta_C.json",
+   "size": 48102,
+   "hub_etag": "gitsha1:cff669dffebcbbfbe954cbd23c67c98b6bc64ffa",
+   "address": "sha256:8c058f8b0fac09590acd284d2b630c847a586a2875254d6364b0e7d8cfd016ed",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/meta_C.json"
+  },
+  {
+   "path": "meta_C_k.json",
+   "size": 46575,
+   "hub_etag": "gitsha1:ea0c9b0b6f20823090e50823c9230c6a779153f1",
+   "address": "sha256:b3c6edc8acf971f697bf2e4781c5e36396a70edb0498e62593cbde7d58bbe6d3",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/meta_C_k.json"
+  },
+  {
+   "path": "meta_H.json",
+   "size": 5550,
+   "hub_etag": "gitsha1:1d4d62aed58dc94253f21bb711b04ed1d9684789",
+   "address": "sha256:6dce34e64bcf619a253e3a1a360a5c5064498796408f4356443346cfc37e4f7b",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/meta_H.json"
+  },
+  {
+   "path": "meta_W.json",
+   "size": 21738,
+   "hub_etag": "gitsha1:5b09a0ea3efbfdf6ad87f482424f4a1f2bf802d2",
+   "address": "sha256:bfd8c67e17042e4e3e1d35dfe9564085ab0ab69bb3c62798a4983fb3b1a384f8",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/meta_W.json"
+  },
+  {
+   "path": "meta_W_wina.json",
+   "size": 6504,
+   "hub_etag": "gitsha1:dd5ac15a11d472f5cd65960936cc566860cf2985",
+   "address": "sha256:aa95af201d0741e2dc8e535f21dc7c8de4b091d6f85f3c6477b5ebf970435747",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/meta_W_wina.json"
+  },
+  {
+   "path": "meta_W_winb.json",
+   "size": 6217,
+   "hub_etag": "gitsha1:c21d07c1cc3865310e2bcd426015239a4fc7ad9a",
+   "address": "sha256:b296a7225c225903e0e416de432abd4b527b161ba4451d0bc9655e605a12edff",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/meta_W_winb.json"
+  },
+  {
+   "path": "meta_W_woth.json",
+   "size": 8526,
+   "hub_etag": "gitsha1:0c3ddf95acbb2db6e7594b7f83c76edd7db397fe",
+   "address": "sha256:9c0a93c0bc2761c859f951817b4133cc1a42d595c2fc510b8f6ef22e95f497b0",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/meta_W_woth.json"
+  },
+  {
+   "path": "meta_W_wsea.json",
+   "size": 6287,
+   "hub_etag": "gitsha1:d4e882759224ff840ac4b1d8dc2cd0aa7dff00cb",
+   "address": "sha256:6a671cc29d820f8fb58ae745a25de02b30158ac5ca8fd9104540727d06213d95",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/meta_W_wsea.json"
+  },
+  {
+   "path": "order.onnx",
+   "size": 523427,
+   "address": "sha256:af00e60eadfa79835d1af870a7068234c0e10da730b4f9c3055b0d727b5d9562",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/order.onnx"
+  },
+  {
+   "path": "orient.onnx",
+   "size": 73682,
+   "address": "sha256:4fe85bf477a827658ddbbc8e379d6cb5d91876c7a86293b0110b22f3fe9f4d71",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/orient.onnx"
+  },
+  {
+   "path": "rec_topk.onnx",
+   "size": 3879473,
+   "address": "sha256:1d0ce9b7ad6c1ef39376462336b5f34340d572de366f761c1ad380365a6a1aca",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/rec_topk.onnx"
+  },
+  {
+   "path": "rec_topk_C.onnx",
+   "size": 3868135,
+   "address": "sha256:c6c9c4e3849e831f09b773d3c8511f6dda6d0dc32ab24d7d0412d9f0a5002329",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/rec_topk_C.onnx"
+  },
+  {
+   "path": "rec_topk_C_k.onnx",
+   "size": 3946104,
+   "address": "sha256:fccbcee66e6b6e73e66ee57c954027bd30d0bec289caaa813bf21c5646effc21",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/rec_topk_C_k.onnx"
+  },
+  {
+   "path": "rec_topk_H.onnx",
+   "size": 3388305,
+   "address": "sha256:90ef1da2340c7b419eadfe0c50f553a4a9a6e2534997ae8c7598a13ee2984777",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/rec_topk_H.onnx"
+  },
+  {
+   "path": "rec_topk_W_wina.onnx",
+   "size": 3887701,
+   "address": "sha256:b818acdded29f297b29d260d9ba92bdfa3a2a12684f73c7fe32c27b69bf6d9c1",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/rec_topk_W_wina.onnx"
+  },
+  {
+   "path": "rec_topk_W_winb.onnx",
+   "size": 3878209,
+   "address": "sha256:33f68f85f7ce924ece5097b071891913ce4c7602dfc3d4df7cc7e7d806e1a0c2",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/rec_topk_W_winb.onnx"
+  },
+  {
+   "path": "rec_topk_W_woth.onnx",
+   "size": 3917134,
+   "address": "sha256:c56d0a42956db9d066231802d18ca665c32cb0d31c2e258b6842b5b7e44d751e",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/rec_topk_W_woth.onnx"
+  },
+  {
+   "path": "rec_topk_W_wsea.onnx",
+   "size": 3179701,
+   "address": "sha256:161950771236f0f7e3be24d1b2d9e2ba090cf5449147cdd43c60dd653a13adf7",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/rec_topk_W_wsea.onnx"
+  },
+  {
+   "path": "refine.onnx",
+   "size": 250995,
+   "address": "sha256:e81008881065530d693a0f8961e16ec1bc35b0ead998ca29da1c1499989c90ba",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/refine.onnx"
+  },
+  {
+   "path": "router.onnx",
+   "size": 133974,
+   "address": "sha256:6d3212715f5b93c27f8094f56571cd99aea165490f8346348b06603ebc02105f",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/router.onnx"
+  },
+  {
+   "path": "router6.onnx",
+   "size": 76766,
+   "address": "sha256:840bc43134cf69c55395cd60f131e3d536f6404bf3a206aa76f1fb83cb3ddc4c",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/router6.onnx"
+  },
+  {
+   "path": "shrike.json",
+   "size": 821721,
+   "hub_etag": "gitsha1:e5a770251f981fa8c803bab36c2ad418138ad039",
+   "address": "sha256:0b609f17d9ebb027cd26cceeb5328f62664196412c324e921d1bc253d7b0d3cb",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/shrike.json"
+  },
+  {
+   "path": "tab.onnx",
+   "size": 1473085,
+   "address": "sha256:499bec8cb20981d01b0afb2cea103ad7a07eee82cd06bcbcf805df93547d5ce0",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/tab.onnx"
+  },
+  {
+   "path": "variant_map.json",
+   "size": 35674,
+   "hub_etag": "gitsha1:42f791fc4cb3154895f614e845f2b3d320c62a5c",
+   "address": "sha256:17f910be218b049bafe87e7ca575acb11f1e5a7cde55000c6c4439c89f84dfb5",
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/variant_map.json"
+  },
+  {
+   "path": "wordgraph_mt.onnx",
+   "size": 2580833,
+   "address": "sha256:a276af41623cbe465949a839855b762aede40051d3f470711b2ec6e278e2ea92",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/wordgraph_mt.onnx"
+  },
+  {
+   "path": "wordgraph_tab.onnx",
+   "size": 2248627,
+   "address": "sha256:6ea2844b0f0d76cc498d222c1216e37e9ee03669fd916fae305541a58e767382",
+   "weights": true,
+   "url": "https://huggingface.co/greasebird/myna-ocr/resolve/fbb82a5ceb3ce957274d8114e240420b772030ee/wordgraph_tab.onnx"
+  }
+ ]
+}

@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "Nanbeige/Nanbeige4.3-3B",
-  "revision": "2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12",
-  "manifest": "blake3:47f89557a616305ad1312d836db9e6d1da414e25434cb1f295f4b0b756ab1bef",
+  "revision": "1839e48bbb22c1991b1b7ff53122a26d981fc82d",
+  "manifest": "blake3:a5d4f624aa6953a0cb0b1c22d5e5a6da9c8ae6b0ab3201005ed82220c9d5bcce",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B",
     "readme": "file:README.md@sha256:d1b853ff81137c65fe5cb76926de3ff18bf3abcfac3aa99d85a952e94d66597e",
@@ -89,15 +89,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-11",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1715,
+      "value": 1829,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 19732,
+      "value": 25571,
       "source": "api:downloadsAllTime"
     }
   },
@@ -244,8 +244,9 @@
       "value": {
         "Adapter": 20,
         "Merged": 2,
-        "Quantized": 97,
-        "Fine tuned": 28
+        "Quantized": 102,
+        "drafter": 1,
+        "Fine tuned": 29
       },
       "source": "api:childrenModelCount"
     },
@@ -253,8 +254,9 @@
       "value": {
         "adapter": 20,
         "merge": 2,
-        "quantized": 97,
-        "finetune": 28
+        "quantized": 102,
+        "drafter": 1,
+        "finetune": 29
       },
       "source": "api:childrenModelCount"
     }
@@ -267,11 +269,11 @@
   },
   "spaces": {
     "value": {
-      "count": 6,
+      "count": 5,
       "top": [
-        "VIDraft/AI-Model-Market",
         "trl-lib/trl-recipes",
-        "ginigen-ai/edge-ai-news"
+        "ginigen-ai/edge-ai-news",
+        "saksornr/Nanbeige4.3-3B-creativity-test"
       ]
     },
     "source": "api:spaces"

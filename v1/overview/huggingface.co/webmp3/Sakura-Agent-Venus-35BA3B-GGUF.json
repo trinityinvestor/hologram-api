@@ -1,0 +1,100 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "webmp3/Sakura-Agent-Venus-35BA3B-GGUF",
+  "revision": "ec68b537a6d2389a5cddfae358383139320e91d1",
+  "manifest": "blake3:0d4ea021bcdc8604ee2a16997539f1128ebae5ee60ace6481ce68e2a811fea61",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/webmp3/Sakura-Agent-Venus-35BA3B-GGUF",
+    "readme": "file:README.md@sha256:67aa39e0546678f4ec5e5084f1c9f9099029e83cb0ebe46e3b09337a8a34e704"
+  },
+  "summary": {
+    "value": "Quantized GGUF files of Agent-Venus-35BA3B for llama.cpp. Agent-Venus is a multimodal mixture-of-experts model by the Venus Team at Ant Group (35B parameters, 3B active), fine-tuned from Qwen4-35B-A3B for working with tools, files, browsers and desktop applications.",
+    "source": "file:README.md@sha256:67aa39e0546678f4ec5e5084f1c9f9099029e83cb0ebe46e3b09337a8a34e704"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Agent-Venus-35BA3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

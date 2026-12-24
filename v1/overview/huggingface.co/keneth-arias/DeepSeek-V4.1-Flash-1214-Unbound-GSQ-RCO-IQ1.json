@@ -1,0 +1,91 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "keneth-arias/DeepSeek-V4.1-Flash-1214-Unbound-GSQ-RCO-IQ1",
+  "revision": "088ef22aa96b07249ac3e230c57c453e2eeb34e9",
+  "manifest": "blake3:37e95975f60f8c50b6002a029c54daa09899aa1c90f1482ea7aa1c06a4df12b9",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/keneth-arias/DeepSeek-V4.1-Flash-1214-Unbound-GSQ-RCO-IQ1",
+    "readme": "file:README.md@sha256:ee74098127084b416cc0c24549ba4cb7c8aecb80c16ef5635d96a2275b4c684a"
+  },
+  "summary": {
+    "value": "A community hybrid for two 16 GB Blackwell GPUs, 64 GB of system RAM and a local NVMe SSD. It combines prequantized ISTA-DASLab tensors with separately encoded native edits.",
+    "source": "file:README.md@sha256:ee74098127084b416cc0c24549ba4cb7c8aecb80c16ef5635d96a2275b4c684a"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 748494643824,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 41",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek41",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 989,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

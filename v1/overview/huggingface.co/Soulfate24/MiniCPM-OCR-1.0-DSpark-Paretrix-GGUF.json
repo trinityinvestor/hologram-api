@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Soulfate24/MiniCPM-OCR-1.0-DSpark-Paretrix-GGUF",
-  "revision": "93acff7a754f369b1b7dbe5dd545f59ee107282f",
-  "manifest": "blake3:d91d6bf3206e9a770de4acd2f322aabfd400475eace034cde8be72f8cf33ed31",
+  "revision": "4d709bd4728710006e12cc1d6f47a9a650416fb8",
+  "manifest": "blake3:56188997e9ed3c6a064f82b39b2c6a403d13f13d73b63295ad2ed0fdba422ffa",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/Soulfate24/MiniCPM-OCR-1.0-DSpark-Paretrix-GGUF",
-    "readme": "file:README.md@sha256:6cc9e4e5e990567621ef9555e1d1681dbce6d2902edca5513b2a9735d4910500"
+    "readme": "file:README.md@sha256:7bef5235f600a1b96dca479cd224e039278bbb0b5d596b41426c39e4ef9c7e70"
   },
   "summary": {
-    "value": "The official DSpark draft, quantized Paretrix-Balanced. openbmb trained it for the model's one task, page transcription: on the chat probes of the table it accepts 8.5% of its drafted tokens and slows the model, so pair it with transcription requests only.",
-    "source": "file:README.md@sha256:6cc9e4e5e990567621ef9555e1d1681dbce6d2902edca5513b2a9735d4910500"
+    "value": "⭐ = the recommended rung: among the rungs under 0.045 KLD, the one whose top-p lies nearest 91.5%, one bar for every size since Paretrix 3.4.0 (the rule).",
+    "source": "file:README.md@sha256:7bef5235f600a1b96dca479cd224e039278bbb0b5d596b41426c39e4ef9c7e70"
   },
   "glance": {
     "task": {
@@ -85,7 +85,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-08",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
@@ -93,7 +93,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13147,
+      "value": 13462,
       "source": "api:downloadsAllTime"
     }
   }

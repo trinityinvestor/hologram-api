@@ -2,7 +2,7 @@
   "name": "QuantFunc/Minimax-H3-Quantfunc-4bit",
   "manifest": "blake3:9abb10a340630b791cf1a2a1892fc99a743b64bca0c8a55e45ecbc5788db305b",
   "revision": "872853bae38cf0a91f5d128ff68028c2aa9ed908",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,13 +21,21 @@
       "page": "https://modelscope.cn/models/QuantFunc/Minimax-H3-Quantfunc-4bit",
       "resolve": "https://modelscope.cn/models/QuantFunc/Minimax-H3-Quantfunc-4bit/resolve/master/",
       "files": 15,
-      "identical": 10,
+      "identical": 2,
       "weights": 7,
-      "weights_identical": 5,
+      "weights_identical": 0,
       "missing": [
         ".gitattributes",
         "README.md",
         "RELEASE-NOTES-2026-09-19.md",
+        "assets/h3_case1.mp4",
+        "assets/h3_case1.webp",
+        "assets/h3_case2.mp4",
+        "assets/h3_case2.webp",
+        "assets/h3_case3.mp4",
+        "assets/h3_case3.webp",
+        "assets/h3_case4.mp4",
+        "assets/h3_case4.webp",
         "minimax_h3_fl2va_4step_quantfunc_int4_r128.safetensors",
         "minimax_h3_ref2va_8steps_quantfunc_int4_r128.safetensors"
       ]

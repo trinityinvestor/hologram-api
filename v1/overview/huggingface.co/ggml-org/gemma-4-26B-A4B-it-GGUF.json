@@ -4,7 +4,7 @@
   "revision": "1ca99aae748b4b01f609fa51eb23682ee5f00b85",
   "manifest": "blake3:02c3250e47bfb28e2378b4ce3487f0a9a17706caa2e4d7fbf7906bda74319bfd",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/ggml-org/gemma-4-26B-A4B-it-GGUF",
     "readme": "file:README.md@sha256:29b0d17d6ee3e5ab12c4a660e5f26234a6ac52a337fb9ee1b1e8d468a014f9b0"
@@ -78,12 +78,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 108,
+      "value": 112,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2878756,
+      "value": 3044693,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

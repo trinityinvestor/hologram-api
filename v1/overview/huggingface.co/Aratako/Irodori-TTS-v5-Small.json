@@ -4,7 +4,7 @@
   "revision": "041d283300abd513046421c706165700e0b2c1dd",
   "manifest": "blake3:d6c6e6549d955a68c569ad6bf02dfad0bb0da507e1d36ed0551beeb3186c81e3",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/Aratako/Irodori-TTS-v5-Small",
     "readme": "file:README.md@sha256:f1eda1c73812d5116e28f0fc3d8ef7a52a64c9d6d931cb8a3919e8b74dbd69d4"
@@ -75,7 +75,7 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 349,
+      "value": 353,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -86,17 +86,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
+        "Adapter": 4,
         "Quantized": 9,
-        "Fine tuned": 6
+        "Fine tuned": 8
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
+        "adapter": 4,
         "quantized": 9,
-        "finetune": 6
+        "finetune": 8
       },
       "source": "api:childrenModelCount"
     }
@@ -115,9 +115,8 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 2,
       "top": [
-        "VIDraft/AI-Model-Market",
         "Aratako/Irodori-TTS-v5-Small-Demo",
         "p1atdev/Irodori-TTS-v5-Small-Sref-Demo"
       ]

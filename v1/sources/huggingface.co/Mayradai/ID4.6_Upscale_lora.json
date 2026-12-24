@@ -1,18 +1,18 @@
 {
   "name": "Mayradai/ID4.6_Upscale_lora",
-  "manifest": "blake3:2fc0c726242ddba36a8f69e66aaf795552b57822d3c78df4330a2a90f7a95266",
-  "revision": "77b2282c12e0a1102a1b9784c17119142e34b9a1",
-  "checked": "2026-12-23",
+  "manifest": "blake3:d04681b4b571e92cb5ac69967b2dbf39511c602e0281c12409cc9936c5238531",
+  "revision": "1c8007d164a210307a206b18dfaa3403b48a2c18",
+  "checked": "2026-12-24",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Mayradai/ID4.6_Upscale_lora",
       "page": "https://huggingface.co/Mayradai/ID4.6_Upscale_lora",
-      "files": 15,
-      "identical": 15,
-      "weights": 12,
-      "weights_identical": 12
+      "files": 27,
+      "identical": 27,
+      "weights": 19,
+      "weights_identical": 19
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,15 @@
       "repo": "Mayradai/ID4.6_Upscale_lora",
       "page": "https://modelscope.cn/models/Mayradai/ID4.6_Upscale_lora",
       "resolve": "https://modelscope.cn/models/Mayradai/ID4.6_Upscale_lora/resolve/master/",
-      "files": 15,
-      "identical": 14,
-      "weights": 12,
-      "weights_identical": 12,
+      "files": 27,
+      "identical": 23,
+      "weights": 19,
+      "weights_identical": 19,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "ComfyUI-Ideogram46-FastUpscale/README.md",
+        "ComfyUI-Ideogram46-FastUpscale/fast_upscale.py",
+        "workflow_ideogram46_restore_4mp.json"
       ]
     }
   ]

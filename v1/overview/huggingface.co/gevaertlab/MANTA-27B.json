@@ -4,7 +4,7 @@
   "revision": "38aa02eb5398bc854d04e93480526010a8d9caa4",
   "manifest": "blake3:db752a64c736a8eac08370ae46a10627349c20fbd48df1469a5714ec5194eae7",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/gevaertlab/MANTA-27B",
     "readme": "file:README.md@sha256:434ebc5cd80bf1df8a409a7afb1c1c11b8717ee36fa0fa843baae68ac4e9c365",
@@ -79,15 +79,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-10",
+      "value": "2026-12-18",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 18,
+      "value": 19,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 479,
+      "value": 537,
       "source": "api:downloadsAllTime"
     }
   },
@@ -131,13 +131,16 @@
       "source": "api:transformersInfo.auto_model"
     }
   },
-  "spaces": {
-    "value": {
-      "count": 1,
-      "top": [
-        "hugging-apps/manta-27b"
-      ]
-    },
-    "source": "api:spaces"
+  "papers": {
+    "value": [
+      {
+        "id": "2612.23439",
+        "title": "MANTA: Medical Answers, Natively from Text And images",
+        "first_author": "Max Van Puyvelde",
+        "authors": 5,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
   }
 }

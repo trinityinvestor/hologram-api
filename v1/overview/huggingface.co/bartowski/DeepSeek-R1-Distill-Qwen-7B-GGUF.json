@@ -4,7 +4,7 @@
   "revision": "361004151d4f4f6b446dc5e6d46fbf4422a80d5f",
   "manifest": "blake3:8a0a1fd586585ad42e2c1dead341832c2646cafd7bc40d7ac2586019aa765162",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF",
     "readme": "file:README.md@sha256:108a7416cfcf69967ada8205f4e72c7725331e34c76ac4446091d6dc7c9766fe"
@@ -68,24 +68,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 152,
+      "value": 155,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1768853,
+      "value": 1811093,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Quantized": 2,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "quantized": 2,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

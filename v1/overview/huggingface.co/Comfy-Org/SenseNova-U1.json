@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Comfy-Org/SenseNova-U1",
-  "revision": "1945bcc8fbd56b9ed09aee3e207ea269ad64858d",
-  "manifest": "blake3:a5005e892e8a962265b9998cd618b830f706217c93928275fc0285ffe25611de",
+  "revision": "a1cfc9a585245692f6c258bda2488f4b492729e8",
+  "manifest": "blake3:4e18a50b8de53504ec38a1d621a08302a359ce3aaa172b72cb021107aa17d446",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/Comfy-Org/SenseNova-U1",
-    "readme": "file:README.md@sha256:6c0c724b4d28119a05e6fb8804a232c3058cea2fa1d1cbe7db39fa77d15017b2"
+    "readme": "file:README.md@sha256:62925ff3555a26688d0ff572b89d23f9c118a77598332d621daf50b812ab99bc"
   },
   "summary": {
-    "value": "SenseNova-U1 is a model for any to any by Comfy-Org, released Nov 2026, under Apache 2.0.",
-    "source": "derived:template"
+    "value": "For the best results, we recommend using Generate Text node with the qwen3.59bsensenovau1.6pet2iint8convrot.safetensors model to enhance your prompts.",
+    "source": "file:README.md@sha256:62925ff3555a26688d0ff572b89d23f9c118a77598332d621daf50b812ab99bc"
   },
   "glance": {
     "task": {
@@ -52,15 +52,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-15",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 68,
+      "value": 70,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 324245,
+      "value": 401118,
       "source": "api:downloadsAllTime"
     }
   },
@@ -68,9 +68,9 @@
     "value": {
       "count": 8,
       "top": [
+        "Kanameishi/ImageGen",
         "RioShiina/ImageGen",
-        "Hahha8161/SenseNova-U1.6-Demo",
-        "Hahha8161/SenseNova-U1-Demo"
+        "Hahha8161/SenseNova-U1.6-Demo"
       ]
     },
     "source": "api:spaces"

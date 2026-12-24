@@ -4,7 +4,7 @@
   "revision": "dc78efc73737c9d65ffeed34995082e0505072da",
   "manifest": "blake3:739193208bbd30ef052e1bd977b081d6357785a1559531a25e4ff50c21dd0d4c",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/mradermacher/Qwen4-35B-A3B-OBLITERATED-i1-GGUF",
     "readme": "file:README.md@sha256:323a406827cbf3c33f3d8534f478648b8c8ef9bd262c9a29faa9432a822c5d66"
@@ -71,12 +71,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 5,
+      "value": 7,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 110506,
+      "value": 124121,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {

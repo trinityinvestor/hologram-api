@@ -1,8 +1,8 @@
 {
   "name": "Xylolabs/Unlimited-SVG-GGUF",
-  "manifest": "blake3:85ea9e9b69ad2df99725fef5f6f36f57049ba27905764be15713f567b554ae03",
-  "revision": "e7eb0e6f872209a8d67c379af517a6ae4d7a6c54",
-  "checked": "2026-12-23",
+  "manifest": "blake3:c55752a9e20db2cb26a26c0e05c95a5af81399013b8c07cf384d1178ab5e4c0b",
+  "revision": "b263be872dd2f559e8e94c54cda152723be98eff",
+  "checked": "2026-12-24",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,23 @@
       "page": "https://modelscope.cn/models/Xylolabs/Unlimited-SVG-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/Unlimited-SVG-GGUF/resolve/master/",
       "files": 20,
-      "identical": 19,
+      "identical": 7,
       "weights": 12,
-      "weights_identical": 12,
+      "weights_identical": 4,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "BENCHMARKS.md",
+        "MANIFEST",
+        "README.md",
+        "Unlimited-SVG-IQ4_XS.gguf",
+        "Unlimited-SVG-Q4_K_M.gguf",
+        "Unlimited-SVG-Q5_K_M.gguf",
+        "Unlimited-SVG-Q6_K.gguf",
+        "accuracy-by-size.csv",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png",
+        "mean-kl-by-size-dark.png",
+        "top1-by-size-dark.png"
       ]
     }
   ]

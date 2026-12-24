@@ -4,7 +4,7 @@
   "revision": "c9d3330b16626cbbf49339387c67386326aed792",
   "manifest": "blake3:fb867871ed40a73adba762eb81a387cde3b11cafa6c4e1a5bbb9fc03333acbf5",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/naklecha/caramel-2",
     "readme": "file:README.md@sha256:e3db77be56f7e021d718a5f70c5c76fc728d8c9157e46cdc43e4eb2b7cf11daf",
@@ -71,33 +71,39 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 61,
+      "value": 513,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 147,
+      "value": 8044,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Adapter": 1,
+        "Quantized": 5,
+        "Fine tuned": 8
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "adapter": 1,
+        "quantized": 5,
+        "finetune": 8
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 7,
       "top": [
-        "tutoukeji/caramel-2"
+        "hf-audio/open_tts_leaderboard",
+        "VIDraft/AI-Model-Market",
+        "naklecha/caramel-2"
       ]
     },
     "source": "api:spaces"

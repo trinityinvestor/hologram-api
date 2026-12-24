@@ -1,8 +1,8 @@
 {
   "name": "Xylolabs/MiniCPM5-2B-GGUF",
-  "manifest": "blake3:464d93fccf83c2cc6907da379b7b767029b50ab17ef7a3bc3540f779aae8a48b",
-  "revision": "2a8a2736c3326b50d5cbe2d40f9ee66410cd6b15",
-  "checked": "2026-12-23",
+  "manifest": "blake3:4081aa6c233899f1ff102a6bc37277f104e07797b183d13a4a86b72c48cc29b2",
+  "revision": "8aad78583b4875c4dc15cc3a5d8c75286f12913e",
+  "checked": "2026-12-24",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,15 @@
       "page": "https://modelscope.cn/models/Xylolabs/MiniCPM5-2B-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/MiniCPM5-2B-GGUF/resolve/master/",
       "files": 33,
-      "identical": 32,
+      "identical": 28,
       "weights": 25,
       "weights_identical": 25,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "BENCHMARKS.md",
+        "MANIFEST",
+        "README.md",
+        "SHA256SUMS"
       ]
     }
   ]

@@ -1,0 +1,87 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ahnafnafee/GLM-5.4-Uncensored-GGUF",
+  "revision": "3ef7d6e6111c359deb8358f22765bd731816d7b5",
+  "manifest": "blake3:e243ff9b2373321e273ee3c8dc7a6566203e583c98e9e3efb3d32a01532a9b0b",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ahnafnafee/GLM-5.4-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:093dbef663dc326c041f4d9f029fca04a9cca20c37f2a58fc47f766ce2235c44"
+  },
+  "summary": {
+    "value": "Two mixed-precision conversions of OpenUncensored/GLM-5.4-Uncensored. The original model is by Z.AI.",
+    "source": "file:README.md@sha256:093dbef663dc326c041f4d9f029fca04a9cca20c37f2a58fc47f766ce2235c44"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 743377032194,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "GLM Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "glm-loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OpenUncensored/GLM-5.4-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

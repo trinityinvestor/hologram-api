@@ -1,0 +1,128 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "FermionResearch/Neutrino-2",
+  "revision": "8b242b071c7ff77d34a57c42deb4450d36ce7c27",
+  "manifest": "blake3:7cd5662adc6f29c2c2d5d559d02619a5bc1ef812877c6475d9422a9eaf9bb717",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/FermionResearch/Neutrino-2",
+    "readme": "file:README.md@sha256:830a98e968626f07698ed3505a1803f8061dad871782de5ace7438070dfefc60",
+    "config": "file:config.json@sha256:8bc6694442fbda6f4e33da961aee5f016512979fdf49b50b85d3cec38770ec49"
+  },
+  "summary": {
+    "value": "Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed 10.87× by Fermion Research to 4.80 GB. It keeps 98.8% of the official release's accuracy across nine benchmarks (86.97% vs 88.01%) and matches or beats it on 4 of 9.",
+    "source": "file:README.md@sha256:830a98e968626f07698ed3505a1803f8061dad871782de5ace7438070dfefc60"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Neutrino2",
+      "source": "file:config.json@sha256:8bc6694442fbda6f4e33da961aee5f016512979fdf49b50b85d3cec38770ec49#model_type"
+    },
+    "architecture_id": {
+      "value": "neutrino2",
+      "source": "file:config.json@sha256:8bc6694442fbda6f4e33da961aee5f016512979fdf49b50b85d3cec38770ec49#model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:8bc6694442fbda6f4e33da961aee5f016512979fdf49b50b85d3cec38770ec49#max_position_embeddings"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "de",
+        "es",
+        "fr",
+        "ja",
+        "ru",
+        "sw",
+        "te",
+        "th",
+        "bn"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "thinkingmachines/Inkling-2-Mini"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 122,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "vocab": {
+      "value": 200058,
+      "source": "file:config.json@sha256:8bc6694442fbda6f4e33da961aee5f016512979fdf49b50b85d3cec38770ec49#vocab_size"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:8bc6694442fbda6f4e33da961aee5f016512979fdf49b50b85d3cec38770ec49#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

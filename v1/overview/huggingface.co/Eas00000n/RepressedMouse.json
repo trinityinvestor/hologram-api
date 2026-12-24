@@ -1,0 +1,162 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Eas00000n/RepressedMouse",
+  "revision": "45b6d4e2db40277c678bbf05f507aec38a81dd21",
+  "manifest": "blake3:49c720b5b1671bfd15e3e8cb9ecbd6e4928d2a6343861faee82d7e208e2d1e98",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Eas00000n/RepressedMouse",
+    "readme": "file:README.md@sha256:34958871e13d8bd404e0ddd99eb148fccb7c4f7e814610028aedffaedf031ae5",
+    "config": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9"
+  },
+  "summary": {
+    "value": "最早用 Qwen3.5-9B 前后折腾了 9 个版本，踩遍了“思考链割裂正文”“AI 八股复读”“4-bit QLoRA 量化双重折损导致闭眼胡编”等各种坑。最后痛定思痛： 1. 换上新一代原生统一多模态基座 google/gemma-4-12B-it（12B 稠密架构，量化到 Q4KM 仅 6.9 GB，绝大多数笔电男大 / 12GB 显卡 / 16GB Mac 都能本地部署！） 2. 彻底推倒重写全套干净多模态语料 + 全程纯 bf16 两阶段微调（SFT + 多模态 DPO），练出了这版终极 RepressedMouse（压抑鼠鼠）。",
+    "source": "file:README.md@sha256:34958871e13d8bd404e0ddd99eb148fccb7c4f7e814610028aedffaedf031ae5"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 11959730224,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Gemma 4 Unified",
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4_unified",
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "google/gemma-4-12B-it"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 102,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 48,
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 3840,
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 262144,
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "gemma4_unified_vision",
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#vision_config"
+    },
+    "audio_encoder": {
+      "value": "gemma4_unified_audio",
+      "source": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9#audio_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

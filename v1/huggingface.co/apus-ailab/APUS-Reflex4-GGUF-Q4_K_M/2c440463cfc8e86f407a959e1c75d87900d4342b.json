@@ -1,0 +1,351 @@
+{
+ "name": "apus-ailab/APUS-Reflex4-GGUF-Q4_K_M",
+ "substrate": "huggingface.co",
+ "revision": "2c440463cfc8e86f407a959e1c75d87900d4342b",
+ "manifest": "blake3:5fbb1cf3c20284b290d8366e8b1b74eea8c6e4bf37b8d226303943bd37ad9023",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1708,
+   "hub_etag": "gitsha1:4d920d6344acc5adcfc0140763089248657eb632",
+   "address": "sha256:ead6f844d68dee746d69e9b5793ba66536a82d7bbc9979398b03a747ac975909",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/.gitattributes"
+  },
+  {
+   "path": "APUS-Reflex4-Q4_K_M.gguf",
+   "size": 35521117024,
+   "address": "sha256:183db004072de03149d47aa3a805c41c8a2a5e8a4ab953dc06c0fe955ac69f34",
+   "weights": true,
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/APUS-Reflex4-Q4_K_M.gguf"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/LICENSE"
+  },
+  {
+   "path": "README-tokenizer.md",
+   "size": 7431,
+   "hub_etag": "gitsha1:109b640233124ac245ae381c287fe2cbb6dbda92",
+   "address": "sha256:2470b1f6cfb53ba6315270c97cf290e8cd5458a491cc5cd5a47c64709428df75",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/README-tokenizer.md"
+  },
+  {
+   "path": "README.md",
+   "size": 8759,
+   "hub_etag": "gitsha1:557a51bbd8ea17122e099ecf9ca69dad7c6432e6",
+   "address": "sha256:732b11d463760b301a28ba24da731b18531ff3d030a135fc82277aecc078d5d4",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/README.md"
+  },
+  {
+   "path": "README_zh.md",
+   "size": 8734,
+   "hub_etag": "gitsha1:7e724ca664008dca96d2b42e0f6cdc21d60555c2",
+   "address": "sha256:9554c8e6eda6b2859717645f522355c81bfe2d6b8afdfb7a80ab14f6f0b7666b",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/README_zh.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 4233,
+   "hub_etag": "gitsha1:d66e090022aa95d06806f097aa517089215c1721",
+   "address": "sha256:edb52f05578decb565c217f24e12e6be95a7b100f03d6346c7018ae80c0a62f6",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/SHA256SUMS"
+  },
+  {
+   "path": "examples/media/clip-01.png",
+   "size": 6305,
+   "hub_etag": "gitsha1:d8a6baad8fb6c03a1e1ae8e45ba83b2d684d28b5",
+   "address": "sha256:a908145d6ccb15617c8d11cce4f80ccb2f366769c1b8dc77eabf6aef10905c4f",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/media/clip-01.png"
+  },
+  {
+   "path": "examples/media/clip-02.png",
+   "size": 6301,
+   "hub_etag": "gitsha1:6981758aea71934bd8eb870e2f70587f1a1f574d",
+   "address": "sha256:221434779b905c94cd931863275436d1067c6c52c9b561e8eca7a294f7d64a12",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/media/clip-02.png"
+  },
+  {
+   "path": "examples/media/clip-03.png",
+   "size": 6301,
+   "hub_etag": "gitsha1:818faca8c78a593d0a7e0667bc0f13917f62a30f",
+   "address": "sha256:17a26117377ac9af515970bd12ae7976988ed4c4640c7bc249760a163e90a0da",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/media/clip-03.png"
+  },
+  {
+   "path": "examples/media/clip-04.png",
+   "size": 6285,
+   "hub_etag": "gitsha1:1c285f78e2de1b8212240a965e4b3261f7f31b28",
+   "address": "sha256:bdfd62654f6462507332a66b934cc247338df9c65dd64954923dad4f9985113a",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/media/clip-04.png"
+  },
+  {
+   "path": "examples/media/clip-05.png",
+   "size": 6300,
+   "hub_etag": "gitsha1:35ac81e6028aff091feb5673cc2c94aed289d6dc",
+   "address": "sha256:9cf0e3c56cb36bc1a085512b8583609266e7776598b2b15e77214e895f82763e",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/media/clip-05.png"
+  },
+  {
+   "path": "examples/media/clip-06.png",
+   "size": 6307,
+   "hub_etag": "gitsha1:57b1c64d8c9fe15ac7c275434d8f1a13f0b8b024",
+   "address": "sha256:9d4e300d1ea818a74b20257e101c0c12bcf13c8ad6c5938d5e8546a7d8b3320a",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/media/clip-06.png"
+  },
+  {
+   "path": "examples/media/panel.png",
+   "size": 57752,
+   "hub_etag": "gitsha1:9a3e1c62123a2b81ae08447378672695ca083b98",
+   "address": "sha256:667f57cc6c838f0cd18289e11ae2adc09427631ca6369c0ed7b4008d0b808e57",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/media/panel.png"
+  },
+  {
+   "path": "examples/quick.jsonl",
+   "size": 2326,
+   "hub_etag": "gitsha1:055b338bc05167bef4819b9b2101dd644b284e0d",
+   "address": "sha256:da2cfb44da1cbc458aa41ce36401edcbb742f1baa13891a984efbc8c07861b42",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/quick.jsonl"
+  },
+  {
+   "path": "examples/smoke.jsonl",
+   "size": 188,
+   "hub_etag": "gitsha1:df0ad654549dcc690286236051c42b56d81c1635",
+   "address": "sha256:8efefc6fc85fee51399c19f43f89d7a24eb4d59eed61534613e1c5342b927d92",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/smoke.jsonl"
+  },
+  {
+   "path": "examples/vision.jsonl",
+   "size": 635,
+   "hub_etag": "gitsha1:9d0bf85e8d4f14097e62824aa9b6bbda1268e5a1",
+   "address": "sha256:95863f3c44f316e62ab59b1bbdadd9ea03dcf64f347e7b6d45aa72d2286dd2a9",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/examples/vision.jsonl"
+  },
+  {
+   "path": "mmproj-Reflex4-F16.gguf",
+   "size": 899282976,
+   "address": "sha256:fc1c301a1402b23577b33bab8a2337e00cf7cd1e8be8a24d66afe71a93fd97aa",
+   "weights": true,
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/mmproj-Reflex4-F16.gguf"
+  },
+  {
+   "path": "quickstart.sh",
+   "size": 2710,
+   "hub_etag": "gitsha1:8ad7a9f3da024638a17004c944c55119f2889708",
+   "address": "sha256:1da4a04f78eeaa3ad65a2359e5ffd0f11fff31decec0c381ac3e48f13cfcee8e",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/quickstart.sh"
+  },
+  {
+   "path": "runtime/LICENSE-ms-swift",
+   "size": 11357,
+   "hub_etag": "gitsha1:261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "address": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/LICENSE-ms-swift"
+  },
+  {
+   "path": "runtime/apus.safetensors",
+   "size": 1011268068,
+   "address": "sha256:3fa18a13a187edf6b1229ce73e1dcd6feb3a49a5370d72482f0bb0d5c281d527",
+   "weights": true,
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/apus.safetensors"
+  },
+  {
+   "path": "runtime/apus/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/apus/__init__.py"
+  },
+  {
+   "path": "runtime/apus/features.py",
+   "size": 14861,
+   "hub_etag": "gitsha1:453b3e01e1d878fe748d1aa8aa0425822f2da864",
+   "address": "sha256:be03021afcfddd738a9f34ac5ebb2827264ff191fa1cd8c1fd4348480989b060",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/apus/features.py"
+  },
+  {
+   "path": "runtime/apus/fusion.py",
+   "size": 9107,
+   "hub_etag": "gitsha1:681d7eba4384442935000dba01bd21339432a23d",
+   "address": "sha256:7ef30e9b745fc58d62a6a7b92add87ac9aee8e29bbeaff1437216f38aa4da6e9",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/apus/fusion.py"
+  },
+  {
+   "path": "runtime/apus/heads.py",
+   "size": 5879,
+   "hub_etag": "gitsha1:8eee677e9af792824e3847707f4ab8b9b22fd422",
+   "address": "sha256:db306fe566729b45a8b1b7e4c72e39a1de6bcda214d964687ae8a53e9de2fc08",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/apus/heads.py"
+  },
+  {
+   "path": "runtime/apus/qwen4_m0.py",
+   "size": 7683,
+   "hub_etag": "gitsha1:c09f2a942c224536984ed15058da88705d9927c2",
+   "address": "sha256:a070d35a53792e4aa2dedf37a471677177d5001829e5d0b4a15cf0b914ce1d3a",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/apus/qwen4_m0.py"
+  },
+  {
+   "path": "runtime/apus/vision.py",
+   "size": 11253,
+   "hub_etag": "gitsha1:9f0b7b341b683cd94344c051f6d903f8fef6e3c3",
+   "address": "sha256:ed38f30fa76f9d6f80fb75f67f4238e5a2c064deec8cc7f9cfe171855b2ce688",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/apus/vision.py"
+  },
+  {
+   "path": "runtime/attention_bridge.h",
+   "size": 1348,
+   "hub_etag": "gitsha1:affa6ee6c70148472424797a9c513b2c6d6918fc",
+   "address": "sha256:6ae0673c7bebbfa463d9e9597681bb9d3c783c14affe7b1b022cb58f08934638",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/attention_bridge.h"
+  },
+  {
+   "path": "runtime/cold_kv_store.py",
+   "size": 40768,
+   "hub_etag": "gitsha1:102552fc8ececa610efac8e59b11440d6a92099f",
+   "address": "sha256:55f2409306c7e92014cdfcd74ad8e61645300a0bd100eb2cba86b9ae377d5e8c",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/cold_kv_store.py"
+  },
+  {
+   "path": "runtime/cpp.py",
+   "size": 6334,
+   "hub_etag": "gitsha1:ad99f954f8975f9b121f12d1336eb9aaea1fc908",
+   "address": "sha256:785d6f3d0cbbfef782541e3ff07275844217276b0f65518abc0e7426790efd84",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/cpp.py"
+  },
+  {
+   "path": "runtime/cpp_build.sh",
+   "size": 1692,
+   "hub_etag": "gitsha1:be8cf03722e1f2fa9f72358c5e070654674e00ce",
+   "address": "sha256:b7dfc0e0f8520c76c3b6e7a14eba680c21b666568910d6d2d616f6b7b702b73d",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/cpp_build.sh"
+  },
+  {
+   "path": "runtime/cpp_hidden.cpp",
+   "size": 14375,
+   "hub_etag": "gitsha1:b063d12c8ea14cdfdf8e86c6e437880047d0daa5",
+   "address": "sha256:09f363acb7390f11d01dcec3ee982bf9f738151a1c76083290c68e6225de81a7",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/cpp_hidden.cpp"
+  },
+  {
+   "path": "runtime/cpp_vision.hpp",
+   "size": 5635,
+   "hub_etag": "gitsha1:cf5fa114f99948358ac74a3a27c4204a201b6825",
+   "address": "sha256:463dd16103720a0a4e29f8d729385d7cc8dcfb2e566259c43b73f769416f0200",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/cpp_vision.hpp"
+  },
+  {
+   "path": "runtime/decision.py",
+   "size": 11697,
+   "hub_etag": "gitsha1:705a5d8de349c926bb935145a1e828dbb1f12a86",
+   "address": "sha256:7fc518b6711fb860b7d27e9223f6ea38ee3a26dd5acc4ee86aa06c1138903538",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/decision.py"
+  },
+  {
+   "path": "runtime/gain.safetensors",
+   "size": 164520,
+   "address": "sha256:bee8f9bdfedd94cb5d406469f3f686c54f2a3a53718f8ddd531490f65fdbd9e3",
+   "weights": true,
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/gain.safetensors"
+  },
+  {
+   "path": "runtime/memory_build.py",
+   "size": 3814,
+   "hub_etag": "gitsha1:39fc16413f5bf4e382956d6baf25ad263d640f2a",
+   "address": "sha256:b465284155a919de8a8ce6e0719826c417f208293241fb8e34e1721466163c47",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/memory_build.py"
+  },
+  {
+   "path": "runtime/mlx_prompt.py",
+   "size": 2702,
+   "hub_etag": "gitsha1:78c52bde263ef23fab4769e1d482de761f01e6be",
+   "address": "sha256:745fe092ce12a4e8be2936693783163887677f8635f714d3510c329bdfe49ec8",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/mlx_prompt.py"
+  },
+  {
+   "path": "runtime/portable.py",
+   "size": 5282,
+   "hub_etag": "gitsha1:1171726864291a66d41846a6d10eb7470f032c83",
+   "address": "sha256:1f94c3a581a29e01ccccfa0e938007176da642da38244371f59de49c32b7627f",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/portable.py"
+  },
+  {
+   "path": "runtime/portable_memory.py",
+   "size": 14387,
+   "hub_etag": "gitsha1:4ea632069505bec56f021d215e021dfdcec45281",
+   "address": "sha256:b484d1b6b4f642570318095bb6bdd6b601fe1e296907528d6b5686dd0edc4dbb",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/portable_memory.py"
+  },
+  {
+   "path": "runtime/projectors.py",
+   "size": 20410,
+   "hub_etag": "gitsha1:743bcd63a69da32068124d00f566e5de244fe578",
+   "address": "sha256:08aa1889aa6daec7ca4db040d0f3daf94e7d1ca7e9ad69aaf8c7ab5230b31eb0",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/projectors.py"
+  },
+  {
+   "path": "runtime/readout.safetensors",
+   "size": 1046768,
+   "address": "sha256:87ac83f5e5b2357b39ec15314cc1c9e2e47aa6acde70a772844f0210a7316481",
+   "weights": true,
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/readout.safetensors"
+  },
+  {
+   "path": "runtime/source.json",
+   "size": 466,
+   "hub_etag": "gitsha1:a83bfb1a0fed49f5719ea2ad5609ffed684222fc",
+   "address": "sha256:8a66e100684089349df94e847f80211ce387bf2eb1ed123f3a022eb3b734da55",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/source.json"
+  },
+  {
+   "path": "runtime/vision/config.json",
+   "size": 3831,
+   "hub_etag": "gitsha1:9158e5703f20a821b60b0b32ee7f56c228a4ca29",
+   "address": "sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/vision/config.json"
+  },
+  {
+   "path": "runtime/vision/preprocessor_config.json",
+   "size": 476,
+   "hub_etag": "gitsha1:5193406987c561d139035b002868f738fa857545",
+   "address": "sha256:87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/runtime/vision/preprocessor_config.json"
+  },
+  {
+   "path": "tokenizer-compat/chat_template.jinja",
+   "size": 11897,
+   "hub_etag": "gitsha1:b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+   "address": "sha256:33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/tokenizer-compat/chat_template.jinja"
+  },
+  {
+   "path": "tokenizer-compat/merges.txt",
+   "size": 3600846,
+   "hub_etag": "gitsha1:082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+   "address": "sha256:c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/tokenizer-compat/merges.txt"
+  },
+  {
+   "path": "tokenizer-compat/tokenizer.json",
+   "size": 13305274,
+   "address": "sha256:acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+   "weights": true,
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/tokenizer-compat/tokenizer.json"
+  },
+  {
+   "path": "tokenizer-compat/tokenizer_config.json",
+   "size": 8645,
+   "hub_etag": "gitsha1:3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca",
+   "address": "sha256:316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/tokenizer-compat/tokenizer_config.json"
+  },
+  {
+   "path": "tokenizer-compat/vocab.json",
+   "size": 6970804,
+   "hub_etag": "gitsha1:c36b3f76fb349636411f482a284d25df1bf7fdd1",
+   "address": "sha256:af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M/resolve/2c440463cfc8e86f407a959e1c75d87900d4342b/tokenizer-compat/vocab.json"
+  }
+ ]
+}

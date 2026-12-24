@@ -1,0 +1,79 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "handy-computer/silero-vad-v6.2-gguf",
+  "revision": "a9b2d61c20ae4ddf3644edb34969e8185a485448",
+  "manifest": "blake3:ecbb7fd8c855fc70140ce5c309a632d77960a97068cd1a0b3bc2d08a6f876668",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/handy-computer/silero-vad-v6.2-gguf",
+    "readme": "file:README.md@sha256:e75943177262956dea28b5497ace7569783bdc48a89cb731fc81689a57647f8c"
+  },
+  "summary": {
+    "value": "Ported from upstream commit 5cd7945, pinned 2026-10-09. Validated against the silero-vad 6.2.3 (TorchScript, CPU, F32) reference at transcribe.cpp commit 2674b95d on 2026-10-10.",
+    "source": "file:README.md@sha256:e75943177262956dea28b5497ace7569783bdc48a89cb731fc81689a57647f8c"
+  },
+  "glance": {
+    "task": {
+      "value": "Audio classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 309633,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Silero Vad",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "silero_vad",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transcribe.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-10-10",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-10-16",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 572072,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

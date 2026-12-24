@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "aliuider/Loyal-Puli-30B-GGUF",
+  "revision": "ac53b248cc06d4cba68772d49ae5f305bf4eb30d",
+  "manifest": "blake3:d4e7cebdd9b43bdd30cdc0a00688c2de0feb1f4df4470e04ea06d580b884b080",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/aliuider/Loyal-Puli-30B-GGUF",
+    "readme": "file:README.md@sha256:23c1b4fa3c4aa6ceed0a115fc2928f8bc9708fdac1ff6baefd628d964deabe95"
+  },
+  "summary": {
+    "value": "This GGUF and the llama.cpp changes that read it were made to run Puli locally on Windows, on GPUs with 8 GB of VRAM.",
+    "source": "file:README.md@sha256:23c1b4fa3c4aa6ceed0a115fc2928f8bc9708fdac1ff6baefd628d964deabe95"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27861592576,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LoyalAI/Loyal-Puli-30B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

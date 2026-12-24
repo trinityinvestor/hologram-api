@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "netprojects/Qwen4-35B-A3B-FP4-Local-GGUF",
+  "revision": "e6b40fac44b7be88cdce048801a387240bf2d02e",
+  "manifest": "blake3:3073eb6ac379b17cc543f391f4c9ee4f9b4c0e4401a4eb23cb668e5ebfcf1ce4",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/netprojects/Qwen4-35B-A3B-FP4-Local-GGUF",
+    "readme": "file:README.md@sha256:e1f714ca9a0f4b43e2d9bb97be306bb8ad58132173021e457ea7c40363cf0299"
+  },
+  "summary": {
+    "value": "These are 4-bit GGUF files of NVIDIA's Qwen4-35B-A3B-FP4-Local for llama.cpp. The model file is 34.1 GB.",
+    "source": "file:README.md@sha256:e1f714ca9a0f4b43e2d9bb97be306bb8ad58132173021e457ea7c40363cf0299"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376752769,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/Qwen4-35B-A3B-FP4-Local"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

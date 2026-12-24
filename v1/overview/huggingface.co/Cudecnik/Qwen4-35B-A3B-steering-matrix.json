@@ -1,0 +1,113 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Cudecnik/Qwen4-35B-A3B-steering-matrix",
+  "revision": "671ab98d43978f1dc621cb91310d75de6c75a3d2",
+  "manifest": "blake3:346874006484559b57c8332278a4b5160a99831146b0d57b26faaede75dffbf9",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Cudecnik/Qwen4-35B-A3B-steering-matrix",
+    "readme": "file:README.md@sha256:41a0258c604fa130c227097cd30a394c82038aacf17ed01aae34e328846ba5ff"
+  },
+  "summary": {
+    "value": "Here are five ready-made steering vectors (activation addition, layers 4-39) and one refusal projection vector (projection, layers 12-29) for Qwen4-35B-A3B, their calibration numbers, and a first demo (the demo covers the five axes only).",
+    "source": "file:README.md@sha256:41a0258c604fa130c227097cd30a394c82038aacf17ed01aae34e328846ba5ff"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 73728,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Controlvector",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "controlvector",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-4.0",
+        "name": "CC BY 4.0",
+        "commercial": "yes",
+        "note": "Attribution required"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-06",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 401409,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2308.10248",
+        "title": "Activation Addition: Steering Language Models Without Optimization",
+        "first_author": "Alexander Matt Turner",
+        "authors": 6,
+        "year": "2023"
+      },
+      {
+        "id": "2312.06681",
+        "title": "Steering Llama 2 via Contrastive Activation Addition",
+        "first_author": "Nina Rimsky",
+        "authors": 6,
+        "year": "2023"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

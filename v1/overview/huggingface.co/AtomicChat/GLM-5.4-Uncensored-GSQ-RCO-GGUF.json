@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+  "revision": "b04203c9b2245db6932e1792c597ae6b2e25a4b6",
+  "manifest": "blake3:3b0d259d1e0200cd497e3fbd036196b9622a9d7396badffba46b79ea55999bf2",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+    "readme": "file:README.md@sha256:ce36535c984673f2b82c557f683ba68fb342c249b00073d02403de7fe95a6ce2"
+  },
+  "summary": {
+    "value": "On macOS, use shasum -a 256 -c - instead of sha256sum -c -. All five IQ1M files or all six IQ2XXS files must pass.",
+    "source": "file:README.md@sha256:ce36535c984673f2b82c557f683ba68fb342c249b00073d02403de7fe95a6ce2"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 743377032194,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "GLM Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "glm-loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "zai-org/GLM-5.4-BF16"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 80,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

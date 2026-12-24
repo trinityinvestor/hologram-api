@@ -4,7 +4,7 @@
   "revision": "7845444f9c737d1110c06168ed271625f50e6290",
   "manifest": "blake3:b4dc3014c88d22789c49f5bd61b074a3234fc1c53f4b829486ed0041beb15ebc",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Kumo-Labs-Tabular-Language-Predictor",
     "readme": "file:README.md@sha256:0ac758db8b581a1ac6e3871b172bbec67090aa112ae94f14647d5bc78f0bb4c9",
@@ -59,12 +59,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 18,
+      "value": 27,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 680,
+      "value": 1980,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

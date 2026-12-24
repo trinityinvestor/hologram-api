@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "PrunaAI/P-Q-Image-2.1-Outpaint",
+  "revision": "e292b13ea282a014378690341719b143bbc6ec9c",
+  "manifest": "blake3:3483d33a5e62ab2eee432f032f093fbe489e4ed3de89b8167ccb7e6bdfe17444",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/PrunaAI/P-Q-Image-2.1-Outpaint",
+    "readme": "file:README.md@sha256:e8dd931aa4b4839392631fc73587c56d59bac6ef6a722265dd1b0ed955576521"
+  },
+  "summary": {
+    "value": "P-Q-Image-2.1-Outpaint is a set of LoRA adapters for Qwen/Qwen-Image-2.1 that extend a photo beyond its borders. Place the photo on a larger canvas, paint the area to fill a flat gray, and the LoRA continues the scene into the gray: the same light, perspective, texture and colours.",
+    "source": "file:README.md@sha256:e8dd931aa4b4839392631fc73587c56d59bac6ef6a722265dd1b0ed955576521"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Qwen/Qwen-Image-2.1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 499,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "PrunaAI/P-Q-Image-2.1-Outpaint",
+        "hugging-apps/p-q-image-2-1-outpaint"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

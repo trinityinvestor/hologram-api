@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "95inari/Muse-Glimmer-1.5-IQ2_M",
+  "revision": "d8c8783820d4f70a620e0f0e03e1d4a47db20991",
+  "manifest": "blake3:2f2d36006694dfe12c0926af37c1fe30baaed82bac95b01fab69cddecf16e32e",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/95inari/Muse-Glimmer-1.5-IQ2_M",
+    "readme": "file:README.md@sha256:56f139330418c59abb58901f7fdd9badba317cd8f3c9c4a844d6dac6abb6899f"
+  },
+  "summary": {
+    "value": "“I’m home. Were you waiting for me?” Who would you like to hear from when you walk through the door?",
+    "source": "file:README.md@sha256:56f139330418c59abb58901f7fdd9badba317cd8f3c9c4a844d6dac6abb6899f"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 23070141952,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 709,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

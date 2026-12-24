@@ -4,7 +4,7 @@
   "revision": "ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4",
   "manifest": "blake3:0b984431d3d374e49083c46d35993f2f238bc7dd55e2927fb43a9c866d382046",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/facebook/wav2vec2-lv-60-espeak-cv-ft",
     "readme": "file:README.md@sha256:81a55816a87034bcf0828d6181fa88abad32a0cbfcebc2ebc8b336664b69ba60",
@@ -67,11 +67,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 74,
+      "value": 78,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5627509,
+      "value": 5872173,
       "source": "api:downloadsAllTime"
     }
   },
@@ -96,15 +96,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 12,
-        "Fine tuned": 92
+        "Quantized": 14,
+        "Fine tuned": 96
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 12,
-        "finetune": 92
+        "quantized": 14,
+        "finetune": 96
       },
       "source": "api:childrenModelCount"
     }
@@ -139,11 +139,11 @@
   },
   "spaces": {
     "value": {
-      "count": 88,
+      "count": 93,
       "top": [
-        "KoelLabs/IPA-Transcription-EN",
-        "Bisher/Speech2Phonetics",
-        "pwenker/pronunciation_trainer"
+        "Diana44ckha/accent-coach",
+        "PAGAF/BRACE",
+        "KoelLabs/IPA-Transcription-EN"
       ]
     },
     "source": "api:spaces"

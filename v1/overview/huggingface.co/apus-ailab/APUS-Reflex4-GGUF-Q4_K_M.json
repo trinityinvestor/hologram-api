@@ -1,0 +1,100 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "apus-ailab/APUS-Reflex4-GGUF-Q4_K_M",
+  "revision": "2c440463cfc8e86f407a959e1c75d87900d4342b",
+  "manifest": "blake3:5fbb1cf3c20284b290d8366e8b1b74eea8c6e4bf37b8d226303943bd37ad9023",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/apus-ailab/APUS-Reflex4-GGUF-Q4_K_M",
+    "readme": "file:README.md@sha256:732b11d463760b301a28ba24da731b18531ff3d030a135fc82277aecc078d5d4"
+  },
+  "summary": {
+    "value": "APUS Reflex4 · GGUF Q4KM is the official llama.cpp quantized edition of APUS Reflex4-10M (35B-A3B Sparse MoE).",
+    "source": "file:README.md@sha256:732b11d463760b301a28ba24da731b18531ff3d030a135fc82277aecc078d5d4"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 55518065792,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "apus-ailab/APUS-Reflex4-10M"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3982,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

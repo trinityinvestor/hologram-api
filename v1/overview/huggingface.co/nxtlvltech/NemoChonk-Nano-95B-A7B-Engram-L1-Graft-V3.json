@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nxtlvltech/NemoChonk-Nano-95B-A7B-Engram-L1-Graft-V3",
+  "revision": "7cbec9ba54ddc54c12af7ac3a37396f0bf348a85",
+  "manifest": "blake3:dd3315b3f06586e643b4d1e3682579108967e95d4c8ab050d2042b61d04ebd30",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nxtlvltech/NemoChonk-Nano-95B-A7B-Engram-L1-Graft-V3",
+    "readme": "file:README.md@sha256:3be1faa2d47a2e36674efb6a87668f0ec098a9541df2ca406164565b0d4b9c3a",
+    "config": "file:config.json@sha256:86de6ad7bac3e1cd3f15a01c6d7c90dbbd34b73ee8c86c106772d268130613e5"
+  },
+  "summary": {
+    "value": "Author: Mark Abass (nxtlvltech) Status: v1.5.0 Flagship Clean-Room Adapter Adapter File: nemochonk95bengraml1graftv3.safetensors (72.05 MiB, 75,547,568 bytes, sha256: a4b95bbabaaa4d95b4cba3642d9ec34ac1f1c7d3381f53ec331beeb3f335601c) Included Tools: Native bare-metal C++ SYCL runner (B-Line v1.5 bline-server…",
+    "source": "file:README.md@sha256:3be1faa2d47a2e36674efb6a87668f0ec098a9541df2ca406164565b0d4b9c3a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "pytorch",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 108,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "hidden": {
+      "value": 3072,
+      "source": "file:config.json@sha256:86de6ad7bac3e1cd3f15a01c6d7c90dbbd34b73ee8c86c106772d268130613e5#d_model"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "nxtlvltech/b-line-intel-arc-showcase"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

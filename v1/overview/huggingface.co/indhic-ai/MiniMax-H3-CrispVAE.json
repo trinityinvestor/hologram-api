@@ -1,0 +1,79 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "indhic-ai/MiniMax-H3-CrispVAE",
+  "revision": "be18c865a578c9f5124589f49b3a3851fed35372",
+  "manifest": "blake3:d75a740c0588b90ad6ec4d7e7545f270759d1b99a7d3cb640e31a92bee630b3a",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/indhic-ai/MiniMax-H3-CrispVAE",
+    "readme": "file:README.md@sha256:5feab777867d2136f4c74bdf675a02c48a7d58531433a658207fc16603bb9c3e"
+  },
+  "summary": {
+    "value": "A fast, crisp video decoder for MiniMax-H3 latents. It takes the same normalised latents as the H3 video VAE and returns the same frames layout.",
+    "source": "file:README.md@sha256:5feab777867d2136f4c74bdf675a02c48a7d58531433a658207fc16603bb9c3e"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Efficient-Large-Model/Sol-H3-VAE"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 25,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 243,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "X-HighVoltage-X/Minimax-H3-Pruned-Motion-Enhancer"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

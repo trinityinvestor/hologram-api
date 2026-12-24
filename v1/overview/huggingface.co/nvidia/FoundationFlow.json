@@ -1,0 +1,60 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nvidia/FoundationFlow",
+  "revision": "099f320679a3a64c8564d6ceaf056211493aadd2",
+  "addressed": false,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nvidia/FoundationFlow",
+    "readme": "file:README.md@sha256:82034041f6fd1096da8aefd1eaff439132a174543bcbc5d46dbefe5d427cbfbb"
+  },
+  "summary": {
+    "value": "ADDITIONAL INFORMATION: MIT License, BSD 3-Clause License, DINOv3 License, and Creative Commons Attribution 4.0 International License (CC BY 4.0). The checkpoint's frozen DINOv3 ViT-L/16 weights are Meta's, unmodified, and remain governed by the DINOv3 License.",
+    "source": "file:README.md@sha256:82034041f6fd1096da8aefd1eaff439132a174543bcbc5d46dbefe5d427cbfbb"
+  },
+  "glance": {
+    "task": {
+      "value": "robotics",
+      "source": "api:pipeline_tag"
+    },
+    "library": {
+      "value": "foundationflow",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-11-12",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.02196",
+        "title": "FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation",
+        "first_author": "Tianwei Shen",
+        "authors": 8,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

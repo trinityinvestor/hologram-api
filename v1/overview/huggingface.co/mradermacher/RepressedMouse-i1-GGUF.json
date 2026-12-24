@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/RepressedMouse-i1-GGUF",
+  "revision": "8d848c03e3d2e4e9c473e7e3f7e80c0162e67e8b",
+  "manifest": "blake3:a565aefbc6d0fccbd9f12244fd36f003e19ed982ebdae4ca1ad322424f6f6489",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/RepressedMouse-i1-GGUF",
+    "readme": "file:README.md@sha256:03a5b4c3ef6995e0965e33c0bb04102829b0bbdc101d268f52b16212649b7771"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:03a5b4c3ef6995e0965e33c0bb04102829b0bbdc101d268f52b16212649b7771"
+  },
+  "glance": {
+    "parameters": {
+      "value": 11907350576,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Eas00000n/RepressedMouse"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

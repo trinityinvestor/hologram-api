@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "hletrd/hydra-1-flash-Uncensored-GGUF",
+  "revision": "d5ab2ae3b263d3050ae469c951268c329942b876",
+  "manifest": "blake3:b72d4c2e93ca862d5403f5868177bbca538fc48b1bf9df3d4b55b8166f9a4fc0",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/hletrd/hydra-1-flash-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:82489b65287ff96e46688e44f79652d603cd30d131013fbe6e1be3d1251ee7f9"
+  },
+  "summary": {
+    "value": "Q80 GGUF weights (333.2 GB in 8 files) of an uncensored perplexity-ai/hydra-1-flash (0932da0b0130) for upstream llama.cpp (glm5next), with unmodified vision projectors mmproj-Q80.gguf (0.62 GB), mmproj-F16.gguf (1.13 GB), and mmproj-BF16.gguf (1.16 GB).",
+    "source": "file:README.md@sha256:82489b65287ff96e46688e44f79652d603cd30d131013fbe6e1be3d1251ee7f9"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 313326811966,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "GLM 5 Next",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "glm5-next",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "perplexity-ai/hydra-1-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1345,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

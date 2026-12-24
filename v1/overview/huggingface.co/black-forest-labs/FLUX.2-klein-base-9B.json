@@ -3,7 +3,7 @@
   "name": "black-forest-labs/FLUX.2-klein-base-9B",
   "revision": "8e4154e4c94c6eb08644d0761d404e1c28d325c2",
   "addressed": false,
-  "generated": "2026-12-07",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/black-forest-labs/FLUX.2-klein-base-9B",
     "readme": "file:README.md@sha256:389ed92ed3d1528369c8260a4e2ec13651b7e7fee9e50a200fac0d6c6b5739bc"
@@ -67,28 +67,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 488,
+      "value": 518,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 859642,
+      "value": 884871,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 95,
-        "Quantized": 17,
-        "Fine tuned": 26
+        "Adapter": 105,
+        "Quantized": 19,
+        "Fine tuned": 27
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 95,
-        "quantized": 17,
-        "finetune": 26
+        "adapter": 105,
+        "quantized": 19,
+        "finetune": 27
       },
       "source": "api:childrenModelCount"
     }
@@ -110,8 +110,8 @@
       "count": 100,
       "top": [
         "Lakonik/pi-H3",
-        "black-forest-labs/FLUX.2-klein-9B",
-        "baka999/pi-H3"
+        "gabrielpor/pi-H3ROS",
+        "levelup1x2000/pi-H3"
       ]
     },
     "source": "api:spaces"

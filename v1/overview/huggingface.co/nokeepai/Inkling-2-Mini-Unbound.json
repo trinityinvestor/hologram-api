@@ -4,7 +4,7 @@
   "revision": "6966abffd2f447d3cf32d746a465a0fbdcb0de1e",
   "manifest": "blake3:45f116bff578e10aa4f7e27e7b4b235282897b7f43132f4a0637c3af3bff623c",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/Inkling-2-Mini-Unbound",
     "readme": "file:README.md@sha256:0a38baac66caa1978a8e8f4ebb019d611014eaa73e28c6cd6624540a4a7b0301",
@@ -93,15 +93,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-29",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 250,
+      "value": 257,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7159,
+      "value": 7826,
       "source": "api:downloadsAllTime"
     }
   },
@@ -146,18 +146,18 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
-        "Merged": 3,
-        "Quantized": 38,
+        "Adapter": 2,
+        "Merged": 4,
+        "Quantized": 39,
         "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
-        "merge": 3,
-        "quantized": 38,
+        "adapter": 2,
+        "merge": 4,
+        "quantized": 39,
         "finetune": 6
       },
       "source": "api:childrenModelCount"
@@ -175,9 +175,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "Carlus668/inkling-2-mini-pi-adapted"
+        "Carlus668/inkling-2-mini-pi-adapted",
+        "flashvenom/about-me"
       ]
     },
     "source": "api:spaces"

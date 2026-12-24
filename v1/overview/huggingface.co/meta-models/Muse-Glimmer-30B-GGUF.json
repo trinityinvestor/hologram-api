@@ -4,7 +4,7 @@
   "revision": "b44f1072cf75e918a1b82a3a17b45c4389b076e7",
   "manifest": "blake3:c93a6d70ef366d34576798aeeb72f24b2f1fd8b483085d9336d31008fc75dc4f",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-30B-GGUF",
     "readme": "file:README.md@sha256:edb6a6fdca3fbeb464f0652dae4099253a5bdb7a778fe6c7458197c0608cfd4c"
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 390,
+      "value": 374,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1691304,
+      "value": 1765748,
       "source": "api:downloadsAllTime"
     }
   },
@@ -90,6 +90,7 @@
     "children": {
       "value": {
         "Adapter": 1,
+        "Quantized": 1,
         "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
@@ -97,6 +98,7 @@
     "children_raw": {
       "value": {
         "adapter": 1,
+        "quantized": 1,
         "finetune": 3
       },
       "source": "api:childrenModelCount"
@@ -130,11 +132,11 @@
   },
   "spaces": {
     "value": {
-      "count": 7,
+      "count": 6,
       "top": [
         "webml-community/muse-glimmer-webgpu-kernels",
         "ukung/Muse-Glimmer-30B-DFlash-Abliterated",
-        "apathy-exe/Muse-Glimmer-30B"
+        "rafaelzi/muse-glimmer-webgpu"
       ]
     },
     "source": "api:spaces"

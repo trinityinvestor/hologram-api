@@ -4,7 +4,7 @@
   "revision": "94af62071b3388c436c80df9ebef0b1c6d6541c2",
   "manifest": "blake3:4079f56a7f1032a3fa6bf7396a724d004cc59ef89a15197824e808c79692e1a4",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/third-intelligence/edama-petit-0.1-31b-a3b-gguf",
     "readme": "file:README.md@sha256:aed54c241d6fa882af837f773bd8bba953ce1eb8cb17c47019caf72454ff3a2f"
@@ -88,12 +88,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1,
+      "value": 13,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 213,
+      "value": 22835,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

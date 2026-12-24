@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-  "revision": "23c98627bbd8895ab66fa8fc4d489e54a0999ffa",
-  "manifest": "blake3:29eaffdde6f4762508c83e6931fe42e33eed913eb3924e67a227d481fec3c46c",
+  "revision": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
+  "manifest": "blake3:97485e3b994e41b80cb23303c6ff1086079190bd7aa7af805be131ea034b535e",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "readme": "file:README.md@sha256:14d7eb68ad7e524a0a10151ae0022aa77c7b35f1bf03569889edd4a3d3d70c78",
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-22",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 775,
+      "value": 972,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7907,
+      "value": 14012,
       "source": "api:downloadsAllTime"
     }
   },
@@ -142,20 +142,122 @@
       "source": "file:config.json@sha256:10c3e105be3d121978b3b2b573d92c81ccc2f4a0486a354418e3ae9cbde94d31#tie_word_embeddings"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "MathArena/aime_2026",
+        "task": "MathArena/aime_2026",
+        "value": 93.8,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+      },
+      {
+        "dataset": "datacurve/deep-swe",
+        "task": "deep_swe",
+        "value": 55.4,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "notes": "DeepSWE v1.1."
+      },
+      {
+        "dataset": "Idavidrein/gpqa",
+        "task": "diamond",
+        "value": 84.8,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+      },
+      {
+        "dataset": "cais/hle",
+        "task": "hle",
+        "value": 15.4,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "notes": "No tools."
+      },
+      {
+        "dataset": "SWE-bench/SWE-bench_Multilingual",
+        "task": "swe_bench_multilingual_%_resolved",
+        "value": 73.1,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "notes": "mini-swe-agent 2.1.0, temperature 1.0, top_p 0.95."
+      },
+      {
+        "dataset": "ScaleAI/SWE-bench_Pro",
+        "task": "SWE_Bench_Pro",
+        "value": 95.3,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "notes": "SWE-Bench Pro v2 (Full), mini-swe-agent 2.1.0, temperature 1.0, top_p 0.95."
+      },
+      {
+        "dataset": "ScaleAI/SWE-bench_Pro",
+        "task": "SWE_Bench_Pro_hard",
+        "value": 79.2,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "notes": "SWE-Bench Pro v2 (Hard), mini-swe-agent 2.1.0, temperature 1.0, top_p 0.95."
+      },
+      {
+        "dataset": "SWE-bench/SWE-bench_Verified",
+        "task": "swe_bench_%_resolved",
+        "value": 75.7,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "notes": "mini-swe-agent 2.1.0, temperature 1.0, top_p 0.95."
+      },
+      {
+        "dataset": "harborframework/terminal-bench-2.1",
+        "task": "terminalbench_2_1",
+        "value": 85.3,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "notes": "mini-swe-agent 2.4.6 / Claude Code 2.1.332 harness (the card does not say which produced this score), temperature 1.0, top_p 0.95."
+      },
+      {
+        "dataset": "harborframework/terminal-bench",
+        "task": "terminalbench_4",
+        "value": 19.1,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "notes": "Terminal-Bench 4.0. mini-swe-agent 2.4.6 / Claude Code 2.1.332 harness (the card does not say which produced this score), temperature 1.0, top_p 0.95."
+      },
+      {
+        "dataset": "harborframework/terminal-bench",
+        "task": "terminalbench_4_1",
+        "value": 18.5,
+        "date": "2026-12-23T22:19:24.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "notes": "Terminal-Bench 4.1. mini-swe-agent 2.4.6 / Claude Code 2.1.332 harness (the card does not say which produced this score), temperature 1.0, top_p 0.95."
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
-        "Quantized": 84,
+        "Quantized": 97,
         "drafter": 3,
-        "Fine tuned": 9
+        "Fine tuned": 10
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 84,
+        "quantized": 97,
         "drafter": 3,
-        "finetune": 9
+        "finetune": 10
       },
       "source": "api:childrenModelCount"
     }
@@ -172,7 +274,7 @@
   },
   "spaces": {
     "value": {
-      "count": 7,
+      "count": 8,
       "top": [
         "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "VIDraft/AI-Model-Market",

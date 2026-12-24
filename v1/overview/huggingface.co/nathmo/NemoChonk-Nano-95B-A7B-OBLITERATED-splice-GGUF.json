@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nathmo/NemoChonk-Nano-95B-A7B-OBLITERATED-splice-GGUF",
+  "revision": "15d6fc557f25fd81d9906618f0282431b331e874",
+  "manifest": "blake3:722c9b03468cfcb6d6fdf2f5524387a0bcd3d148d24ed54da4f62cd09ad8a33a",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nathmo/NemoChonk-Nano-95B-A7B-OBLITERATED-splice-GGUF",
+    "readme": "file:README.md@sha256:23d468eb74ef792ca59f43d4b355d9bbed1dbd9dff34c67d3b5b46f1ce319e92"
+  },
+  "summary": {
+    "value": "A 41.4 GB GGUF of OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED, down from 58 GB (MXFP4). It fits in 12 GB VRAM + 48 GB RAM and runs at 13–15 tok/s there.",
+    "source": "file:README.md@sha256:23d468eb74ef792ca59f43d4b355d9bbed1dbd9dff34c67d3b5b46f1ce319e92"
+  },
+  "glance": {
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

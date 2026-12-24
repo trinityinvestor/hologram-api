@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "txgcdtmz/qwen4-35b-a3b-q4km-engramq8-abliterated",
-  "revision": "d987c43308f14d58397b4723204142ec34a01e60",
-  "manifest": "blake3:2ab8d8801cc977c4a02060c6e4eb0e6fe99b5f6658cdd72d4a4cc8d00918fc5b",
+  "revision": "ce09a3ace744b89f219cb8d13466fd0d2abe68b2",
+  "manifest": "blake3:21d5fa599faa7493c5291275ca14908c08cdda5607f42146ff3fcbb4d4e3a3ad",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/txgcdtmz/qwen4-35b-a3b-q4km-engramq8-abliterated",
-    "readme": "file:README.md@sha256:e9c9d98577dce61cbc33f3e94b97be7edd72c8a5e1812f56bf6f1658438dac60"
+    "readme": "file:README.md@sha256:4d962a54b4b7dd9f5991cb56ff66d3bbd434d491d5845f7a86edb16f870ee88b"
   },
   "summary": {
     "value": "Qwen4-35B-A3B-abliterated 的 Unsloth Dynamic Q4KM 权重，搭配一张 Q80 的 PLE / n-gram 表，用 llama-gguf-split --merge 合成单个 GGUF。表已包含在文件里，不需要再单独下载 engram 文件。",
-    "source": "file:README.md@sha256:e9c9d98577dce61cbc33f3e94b97be7edd72c8a5e1812f56bf6f1658438dac60"
+    "source": "file:README.md@sha256:4d962a54b4b7dd9f5991cb56ff66d3bbd434d491d5845f7a86edb16f870ee88b"
   },
   "glance": {
     "parameters": {
@@ -64,7 +64,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-10",
+      "value": "2026-12-22",
       "source": "api:lastModified"
     },
     "likes": {
@@ -72,7 +72,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1153,
+      "value": 1535,
       "source": "api:downloadsAllTime"
     }
   }

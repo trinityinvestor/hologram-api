@@ -1,16 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8",
-  "revision": "aa4197369d1c97db667bf5ae2f0cdd40b8489311",
-  "manifest": "blake3:f8b4541b8ab54770d16c2a7bdfb1ca9f99902da619d9b4f697d3a4cb64329f2a",
+  "revision": "492de51351f7e1c579df7a09a947a4c27e98e1e3",
+  "manifest": "blake3:fb8a0d11d01d0efef0da94ad4c13899d196301555ef9ff46c93fa1763a05bb6f",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "provenance": {
-    "api": "https://huggingface.co/api/models/Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8"
+    "api": "https://huggingface.co/api/models/Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8",
+    "readme": "file:README.md@sha256:29b04d5d91e0c784344f240fb872f0bf3b9dcfb463a6a10df6d1697fe47572f4",
+    "config": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
   },
   "summary": {
-    "value": "DeepSeek-V4.1-Flash-1214-DERISKED-FP8 is a 763B DeepSeek V41 model for text generation by Blackfrost-Research, released Dec 2026, under MIT.",
-    "source": "derived:template"
+    "value": "Curvature-Weighted Domain Weight Modification (DWM v2 · Zero SFT) release of deepseek-ai/DeepSeek-V4.1-Flash-1214 (1M native context · Native MXFP4/FP8 + DSpark 5-token spec decode 100% preserved · Control &amp; multimodal-span protected) · Public Ungated MIT Release",
+    "source": "file:README.md@sha256:29b04d5d91e0c784344f240fb872f0bf3b9dcfb463a6a10df6d1697fe47572f4"
   },
   "glance": {
     "task": {
@@ -33,13 +35,25 @@
       "value": 763205315794,
       "source": "api:safetensors.total"
     },
+    "experts": {
+      "value": 384,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#num_experts_per_tok"
+    },
     "architecture": {
       "value": "DeepSeek V41",
-      "source": "api:config.model_type"
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#model_type"
     },
     "architecture_id": {
       "value": "deepseek_v41",
-      "source": "api:config.model_type"
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#max_position_embeddings"
     },
     "precision": {
       "value": "INT8 73%, FP8 27%",
@@ -86,12 +100,78 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 6,
+      "value": 14,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 2131,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 5120,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 1,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 129280,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#max_position_embeddings"
+    },
+    "experts": {
+      "value": 384,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 10000,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "fp8",
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "deepseek_v41_vision",
+      "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

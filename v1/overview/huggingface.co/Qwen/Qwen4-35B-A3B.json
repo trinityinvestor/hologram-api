@@ -4,7 +4,7 @@
   "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
   "manifest": "blake3:e3ed5db2e3fc7bd1e44b435aab8149c3136c50a438ecfd3f8b0712c13bf55c00",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B",
     "readme": "file:README.md@sha256:eed00fb5a379276532f6441312e56ef0d80d1c51d429e72a1438cec40048db42",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 10071,
+      "value": 11551,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 355962,
+      "value": 496288,
       "source": "api:downloadsAllTime"
     }
   },
@@ -234,19 +234,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 207,
-        "Merged": 29,
-        "Quantized": 1728,
-        "Fine tuned": 564
+        "Adapter": 294,
+        "Merged": 36,
+        "Quantized": 2004,
+        "drafter": 7,
+        "Fine tuned": 694
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 207,
-        "merge": 29,
-        "quantized": 1728,
-        "finetune": 564
+        "adapter": 294,
+        "merge": 36,
+        "quantized": 2004,
+        "drafter": 7,
+        "finetune": 694
       },
       "source": "api:childrenModelCount"
     }
@@ -262,6 +264,11 @@
     },
     "providers": {
       "value": [
+        {
+          "provider": "coreweave",
+          "status": "live",
+          "task": "conversational"
+        },
         {
           "provider": "deepinfra",
           "status": "live",
@@ -283,11 +290,11 @@
   },
   "spaces": {
     "value": {
-      "count": 81,
+      "count": 100,
       "top": [
-        "webml-community/Qwen4-WebGPU",
-        "trl-lib/trl-recipes",
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "VIDraft/AI-Model-Market",
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "webml-community/Qwen4-WebGPU"
       ]
     },
     "source": "api:spaces"

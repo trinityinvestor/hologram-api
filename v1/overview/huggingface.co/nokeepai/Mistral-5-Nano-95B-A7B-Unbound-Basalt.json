@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nokeepai/Mistral-5-Nano-95B-A7B-Unbound-Basalt",
+  "revision": "67a982898bcb5526c27d098780085dd46c5b8cc8",
+  "addressed": false,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-Basalt",
+    "readme": "file:README.md@sha256:9f2de7e7614a06f806e138675e3a708b0736c359b574c452dbe4d7f4c75aea14"
+  },
+  "summary": {
+    "value": "Uncensored Mistral 5 Nano (95.2B total, 6.7B active) — packaged in a single self-contained .basalt file for NVIDIA Blackwell GPUs (sm120 / sm121).",
+    "source": "file:README.md@sha256:9f2de7e7614a06f806e138675e3a708b0736c359b574c452dbe4d7f4c75aea14"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nokeepai/Mistral-5-Nano-95B-A7B-Unbound"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 23177,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

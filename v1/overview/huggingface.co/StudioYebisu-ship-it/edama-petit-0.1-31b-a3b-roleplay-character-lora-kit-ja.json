@@ -1,0 +1,176 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+  "revision": "dd6f42fdadc5e7599b1a44df67ecc4a7a65dfbd8",
+  "manifest": "blake3:8642b280ffc7fe3581333fc7a7877a088faf3bd8f5b591e7a689bf32adc0026a",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+    "readme": "file:README.md@sha256:d9e8d5d6be9033283f179b9712153e1b47b32ec0c90f6cf00c2f1c9202c6ea61",
+    "config": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8"
+  },
+  "summary": {
+    "value": "third-intelligence/edama-petit-0.1-31b-a3b（52-layer Hybrid Mamba-2 + Attention + 128-expert MoE、NemotronHForCausalLM、31.2B total / 3.2B active、BF16）を日本語キャラクターロールプレイ向けに調整したフル BF16 モデルに加え、外付け Engram 条件付きメモリと、各自が用意した口調データセット（CSV・Markdown 台本・JSON/JSONL）から個別キャラ LoRA を作れるキットを同梱したリポジトリです。",
+    "source": "file:README.md@sha256:d9e8d5d6be9033283f179b9712153e1b47b32ec0c90f6cf00c2f1c9202c6ea61"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 31224242496,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Nemotron H",
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#model_type"
+    },
+    "architecture_id": {
+      "value": "nemotron_h",
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "third-intelligence/edama-petit-0.1-31b-a3b"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 28,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 375,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "hidden": {
+      "value": 2688,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 65280,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#max_position_embeddings"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 10000,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 2,
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 2,
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

@@ -1,0 +1,526 @@
+{
+ "name": "bartowski/Agent-Venus-35BA3B-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "c851f85043b1b617f42638578c31ad9e7c210896",
+ "manifest": "blake3:892058246d6836515ac7e291bc7ca301d7612dcb761381500e8fb45a1ae4e7e9",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 3862,
+   "hub_etag": "gitsha1:6c963bd62f028a7ddeb3caf4224f2e701206c57b",
+   "address": "sha256:9ed1c0b62255ebce29f9b52bcf43d9699471015f7b46adddc95e72542d15e09f",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/.gitattributes"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-IQ1_M.gguf",
+   "size": 21796442272,
+   "address": "sha256:df1570749054b0461d2a7f39434422d9e7ab5ad703efbc63b2f1376affa9a042",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-IQ1_M.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-IQ2_M.gguf",
+   "size": 25512939680,
+   "address": "sha256:fae7f945803d086407d8651ad8d24ecf811cab5ca0cd2b03d95e8f1bdff41bea",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-IQ2_M.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-IQ2_S.gguf",
+   "size": 24546607264,
+   "address": "sha256:a7e9d4b66dc67dc5703c5780964b8286d3b364ce84ab88a6f8116a5e789d7666",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-IQ2_S.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-IQ2_XS.gguf",
+   "size": 23586058400,
+   "address": "sha256:fc25b66618919181076c0b3ee91b4f67b5e3036110eb283ed6488b3975269c25",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-IQ2_XS.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-IQ3_M.gguf",
+   "size": 29773697184,
+   "address": "sha256:a1f2615d2e7f020c7b3003bac24b2bae158eeaa3b865254a9eb8c4c8afdd3c84",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-IQ3_M.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-IQ3_XS.gguf",
+   "size": 28618166432,
+   "address": "sha256:254a9397e9c0dd2a8c59b66e599b89eb6a889d1acbfb549900d1c9fc8b15094b",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-IQ3_XS.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-IQ3_XXS.gguf",
+   "size": 27920011424,
+   "address": "sha256:9401e13f77ffdf4c1c27f1a4df76f8b4864b9c85c23b8cebcd6ba91ebfc00391",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-IQ3_XXS.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-IQ4_NL.gguf",
+   "size": 34748141728,
+   "address": "sha256:5fb7049841cf6d324ba7b8f2df84a5dae20eaad9f6675099922d37f22a71a870",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-IQ4_NL.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-IQ4_XS.gguf",
+   "size": 32227365024,
+   "address": "sha256:489ffb8e1172a3ef8f3307870814f78b6c7d592b94a8e7513893a92c1e7b4240",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-IQ4_XS.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q2_K.gguf",
+   "size": 26324865184,
+   "address": "sha256:24d9d3f4515db6a703e4910a012abadf22b88756bfe8cdbecc8eecaaa2c6cc38",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q2_K.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q3_K_L.gguf",
+   "size": 29989703840,
+   "address": "sha256:7f307830b1a32bee66d25a2829d9eb2f20fe4d81d850e44652d819dbeaa6d3db",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q3_K_L.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q3_K_M.gguf",
+   "size": 29276672160,
+   "address": "sha256:55c139570c76d7e5341f5b83ddb4d6881d6146115cb34fd3776f1902cab08411",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q3_K_M.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q3_K_S.gguf",
+   "size": 28618166432,
+   "address": "sha256:5d6573d0b1fb004f187369d3d1e8b889c084551de4817a2911193b429fe1a738",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q3_K_S.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q4_0.gguf",
+   "size": 32171301024,
+   "address": "sha256:b85788a64c41763c9241e43ead68809d9c0e10ef2fe1a9caf31ec68423cf3ffd",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q4_0.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q4_1.gguf",
+   "size": 35505561760,
+   "address": "sha256:9e365906138e4b0c2533e8da7b4a729f204203b7d8d67b6b4424a4252a75c250",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q4_1.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q4_K_L.gguf",
+   "size": 36834242720,
+   "address": "sha256:5259d26f3873041bb290a4bbca117fe6d813764d54f2c4e8acbadbede4de123c",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q4_K_L.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q4_K_M.gguf",
+   "size": 36129599648,
+   "address": "sha256:51d618c055229bc676eeb3c4f5837daa48d8acd452f167988a327bdc9dd8d3a3",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q4_K_M.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q5_K_M.gguf",
+   "size": 41774162080,
+   "address": "sha256:8850629d285f40015131b6c8365755263384cda1481cb8ad1a88c086b0b1c46f",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q5_K_M.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q5_K_S.gguf",
+   "size": 41236930720,
+   "address": "sha256:7f966786bd6232e0db68e280fec1e6577dc4837d0424029554c2b0e22302074a",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q5_K_S.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q6_K.gguf",
+   "size": 53656260768,
+   "address": "sha256:7fd91b6db86a859580b982551dd917afa670c0e6b116d803064b428552e83ba1",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q6_K.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q6_K_L/Agent-Venus-35BA3B-Q6_K_L-00001-of-00002.gguf",
+   "size": 39838769728,
+   "address": "sha256:157c918ee67d3159638f7dd875cffe80c86bc45d406557720721caea6ef90bac",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q6_K_L/Agent-Venus-35BA3B-Q6_K_L-00001-of-00002.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q6_K_L/Agent-Venus-35BA3B-Q6_K_L-00002-of-00002.gguf",
+   "size": 15377772352,
+   "address": "sha256:790cb15d6bd4f6376df85dda3d4d0e106c830879f5f3ddce8483f33a3cc77224",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q6_K_L/Agent-Venus-35BA3B-Q6_K_L-00002-of-00002.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q6_K_S.gguf",
+   "size": 52291014816,
+   "address": "sha256:ef2f0601763147e8295f2124f35e51457d0d747d0f27ce7d438ce1407fbe91c7",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q6_K_S.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q8_0/Agent-Venus-35BA3B-Q8_0-00001-of-00002.gguf",
+   "size": 39918877824,
+   "address": "sha256:c50ef6fd397d39153488e42f68d894c61e6ffbf2c66e65df70dc1d4f3c85a00a",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q8_0/Agent-Venus-35BA3B-Q8_0-00001-of-00002.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-Q8_0/Agent-Venus-35BA3B-Q8_0-00002-of-00002.gguf",
+   "size": 20395332864,
+   "address": "sha256:6bf8ecfbb30f6da8abe1fa419c3e7b43dc3bf22ead66def929e65cd90572c403",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-Q8_0/Agent-Venus-35BA3B-Q8_0-00002-of-00002.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-bf16/Agent-Venus-35BA3B-bf16-00001-of-00003.gguf",
+   "size": 39636393536,
+   "address": "sha256:d605caa7fc30e40042d1e6fd085bc81c9446d192a3abe85234fd5a4bbb044772",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-bf16/Agent-Venus-35BA3B-bf16-00001-of-00003.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-bf16/Agent-Venus-35BA3B-bf16-00002-of-00003.gguf",
+   "size": 32213692896,
+   "address": "sha256:594992959d24b4a03a98be5353387ce1594e810f5796812b30e390f065882763",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-bf16/Agent-Venus-35BA3B-bf16-00002-of-00003.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-bf16/Agent-Venus-35BA3B-bf16-00003-of-00003.gguf",
+   "size": 40960917696,
+   "address": "sha256:1382f0e288ff68b4dc558f0d36c4fa974a90e61e7a31ab00fdff9daf6265091c",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-bf16/Agent-Venus-35BA3B-bf16-00003-of-00003.gguf"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-calibration-v6.txt",
+   "size": 1160121,
+   "hub_etag": "gitsha1:855e1c2cc8a453ad56e1d40f98172b0206fa40f8",
+   "address": "sha256:e0766836b0ced76e5c9dca7cd3824eb55c776349be5fac6f8128c691ba36d2c7",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-calibration-v6.txt"
+  },
+  {
+   "path": "Agent-Venus-35BA3B-imatrix.gguf",
+   "size": 389231808,
+   "address": "sha256:eecb7c8d428d332ad41fa745157a05699c62cda5ceebedd8f450ac333d9b3358",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/Agent-Venus-35BA3B-imatrix.gguf"
+  },
+  {
+   "path": "README.md",
+   "size": 20461,
+   "hub_etag": "gitsha1:e922f6661a1370297760d9d0b88f221a69ae64a9",
+   "address": "sha256:25e757fdb32424a52e6a28ddbbd32982661312ebf1584c2c7b1e0af1c3521183",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/README.md"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ1_M.layout.json",
+   "size": 7651,
+   "hub_etag": "gitsha1:9b6bf7c5f20b1b60f65f3e48b78293d5f1a36508",
+   "address": "sha256:f0c5be076830928fec3cdf139a81ab8b4853b1213405da4ccc0a705c91fd1814",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ1_M.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ1_M.tensor-types.txt",
+   "size": 20123,
+   "hub_etag": "gitsha1:a75e9f6864bb60835d0eb7b92fa35f5d08ec51b7",
+   "address": "sha256:1e2ad62ac0bbe495341b8abf82c7b47dd4a5cf4c1cbed5ad97a1f996c86f25a4",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ1_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ2_M.layout.json",
+   "size": 7766,
+   "hub_etag": "gitsha1:b7fa18d570b34dc7174215ebaf599ac952d4c730",
+   "address": "sha256:b36ab5bbd19314f7c877058a5058adc43d320bc9782b9c5d42894e3ad6a3ffc8",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ2_M.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ2_M.tensor-types.txt",
+   "size": 20047,
+   "hub_etag": "gitsha1:093ec1c1dbbae655b1b8fadc62199322bfdbb6a7",
+   "address": "sha256:8f4bc6c4de2fb52cbdb213441a6524a3afbd3d18e16008d77d62509c003b72ef",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ2_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ2_S.layout.json",
+   "size": 7627,
+   "hub_etag": "gitsha1:525bf2204b52cf049d8fb0d8278771ff7bad52c9",
+   "address": "sha256:a018fd6bdaf1ed11f2d146dbf65ca23d2c79a3ce6a5cb522d754dfeb0088f34e",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ2_S.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ2_S.tensor-types.txt",
+   "size": 20106,
+   "hub_etag": "gitsha1:94e6c89341ee18296325d6d127ba7c32169fb30b",
+   "address": "sha256:a46b91004ea0381c4b3f3610cb1ae72ef4eead9723066ba3a7e1495610d70700",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ2_S.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ2_XS.layout.json",
+   "size": 7528,
+   "hub_etag": "gitsha1:122ea7893f90daf5b38a5fe13a54135199029027",
+   "address": "sha256:25b1d429ca81f917a963b0bf1a01919fa66034829145e55f9ab607bd4789b460",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ2_XS.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ2_XS.tensor-types.txt",
+   "size": 20248,
+   "hub_etag": "gitsha1:eaadb1e9060be7b55724fc1d08456ca28828e17c",
+   "address": "sha256:fe50c4d1e328a7f699432331b480f451c017d750ca752548346a83e45bfd21e4",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ2_XS.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ3_M.layout.json",
+   "size": 7447,
+   "hub_etag": "gitsha1:183440d242899111dbe6c1a5a6723172c15f8ca2",
+   "address": "sha256:8eecd7b4beed0514ecb9dea4aa604e01bf8ac8481a6d96373afd6c9dc54eecb6",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ3_M.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ3_M.tensor-types.txt",
+   "size": 20032,
+   "hub_etag": "gitsha1:fe196a68e3b4f7ece1f42707b2b4ad6c161ae1fe",
+   "address": "sha256:b7636fa32e08f72cbf1ba686bee5a445028bb8f269798abbb7d5a563a62fc607",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ3_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ3_XS.layout.json",
+   "size": 7433,
+   "hub_etag": "gitsha1:4183e30cc5390f96cd674cf60cacd2050f716d07",
+   "address": "sha256:402b9eae735e24a1dbf5ea7705a484653b7c9ebb2041c6bdf53eb11f42ba383f",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ3_XS.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ3_XS.tensor-types.txt",
+   "size": 20002,
+   "hub_etag": "gitsha1:697f7e0f684dbad637a00439030e39625586f5af",
+   "address": "sha256:11e92583e058cc428b571b9eeb8f6c17b66fff9fd65dce53af81902db85dbce5",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ3_XS.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ3_XXS.layout.json",
+   "size": 7552,
+   "hub_etag": "gitsha1:9ca2ce09535ccb117d6c9957a22ba4367d7d508c",
+   "address": "sha256:b11f63f8f3270d549bd3871fb3943e158c624b8420bba3bda9471dfad82275a8",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ3_XXS.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ3_XXS.tensor-types.txt",
+   "size": 20218,
+   "hub_etag": "gitsha1:80f90b8276b1bc4c223be1bcb1c7bd485b8e60d7",
+   "address": "sha256:f717dec751bd617e25041fc3523ca84cb9bc4eaf5b9f6c10d8e5c4d983d1bff0",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ3_XXS.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ4_NL.layout.json",
+   "size": 7426,
+   "hub_etag": "gitsha1:540cb900999893bac7a299445c7e353610743b54",
+   "address": "sha256:cc97ab67eda7abd76c93e311a13e11114c22836acdba9516851ab79cfe63db09",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ4_NL.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ4_NL.tensor-types.txt",
+   "size": 20084,
+   "hub_etag": "gitsha1:4f2a477deba507439ca3dd41668ea4bbbfd9001a",
+   "address": "sha256:c9c68e77603195f60fb8754e51a0d792b547fc9a5f74b8e6b45a30e54cf9879d",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ4_NL.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ4_XS.layout.json",
+   "size": 7388,
+   "hub_etag": "gitsha1:c802fa515bb647d6a5a09eed01183cb61769accc",
+   "address": "sha256:b7913b8831ab1d095db70981061122cd4c8b60360cf28590102ca65e34d2fdec",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ4_XS.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-IQ4_XS.tensor-types.txt",
+   "size": 20122,
+   "hub_etag": "gitsha1:bae48753b5452f7d270fb6b15b7d63ab9bcf0d3a",
+   "address": "sha256:ea91e754ffa91f0e11808a9428e284b0edb3d257936ad57545283dbaa6b07a3a",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-IQ4_XS.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q2_K.layout.json",
+   "size": 7438,
+   "hub_etag": "gitsha1:83fa514592fc14d8dfb31a0c1e530610450fc3f5",
+   "address": "sha256:357543f8fdabc215b4de51986417a99d3d57159a5fde76d9e8513fac4c6e905a",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q2_K.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q2_K.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:ed5b910275b1c2fb7ab03b747254220b95088c9b",
+   "address": "sha256:dbbeb5b59e9e02e40b96e476ed47bf85a45b626d493ac7e1155c7683cc2def1b",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q2_K.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q3_K_L.layout.json",
+   "size": 7386,
+   "hub_etag": "gitsha1:fb5453d90c17a517adb433ba39ddaa7f569b0111",
+   "address": "sha256:4390db6d48e919f4b9b46f302c96dd615b6c47c6904092e1111928e8c4624f04",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q3_K_L.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q3_K_L.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:24318181216a86a17c7290336ff54f5f4767b23b",
+   "address": "sha256:fbf20b6e9d00b70f38fd1a60aeed21bcf1e3ccba49d7065e30bfdb963d1a1aaa",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q3_K_L.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q3_K_M.layout.json",
+   "size": 7384,
+   "hub_etag": "gitsha1:b682a446b1e4f229305d231f04a650a8571333cf",
+   "address": "sha256:5d0aeea22886289c2de2a853e1c65dde602b6e8861ff7ac74ba1bc934a41b338",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q3_K_M.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q3_K_M.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:4a0ff7e296a704a067c8ed297a63dfd61b4a7e85",
+   "address": "sha256:f438196cee1f6e581a5cbd61b372f7ddc0316e5e69c4c883eef464648ce3a478",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q3_K_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q3_K_S.layout.json",
+   "size": 7373,
+   "hub_etag": "gitsha1:56b4f0b74d6c0f144cb5e524069d3dc7cbd092d4",
+   "address": "sha256:5cba1394f5471eeeda53f832c43b273668b4fbe2c6f80b8f105aac6d73c7590e",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q3_K_S.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q3_K_S.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:7a2740aacb68c25d899022a1943723ac3e068f64",
+   "address": "sha256:803f05bf6fc293547ff72f4d54295faa6240a0ba37042ad0807c3af0121f0009",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q3_K_S.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q4_K_L.layout.json",
+   "size": 7386,
+   "hub_etag": "gitsha1:afa0a0e46d5537eec40c3e0ae98151b9aea537bc",
+   "address": "sha256:cb44d7382d3649ca5934875b498bbdfbe14a11e7ff95a7c98c6afb9a6a90bd37",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q4_K_L.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q4_K_L.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:3efac3ab548f2a976affc293c204f86118224f51",
+   "address": "sha256:c658c74dd7b17bf4cb4f44733bab6150aaff1a363cda879ced3c97007c015b1b",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q4_K_L.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q4_K_M.layout.json",
+   "size": 7382,
+   "hub_etag": "gitsha1:9d14a59f9cc2c5e8e97f9534443e670863b0355f",
+   "address": "sha256:62b316286d4deeb98011c4b675072ff4bcf49834bb76ff4aab0ed650eb086393",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q4_K_M.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q4_K_M.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:f8b42c6de4779156e7faebc7ebc72bc78b0b5fa8",
+   "address": "sha256:eea59f34543cc0db74e44919e9b082aa01d98f3696f3a8ecac09cdd7f6e115a8",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q4_K_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q5_K_M.layout.json",
+   "size": 13704,
+   "hub_etag": "gitsha1:3d8513134fed9bc352a5ae03c293f04893ebff2a",
+   "address": "sha256:0d4dbf6f68cb1a4baa0d4e01fcce97946dfe25fcdfa225f599097258790d01a6",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q5_K_M.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q5_K_M.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:b222f01ba4dd6cec4b1bea63f59fdc821878984c",
+   "address": "sha256:98a0ef11a1fdef55f40fd9bf85caaa1f72892d32e63e6e42ac550f900625f41d",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q5_K_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q5_K_S.layout.json",
+   "size": 7360,
+   "hub_etag": "gitsha1:78e100b9172a32326bfb6579b07e9be1316e190f",
+   "address": "sha256:09188e07ec998930d6b21e00eac33c8688d8f3ecc53c6416dd40ad6fba83a11e",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q5_K_S.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q5_K_S.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:276c4bb440e82461f99a81e04534d9320fa4c013",
+   "address": "sha256:eee87dd4d63ad98996af2473541e91ae2645919388b51253dd2cb21e97a94632",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q5_K_S.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q6_K.layout.json",
+   "size": 13694,
+   "hub_etag": "gitsha1:79a2334ee3e59b05333b78b334ca7c318579d85c",
+   "address": "sha256:c47be09d2884fd444150550e3ce710bd4e1df9625a17df0d8b6ea9704b19b96e",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q6_K.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q6_K.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:b85c20fd427f3498cd75a25156da72a0920e47a7",
+   "address": "sha256:7e350cf8b606de4d07e77f7dbc9fe8b62da601bf8502a3aa8fae8bd0eee21886",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q6_K.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q6_K_L.layout.json",
+   "size": 13696,
+   "hub_etag": "gitsha1:59221c4e448a82ce596289a6bde95c646c3e886d",
+   "address": "sha256:37e514a12455d4b13332c24bbd88d9c3b0f45bb2aeda6570c264ac837952f0d3",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q6_K_L.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q6_K_L.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:9c9d1761b57b1d064045881f95ac62321d942c24",
+   "address": "sha256:7a4397389ba2a16826919f26ae69220c488d479608761be03ac41edb426bbb68",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q6_K_L.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q6_K_S.layout.json",
+   "size": 13696,
+   "hub_etag": "gitsha1:543a739db0f33bffe97df49e8191e699204b70ea",
+   "address": "sha256:4cc5e16a25deec54d7e19dc7e9020dfccacc11e7af2a3890363e80453fae6d9c",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q6_K_S.layout.json"
+  },
+  {
+   "path": "layouts/Agent-Venus-35BA3B-Q6_K_S.tensor-types.txt",
+   "size": 19882,
+   "hub_etag": "gitsha1:5899ed572921a1e0eb0b682b08091e0ee7ad4b11",
+   "address": "sha256:896942c73a7174c2d3421e55b0241ef03b72e345f5fded26510a258a592a2a11",
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/layouts/Agent-Venus-35BA3B-Q6_K_S.tensor-types.txt"
+  },
+  {
+   "path": "mmproj-Agent-Venus-35BA3B-bf16.gguf",
+   "size": 902822592,
+   "address": "sha256:7b55a9bf58096182e6c3bf2dc0a203895fed306e48657c67e492c67eba086742",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/mmproj-Agent-Venus-35BA3B-bf16.gguf"
+  },
+  {
+   "path": "mmproj-Agent-Venus-35BA3B-f16.gguf",
+   "size": 899283648,
+   "address": "sha256:12350ba3f0117cd8987ff50cd41f8422aec69f603889817d8ee738a412965b75",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF/resolve/c851f85043b1b617f42638578c31ad9e7c210896/mmproj-Agent-Venus-35BA3B-f16.gguf"
+  }
+ ]
+}

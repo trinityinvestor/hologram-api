@@ -1,0 +1,97 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "uep1up/Muse-Glimmer-1.5-30B-JA-EN-Abliterated-GGUF",
+  "revision": "d01b3dd334fe63c8c678d4b2a32c3da33bdeeb14",
+  "manifest": "blake3:2ce558978d24bf58c714d31d18dd7624b4f503aeab09705b783427540e283a51",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/uep1up/Muse-Glimmer-1.5-30B-JA-EN-Abliterated-GGUF",
+    "readme": "file:README.md@sha256:042aa3d30d39305c2ee4dc973337266b5e32dc914770dd2c9aebb2bac50c966a"
+  },
+  "summary": {
+    "value": "Bilingual JA+EN (+ verified ZH) GSQ-RCO + QAT + Dynamic/imatrix GGUF family (GSQ-RCO-IQ2XS, GSQ-RCO-IQ2S, GSQ-RCO-IQ3XXS, GSQ-RCO-IQ3S, IQ2M, IQ3M, Dyn-Q3KXL, IQ4XS, QAT-Q4K, Q4KM, Dyn-Q5KXL, Q6K, Q80, lightweight mmproj-Q80 + mmproj-BF16, 7.5 MB abliteration-lora.gguf, and Meta's official DFlash-2 drafter sidecar…",
+    "source": "file:README.md@sha256:042aa3d30d39305c2ee4dc973337266b5e32dc914770dd2c9aebb2bac50c966a"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 3887104,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "ja",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 7,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 35170,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "loom-fun/Qwen4-35B-A3B-dflash2-GGUF",
+  "revision": "fa5e3c75a6f798427e28345ae7716dc4c0af20f9",
+  "manifest": "blake3:3bdc97b52fc1f189ffc54c51d687b7b25d5907af48c65d7eb63762562bc51354",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/loom-fun/Qwen4-35B-A3B-dflash2-GGUF",
+    "readme": "file:README.md@sha256:33d081dcbfd80caa120a2a6cf959e0b43bead1ecbb2046b488ca9881a0f93069"
+  },
+  "summary": {
+    "value": "A standalone GGUF Q80 conversion of RadixArk/Qwen4-35B-A3B-Dflash2 (Apache-2.0, revision 162f0a55c9d0649a91eaf7d4514df15f6c5c95c8) for Qwen4-35B-A3B speculative decoding.",
+    "source": "file:README.md@sha256:33d081dcbfd80caa120a2a6cf959e0b43bead1ecbb2046b488ca9881a0f93069"
+  },
+  "glance": {
+    "parameters": {
+      "value": 395158784,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3 Dflash2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_dflash2",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "RadixArk/Qwen4-35B-A3B-Dflash2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-08",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-08",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3152,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2602.06036",
+        "title": "DFlash: Block Diffusion for Flash Speculative Decoding",
+        "first_author": "Jian Chen",
+        "authors": 3,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nokeepai/Mistral-5-Nano-95B-A7B-Unbound-GGUF",
+  "revision": "b41572653d8f24d80f784654b3eb7c1d63f13447",
+  "addressed": false,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-GGUF",
+    "readme": "file:README.md@sha256:dedb4d439735db79582cca6eb3c6894283420a4b1179367773ea8a6892b46d40"
+  },
+  "summary": {
+    "value": "Run uncensored Mistral 5 Nano (95.2B total, 6.7B active) locally with llama.cpp, LM Studio, Ollama, or Unsloth Desktop.",
+    "source": "file:README.md@sha256:dedb4d439735db79582cca6eb3c6894283420a4b1179367773ea8a6892b46d40"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nokeepai/Mistral-5-Nano-95B-A7B-Unbound"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 16882,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

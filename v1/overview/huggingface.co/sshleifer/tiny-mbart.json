@@ -1,0 +1,103 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "sshleifer/tiny-mbart",
+  "revision": "9d6b9b3b2774b464bb6b14eda4efe30f82846136",
+  "manifest": "blake3:67ad6c2660bca151d73a745a322e2ae0379c9e2f63f9d4bccc0c008de2d8864e",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/sshleifer/tiny-mbart",
+    "config": "file:config.json@sha256:1cd9b605abbae2f3f6854197dd9224bc6c1350d452c6d8bf9be19da0ccc13fb4"
+  },
+  "summary": {
+    "value": "tiny-mbart is a Mbart model by sshleifer, released Mar 2022.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "architecture": {
+      "value": "Mbart",
+      "source": "file:config.json@sha256:1cd9b605abbae2f3f6854197dd9224bc6c1350d452c6d8bf9be19da0ccc13fb4#model_type"
+    },
+    "architecture_id": {
+      "value": "mbart",
+      "source": "file:config.json@sha256:1cd9b605abbae2f3f6854197dd9224bc6c1350d452c6d8bf9be19da0ccc13fb4#model_type"
+    },
+    "context": {
+      "value": 1024,
+      "source": "file:config.json@sha256:1cd9b605abbae2f3f6854197dd9224bc6c1350d452c6d8bf9be19da0ccc13fb4#max_position_embeddings"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "released": {
+      "value": "2022-03-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2021-08-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 8,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2761508,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 12,
+      "source": "file:config.json@sha256:1cd9b605abbae2f3f6854197dd9224bc6c1350d452c6d8bf9be19da0ccc13fb4#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2,
+      "source": "file:config.json@sha256:1cd9b605abbae2f3f6854197dd9224bc6c1350d452c6d8bf9be19da0ccc13fb4#d_model"
+    },
+    "vocab": {
+      "value": 250027,
+      "source": "file:config.json@sha256:1cd9b605abbae2f3f6854197dd9224bc6c1350d452c6d8bf9be19da0ccc13fb4#vocab_size"
+    },
+    "context": {
+      "value": 1024,
+      "source": "file:config.json@sha256:1cd9b605abbae2f3f6854197dd9224bc6c1350d452c6d8bf9be19da0ccc13fb4#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSeq2SeqLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 11,
+      "top": [
+        "sonalkum/GAMA",
+        "sonalkum/GAMA-IT",
+        "ghrua/repo-app"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

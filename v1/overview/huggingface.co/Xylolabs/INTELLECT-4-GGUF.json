@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/INTELLECT-4-GGUF",
-  "revision": "30fdcfddab57d943d88b6ce9c4a9f05ced4210ce",
-  "manifest": "blake3:d241aacfcefd56dec4b885b1d5ecb284018932e5ba7380b7a111fb46c30b449a",
+  "revision": "19cc8d8f40483817913f81ec922bd9d4d4bc295d",
+  "manifest": "blake3:adcb7af490db2644e78b689fae844717eb49d134e90f0a9b1c52b47d5d064184",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/INTELLECT-4-GGUF",
-    "readme": "file:README.md@sha256:a104943e0dc83d3571a09b4a918a69bc592c0576bee53ca8419eebfb71e228a0"
+    "readme": "file:README.md@sha256:b6b2cc71b04f9ae1e8e1f57a0e437c2442859a189cd0c869ea82ae6d931e7424"
   },
   "summary": {
     "value": "PrimeIntellect/INTELLECT-4 (443d0b7be99c) in Q80 for upstream llama.cpp, converted straight from the MXFP8 release. Tensors that ship in MXFP8 (routed experts, shared experts, attention projections) become Q80, and the BF16 and F32 tensors are copied unchanged.",
-    "source": "file:README.md@sha256:a104943e0dc83d3571a09b4a918a69bc592c0576bee53ca8419eebfb71e228a0"
+    "source": "file:README.md@sha256:b6b2cc71b04f9ae1e8e1f57a0e437c2442859a189cd0c869ea82ae6d931e7424"
   },
   "glance": {
     "task": {
@@ -77,15 +77,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 0,
+      "value": 1,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 1324,
       "source": "api:downloadsAllTime"
     }
   }

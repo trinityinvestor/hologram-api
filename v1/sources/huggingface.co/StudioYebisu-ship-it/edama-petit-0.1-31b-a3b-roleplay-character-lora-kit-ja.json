@@ -1,0 +1,50 @@
+{
+  "name": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+  "manifest": "blake3:8642b280ffc7fe3581333fc7a7877a088faf3bd8f5b591e7a689bf32adc0026a",
+  "revision": "dd6f42fdadc5e7599b1a44df67ecc4a7a65dfbd8",
+  "checked": "2026-12-24",
+  "sources": [
+    {
+      "kind": "huggingface.co",
+      "name": "Hugging Face",
+      "repo": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "page": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "files": 82,
+      "identical": 82,
+      "weights": 17,
+      "weights_identical": 17
+    },
+    {
+      "kind": "modelscope.cn",
+      "name": "ModelScope",
+      "repo": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "page": "https://modelscope.cn/models/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "resolve": "https://modelscope.cn/models/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/master/",
+      "files": 82,
+      "identical": 63,
+      "weights": 17,
+      "weights_identical": 17,
+      "missing": [
+        ".gitattributes",
+        "README.md",
+        "adapters/edama-novel-ja-lora/adapter_config.json",
+        "adapters/edama-novel-ja-lora/training_metrics.json",
+        "adapters/edama-rp-engram-edited/engram_config.json",
+        "adapters/edama-rp-engram/engram_config.json",
+        "adapters/edama-rp-engram/engram_metrics.json",
+        "adapters/edama-rp-ja-lora/adapter_config.json",
+        "adapters/edama-rp-ja-lora/training_metrics.json",
+        "kit/README.md",
+        "kit/colab/edama_character_lora_neon.ipynb",
+        "kit/pyproject.toml",
+        "kit/src/edama_ft/character_dataset.py",
+        "kit/src/edama_ft/engram.py",
+        "kit/src/edama_ft/neon_character_kit.py",
+        "kit/src/edama_ft/quantize_export.py",
+        "kit/src/edama_ft/text_utils.py",
+        "kit/tests/test_character_kit.py",
+        "kit/tests/test_quantize_ternary.py"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "revision": "c90975dbd40c0c7b275fefaae758c3415c906238",
   "manifest": "blake3:6a05a504fbec0c090f0dd14502a94638398b45e3188c0e43d0360e7fd5a95c51",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/gemma-3-270m-it-GGUF",
     "readme": "file:README.md@sha256:ba1837a8087f9298adf7835437f9eb3cfc8bd270e5ee904b5f42cf6f819341a3"
@@ -85,22 +85,20 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1142148,
+      "value": 1166436,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 2,
-        "Fine tuned": 1
+        "Quantized": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2,
-        "finetune": 1
+        "quantized": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -160,7 +158,7 @@
   },
   "spaces": {
     "value": {
-      "count": 7,
+      "count": 9,
       "top": [
         "nixaut-codelabs/nsfw-prompt-enchancer",
         "chmielvu/gemma-3-270m-heretic",

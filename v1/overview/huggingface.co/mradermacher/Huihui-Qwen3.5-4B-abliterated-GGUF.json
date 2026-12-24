@@ -1,0 +1,113 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
+  "revision": "9d3aebb998fcf084086a3d1c60c31035fcfbf8e1",
+  "manifest": "blake3:b406bd2c5b407170ddfa924aef90654e249d872f58d84e8bb8ed41b447b72a02",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
+    "readme": "file:README.md@sha256:76cd3dee296b53280934781e49503eeed45b742e05256ddeeaf2cb6ab2afd92e"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:76cd3dee296b53280934781e49503eeed45b742e05256ddeeaf2cb6ab2afd92e"
+  },
+  "glance": {
+    "parameters": {
+      "value": 4205751296,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "huihui-ai/Huihui-Qwen3.5-4B-abliterated"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-03-08",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-10-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 77,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 694899,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 4,
+      "top": [
+        "LightVisuals/uncensored-chat",
+        "Gujgli/Hihuytq",
+        "santha789/opencode-abliterated-chat"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

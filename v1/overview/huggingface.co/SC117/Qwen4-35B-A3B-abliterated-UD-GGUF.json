@@ -4,7 +4,7 @@
   "revision": "f0341d188c5a9b7b1189705216afc071a94646c7",
   "manifest": "blake3:5343e5c1b88521d348afae6bad524b5e22edfbf80023e7ec48ef348ed0c510f0",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
     "readme": "file:README.md@sha256:0c5786fe74ed70422a799ec558f2ef0f7f97088db9df6e92546c57782cfaf367"
@@ -85,39 +85,40 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1361,
+      "value": 1838,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7272867,
+      "value": 10471830,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 2,
+        "Adapter": 3,
         "Merged": 3,
-        "Quantized": 8,
-        "Fine tuned": 1
+        "Quantized": 11,
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 2,
+        "adapter": 3,
         "merge": 3,
-        "quantized": 8,
-        "finetune": 1
+        "quantized": 11,
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "rOOTLAB12/qwen-cpu-abliterated"
       ]
     },
     "source": "api:spaces"

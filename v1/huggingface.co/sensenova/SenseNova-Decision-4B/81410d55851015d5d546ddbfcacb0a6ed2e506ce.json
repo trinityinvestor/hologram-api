@@ -1,0 +1,617 @@
+{
+ "name": "sensenova/SenseNova-Decision-4B",
+ "substrate": "huggingface.co",
+ "revision": "81410d55851015d5d546ddbfcacb0a6ed2e506ce",
+ "manifest": "blake3:70aa2ac547464183a7e6ddaaabe161cab0ae259fb7f5f4f934415df47301df23",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 2460,
+   "hub_etag": "gitsha1:2d9d7c9d1b3035fd849b60affec5b8974d9c8c87",
+   "address": "sha256:0c1ae9fc2d8de284ff3adccb026f30aa5dc4f88ad3886090679bdd81edcd6f39",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/.gitattributes"
+  },
+  {
+   "path": ".gitignore",
+   "size": 78,
+   "hub_etag": "gitsha1:094b82d14106bc577fbfe3c60c6918b1285685b0",
+   "address": "sha256:bea4d89b1a359e313f04736d219b5b36cbf2fe80a8794d3b15b21e8614ae70f6",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/.gitignore"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 730,
+   "hub_etag": "gitsha1:b3b9474e6a9e07dd39ba9347e8a1ae0df67bb9a1",
+   "address": "sha256:bf566aa1d398c5812c8ac4790f3cd4150352057f12b3b786cfa3fbb574dfefce",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 17048,
+   "hub_etag": "gitsha1:8931802c2e60de7d3b65b20f56e583f7db6b19a0",
+   "address": "sha256:561ee1f3c291047d28726a11de228a018229962a1822ebd5fbeaf2c2c16f8fae",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/README.md"
+  },
+  {
+   "path": "README_CN.md",
+   "size": 16156,
+   "hub_etag": "gitsha1:2076e9c2a83e83fa88b2420453b2e0d9311ff74f",
+   "address": "sha256:059db6f6e8e68bda83eb811fe02ba8e1f1be391233bd9e4d1ce2b6d892d5f8d7",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/README_CN.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 7763,
+   "hub_etag": "gitsha1:44a0eaa679aa087fb211e671124c09555ea3bdf0",
+   "address": "sha256:fc08e75dfdf0826e3db2f267ca301392bea32ff8e2e629aece8ee256f1e2566c",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/SHA256SUMS"
+  },
+  {
+   "path": "assets/benchmarks/text-domains-en.svg",
+   "size": 19983,
+   "hub_etag": "gitsha1:89a547acd97903945e28dd7cbc6dbd973d1d7310",
+   "address": "sha256:aa15e80d882a14b01a7bd8203661321da7903de5721294d490b59e8e56ba9072",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/benchmarks/text-domains-en.svg"
+  },
+  {
+   "path": "assets/benchmarks/text-domains-zh.svg",
+   "size": 19718,
+   "hub_etag": "gitsha1:bec1a3d09e4560473f2a148a93688c0d68310358",
+   "address": "sha256:77d448526d8964e4cbf3902b04be2801565a4dee30d2bb90031faf807b96aad4",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/benchmarks/text-domains-zh.svg"
+  },
+  {
+   "path": "assets/benchmarks/text-public-en.svg",
+   "size": 14246,
+   "hub_etag": "gitsha1:aa1446118bf2d0b89eb981859c54d8a52f3c9f92",
+   "address": "sha256:a80e41d126be6b15c1e6f23a211e3d75feef7c1461e4da56e765263fbcab1722",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/benchmarks/text-public-en.svg"
+  },
+  {
+   "path": "assets/benchmarks/text-public-zh.svg",
+   "size": 14279,
+   "hub_etag": "gitsha1:35669d8e1566475714bf555d12a58451d5737e7d",
+   "address": "sha256:b332099de55805ea114e7ad15ee3f6952ce0a739f78df93dad13da7cd0b1f19c",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/benchmarks/text-public-zh.svg"
+  },
+  {
+   "path": "assets/benchmarks/vision-public-en.svg",
+   "size": 14284,
+   "hub_etag": "gitsha1:b5bce353cae05c0b38cb0a6564d18126f01715c2",
+   "address": "sha256:14f6e8bde1a410f7035cada0c5223d5001d06317ae1f499ef40eb842ccad522c",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/benchmarks/vision-public-en.svg"
+  },
+  {
+   "path": "assets/benchmarks/vision-public-zh.svg",
+   "size": 14311,
+   "hub_etag": "gitsha1:e73c0ebb7c47d8f3ffd485e2433d0a2bb5fda336",
+   "address": "sha256:aa6d06acb7093b5844b306ea94c78d65b282ac32f333a783d67534f4a954a2e6",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/benchmarks/vision-public-zh.svg"
+  },
+  {
+   "path": "assets/showcase/arena.gif",
+   "size": 3921173,
+   "address": "sha256:bc5705a70f8fdd0e9f7d463cdd439036fc4bd5650314d714fc6dc43b9e35dcdf",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/arena.gif"
+  },
+  {
+   "path": "assets/showcase/desk.png",
+   "size": 2549966,
+   "address": "sha256:b2fa02d476b70f9856d5c562de0312ccfbcbc26bfd268c0b8cb4f6aff2af51f3",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/desk.png"
+  },
+  {
+   "path": "assets/showcase/email.png",
+   "size": 191399,
+   "address": "sha256:89622eb7db30cd97337778f1b6c4e588c38a48866e52b604fdc2ab36a61cde3a",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/email.png"
+  },
+  {
+   "path": "assets/showcase/en/arena.gif",
+   "size": 3572082,
+   "address": "sha256:db4f95e00f81c67e585a176c5599cf8c97db44943c78928e5b74fa206baf50c7",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/en/arena.gif"
+  },
+  {
+   "path": "assets/showcase/en/desk.png",
+   "size": 2632967,
+   "address": "sha256:4ab1b7196f099cb870da4cf9c87582f595dcb2af7b06379a6b56fb46f4662ce5",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/en/desk.png"
+  },
+  {
+   "path": "assets/showcase/en/email.png",
+   "size": 1094423,
+   "address": "sha256:f9ab06108f6047f2b30442e2cc273cb3166d24c734098e38c25ef4d89638d29d",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/en/email.png"
+  },
+  {
+   "path": "assets/showcase/en/timeline.png",
+   "size": 700560,
+   "address": "sha256:9d9327e5230df913c1e98b97bffe7fb723450763ac94e1c25359b8b4156b72dc",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/en/timeline.png"
+  },
+  {
+   "path": "assets/showcase/supertuxkart-en.gif",
+   "size": 2829376,
+   "address": "sha256:20d8cc8fdd4d2498563a0d324c5ab3102e53c1ef4808475bc8f48f99aec69510",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/supertuxkart-en.gif"
+  },
+  {
+   "path": "assets/showcase/supertuxkart-zh.gif",
+   "size": 2794317,
+   "address": "sha256:13cd32032c8d4cdd651461268705a1a76cb30df3bb08d967056f66eab4eb6660",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/supertuxkart-zh.gif"
+  },
+  {
+   "path": "assets/showcase/timeline.png",
+   "size": 708683,
+   "address": "sha256:6f8dc85be16dece829903b239ab3343fae477083396db09f65dfbb22aa27bd2f",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/assets/showcase/timeline.png"
+  },
+  {
+   "path": "config.json",
+   "size": 3170,
+   "hub_etag": "gitsha1:500ce24ea9d85ff63d8dd692ee77d02c625a7e72",
+   "address": "sha256:c2ff43b787a87ad7fd712b1ac762d6d306a3d18dbd9e809ce07a9b84f55a755c",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/config.json"
+  },
+  {
+   "path": "decision_openapi.py",
+   "size": 10293,
+   "hub_etag": "gitsha1:938ad7d225508af9a4830ea5f95134dd9110cb79",
+   "address": "sha256:5b6f8323d3453a2c390eac5c757c3a8ba81169186f38346e305f809b6b6f03be",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/decision_openapi.py"
+  },
+  {
+   "path": "docs/safetensors-quickstart.md",
+   "size": 1479,
+   "hub_etag": "gitsha1:7dcab3e90541a5fb1611ef95cc0dcc29d2054ac4",
+   "address": "sha256:244bc49e29c9e0fbf000cb0437d240794d9f385a3ae7947ebb57d9b59b212856",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/docs/safetensors-quickstart.md"
+  },
+  {
+   "path": "docs/safetensors-quickstart_CN.md",
+   "size": 1528,
+   "hub_etag": "gitsha1:00536b61ba7279c2cf04128eb3603481859ff7b9",
+   "address": "sha256:cd82cef84d458aa1cabe67097a109eebb3a39cdb7dd60cd67921d984a81d8db5",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/docs/safetensors-quickstart_CN.md"
+  },
+  {
+   "path": "examples/api_client.py",
+   "size": 2706,
+   "hub_etag": "gitsha1:8ab397553fd5aaa5357f30385cd264e99fbb1cf7",
+   "address": "sha256:f2461ad572885909ee9239ead4978388d8d0f2527ebacf9994eec81920a928eb",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/api_client.py"
+  },
+  {
+   "path": "examples/api_image.py",
+   "size": 864,
+   "hub_etag": "gitsha1:993afc1ea47ceea5bf15b6c573942c3113fc2107",
+   "address": "sha256:e03306f7bed7da3d4bc6179614fa30bb78c6f961e74f6b9f8ba8f9dc62962bfb",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/api_image.py"
+  },
+  {
+   "path": "examples/api_text.py",
+   "size": 946,
+   "hub_etag": "gitsha1:f3b3695647105af726ff7284b3f3abc706c46432",
+   "address": "sha256:e816f7a6895f190befaaa7a31a0ffe38acdb1a6d46124ebf4ced328d7dfb4f9f",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/api_text.py"
+  },
+  {
+   "path": "examples/api_video.py",
+   "size": 945,
+   "hub_etag": "gitsha1:d630c1bfe7fae820852bd16627a53190118f4f95",
+   "address": "sha256:624b787571192ec6456e4ab4c0544344fdce8d83704a6e913648c2c398e6bbce",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/api_video.py"
+  },
+  {
+   "path": "examples/assets/conveyor.mp4",
+   "size": 410282,
+   "address": "sha256:7c915ed19403f76cae9d6fe42e7ba526f33f45e74608bdccc29e73fd06e2d4cc",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/assets/conveyor.mp4"
+  },
+  {
+   "path": "examples/assets/parcels.jpg",
+   "size": 137210,
+   "address": "sha256:02d954fec31b50ee68c5ef61c4b12cc701ebd14f64ccb9b835009c2e94e5f2c2",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/assets/parcels.jpg"
+  },
+  {
+   "path": "examples/email.json",
+   "size": 564,
+   "hub_etag": "gitsha1:740fd924f7fd21bdbac19b7767e7943a4cb7bcdc",
+   "address": "sha256:e5a0fddf7b8a3d4591bb7c7ad5487602095d9a74361f2c57ecb2782cbd238572",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/email.json"
+  },
+  {
+   "path": "examples/en/email.json",
+   "size": 545,
+   "hub_etag": "gitsha1:64a16d3ae885f1c90ba8280bbe9f04f87eacd260",
+   "address": "sha256:3defa1054a1f8f6e7da983e94c09e07ee38b9e2291054cf4673e006c54e2975a",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/en/email.json"
+  },
+  {
+   "path": "examples/en/image.json",
+   "size": 183388,
+   "hub_etag": "gitsha1:c3443108b7d3bb5ae1e1803814afe3f4a339fe9a",
+   "address": "sha256:f56ec9b87c261537a3a11eb8f57493157daac1afa21e7d6c919d20981ec4efe0",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/en/image.json"
+  },
+  {
+   "path": "examples/en/matched.json",
+   "size": 560,
+   "hub_etag": "gitsha1:04d7ae66e4613f16d01bde7b7d2ca89952535059",
+   "address": "sha256:09253b6758bfeb4e083188a9eb3891b4ddadef3ab3a95653453941c37e8fc191",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/en/matched.json"
+  },
+  {
+   "path": "examples/en/request.json",
+   "size": 558,
+   "hub_etag": "gitsha1:fc7dfcd64b248fed6eebb1475340a4f67f839bb3",
+   "address": "sha256:138dc679e5c65c4b1baa7a5565bcf886e9b5d85b833ef1974fb1109432699c9f",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/en/request.json"
+  },
+  {
+   "path": "examples/en/structured/text.json",
+   "size": 1063,
+   "hub_etag": "gitsha1:24ff51fd36a586d5d37a234469708200b244c381",
+   "address": "sha256:cae10cb42cc4b99dc6d429a10cc4d49d6a232925cc68016e90f5af75e057fb6c",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/en/structured/text.json"
+  },
+  {
+   "path": "examples/en/support.json",
+   "size": 659,
+   "hub_etag": "gitsha1:253761e0de3d3316c638104099a30e22b63b7394",
+   "address": "sha256:189a488734b641edb611e5b566a8133dc203bb7648f7334052cb662ff9e8358e",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/en/support.json"
+  },
+  {
+   "path": "examples/en/text.json",
+   "size": 992,
+   "hub_etag": "gitsha1:ce3d66b3e1c94a38598c1f40ac200d34440e285d",
+   "address": "sha256:7d1b64616865b69a2c32494a7e93dd4e329724529720fc607cc207b7fe5e839a",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/en/text.json"
+  },
+  {
+   "path": "examples/en/tool_review.json",
+   "size": 668,
+   "hub_etag": "gitsha1:5732ecdf1e8e40a1dd19eb80b65fc7198ee37aaf",
+   "address": "sha256:cfea4a0b9eab5e2e4534a7e5b5716b005faaf331bf09308496ad532a530c6e91",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/en/tool_review.json"
+  },
+  {
+   "path": "examples/en/video.json",
+   "size": 686,
+   "hub_etag": "gitsha1:2919b17886175d8ade9f5dd792f40047df14f59c",
+   "address": "sha256:823c889035ae50c641417f341e03977f01753dad5920d5285cf6eb2290a41210",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/en/video.json"
+  },
+  {
+   "path": "examples/image.json",
+   "size": 183409,
+   "hub_etag": "gitsha1:ca75458d894541990cec291be90f5df0f64c9e6e",
+   "address": "sha256:3cb68f58b4f20efd40a0a891f42f21d959837544504baeb72e86f666a9dae273",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/image.json"
+  },
+  {
+   "path": "examples/locate.py",
+   "size": 1964,
+   "hub_etag": "gitsha1:a2108b657387db009608e7a73082332005bcf897",
+   "address": "sha256:fbdfdb0896c191597ce49b7df74a6bc3178f64d6a8c0fe58017cba97e37ec489",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/locate.py"
+  },
+  {
+   "path": "examples/matched.json",
+   "size": 517,
+   "hub_etag": "gitsha1:59b3e01fd3589193be43c07aba4c152792a89350",
+   "address": "sha256:d962dce77fd419e5d44204e4ed4aeb326ead3cc270f7eab60caa6f3738e53df2",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/matched.json"
+  },
+  {
+   "path": "examples/prepare_request.py",
+   "size": 1050,
+   "hub_etag": "gitsha1:f203c7e93e49503d3907a471f1e8d5a78c9c298a",
+   "address": "sha256:957fddb45956de50bca59d36b983c1373f69e8c397c8dbf7088bccc3aa1b8d85",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/prepare_request.py"
+  },
+  {
+   "path": "examples/requests/bbox.json",
+   "size": 240,
+   "hub_etag": "gitsha1:65caf28e9c029445d3357e042af388ebd4ed6a81",
+   "address": "sha256:1596021809e65f5c53af8cff70336d3e952f670d568185f1721f62240bd2fd84",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/requests/bbox.json"
+  },
+  {
+   "path": "examples/requests/image-choice.json",
+   "size": 365,
+   "hub_etag": "gitsha1:16a527035533af298abe0839c78bbdc1630a9a11",
+   "address": "sha256:be547c83245de19766c47f7dec2834971a40d07e862697d55cb6e815b554d752",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/requests/image-choice.json"
+  },
+  {
+   "path": "examples/requests/temporal-grounding.json",
+   "size": 333,
+   "hub_etag": "gitsha1:3c7b2bd7fb0b830cd1e1875611c4a8eabc424299",
+   "address": "sha256:bb4a79600a781bb6dfddf35e204d8275e0c1c0fdae237ddfb504c67602ed8161",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/requests/temporal-grounding.json"
+  },
+  {
+   "path": "examples/requests/text.json",
+   "size": 355,
+   "hub_etag": "gitsha1:c7fd1139226dcf7b15ab4349a3a7aa1db5fc8dfb",
+   "address": "sha256:32246ea2f07d52888386293f3d40ca3105bd82710c4f997fce608d0831714c4f",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/requests/text.json"
+  },
+  {
+   "path": "examples/requests/video-choice.json",
+   "size": 545,
+   "hub_etag": "gitsha1:3c4a4c30c409ce6c4f1ed473fd40af5c63883336",
+   "address": "sha256:d2f93640665a9550ce4d2b14accd793933a7decea3d40a572928c507f55da5c6",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/requests/video-choice.json"
+  },
+  {
+   "path": "examples/structured/text.json",
+   "size": 969,
+   "hub_etag": "gitsha1:412d967213339d8eb7862f494e6f04a022f925bc",
+   "address": "sha256:f64773cac70d5aa80e688f343b2aa66eb39cc6ab988a3f06cfc1f915dc2e6e97",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/structured/text.json"
+  },
+  {
+   "path": "examples/support.json",
+   "size": 647,
+   "hub_etag": "gitsha1:261be7ff493d070c9b2923c71281a6cfe91ff35b",
+   "address": "sha256:088cd7f7767c6fb93bfdd11ad9a274565315f91877e51fcd9dd8c338f7083903",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/support.json"
+  },
+  {
+   "path": "examples/text.json",
+   "size": 951,
+   "hub_etag": "gitsha1:aa51d38aa12bff52357ef9af4fe399d1410ffd55",
+   "address": "sha256:8e01205befed23919fe0fbfb8a0346ab138b361003206249b69ca97a04f116f6",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/text.json"
+  },
+  {
+   "path": "examples/tool_review.json",
+   "size": 620,
+   "hub_etag": "gitsha1:dd7f67ad882142d18f090cd279b1bdb7f9a2b634",
+   "address": "sha256:81e467e2d964cee31c203a7256dcc53d86dd4a98d18d1974356f49de136e903a",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/tool_review.json"
+  },
+  {
+   "path": "examples/video.json",
+   "size": 729,
+   "hub_etag": "gitsha1:f4bd989ffe1e8ec3dfaf46b11c245ff1d4dfd283",
+   "address": "sha256:7dc0ddbfaedbe686c060d6dac5d00e9c3e94c827e3b1b10ff984a050798db71e",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/examples/video.json"
+  },
+  {
+   "path": "gradio.css",
+   "size": 19012,
+   "hub_etag": "gitsha1:6797d90638596f65736f91390bb5fbeba690ae67",
+   "address": "sha256:87b72eec579cd6efd5d4714a41a5c0be1a8deb354d4689d3fd73834b6ea54a2f",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/gradio.css"
+  },
+  {
+   "path": "gradio_app.py",
+   "size": 25758,
+   "hub_etag": "gitsha1:85d4ac8962ea6a91b9f504c8ba0beffff6b97e3c",
+   "address": "sha256:453424b07a92b3740c4d1bd2e3adf443b34888934c4a5f83bb7c48f63631b0cf",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/gradio_app.py"
+  },
+  {
+   "path": "gradio_questions.js",
+   "size": 7358,
+   "hub_etag": "gitsha1:ca7c8721542410cf0057655f915eafb239ae6942",
+   "address": "sha256:5d73146f7502ef74190e0227043687f4c02c95aa1936c519725394794b39058f",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/gradio_questions.js"
+  },
+  {
+   "path": "inference.py",
+   "size": 2805,
+   "hub_etag": "gitsha1:2b1097840c921764273efa5aca34be4fc2fc3696",
+   "address": "sha256:7c25da67ab7d7287c2278d4fee39c53e9bba4d6e6b68cd7eb97c525660b3398b",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/inference.py"
+  },
+  {
+   "path": "licenses/FLA-MIT.txt",
+   "size": 1074,
+   "hub_etag": "gitsha1:af70ec239c3fc784a17c32bb530c4345c5c73749",
+   "address": "sha256:98d913740dd16462d79ca94c88269a166673058d95c941f8fc98cb3fb39a7b45",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/licenses/FLA-MIT.txt"
+  },
+  {
+   "path": "licenses/Qwen-Apache-2.0.txt",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/licenses/Qwen-Apache-2.0.txt"
+  },
+  {
+   "path": "media_utils.py",
+   "size": 4270,
+   "hub_etag": "gitsha1:e23434383543102355de30af86ad795529ceb978",
+   "address": "sha256:0c69924f366a16c65aacc188e6deccc39ef908a0bd1fcc3f2d1b7d55255ceed8",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/media_utils.py"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 9094399216,
+   "address": "sha256:b51c62081f01ef4877d39c31ca60aa1b8573e80d4609220255e264263dd42b73",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/model.safetensors"
+  },
+  {
+   "path": "model.safetensors.sha256",
+   "size": 84,
+   "hub_etag": "gitsha1:25aa133df917cbeaab52d5b0669a94597d6a566c",
+   "address": "sha256:410db7a6bdf5904c91c30b4b6b834f4424c8e0e247c7d0ae9c1c20794facd6d4",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/model.safetensors.sha256"
+  },
+  {
+   "path": "native/config.json",
+   "size": 3161,
+   "hub_etag": "gitsha1:557d961b205319c6a7da5f757f565b69b3967b7d",
+   "address": "sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/native/config.json"
+  },
+  {
+   "path": "native/preprocessor_config.json",
+   "size": 390,
+   "hub_etag": "gitsha1:2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+   "address": "sha256:27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/native/preprocessor_config.json"
+  },
+  {
+   "path": "native/tokenizer.json",
+   "size": 12807982,
+   "address": "sha256:5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+   "weights": true,
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/native/tokenizer.json"
+  },
+  {
+   "path": "native/tokenizer_config.json",
+   "size": 16710,
+   "hub_etag": "gitsha1:eda48d3e75a8e59a8479ee4ec8b37f76e711d9c1",
+   "address": "sha256:316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/native/tokenizer_config.json"
+  },
+  {
+   "path": "native/video_preprocessor_config.json",
+   "size": 385,
+   "hub_etag": "gitsha1:3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+   "address": "sha256:7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/native/video_preprocessor_config.json"
+  },
+  {
+   "path": "pyproject.toml",
+   "size": 418,
+   "hub_etag": "gitsha1:c7644caf20115ad15c3377dfa5f9c9c33592358f",
+   "address": "sha256:3fd69634e0a5c6bfb8c167640510b63d689b3e7c8d5448c5095e71fbdc13fc17",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/pyproject.toml"
+  },
+  {
+   "path": "request.json",
+   "size": 517,
+   "hub_etag": "gitsha1:f45795293c7a4e8bc2c5cfd19a56d9ac95e3551d",
+   "address": "sha256:cad29f4e1801168b138438892ace20e5aef99b72bdc9565df5ffb05812fce445",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/request.json"
+  },
+  {
+   "path": "requirements-gradio.txt",
+   "size": 29,
+   "hub_etag": "gitsha1:0620ebd8ef33b5f9d26e8e8b4e2566b2746050e3",
+   "address": "sha256:64eb0d92fe962f6f9e054e96c9dbfadaaf411efb9e0bc81106821dd92d31130d",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/requirements-gradio.txt"
+  },
+  {
+   "path": "requirements-media.txt",
+   "size": 111,
+   "hub_etag": "gitsha1:1944e03aad2bd59bc3b8f74320e881956816c5b3",
+   "address": "sha256:54e90e4db21f13ff0441c362ce77be4d997e863315a718db9b8ee9baab68046f",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/requirements-media.txt"
+  },
+  {
+   "path": "requirements-safetensors.txt",
+   "size": 206,
+   "hub_etag": "gitsha1:a87e5cbb65a1e5e677328ec300ed4d3f2ebfef68",
+   "address": "sha256:21ac165cddd70ed6e7befa07966f55693151e30cd8c51ae631ada7390edfc201",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/requirements-safetensors.txt"
+  },
+  {
+   "path": "sensenova_decision/NOTICE",
+   "size": 420,
+   "hub_etag": "gitsha1:55ce8b5f078ab6e3990a001a2e7c829997315e2b",
+   "address": "sha256:55be7ecdece0e6547ad308191e13e16f4b37291dd15c42d14183332c6964cfa1",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/sensenova_decision/NOTICE"
+  },
+  {
+   "path": "sensenova_decision/__init__.py",
+   "size": 479,
+   "hub_etag": "gitsha1:1b6e87ff349a09945139727d5208525f5d131a52",
+   "address": "sha256:22ecdcaaec1cb64c19d456bf67d3cef113ebc27a714720ee5781188c0525afdf",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/sensenova_decision/__init__.py"
+  },
+  {
+   "path": "sensenova_decision/config.json",
+   "size": 7086,
+   "hub_etag": "gitsha1:a3ab066e676acc35c1c12eb79c80a9b7263dcd8d",
+   "address": "sha256:9e7c6425ddccb26f2625607cb1c1a8914263817dd6c220ab3e9cce098d52f57d",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/sensenova_decision/config.json"
+  },
+  {
+   "path": "sensenova_decision/hub.py",
+   "size": 3018,
+   "hub_etag": "gitsha1:0fc1cc32128b0ef89bc10c8d62a47a1b583c38ce",
+   "address": "sha256:4912bb3b0ccbf5802fb49255c0501ced490434ced084d950516a8966e2bacba0",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/sensenova_decision/hub.py"
+  },
+  {
+   "path": "sensenova_decision/inference.py",
+   "size": 5050,
+   "hub_etag": "gitsha1:6b9fb7c6d71e3a566ff5829892082105a73fcd80",
+   "address": "sha256:31e8c57f358a622ebf8d79634809c38c6983b69646b212d99749eb17931c09b6",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/sensenova_decision/inference.py"
+  },
+  {
+   "path": "sensenova_decision/media.py",
+   "size": 14316,
+   "hub_etag": "gitsha1:12d569f09940d35a041b523c1087d2b60dabad6f",
+   "address": "sha256:6033ddedd6b7928792fc5bf94f818b94c04abc28496c12263c246ab304e5b037",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/sensenova_decision/media.py"
+  },
+  {
+   "path": "sensenova_decision/model.py",
+   "size": 5132,
+   "hub_etag": "gitsha1:12085c7622c4be44d48d813ad81e3f0c54e32298",
+   "address": "sha256:abd2e3f7466d2433fa20c77a61f487c7461abbbd9549587291435b61911bf828",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/sensenova_decision/model.py"
+  },
+  {
+   "path": "sensenova_decision/processing.py",
+   "size": 17819,
+   "hub_etag": "gitsha1:a471eb4de1906a810b41e43b1d03c2d12c91c04f",
+   "address": "sha256:58ed9284f47a34bba80071d5262af99b7f9a1ac0461d8c2b9a02fa5f3555d22e",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/sensenova_decision/processing.py"
+  },
+  {
+   "path": "sensenova_decision/structured.py",
+   "size": 11191,
+   "hub_etag": "gitsha1:67767089a698065b7b04f6d21c7d04385a354906",
+   "address": "sha256:c9dd119d7c0011297572e34dd94cac7047117c2fa4c3276d01f2f4cb53995a94",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/sensenova_decision/structured.py"
+  },
+  {
+   "path": "serve_sensenova_decision.py",
+   "size": 30066,
+   "hub_etag": "gitsha1:ba0381137af74a3f104dad106030c9c277d64aaf",
+   "address": "sha256:f2d1a45e014a4933ff6a5c805bafc14118ad3ce9664a387164b4c1f8e3cf1954",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/serve_sensenova_decision.py"
+  },
+  {
+   "path": "uv.lock",
+   "size": 171544,
+   "hub_etag": "gitsha1:c3aa837c725b61f1547e06cfde675a26c5f53604",
+   "address": "sha256:b48e0c31674985251b617439f20dd59bbd1791af419bd851df56a55a646ab2a7",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B/resolve/81410d55851015d5d546ddbfcacb0a6ed2e506ce/uv.lock"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
+  "revision": "d813b9009070cd61d4bd6bbb91e59a8511616b54",
+  "manifest": "blake3:7338add6a7484365cd531e96dd54d66f79f0a2a006f9120afffb5971fd2cec98",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
+    "readme": "file:README.md@sha256:c4dd529cb93eeeaf8a6e2fe192d412cf30f307fd15f685659d61e6693813c854"
+  },
+  "summary": {
+    "value": "日本語ロールプレイ特化モデル StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja の GGUF 量子化・厳密3値化 ({-1, 0, +1}) バンドル です。特定キャラクターの人格は重みに固定されておらず、llama.cpp / LM Studio / KoboldCpp 等の -sys / system プロンプトへ好きなキャラ設定を渡すだけで利用できます。",
+    "source": "file:README.md@sha256:c4dd529cb93eeeaf8a6e2fe192d412cf30f307fd15f685659d61e6693813c854"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 31224242496,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemotron H MoE",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemotron_h_moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2506,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

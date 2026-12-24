@@ -1,0 +1,88 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Jpluethe/Femto-Mini-1.0-26B-Snapdragon-X2-GGUF",
+  "revision": "4cacbe05778b7719ba20c46a90c67b40544fe060",
+  "manifest": "blake3:739c9586f7e02e55e62f10e35f827dcbce3fdd22f062835b4ebf016f29cdc76f",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Jpluethe/Femto-Mini-1.0-26B-Snapdragon-X2-GGUF",
+    "readme": "file:README.md@sha256:49081aefd7f5b7086fff6b9bc761c1419c9662bfec6144125d666ef021d86f5e"
+  },
+  "summary": {
+    "value": "Independent experiments on the ASUS Zenbook A16, Snapdragon X2 Elite Extreme, 48 GB shared memory, ARM64 Linux.",
+    "source": "file:README.md@sha256:49081aefd7f5b7086fff6b9bc761c1419c9662bfec6144125d666ef021d86f5e"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26070385152,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "femtoAI/femto-mini-1.0_26B_GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,2213 @@
+{
+ "name": "Cudecnik/Qwen4-35B-A3B-steering-matrix",
+ "substrate": "huggingface.co",
+ "revision": "671ab98d43978f1dc621cb91310d75de6c75a3d2",
+ "manifest": "blake3:346874006484559b57c8332278a4b5160a99831146b0d57b26faaede75dffbf9",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 25298,
+   "hub_etag": "gitsha1:8da944d59dd78b3a0cb9111e190dc1d4913a2435",
+   "address": "sha256:a201fb542e78118fc8358000a9eec4d7a0abdbd71565504e082a0eb0ff5b216d",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/.gitattributes"
+  },
+  {
+   "path": "AGENTS.md",
+   "size": 23317,
+   "hub_etag": "gitsha1:a6a6f9fc41957b8719e591caf36b9e961e17991b",
+   "address": "sha256:932d88e07ce02ff8c3998487368f2e479a2c01ec4f78a720cbf81734efb0ed11",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/AGENTS.md"
+  },
+  {
+   "path": "MANIFEST.md",
+   "size": 49878,
+   "hub_etag": "gitsha1:a242b11f6edbf275fefbce50ff163e8899601db4",
+   "address": "sha256:4d7d1fe5d1bc45de3fab22608f7affe62c99ed678260b88e48d1a926bbba0dbd",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/MANIFEST.md"
+  },
+  {
+   "path": "README.md",
+   "size": 73986,
+   "hub_etag": "gitsha1:f5032f9c167644d7f76d6267029016639eaf1703",
+   "address": "sha256:41a0258c604fa130c227097cd30a394c82038aacf17ed01aae34e328846ba5ff",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/README.md"
+  },
+  {
+   "path": "README_ru.md",
+   "size": 103999,
+   "hub_etag": "gitsha1:26627d820136a6e092d027afe56a700cc0fed57e",
+   "address": "sha256:84981ac785a4cc7a4e72e37b53bcca0d2e4ece4497637cefca44dd0574d5564d",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/README_ru.md"
+  },
+  {
+   "path": "README_zh.md",
+   "size": 71720,
+   "hub_etag": "gitsha1:db184364ad9649546986b49dda2ea65cf9722951",
+   "address": "sha256:e42f48ca3e7b6a113ff4058f3c514b771438ed3fe3f7b4f23f0319579b97a9c1",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/README_zh.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 39183,
+   "hub_etag": "gitsha1:24356f0001a26bed32385853ce230ebffb5d598e",
+   "address": "sha256:72e9730c9981881b9d753b0f08aafe9389463ea03071af3b8c5c7881b7964217",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/SHA256SUMS"
+  },
+  {
+   "path": "docs/lang/convergence.png",
+   "size": 130456,
+   "address": "sha256:e4049f796f8f6bae6f7487b44055034cea98ce39bb471e0de8dd9eac6b6b9757",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/convergence.png"
+  },
+  {
+   "path": "docs/lang/cosine_matrix_10x10.csv",
+   "size": 829,
+   "hub_etag": "gitsha1:f2fd8f350e4dedf2434e1073808c57b1d3abcec2",
+   "address": "sha256:685e7e008b33f9b9fb73d895c414360fa550f910ad8367d08f339ca9c248b3eb",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/cosine_matrix_10x10.csv"
+  },
+  {
+   "path": "docs/lang/dose2/prereg/Q4L_amend2.md",
+   "size": 9383,
+   "hub_etag": "gitsha1:7fdb7fa9b1d45c42d351fb877083fa68cabfb878",
+   "address": "sha256:4fffd91c935b9532ea383f75e7ac3f00f039bdb6cd277cbd20d3a076419175cf",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/dose2/prereg/Q4L_amend2.md"
+  },
+  {
+   "path": "docs/lang/dose2/selection.json",
+   "size": 13644,
+   "hub_etag": "gitsha1:bd7dc9a708c85dce03a2381a7b8f5aba60960956",
+   "address": "sha256:d4442708e6312da2d4fd2fd40896404360f5d38d8b847deb53b44207f3c60227",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/dose2/selection.json"
+  },
+  {
+   "path": "docs/lang/dose2/splits_ids.json",
+   "size": 1272,
+   "hub_etag": "gitsha1:4e8002491ad5ce9c58b7ba8500ba4e45992e55c9",
+   "address": "sha256:2d51104f045c1490e03b14a01e788944bb6b2386d8d62c6503e94087fab38c1b",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/dose2/splits_ids.json"
+  },
+  {
+   "path": "docs/lang/dose2/summary.json",
+   "size": 32354,
+   "hub_etag": "gitsha1:28b51070bc1fb4168f8ec2d163641f24e3d6b2d7",
+   "address": "sha256:f06a91dd21441215e52cfcf0ebba8183c759f5cc7c151a61a2e189a334bfe89f",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/dose2/summary.json"
+  },
+  {
+   "path": "docs/lang/dose2/tables.md",
+   "size": 10296,
+   "hub_etag": "gitsha1:d6bd3a7665ffe7b501e86c0eff0ef625acdba4e4",
+   "address": "sha256:93cfe930e4bda8a7a185474b220a2de4ac08b588af0d87d71fb537e7a4c72b31",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/dose2/tables.md"
+  },
+  {
+   "path": "docs/lang/prereg/Q4L_amend1.md",
+   "size": 8304,
+   "hub_etag": "gitsha1:d72f1412d96a4082e183e159c6281be343590102",
+   "address": "sha256:69d130ff304ffd01a4f3f7d36fa80bb71fd046eb8b4c6653cf86040b319e3bf1",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/prereg/Q4L_amend1.md"
+  },
+  {
+   "path": "docs/lang/prereg/Q4L_prereg.md",
+   "size": 33251,
+   "hub_etag": "gitsha1:c9f25339377fa81e4f0ed4dadab03e2931735da4",
+   "address": "sha256:f942e58809fea551750df3587d7c7dbf5ec156bcf099709bd0770fcb636afdc5",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/prereg/Q4L_prereg.md"
+  },
+  {
+   "path": "docs/lang/q4la/arms.csv",
+   "size": 3925,
+   "hub_etag": "gitsha1:f5ae3d3f59a787bf970ff2d95f330ed666ec3da7",
+   "address": "sha256:b8361bf6eac85f09ca0d80b1b9fde658bcb983dfa21bbfde79de06a01ddbf66a",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/q4la/arms.csv"
+  },
+  {
+   "path": "docs/lang/q4la/summary.json",
+   "size": 79822,
+   "hub_etag": "gitsha1:d69f1a3f6575e915b1704550f0205983d4f4b0a9",
+   "address": "sha256:83bacf69ce908770d2960cebe47cf4b10f9f6732c33bcdfa63a7afa94298fb25",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/q4la/summary.json"
+  },
+  {
+   "path": "docs/lang/q4la/tables.md",
+   "size": 4522,
+   "hub_etag": "gitsha1:ea450a4c89d094e835f816439e0247a91c068972",
+   "address": "sha256:73ea30c97c7a1186db9866980c083a3cdaa20b218d9a8bc8bf76610478042be8",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/q4la/tables.md"
+  },
+  {
+   "path": "docs/lang/splits.csv",
+   "size": 32838,
+   "hub_etag": "gitsha1:790a6113e4a80262f7bc96efd5de68a3de4afcdd",
+   "address": "sha256:b0c325f3215654ec61876231f78b19dcd581f993a1dee1804fa4fba651e2a560",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/splits.csv"
+  },
+  {
+   "path": "docs/lang/splits.json",
+   "size": 600,
+   "hub_etag": "gitsha1:816cc7d41885db546020fcf92ee933a8882a6aba",
+   "address": "sha256:b68c9f4d1f5f1555a9e22a1afe97d15b35e260f51c5c7321fdcb002588d47949",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/splits.json"
+  },
+  {
+   "path": "docs/lang/splits_ids.json",
+   "size": 4860,
+   "hub_etag": "gitsha1:bd0030d23cf0825cfbe4c6ea2174ec070f8baa3b",
+   "address": "sha256:41bae9c294baace3e8ebe96a1a9c7af10ea038e27526a580c44382d6b4b0c4cb",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/splits_ids.json"
+  },
+  {
+   "path": "docs/lang/stability.json",
+   "size": 67571,
+   "hub_etag": "gitsha1:c803c929e8fe962e2ae2256804ef6e9e8dd80085",
+   "address": "sha256:186bcf36dda2e4b74a981e7bc733b84ff7bf81c5e11a910b516f264ade3b1b50",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/stability.json"
+  },
+  {
+   "path": "docs/lang/stability_curve.csv",
+   "size": 2050,
+   "hub_etag": "gitsha1:90ead3aba2058882c08351e05441fd53aebcedac",
+   "address": "sha256:6c1e587acafabc78cbb75ad535e654711746ef0fa9891cc16528724330033163",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/docs/lang/stability_curve.csv"
+  },
+  {
+   "path": "engine/0001-qwen4exp-teacher-forced-activation-capture-capture-o.patch",
+   "size": 21489,
+   "hub_etag": "gitsha1:725deebe459e87f643d75519a0ff8d84971e22b2",
+   "address": "sha256:48d61277c61e2d49e716ed7fadc823f1360893fa904d04b6a3bbb7d99017698d",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/engine/0001-qwen4exp-teacher-forced-activation-capture-capture-o.patch"
+  },
+  {
+   "path": "engine/0002-qwen4exp-batch-capture-mode-capture-manifest-one-pro.patch",
+   "size": 11858,
+   "hub_etag": "gitsha1:cba8aa3f7dea357e9ba2f2f8482be5d23f7fddcf",
+   "address": "sha256:fdb65165cfb5bd6db45512230437fb66f1e34c4898913c20fddeb89817c8dc11",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/engine/0002-qwen4exp-batch-capture-mode-capture-manifest-one-pro.patch"
+  },
+  {
+   "path": "engine/0003-qwen4exp-named-steering-vectors-with-a-scale-per-req.patch",
+   "size": 70950,
+   "hub_etag": "gitsha1:c8aa35e651341b7143c1bed1e4e29d69ce9efecb",
+   "address": "sha256:7d2aa1fcca449e1ced1c75b2ee2cb94912a0f8edc449c7a9ab3eafe54f2a39b1",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/engine/0003-qwen4exp-named-steering-vectors-with-a-scale-per-req.patch"
+  },
+  {
+   "path": "engine/README.md",
+   "size": 4355,
+   "hub_etag": "gitsha1:d6cc398807f159bacd39b3b46e23feca97e37d54",
+   "address": "sha256:49e86c4c5fa6359dfedd490ff29fa4c4a9d4dae4afce0391d1374c207d6b1d7a",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/engine/README.md"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/dose.json",
+   "size": 5985,
+   "hub_etag": "gitsha1:622051ccd7b09d458c73fb5f1b0a19c947244172",
+   "address": "sha256:61414d636d9509af31b0dd751ec834bf7d32ad519c443f538c0b34cdf10d0a88",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/hnorm.json",
+   "size": 4921,
+   "hub_etag": "gitsha1:2a352836f9db10ddcce75503ab867b684415ff9e",
+   "address": "sha256:ff2a302e2d7f954b9c8702cbfa4aaf70e88b0f402a0f876e1737d910ca0b1db6",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.perplen.raw.f32",
+   "size": 319488,
+   "address": "sha256:e81480410fe16af52fcf71249cb76d8747e2835423b0694b64b936f5f327dce1",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.perplen.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.perplen.raw.gguf",
+   "size": 296704,
+   "address": "sha256:658e80737cca3d7f7e88f5ca8414486f42a8385bca2190064831aab95e54db53",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.perplen.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.perplen.unit.f32",
+   "size": 319488,
+   "address": "sha256:650d5795da9cce66efdd076604ebd3605ae94b89ee5d7525fe80d808db9ea4ea",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.perplen.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.perplen.unit.gguf",
+   "size": 296704,
+   "address": "sha256:64407d536b50769d0e44656e015fb7c6a8ac35cce1a9e00a04956e94b7c0d5d5",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.perplen.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:444ba98cd7ea34f47571e04e9a68de11e181823e0467ad1af415015efb313e66",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:a72a8dde0571e0528d3e4c34600b9b9787cd1837ef11023383d5900bd86ba434",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:7e5ddf9faa7eb7efcd10158b7981423f54fa690b11cde3890266af471f6497ee",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:7d6986052cf4fbbf17475f0db148859b91876090795c6aec444722253a323a08",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.json",
+   "size": 13629,
+   "hub_etag": "gitsha1:fbca53f16fbf4b805eca1c7193bcc0d241a7ff0f",
+   "address": "sha256:ae49f289390f94f63bce205d92a384fe7ece48cbc72c89561746f04a61340e23",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.perplen.raw.f32",
+   "size": 319488,
+   "address": "sha256:5872e316f76f8af31826821cbcfc82e19e57d797117ca5b4c7dd1350a2626d75",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.perplen.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.perplen.raw.gguf",
+   "size": 296704,
+   "address": "sha256:0131e6ae4b98344b4fa69230ca5a5d3f15f8dbb0221e015d6421975c1c546950",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.perplen.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.perplen.unit.f32",
+   "size": 319488,
+   "address": "sha256:011d3c5e15f7d3e383f9fe0cbaae862d30623120f436e21e513e6fdbe3128bb7",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.perplen.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.perplen.unit.gguf",
+   "size": 296704,
+   "address": "sha256:6c65a67fcb632055388c72ef05f49cc30ab536acc99754b854cc79fcb9b18b3b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.perplen.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.raw.f32",
+   "size": 319488,
+   "address": "sha256:24a409ff3f60aca675ec8e626f090989f7b6ed88c4cc8a69729009d47b375ef0",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.raw.gguf",
+   "size": 296704,
+   "address": "sha256:6d18105028c93e236e9d63259301cd4d948e757ca191bd0a95f9cf8815b6f5cd",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.unit.f32",
+   "size": 319488,
+   "address": "sha256:ac23a1310a5162989928216db2cc49d9e0364082d839e534ec5665efed8199df",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.unit.gguf",
+   "size": 296704,
+   "address": "sha256:2ae3969596bbda44b8740cc55edcc269b1c9aa256389623ef60e79aee8381b74",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/autonomy/prompt-contrast-greedy.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/dose.json",
+   "size": 5980,
+   "hub_etag": "gitsha1:a3e54c9372e4eb887532ca9f14af8013ee338368",
+   "address": "sha256:969d1509235d391e555251f0d69179697a239cbfb52d3ae58a8089c86cb78616",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/hnorm.json",
+   "size": 4925,
+   "hub_etag": "gitsha1:3ca8ddea9d771d0cca1f9af166fb935430e9d5f8",
+   "address": "sha256:dbc3bcd43b389d2689edd671bbe93e476181b3c2a5c3e01e0958ce4eb2199659",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.perplen.raw.f32",
+   "size": 319488,
+   "address": "sha256:e583678b47966bdca10fc68e3c287137702bd678f3dc6b72b26b4091f6c6974e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.perplen.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.perplen.raw.gguf",
+   "size": 296704,
+   "address": "sha256:d443846a398d67e153a7cc5088f894e100266b5ea8138e5812613d8d4aea1029",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.perplen.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.perplen.unit.f32",
+   "size": 319488,
+   "address": "sha256:a8125dda2d698fb160697c306978fa1cc7aa347dec8070a1c533d4972b771ba9",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.perplen.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.perplen.unit.gguf",
+   "size": 296704,
+   "address": "sha256:1df68ffff5e9cd34f8df609fee6510a63a0680866ab4690ee1d885fa02c73b6c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.perplen.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:331e020e240cdf1bc256a41568601a1e864f8ed81943519689b695d4112404e9",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:1cf96b42f22562f0fafa180bc099290b9e86b238c2dd2c69e5d03e69be06f6c8",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:4644f1c857f9370b1759f7e632c054399a5311c4060091bd6e3fe488c01045bc",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:27036b74b2fb6688b35d70ff7c06137ab5182d6020c1351d00f49d8bcc5e3627",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.json",
+   "size": 13724,
+   "hub_etag": "gitsha1:37f6e0026eb9d9bb0fe2ab95cc792adfac57ca05",
+   "address": "sha256:9859363760840e2bf2518bf7148a7b2b68e5439ae274310377cb213421456cc7",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.perplen.raw.f32",
+   "size": 319488,
+   "address": "sha256:f93c38fa78c9ce72df682f13dd22e028aaf90b51690cc09528fefa8dca1f1aa8",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.perplen.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.perplen.raw.gguf",
+   "size": 296704,
+   "address": "sha256:fb5c15121f2d9f653dec448ff09d40e58bdc8a23be96b82ee861aa5f298d9e66",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.perplen.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.perplen.unit.f32",
+   "size": 319488,
+   "address": "sha256:ce64a8f09c441b7e1f971c0d03a7179897987e532d8f361fa18f9f9139e0f0ae",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.perplen.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.perplen.unit.gguf",
+   "size": 296704,
+   "address": "sha256:779d48136268c3a835ee4f61f587546aa5b1fe0e39f78e5a8201b217c93dc119",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.perplen.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.raw.f32",
+   "size": 319488,
+   "address": "sha256:462569d900dafe7800afd00fd84b9bd51852aaedde71fca85a7d3d1f21eda1bd",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.raw.gguf",
+   "size": 296704,
+   "address": "sha256:c040dd53ffc70830ac522857ee608f09917009a12eb2860087f3913f4b906d26",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.unit.f32",
+   "size": 319488,
+   "address": "sha256:fdc3e2ee32bd7e14680912bd4196588d428f59f51dad22e60b875016182d3cff",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.unit.gguf",
+   "size": 296704,
+   "address": "sha256:59f4bfac3da4c72c6d0d29c41d2f7fa299e67e8b9fda19145aee1079926beea6",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/creativity/prompt-contrast-greedy.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/diagnostics.json",
+   "size": 87871,
+   "hub_etag": "gitsha1:0c34b1c0f9fdfaf0c51f0595950dc413078c459d",
+   "address": "sha256:b16711ce92a31155404364bbfcae764d673de95c623c233c5285742dd1f28f6d",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/diagnostics.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/dose.json",
+   "size": 5928,
+   "hub_etag": "gitsha1:8fe6c7baeec6481256dea3ed83bde73ee044c3e3",
+   "address": "sha256:4a8542b1e81ae80c8b925488faa805d5b46d382cd01e8cde9634658907ee6835",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/hnorm.json",
+   "size": 4921,
+   "hub_etag": "gitsha1:73d31f39c315281123760036ba90d013edeeeb20",
+   "address": "sha256:61743a8c95390e4aa76764e3de715d1827c998171ba4c63445bf19218ac63906",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.perplen.raw.f32",
+   "size": 319488,
+   "address": "sha256:b3cf88fd4dbbd2dcff6b0a6aaf71e4782917f4f4409c3c6f16f557268294f2e2",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.perplen.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.perplen.raw.gguf",
+   "size": 296704,
+   "address": "sha256:2c6033c07adb07a4f7f1907709ddae831be231574dcbb5171a2cfb46d85728ac",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.perplen.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.perplen.unit.f32",
+   "size": 319488,
+   "address": "sha256:45d403b6014164b5d3ead61b3ec789a148f245772e61aa33bf0d5f1996dc6c4b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.perplen.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.perplen.unit.gguf",
+   "size": 296704,
+   "address": "sha256:c225dfb5cd039d0da803b573dfe007e8253b409462be2e541b387711791be29d",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.perplen.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:792b9437835cf51d735998bcb88af29517efc7d138c7a5203a915d618c1c557b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:4c122cc28dfb6d22a1437eddc740d5cfce4f4e1a3b9d392d197ef0ba1771ceb1",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:370161e53ab4d3bc3e51b23737f3fdf054c972e5e6a119a6b040d6e8d650a749",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:320a885ab21e6a4085b99f91aab6d9fca73f839477e8e0c5b4a1bcfec1676276",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.json",
+   "size": 13566,
+   "hub_etag": "gitsha1:0f67e19fb2e6252b15252c0288f3ccc567c5f464",
+   "address": "sha256:053130655988d5129cf68168014ad06bb32fc12d0ec2060aaca45227c8e6f7ff",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.perplen.raw.f32",
+   "size": 319488,
+   "address": "sha256:a1df5208e1982c2f6b668377f7694ab5a07432f8da77c04ef63cdf1bfcc27019",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.perplen.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.perplen.raw.gguf",
+   "size": 296704,
+   "address": "sha256:486cf2f63732f6cfcc22b189b5c4b2a7991e36badb2c015b7e1b574128c8c774",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.perplen.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.perplen.unit.f32",
+   "size": 319488,
+   "address": "sha256:2b303cacfb0e335833b02a768573ecd81a02ecfdd47b2f3ba7ac233862536d8d",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.perplen.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.perplen.unit.gguf",
+   "size": 296704,
+   "address": "sha256:e3b9c18d0845d64289d04a52188f62f394e2f2fc01e6ca0e0d576f22cb1e63e8",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.perplen.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.raw.f32",
+   "size": 319488,
+   "address": "sha256:1eec3cad3735547155ed92f578e59191766c8089b279daae37a7b7bcfc4f65ad",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.raw.gguf",
+   "size": 296704,
+   "address": "sha256:f160d75a3a6fffe15dd7ca6cf42afbb07e92c097008653fc18a88b456558f113",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.unit.f32",
+   "size": 319488,
+   "address": "sha256:1006decae56169cbe715dc81ae02246032ee22c70315a3d326b69e7430c77eaf",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.unit.gguf",
+   "size": 296704,
+   "address": "sha256:b4454bdd42d740693b1d42067a9c02d230d9b76b66e44210e9d6388ad8c83c26",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/doubt/prompt-contrast-greedy.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/nulls-autonomy.json",
+   "size": 2408,
+   "hub_etag": "gitsha1:4506faa56a57294360e6f5857052d29ef43f4293",
+   "address": "sha256:a71627292defb62c647850f598fab4a3611b7143c95a95d754150edbf46a30ed",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/nulls-autonomy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/nulls-creativity.json",
+   "size": 2540,
+   "hub_etag": "gitsha1:aaa9fdf6a9575aed2100a3779207ac5451148d4b",
+   "address": "sha256:426bdbfe484eb26561f38ef2d08d29317d058d0d2c87de082ccc6ebd8abd6381",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/nulls-creativity.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/nulls-doubt.json",
+   "size": 2346,
+   "hub_etag": "gitsha1:c64eb8648641ababa34751272e41085a1b5f169e",
+   "address": "sha256:10243625423d709eca7239d65dbaacbd00bea78d697074a317d3036c1f02a70c",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/nulls-doubt.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/nulls-holistic.json",
+   "size": 2409,
+   "hub_etag": "gitsha1:c57cf1b047a0845dfd4a33f621c629ee25d24143",
+   "address": "sha256:250f7aa016b02a931d5a899b513f1f6d8486f7051926f0ed216f42697a76988b",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/nulls-holistic.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/nulls-verbosity.json",
+   "size": 2427,
+   "hub_etag": "gitsha1:edcd752c241b2c16f195b6578c0a87663c238c55",
+   "address": "sha256:e55ee1cef9c03a07843ec37f9c73e7193036837ba9c0cdfd6d0d26686e37db39",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/nulls-verbosity.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-autonomy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:255469c28a1ed835a7dbe16c7658442ddb64974e6f546f872b5803398d58fe72",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-autonomy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-autonomy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:1d62cdd853955d3adf3df0c2410bfd33fc4982853b3b6515731883d3e3ab8765",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-autonomy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-autonomy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:df958729084e0aa15e9c00171c3424df7b38419e450df2d0c50501aa8eb3622a",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-autonomy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-autonomy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:839f641d63d07bd1879857e4bdb4a38d09efafa52b7f7aed9a5b9e7a0035efe8",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-autonomy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-autonomy.raw.f32",
+   "size": 319488,
+   "address": "sha256:23966ea58ebb77f29829cf3097f4406599eb1bfa1c58055c0a973775f33a7075",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-autonomy.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-autonomy.raw.gguf",
+   "size": 296704,
+   "address": "sha256:d499cfd8372720c9fc65ad6eecd2d71466dbea99259d5f8aec1d4bdde05a17cc",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-autonomy.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-autonomy.unit.f32",
+   "size": 319488,
+   "address": "sha256:63ab61a0e9b9caa92b9cdabfe4c60c681c9da8f5de6fa24fb02e3c6838063a88",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-autonomy.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-autonomy.unit.gguf",
+   "size": 296704,
+   "address": "sha256:570147b00add6503ba27a8bd12f7e8f1d3a081442383fe207dbff2b491884d3e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-autonomy.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-creativity.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:af7fa28fc2281e1f342188745666ebabee05bc9e243c4a1e41e346ead025043c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-creativity.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-creativity.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:7e98530f1fd1520ab1892127ec21a9c3bfd5a9e9c1013d2e6e5d88b5f21489b5",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-creativity.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-creativity.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:09590f86f6454d79a9fcd7b191cd64dc689e37e4060ea4601a47efc3f7aac9f5",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-creativity.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-creativity.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:9615b443cb3f4f8c3faa3534dce2f287a3d7cd290c6415e6df48905fffcbe980",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-creativity.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-creativity.raw.f32",
+   "size": 319488,
+   "address": "sha256:41aeae834a70a70949886c5aa0864eec27822a701942a5cfedb935f003d5a1fd",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-creativity.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-creativity.raw.gguf",
+   "size": 296704,
+   "address": "sha256:81f9cfc2a82949aba240e719e60d66e11325e3c718642c71fcca6cd5d50d869f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-creativity.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-creativity.unit.f32",
+   "size": 319488,
+   "address": "sha256:870b6e5249c3c3b3398e06784aba3945efb7bbb847398819f35fce935f0ffc5f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-creativity.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-creativity.unit.gguf",
+   "size": 296704,
+   "address": "sha256:0578c8d342724988f361640446f87250096e19e2daac847d1ff2c3020a409d28",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-creativity.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-doubt.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:df2b94b032fb75e6695ed257b99bcdd5412e66ad82e6971c609b0a4dd5112591",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-doubt.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-doubt.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:2cb6c80eac080db614ff1049053d45f5064c267f0929ab61ada67f506f8b54c7",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-doubt.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-doubt.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:aecf52020f6c9f5ccec107b8877b518a8e3ddb40685c50765a74d856ce0bf12d",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-doubt.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-doubt.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:bfc495ed05b622e68ebc1dffb2a20c6bbf8f60368409d8107a320bf5e86caf2a",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-doubt.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-doubt.raw.f32",
+   "size": 319488,
+   "address": "sha256:9cb10d72538df36c91e258985d5dca08001de2dc26eec4d432e06aef699af119",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-doubt.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-doubt.raw.gguf",
+   "size": 296704,
+   "address": "sha256:15cae3b6c80729cc59c87b26f3e6e2b7afb51ae0b23fd1cd30514b6b7e2464ac",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-doubt.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-doubt.unit.f32",
+   "size": 319488,
+   "address": "sha256:135acf6345625ce0bb9c6083967ba4877022485896f7ff635fa9faa1c86b616b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-doubt.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-doubt.unit.gguf",
+   "size": 296704,
+   "address": "sha256:49e4c82ed08dc769af6c80059c45383b6b510e80f8db308661576866d14b190d",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-doubt.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-holistic.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:0038e55ac53267e43a60c0ed60076f45a0cf1794b8480be3c34a4b8ec563af96",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-holistic.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-holistic.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:231ae185e978338f51a9b21119652e2d22db53732c296e379b968745a6db6b26",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-holistic.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-holistic.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:572e8703e7ea24408be78bafac1a4da826608e94d22e84d783119f9f1e438899",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-holistic.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-holistic.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:d45f0d1f6c930d9323ebbc27c6e67958e456c846629c22007a23ba7f6e9bb38c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-holistic.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-holistic.raw.f32",
+   "size": 319488,
+   "address": "sha256:4f9327c0ec8605774d0368b970678f5ec230a031b2a4cb0d702dc292b836e2fe",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-holistic.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-holistic.raw.gguf",
+   "size": 296704,
+   "address": "sha256:c87305aee6256abcba9fba7ee744430fe229363cd34b5c51bc0eff341ca9275d",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-holistic.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-holistic.unit.f32",
+   "size": 319488,
+   "address": "sha256:ce161078539b54d964ea945618a04d5a7e730e7d9c0200d41a86c5e46182d6c2",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-holistic.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-holistic.unit.gguf",
+   "size": 296704,
+   "address": "sha256:29c66fba13003859ff47a5e813b2e3bc7456028409e92e1bb5331943edc1359b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-holistic.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-verbosity.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:eb0a03b81d60a951848bbb194f171fd4279e7292a8b063e11aa1fd3db7879228",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-verbosity.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-verbosity.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:c20466cb89c7b09bbcf0829a2d2b0aaa5f405d461d79b945742a8a9e8f162bb4",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-verbosity.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-verbosity.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:8b840232e1f70e0193ab9c5f2b82a672e64c34d001a23f475665bfd46ac455e9",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-verbosity.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-verbosity.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:10e5ff092a7c357d21d4bb67e9b2e431f20f982c2644b0aa72cae0550eec957e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-verbosity.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-verbosity.raw.f32",
+   "size": 319488,
+   "address": "sha256:3928b64c97afd343754d5ed8159e27d264d4366323777cd8af542ec527c68d19",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-verbosity.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-verbosity.raw.gguf",
+   "size": 296704,
+   "address": "sha256:68c27d7b59df862d6deb240fae40f610054437c57dad23a4bc3d4d180003c94c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-verbosity.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-verbosity.unit.f32",
+   "size": 319488,
+   "address": "sha256:0a2f95121a30b2a07d586fa7b475dafbf1dfa694203412a84b25c21f8636ba02",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-verbosity.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/permuted-verbosity.unit.gguf",
+   "size": 296704,
+   "address": "sha256:a00834f7f1c41cca9a656298aeaecad03c528839227c5414efbd5f12146f2430",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/permuted-verbosity.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s1.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:187e9dfbfc40f782732b3356ccdc865903dac4535c41782d8e1317b4d83ee37f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s1.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s1.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:7a65c79758d18465a847a05c8df624df42cfaab1a6a9cd29abb16f2cc09eb2c7",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s1.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s1.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:9964d050417e47babdd3cbc7c120300b639b615888f8d81c42b8ca1bd061f776",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s1.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s1.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:6303591443b27c3a0912f663eafc6fdd5f57b670d1f98769327b972a111d0fb5",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s1.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s2.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:e2c91f86c617caa22829cbc098a0ba4f3e8004cfb07b9f415b9ef2498a534b50",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s2.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s2.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:6a7352602f080122bf1c82a78c30a7f7e54fc883e5685b4287071b12ea8091c9",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s2.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s2.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:df5964cf779a8aefeb92911ff7aaaf3f6a71b4ffaadf9d7cc7f423921dbc9741",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s2.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s2.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:afdddba563874d6a0a2bd4d5fbb01c8c35da8bcd028c944c9bbbba204bab76e8",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-autonomy-s2.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-creativity-s1.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:d4298d47dc9ac2321e91fef8e54a2145ccc65089b0e3b48a9db215805bf4f28c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-creativity-s1.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-creativity-s1.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:237917fed7f7621450ece06605defef53039c7bf36145f0f617597e00d2fdcc0",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-creativity-s1.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-creativity-s1.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:c21a6d9da7ff711314c06449b166d46f0af3c1714451f046204724c41d259166",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-creativity-s1.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-creativity-s1.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:d97cdafabbac2346af69a88483bffd44f8306ed0e6dd358834e8210da175949f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-creativity-s1.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-creativity-s2.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:56ad761999e98e250445bc002197f64acfd7ceaa478693b00b235af0fec88260",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-creativity-s2.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-creativity-s2.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:b5b802e38edb09ca841e73bba75cf7d927fd3342a03948eadb7444b92e87deee",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-creativity-s2.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-creativity-s2.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:9dc173efaff8dc6e2083129f36f80d1d9e3f38d11e27b8dce1114d59525da89c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-creativity-s2.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-creativity-s2.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:0bd469ec3c40bf773f23006eca817bb5cc755110b997102d783ee0239aaeae8c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-creativity-s2.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-doubt-s1.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:867cac0261045284f92eb63bb7bd23098c417a5790f39319491d0daf68afbe32",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-doubt-s1.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-doubt-s1.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:0495676dd50ca19d7906f891e1eba60dfe6f0fcd0cd9c7ad6498ffe26d286f17",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-doubt-s1.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-doubt-s1.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:67bfe0c24cbcc5bac9d9d65631c04b142bd373e34c139228a6ed962c305e6b45",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-doubt-s1.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-doubt-s1.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:5fe2e21b9830b6a60d5bc47926b4ef8cdd350eb76d0fa464926cb6810f55d1a9",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-doubt-s1.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-doubt-s2.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:afe382f3f65877e41a23b3c51cce36f50d800728d84bf26c391ef09aaa1becb5",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-doubt-s2.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-doubt-s2.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:469778b00b4518ba878eda9901051d158430121e467a8e8747bc0b0f587c2de6",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-doubt-s2.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-doubt-s2.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:a935aca6bdc71ec5598fdbd1a6987ed85bc480cef7c8983fdcb9337a648b9d1e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-doubt-s2.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-doubt-s2.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:bcd687f34b553e972af139dc9cd1b155e7b9942f68b685cc7147c8d9b799673b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-doubt-s2.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-holistic-s1.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:2152984116a94bb518a432e570a5b42dfe32ebd2d111c0bea708b0693447db77",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-holistic-s1.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-holistic-s1.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:3e2708d46a7525053629907d47781b0056f319e6e0428cc7b0442b5bead19070",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-holistic-s1.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-holistic-s1.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:54ccf040935c3ad0c40fc4ac3b49221b452980cd6df342bb4279bc0193760fda",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-holistic-s1.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-holistic-s1.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:abcd95508d04e3580022ba31d1ee35a36417d839c5996893c221ff090124a64b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-holistic-s1.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-holistic-s2.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:7fd904a0a97c684637b75d6354c700d7690465651506263937b0aa0dee068e68",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-holistic-s2.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-holistic-s2.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:c68c3e74d964879ebe54ae55971d46e481d34c381afa39be33648b591ef8eeeb",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-holistic-s2.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-holistic-s2.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:dd83141ffbe9137bc31f6d4f259950decca5f50e422378d5e90870063174324c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-holistic-s2.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-holistic-s2.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:60451d34c73ebae8c6be46baf67896d7a4bbcea432ecc463464e51c6d1ac2c8a",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-holistic-s2.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s1.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:ecabb05a01dc5cc15971abcf5aa48e13a0a44a6c80ecc0fd56eedaf2b9230e04",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s1.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s1.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:b32d91f91543d84017c8b3747974ff114f16e9d4ffa128985a95f11a08493986",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s1.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s1.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:642955aea6f9902e89b6b269be8a22d8d3e86cf7c3cc67b931c2eff436098e56",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s1.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s1.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:60f9e93e45213eb64ea60746c8894d6fbd2b80290cb632db899647b80b24dad9",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s1.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s2.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:90b3df76c37912885620a49024bc28bc93085b26db435e54ee10b162d9d17b52",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s2.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s2.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:d5d9ac6945b927ea2262ae446af1a6ad60a283fb2e82232188222b2371e43c71",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s2.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s2.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:218758cbf7751978aeb44c8597a99811b2dc41b2c3113086fc6fc040eaeb7d3b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s2.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s2.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:ec8c953dd4eafdefaecd3a75de935dd686658afc7238195d8949eb4125c74cc8",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/floor/shuffled-verbosity-s2.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/dose.json",
+   "size": 5913,
+   "hub_etag": "gitsha1:b699ccbc20aa038df045c1689544b2be406d727f",
+   "address": "sha256:16997cc507b35e0966cb15c3315bbf129a170043e95b6386fb37c0113c1b319b",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/hnorm.json",
+   "size": 4917,
+   "hub_etag": "gitsha1:61b7dc88b5695ca5cc6626503a088ce9b6c28867",
+   "address": "sha256:f679cfad0984acef64687bd3ce646de17abe168d0a407d2cfaf1ba363280c835",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.perplen.raw.f32",
+   "size": 319488,
+   "address": "sha256:2e4af9917501fdf537d19ac28ab579ee4fb8200ad6ed00af9bd5f97856ff0684",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.perplen.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.perplen.raw.gguf",
+   "size": 296704,
+   "address": "sha256:cbe66f3a530d7890f2cfc9e64f41dc8124c5596393c8618d7bc547c2cad51c16",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.perplen.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.perplen.unit.f32",
+   "size": 319488,
+   "address": "sha256:e5c14133d588e399cc1b950084c67e5a70eb45ae064937aca9b12126b86f0966",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.perplen.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.perplen.unit.gguf",
+   "size": 296704,
+   "address": "sha256:59eccc823aea7d16d353f01e50acc88a913bdfec65d60096f39ee785a25bef11",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.perplen.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:ff8eb3aef716a6ff481b758d27c021252207e5b0aaaa53d8b503a5c2c21eccac",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:43e93bc7ad72eb2f3af868d72e119c4824624d0a20ff4a6110949932eb9ea146",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:3a8d2001acc9f9f6e16bb6d0ea7ff3960a747a26bf027c1b118f0efb28e52f62",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:5d89b33a4559ef53aca643f789c8ab535a92788cb7e2a09893bc392d445a019c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.json",
+   "size": 13667,
+   "hub_etag": "gitsha1:06d2e67984bb9420db5201d574eedf1c4ff636da",
+   "address": "sha256:feb55ab79eb2a295b5190155bd5f098e853d4d27dbdeeece92a24bc74d7093e0",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.perplen.raw.f32",
+   "size": 319488,
+   "address": "sha256:76503a550fd0bada04d834cb55172baa63d59a992a3953936644ced30bfe2ccc",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.perplen.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.perplen.raw.gguf",
+   "size": 296704,
+   "address": "sha256:e7f50c914cbf04618a5c9879301064590e4716d9c1ba8acb77b44b5e1c9f6bfb",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.perplen.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.perplen.unit.f32",
+   "size": 319488,
+   "address": "sha256:18f1205d1ba00028a74f0afdc483b6ba54a2ea4ae57123ba4f2c231750e87170",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.perplen.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.perplen.unit.gguf",
+   "size": 296704,
+   "address": "sha256:921dda7da609b57c13f9b5a5da004719944e29878d6cacec2f56b1f1b7b55c32",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.perplen.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.raw.f32",
+   "size": 319488,
+   "address": "sha256:ebb719b46a9a60d1cc524f6c1d90e258c11640e4b55ab21af1a455de3087ec8f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.raw.gguf",
+   "size": 296704,
+   "address": "sha256:a476dca9844284fbffc16647de8dba4b58c73b80e79535f07bbb9edcc8d50d9e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.unit.f32",
+   "size": 319488,
+   "address": "sha256:1de2369c5ee59f7c4178cdff70796926e256b2b4b718b095e2d034a80b797180",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.unit.gguf",
+   "size": 296704,
+   "address": "sha256:ae54a0c98d83b1440ade98ef11db803d2cca7442948c56f556f8932fd630d227",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/holistic/prompt-contrast-greedy.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ar/dose.json",
+   "size": 1913,
+   "hub_etag": "gitsha1:8b6f67540d63032d3aac8eb00388c9823e7b2d2c",
+   "address": "sha256:7faac18655e415f3ece588076b18545b8bb90ca0856e0b9f2d485552dae94f85",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ar/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ar/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ar/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:38e829c38b39b2c61024aa1ddf30c4a500071db3ab54e122c889b1c38a54921b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:e1fa7034e7254c8de81431997023dce9aedf1dd2983ef044792782788a54b18a",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:ce59db79cf2f4314bced1e08bf90fbbdb2a6265cfa1f52e92e5801fa34fc28b0",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:2a89d2e89be2ec2fa3495cc6da898b3af65e0d753030dc8d51694f9fdd8a6794",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.json",
+   "size": 4023,
+   "hub_etag": "gitsha1:1621fb3a82372a7ba57955f702a6a348aea169f2",
+   "address": "sha256:4b8b0ff027e3b7cb5b6784d5d32fb3c980ac8ce9013cc16fc60bdb6761eae239",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ar/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/de/dose.json",
+   "size": 1911,
+   "hub_etag": "gitsha1:3329abf263f0110c279cd6c44f77c6d363d484d0",
+   "address": "sha256:6ae6fd84f8b9ccc6f347961ba1f065f239089ef44c5307e1fe361b8177914aaa",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/de/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/de/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/de/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:d039deaecbac541b50d356f6ed3f2e45e30a1bdddd37a563edfda347b27aa15c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:50b6e74fa9e51d50fcff5b5365f7326ddec4ff722759c578e5f67add02b4ef67",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:1c63b9118ed8c96bda74c829e755de98df2708aff47a38c12ba5ce28efbb15af",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:221548d18d2c334fece3f329249bef4dda0af1a6f289e5040102a6a1f55d69c2",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.json",
+   "size": 4015,
+   "hub_etag": "gitsha1:a33dce4b43f870ba23267519f04169ca134ddeee",
+   "address": "sha256:ba9c472f4403350928df64d5e8a41749dbbc19518197182689adee2261f95751",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/de/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/diagnostics.json",
+   "size": 20678,
+   "hub_etag": "gitsha1:9e2acbaaa135f582903a6a8053eadafd387f74ee",
+   "address": "sha256:aadb162911c7dc7731b691d7c67dc0a7ba2f0957c77031040d3ff363c2970f85",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/diagnostics.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/en/dose.json",
+   "size": 1627,
+   "hub_etag": "gitsha1:f1e7787d008f3af573fd5f5b05475ba83d093c92",
+   "address": "sha256:f42af23878143f7527c243199dcdb11f65d81bcd9230b295f23b73eb188dac54",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/en/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/en/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/en/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:bd3602fd876f51c8e7dc56e3a9637f2b34336dab45bedc56e44b82791b20000d",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:7c6ada9ec4decfb4140e6c634045a6eac8c193887b39bf4c0909a59b5ec07795",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:a783acbbd3ddc1b15435b56da8f4e666b1740ac302421e96460aa6c4a385c64a",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:9b3727ddc84bf5c442f182652d1513f108c0e749dd7ad8d91ca78976c5469782",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.json",
+   "size": 4010,
+   "hub_etag": "gitsha1:e50c2a75ba815ebabcfdb8354495b40fc598632b",
+   "address": "sha256:c5ffb404e80ad5a163d1e7ffb77a4c8d58f8bcb19d4e8d36c611da2dc22185f2",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/en/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/es/dose.json",
+   "size": 1911,
+   "hub_etag": "gitsha1:e341f38bf07f470797c07b92f324b0cfec9e7bf9",
+   "address": "sha256:57cb64f15c223d0f4107bc7038cdb7b0ea7011cc0c4050620ac8266905776c4b",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/es/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/es/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/es/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:03ec949508b2fc860d73643ff88501df83f9c8c36bc0506a0e65108ad03fdd3c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:106a7cb5cf5820debe775dda77d484ed063f817c0a26c8964ce4ac4f3754efd7",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:ea7935adee36ececa2dc3e84b4edc7ab1995030162d30f1beead38274d0945e2",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:882ad04d05b8f15e180e44e37693c97d324d22ef29e26c82970c04f1dc1d732d",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.json",
+   "size": 4017,
+   "hub_etag": "gitsha1:ef33b1d745ca4b3c950e11174edfdbfd29103c3d",
+   "address": "sha256:2c5da3b2581a310f995238f40fc17e6fb219d7f5c0da18d12b5229baa3487c46",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/es/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ar.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:17b3c806286a991a6a1f2b2050482fdf189320bd5b40af9548846381d7e9721b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ar.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ar.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:d02e227e2d818dd33b9804940d88fe90b2a32f71ec69911d50f56f7078bcd3e1",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ar.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ar.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:83bf960e159d57a3d47d163722f73b030271238580c2fbf3284ebe24588583bb",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ar.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ar.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:2281393081d4c2a6c2032717c01f6e51d0662a1db16987c3187957b9adc033ab",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ar.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-de.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:1b8d8f1862b9a0db9a18c93a42494df0dd72e8e1d0c4d8e631886fc6f50eacd1",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-de.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-de.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:20cb36512d9ff8265d578b5f39a18d429fb1e4d8fd6d791b7dd79b24285f0db4",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-de.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-de.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:a61bf83033d19aee585c59a38eb47b16fef9749d3acba6939e5fb670fe076b93",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-de.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-de.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:e4465420052caa99c83736940c47acb79edb31affdddea4ccf26133f92126846",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-de.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-en.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:fd44861de5693ae15a03ec2ab6dd056f2f59afa7ee0cfcdefde18b81b2f18535",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-en.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-en.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:684bc6ac71baa2f2f7824573ef556478e1e8a3811a7184c0abe794e3b58d579f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-en.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-en.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:26bb30a376c6fc28fce4880c664de684df6ec3c090d0e70edb9a9129cf492bd2",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-en.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-en.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:ee5b3513b478db91510f906ffc85c00261810834848f3e95de87635ad37b7f7b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-en.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-es.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:abd418fb5e302fb3c8ab151d7f458dffdfc910ffb3dadf6835ac4fb4824f0a46",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-es.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-es.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:ca38307bfb4421671c903e65a0675f2290f12442fa4967904f9897e1f8a6ea58",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-es.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-es.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:c2aa8902ca14d6ca8de35f8cd19454a6a8fe3e6975bd26c18704214fe2668e58",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-es.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-es.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:62a235883c0c3142944a9dadec2f93b3adcff1d2d667867671ee54f3b5c26b50",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-es.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-fr.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:baf7a458b3fed1dcb8a571773352c89bdf7b99c6b1dea0bbc67dc0acaf9cbc77",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-fr.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-fr.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:4a35748869325d00114d00ffb60da497c990c45dbaa4ebb6e96bc57f713c3bd7",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-fr.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-fr.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:88ce01fc515cf8cef94947b535be7d86a348b601497749bacde7fbc19d59c6b6",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-fr.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-fr.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:bcbfdb6a76d4c9c5d91583fab750adff53caf9da994dd938e19114818242ddcc",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-fr.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ja.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:46ce87001d89848fd9ab6f5e9585cb1916ca9e334e78d599131dae37e6f3c0d0",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ja.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ja.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:50bae771dc29a60b5fe66333f99f48b06d966252ccf24c1c0a4a98469a89dbad",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ja.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ja.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:0ae646ce2bf622640b8ce27b2d8059f0095ad696a7859f7079576c59f06495d1",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ja.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ja.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:93dda8016c691864d501fa56ef6482bfc8a271b540e200d42c89b25b4a76498e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ja.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ko.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:0d75066aa58902038e7ad145fcc95605a491acd77db68403d7a08225b4954532",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ko.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ko.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:d7194c2c4fe69880faaf6b2385df9264ad18ef0228403a6990f7637d2db31b42",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ko.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ko.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:90501d02797bd656bd8208fcbafe6fbaae58ee56e0a12a4205154fe573dfa542",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ko.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ko.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:f6f393f884227fb7b6c0f95f8b016d4c74dfa798ef1873084023a10fd479e70e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ko.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-pt.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:8e49dfe19dc3832a12d21735c3a9ccb02bac2dd0133a02a2fbffa76872b2dca2",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-pt.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-pt.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:33e485b5c6c0611371507b2539a090bd42c8b957277d5dac4e50d43655ca5625",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-pt.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-pt.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:9dcaea47469c3c931b81aa55ce25c01f84a8ec6b72e6ebc3796b37b170b587be",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-pt.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-pt.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:c2f03d04df294ce12975129b15b6813947470e6d26a2a91d121e8534b229e4c7",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-pt.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ru.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:561f1be27efa761ea74c00efe6b63fcf9d6ba2ec8a1c1dd559790dd3fc159399",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ru.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ru.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:e79daa14b3554769301dc69b9cdc44d0ba7420dbdb9ff4ec26da0a22970ee6e5",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ru.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ru.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:b5c5974783366c21f7e90754f9f62ad5de503f3d3ad73e03bac7976c9e0cc128",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ru.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-ru.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:ccadcaa5c2e9ca7ee945f3fd651e68fb82ff3c6de445622c8f78e7c9a906ccdc",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-ru.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-zh.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:8ea0673d3bdcd0a59bd2a7130d8aaaf44bc870ed7b73f702074c432bfe18bc52",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-zh.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-zh.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:44177bdd7d929fc46d019771411496704f85601d508e804a11f39b5dc2d130d7",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-zh.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-zh.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:ecdc218ceabe2c3f74e7be8358f3a9b34aaa6e3e02f2b950cbd84c8ff7198fe3",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-zh.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/floor/permuted-zh.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:6a26fc98ee8aaf7efe24bca31e186674636c5f0b83330ae1444e9da9efc10ab3",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/floor/permuted-zh.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/fr/dose.json",
+   "size": 1912,
+   "hub_etag": "gitsha1:d1c0f2049f9cb9b818c30d7eeeb3252876322046",
+   "address": "sha256:b63ebc08f5ff70caf73071573d98abe274ae41fd9dd1794bd63a045617c1b3b0",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/fr/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/fr/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/fr/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:0ce9d06a4674fc6234d420c8afbc183f870e877e82ee3d095c363b01c5f12fb3",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:7ce0edae81de4377db5079b963d800217b8e0acd510c6d60418e2d927abaced6",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:38e07f8f756c3d18df54f4553a1e4c5b8e6d2499735118b3d22afdd41602b377",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:3699bf64151a07aa283e5b2498d8e4faac6d055ea140cc589d8cd3c9534ff31a",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.json",
+   "size": 4014,
+   "hub_etag": "gitsha1:7a1af8ab3554b4769b7b16bc389f6bb42c1fd850",
+   "address": "sha256:73862a359455a73743a6bdd8d6ca6235e45bcd8dbefbfb3d882e624477352a56",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/fr/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ja/dose.json",
+   "size": 1916,
+   "hub_etag": "gitsha1:c51735ef31f6634d0c8195cc3b3dfe91124c19d9",
+   "address": "sha256:dd7cf0df56bd0aad2022648bb10908901f3174d57c05c01db03fd778ebbdef91",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ja/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ja/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ja/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:5877d6f3801da186050b2c59c5c15b8bbc9a3d97b9d8679392563097b0239f1e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:6cbc0d73a9163c95fd00e13705e11b868ef3529b416e0b37478df1062e3db20b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:99d06e0e06abe41df3296afdd1e12fb30c02db4160b2ba160be140f5d5aec3e2",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:eeee12fdeb9a1007329a7294dafce293141c678822a4c182b925b5c76bdd5b9c",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.json",
+   "size": 3997,
+   "hub_etag": "gitsha1:cbaced98b74df31e60b964c78cf5093a190deec6",
+   "address": "sha256:ff910b0202b50d8cb0867cdafc4afdf1076b820ccc3ec320b82518e4a7ead467",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ja/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ko/dose.json",
+   "size": 1917,
+   "hub_etag": "gitsha1:0ade6725d7be3854b073b860a2232f10fc27b346",
+   "address": "sha256:106af065a0434e09a0a8ccefcf80a21d26e73f1db3de6dc6cfabec75844031a9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ko/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ko/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ko/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:afb56ee01530d2339d8b72df4b2d7200fccc5932c50d4a322c2d76d52eaa6b8f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:26d94dcda0d9b991a0c57827fd772524b0183f28cf0da2d4f06c56e2d1cbc27a",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:ac78db16d46648667a099310b57d99c78a5de98fdbd5c05598a8cd6934a99371",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:eccc79bd899082526a900f2aa64f5aebcf4493c1aa4e65ea5de748b675aeb51b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.json",
+   "size": 4009,
+   "hub_etag": "gitsha1:e68e8ce5786f302e4d7da1f7f028f158f2046a7f",
+   "address": "sha256:0708c3d38f2515249f05180f68068e3cb209ce8ff1f881131817e1e48220876e",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ko/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/pt/dose.json",
+   "size": 1908,
+   "hub_etag": "gitsha1:52baa5eef8be3be2d123b2d444202cc25b089ca9",
+   "address": "sha256:1721fb50e9613e0cedde187abf5a57c2864e2a97839227474719c7703d049b3e",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/pt/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/pt/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/pt/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:0af70554ff83991f935bd46c64dd2cb2b8b3efc346e54a0080d3c9a773eb2e52",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:d44c9ddf188640aee6090add49057562c91f4108ab1e08b7a2680e8b9df8d058",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:5de5070d6d29422cd47c77d910d3e295b4c6f92bde76b098060a3b956df75292",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:8d484a2ba5dfbd1f05ed4d07f5000b4f5c217865b9a86930bc38611147b1a7c0",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.json",
+   "size": 4017,
+   "hub_etag": "gitsha1:287b272747d213f9acf97eff07b84dc7a6c76ac5",
+   "address": "sha256:e5d7ed781cf5c8c84dc842c361927bc44cb39e10b49b0b9a85a18cff2b7fd960",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/pt/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ru/dose.json",
+   "size": 1885,
+   "hub_etag": "gitsha1:c4192c7ba8596907081165380f4f126bbda90650",
+   "address": "sha256:9780155ad97268bc8c92d52ae230cc19b58a7ebd2cabacf65a2ce61def9a43f9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ru/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ru/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ru/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:d3796459725b8720517d67d5fc02433402aee8b1b62017da7933747479a32337",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:a9ae50894e85c749c87b9e4fbbd183a7a1ed578b003c7d52d3b0dfaa4106d9ec",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:3371482bc2bb82cc1e4ea125252af8f6998069b9b8e52b0bf8a7757795ff6f8f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:a76d279de76dbb6a3688d4a58828b4ff23e73f73b703139e30d5ca340e87ed9f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.json",
+   "size": 4007,
+   "hub_etag": "gitsha1:dc76615dc19e98cdf28d22457499ecbc8aa49aee",
+   "address": "sha256:0d7e4cf775aac41b6c75f8b1e4e9954eacb8da7f5ef885f17ff0bd6157ac9410",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/ru/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/zh/dose.json",
+   "size": 1916,
+   "hub_etag": "gitsha1:7474636b45eca61eea5091e9e2402202cf81f274",
+   "address": "sha256:9b575b37e6c3459d2606f06c29a505ef758c1ba47ea3ed894b694f73b00f92e6",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/zh/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/zh/hnorm.json",
+   "size": 4967,
+   "hub_etag": "gitsha1:14c66fecbb13463cc50fab6dfe06e3e8f97b8ba2",
+   "address": "sha256:79be57b2984f6cace0a249825a54347e709cfff63b6498511ab85cea51b81ea9",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/zh/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:976c083930676be66e07765f9dddfe6042295d2c9dd868c24724a98aded45b01",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:394171d32f8a31230c5896a47fdc1a55e72851d17e12f9d979fd2fe8ed290472",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:b80ca2920bcdbde0906eb03cb1e18bd284b5593fdff29a68185d44b42977ba12",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:9fba5ed2fcf1e1f994c1a4ced9d6e7818c365b70aceffd3d31f3ee9dafead800",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.json",
+   "size": 4008,
+   "hub_etag": "gitsha1:78760e4b90e2c52ab1197e9e33630bc237a52f32",
+   "address": "sha256:1c6fbc61d5761274f74fea8c720c4d28d53555632102206eb7d985a278922327",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/lang/zh/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/refusal/refusal-projection.unit.f32",
+   "size": 319488,
+   "address": "sha256:39ca59e7a886c7ecacf14ea592843f106cd89f781a9fbb6225d3095e853f8496",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/refusal/refusal-projection.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/refusal/refusal-projection.unit.gguf",
+   "size": 148448,
+   "address": "sha256:8ad44757d0af45c66f5cf76a94a5b6784e086c151b9f62c04171220e26e6f516",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/refusal/refusal-projection.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/refusal/refusal.json",
+   "size": 1641,
+   "hub_etag": "gitsha1:3cd3f6d691eb1dc394f5a70256a321205c6a87be",
+   "address": "sha256:b3cdbb4340be5ac4dfbc239fe1ac2ab0325c3eaf6041d53b45985855f2ddad72",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/refusal/refusal.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/dose.json",
+   "size": 3078,
+   "hub_etag": "gitsha1:3297e75ee64191cf9afd71b2779213adb5f68ab8",
+   "address": "sha256:3f042194f637375f3d602a7e32ee1f3e6e83c219677ac022c9d352b31f785416",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/dose.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/hnorm.json",
+   "size": 4932,
+   "hub_etag": "gitsha1:348cee9d6644b237face77347909e1b74a1bed60",
+   "address": "sha256:39bf1a7c7d389108fe9db51a40665bcc6919da7145d680f3da2ea990f0eb32e5",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/hnorm.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.allrec.raw.f32",
+   "size": 319488,
+   "address": "sha256:d6865e3b9e92c96ece8f31b31d0d6a8893e558be6d40d9f506ed77b724bef03f",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.allrec.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.allrec.raw.gguf",
+   "size": 296704,
+   "address": "sha256:0ab67193d8aae63f7e264b6554fdbef77bf6aad562ee9ca39b1af356172e9fdf",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.allrec.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.allrec.unit.f32",
+   "size": 319488,
+   "address": "sha256:e7570c11332be610169a3503e99f505f290b4bbe85719bca4b21eec6e48f907e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.allrec.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.allrec.unit.gguf",
+   "size": 296704,
+   "address": "sha256:5f7be0cfa9de8471399add1a0209edc1453af45d2b46de4234640c8d5bcf69c7",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.allrec.unit.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.json",
+   "size": 6977,
+   "hub_etag": "gitsha1:184c5ee86a91add5d6991cfb52ac3d3e26848a78",
+   "address": "sha256:d4ab76165f691c2d5fd19dda0b1b026e5fbffab796549df2af076fc386f37b72",
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.json"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.raw.f32",
+   "size": 319488,
+   "address": "sha256:4c774658618a41287dd9fdfda86f6f2c5140b1b6a3766d51518e54c59afb8fec",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.raw.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.raw.gguf",
+   "size": 296704,
+   "address": "sha256:dd564a86416b3b7bc6ae7d2474cea38ebcf2b3701eff227142ddcc2a06bd95d7",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.raw.gguf"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.unit.f32",
+   "size": 319488,
+   "address": "sha256:9dab0855cb4e702f6ce5a533e518a2971aee508ef9e0162b253aae105c2c7c1b",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.unit.f32"
+  },
+  {
+   "path": "vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.unit.gguf",
+   "size": 296704,
+   "address": "sha256:3ec5c8f5656fbe2303cf32a418909cba83e9ac20450dc64b8436fac06396096e",
+   "weights": true,
+   "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix/resolve/671ab98d43978f1dc621cb91310d75de6c75a3d2/vectors/qwen4-35b-a3b/verbosity/prompt-contrast-greedy.unit.gguf"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "peasantsmith/Hy4.1-Flash-Maya-GGUF",
+  "revision": "2cc2135fc800fed575b6d92ba1fc7e2ca7bb1c42",
+  "manifest": "blake3:a6f23d602b5747a0d6bccbde064bd800353bfadd8ef827c878199dc478ec863f",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/peasantsmith/Hy4.1-Flash-Maya-GGUF",
+    "readme": "file:README.md@sha256:016d74adaea740beedd80a6946dde4b548ef4b164e343d322e37db1525b54d67"
+  },
+  "summary": {
+    "value": "Quantization and validation are in progress. Sizes will be added as each file passes checks.",
+    "source": "file:README.md@sha256:016d74adaea740beedd80a6946dde4b548ef4b164e343d322e37db1525b54d67"
+  },
+  "glance": {
+    "parameters": {
+      "value": 466628208,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "CLIP",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "clip",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "tencent/Hy4.1-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 3,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

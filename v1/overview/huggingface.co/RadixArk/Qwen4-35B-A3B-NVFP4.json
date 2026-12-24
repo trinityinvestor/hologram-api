@@ -4,7 +4,7 @@
   "revision": "b5e5f103d0413640b83981af5b9cb932fd0e6d53",
   "manifest": "blake3:e8cadc97362e6b10781bfb7b8b5e69884d1a1ced48a918627c27a38f9c4da9ea",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/RadixArk/Qwen4-35B-A3B-NVFP4",
     "readme": "file:README.md@sha256:d0d5ea8db615468f501e86ffd82161b54f0aa2dbccf68913ab9e245abe8bb969",
@@ -95,11 +95,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 467,
+      "value": 452,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 49489,
+      "value": 58575,
       "source": "api:downloadsAllTime"
     }
   },
@@ -152,17 +152,19 @@
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Merged": 2,
         "Quantized": 21,
-        "Fine tuned": 3
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "merge": 2,
         "quantized": 21,
-        "finetune": 3
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }

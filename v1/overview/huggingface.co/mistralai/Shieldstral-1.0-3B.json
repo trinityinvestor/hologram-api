@@ -4,7 +4,7 @@
   "revision": "003ec7e2b0bab5f0e6307edbaf186fa5822b76f5",
   "manifest": "blake3:ff01ee04ba74d0b636c501cf2bb3d4e48ac6a0c1a22b44b68ed8b4885428eb24",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/mistralai/Shieldstral-1.0-3B",
     "readme": "file:README.md@sha256:b67233168fac38fa63658f70a1b59901da612cfa19cd14cc6ecaf804b9003d9d",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 301,
+      "value": 292,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 199215,
+      "value": 205872,
       "source": "api:downloadsAllTime"
     }
   },
@@ -134,7 +134,7 @@
       "value": {
         "Adapter": 1,
         "Merged": 1,
-        "Quantized": 20,
+        "Quantized": 22,
         "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
@@ -143,7 +143,7 @@
       "value": {
         "adapter": 1,
         "merge": 1,
-        "quantized": 20,
+        "quantized": 22,
         "finetune": 3
       },
       "source": "api:childrenModelCount"
@@ -163,11 +163,11 @@
   },
   "spaces": {
     "value": {
-      "count": 18,
+      "count": 20,
       "top": [
         "r3gm/wan2-2-fp8da-aoti-preview2",
-        "Tbill1987/wan2-2-fp8da-aoti-preview2",
-        "roosttools/llm_moderation_testing"
+        "roosttools/llm_moderation_testing",
+        "ashwinhegde19/ai-risk-evaluation-workbench"
       ]
     },
     "source": "api:spaces"

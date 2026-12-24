@@ -1,0 +1,76 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "semfence/pingo-ptbr-edge",
+  "revision": "c0b18af34c0344c426f173be2995e0a83363af09",
+  "manifest": "blake3:b5d7f4b96f44fa223cf83ebe86ef2e0fc2677f174633a0c147ec0b39714b568d",
+  "addressed": true,
+  "generated": "2026-12-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/semfence/pingo-ptbr-edge",
+    "readme": "file:README.md@sha256:eea26768b46d9f3b750aa319296361f01999d43f49a77e3f7d9d18ee0964df59"
+  },
+  "summary": {
+    "value": "A edição do pingo-ptbr feita para microcontrolador (ESP32-S3): 379.814 parâmetros no total, em C puro (só libm), sem PyTorch e sem rede. O modelo acústico (270.081 parâmetros) guarda os pesos em 4 bits; o vocoder é um FARGAN reduzido, o xxs, com 109.733 parâmetros (int8, 107 KiB), treinado do zero.",
+    "source": "file:README.md@sha256:eea26768b46d9f3b750aa319296361f01999d43f49a77e3f7d9d18ee0964df59"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "mlx",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-4.0",
+        "name": "CC BY 4.0",
+        "commercial": "yes",
+        "note": "Attribution required"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "pt"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-11-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "semfence/ptbr-synthetic-speech",
+      "semfence/ptbr-sentences"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

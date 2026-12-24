@@ -4,7 +4,7 @@
   "revision": "645a92e031fa369bb9ac4fbd088a0d5fb6e05953",
   "manifest": "blake3:e4698ae668e43b4592c4d99405ccbaeae8676fa4b758325aacc78e3e19bed98d",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/SC117/Swift-Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "readme": "file:README.md@sha256:0b0d441742530b4f7092255166b475ab334e777394f6140d9601645f098b6c1b"
@@ -68,24 +68,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 37,
+      "value": 66,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 35562,
+      "value": 81505,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 1
+        "Adapter": 1,
+        "Quantized": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1
+        "adapter": 1,
+        "quantized": 1
       },
       "source": "api:childrenModelCount"
     }

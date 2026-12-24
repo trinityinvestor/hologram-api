@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "FeanorLabs/Kirinki-110M",
-  "revision": "53cffce9c6a4825ea5e9a99f9ad7b4d951f12012",
-  "manifest": "blake3:cd2bda422d2989f971d785aa7eff34f5c1b2f9a3471220c6ea9b812563c7e4b8",
+  "revision": "1235d822bffaca1bba101d70e9e6ca458c9191cf",
+  "manifest": "blake3:3962b9b549a37cb9efdc7ab0200109883972693389a269d58a9dff8bff2f0521",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/FeanorLabs/Kirinki-110M",
-    "readme": "file:README.md@sha256:26e35c0795d5a5cef36caa26d5148eec0de6bf13a10e79a02ff9ced478363d25",
+    "readme": "file:README.md@sha256:e86781a52c9e8f5ddbe20574cf802f80a0c7f3e2cfa1da0c7a03166efd3429a3",
     "config": "file:config.json@sha256:61fcbf3d1e40815ea19f05d433c2cd6c9e31db5b365b089e328c144128d8bb09"
   },
   "summary": {
     "value": "A 74.2 MB on-device English dictation stack for Apple Silicon, iOS keyboard extensions, and cross-platform ONNX.",
-    "source": "file:README.md@sha256:26e35c0795d5a5cef36caa26d5148eec0de6bf13a10e79a02ff9ced478363d25"
+    "source": "file:README.md@sha256:e86781a52c9e8f5ddbe20574cf802f80a0c7f3e2cfa1da0c7a03166efd3429a3"
   },
   "glance": {
     "task": {
@@ -72,15 +72,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 27,
+      "value": 31,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 204,
       "source": "api:downloadsAllTime"
     }
   },
@@ -214,6 +214,20 @@
       }
     ],
     "source": "api:cardData.model-index"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
   },
   "datasets": {
     "value": [

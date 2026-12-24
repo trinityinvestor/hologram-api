@@ -4,7 +4,7 @@
   "revision": "e5e9932441de940c9a62185c870ea5bcd4cd24e2",
   "manifest": "blake3:de16a25117bf233cc1cdcc5dce107ec454979749edfbb46060b2c067205b30ca",
   "addressed": true,
-  "generated": "2026-12-16",
+  "generated": "2026-12-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
     "readme": "file:README.md@sha256:3081b24932a80ff4ade38bad73d0b3cb1c161867dad7559bdfa42345879f1348",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 449,
+      "value": 452,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3132072,
+      "value": 3140297,
       "source": "api:downloadsAllTime"
     }
   },
@@ -320,16 +320,16 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 3,
-        "Quantized": 55,
+        "Adapter": 5,
+        "Quantized": 56,
         "Fine tuned": 22
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 3,
-        "quantized": 55,
+        "adapter": 5,
+        "quantized": 56,
         "finetune": 22
       },
       "source": "api:childrenModelCount"
@@ -361,11 +361,11 @@
   },
   "spaces": {
     "value": {
-      "count": 17,
+      "count": 18,
       "top": [
         "quantid/huggingface-official-benchmark-leaderboards",
         "ginigen-ai/open-router-leaderboard",
-        "akhaliq/Nemotron-3-Nano-Omni"
+        "hadadxyz/blog"
       ]
     },
     "source": "api:spaces"
