@@ -2,7 +2,7 @@
   "name": "169Pi/Alpie_Seed_GGUF",
   "manifest": "blake3:7b2fcc8be5b6e04bae2b89449b407cce426ed849f3f970ddb586092a52ad59f2",
   "revision": "10a8c874b66bca2f7df70de5e51e785ec4317002",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,13 @@
       "page": "https://modelscope.cn/models/169Pi/Alpie_Seed_GGUF",
       "resolve": "https://modelscope.cn/models/169Pi/Alpie_Seed_GGUF/resolve/master/",
       "files": 9,
-      "identical": 8,
+      "identical": 6,
       "weights": 7,
-      "weights_identical": 7,
+      "weights_identical": 5,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "Alpie-Seed-IQ1_M.gguf",
+        "Alpie-Seed-IQ2_M.gguf"
       ]
     }
   ]

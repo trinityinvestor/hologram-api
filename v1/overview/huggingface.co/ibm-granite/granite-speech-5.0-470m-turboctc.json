@@ -4,7 +4,7 @@
   "revision": "1dd23f46f6d4e6eae2531982ba2e33220086dd97",
   "manifest": "blake3:0512cb69e788ef672fec45f43a00420e6ddda9986130a01005ea4d932fb69b94",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/ibm-granite/granite-speech-5.0-470m-turboctc",
     "readme": "file:README.md@sha256:5a7f12bfee3bb82051df616fe55bae0fd987b43a6106c91c8ce0c006b9c07f62",
@@ -90,7 +90,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 194374,
+      "value": 206886,
       "source": "api:downloadsAllTime"
     }
   },
@@ -107,14 +107,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 36,
+        "Quantized": 37,
         "Fine tuned": 10
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 36,
+        "quantized": 37,
         "finetune": 10
       },
       "source": "api:childrenModelCount"
@@ -142,8 +142,8 @@
     "value": {
       "count": 8,
       "top": [
-        "ginigen-ai/edge-ai-news",
         "ibm-granite/granite-speech-streaming-webgpu",
+        "ginigen-ai/edge-ai-news",
         "Steveeeeeeen/smallest-s2s"
       ]
     },

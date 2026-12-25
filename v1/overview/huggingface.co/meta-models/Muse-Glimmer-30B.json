@@ -4,7 +4,7 @@
   "revision": "1b461a261934254dc8f8a1cdce71687c72498b50",
   "manifest": "blake3:698026fccc78fd118466a625039033a158fa4730ad81d3ff68ab471ad16f04f0",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-30B",
     "readme": "file:README.md@sha256:2ba646dcbe5b3b97daedc59e64ef19505312fa99b6598cacc0b82d93f4d74163",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2168,
+      "value": 2216,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1346233,
+      "value": 1379400,
       "source": "api:downloadsAllTime"
     }
   },
@@ -1146,19 +1146,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 126,
+        "Adapter": 127,
         "Merged": 3,
-        "Quantized": 212,
-        "Fine tuned": 119
+        "Quantized": 215,
+        "drafter": 3,
+        "Fine tuned": 116
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 126,
+        "adapter": 127,
         "merge": 3,
-        "quantized": 212,
-        "finetune": 119
+        "quantized": 215,
+        "drafter": 3,
+        "finetune": 116
       },
       "source": "api:childrenModelCount"
     }
@@ -1176,6 +1178,11 @@
       "value": [
         {
           "provider": "deepinfra",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "together",
           "status": "live",
           "task": "conversational"
         }
@@ -1214,8 +1221,8 @@
       "count": 100,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "pranay5255/solbaxbench-writeup",
-        "arthuryeti/muse-mobileguard-writeup"
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "quaedra/best-local-llm-for-your-gpu"
       ]
     },
     "source": "api:spaces"

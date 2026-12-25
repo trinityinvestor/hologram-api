@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "ampixa/sanoTTS",
-  "revision": "49c76c581dd9a41693a9d998624a4b95e7d57317",
-  "manifest": "blake3:f3ea035688d74978b0870d6b24a688dfc86cb1d0f1f91805e2aecac0f809ede4",
+  "revision": "9e70cf18f30607bde2aceffe77133e9bde9c3093",
+  "manifest": "blake3:1ca6fe87bd24fb724df89d17d9f2c9e7bcfbc418b154ed41c6d5ad292bcc3551",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/ampixa/sanoTTS",
-    "readme": "file:README.md@sha256:886ed6c49285beffd2032f8b00f57999fb14f9dd8d617140e4df0f3a6645ce47"
+    "readme": "file:README.md@sha256:224a9576bfd8b1c385a620fdc2205d4e4879e9bd5ced2583bb1192d0034c0017"
   },
   "summary": {
     "value": "heart-nano is our smallest English voice: a 104,215-parameter streaming voice plus a 96,511-parameter G2P model for words the dictionaries lack, 200,726 parameters from text to 24 kHz audio, in NumPy on one CPU thread.",
-    "source": "file:README.md@sha256:886ed6c49285beffd2032f8b00f57999fb14f9dd8d617140e4df0f3a6645ce47"
+    "source": "file:README.md@sha256:224a9576bfd8b1c385a620fdc2205d4e4879e9bd5ced2583bb1192d0034c0017"
   },
   "glance": {
     "task": {
@@ -77,7 +77,20 @@
         "ro",
         "tr",
         "ar",
-        "pl"
+        "pl",
+        "nl",
+        "ta",
+        "bn",
+        "te",
+        "uk",
+        "ja",
+        "el",
+        "mr",
+        "he",
+        "ko",
+        "sv",
+        "ur",
+        "fa"
       ],
       "source": "api:cardData.language"
     },
@@ -86,15 +99,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 193,
+      "value": 267,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1971477,
+      "value": 2018193,
       "source": "api:downloadsAllTime"
     }
   },

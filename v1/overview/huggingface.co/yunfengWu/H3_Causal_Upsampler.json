@@ -1,0 +1,73 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "yunfengWu/H3_Causal_Upsampler",
+  "revision": "ab444d0f543e360eae13b01e33332614f21b29ed",
+  "manifest": "blake3:5b7e504e18509971de076c9d5cf863a8c44af461975484a451b71907fb78765a",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/yunfengWu/H3_Causal_Upsampler",
+    "readme": "file:README.md@sha256:ed7b917138e1ba5a21035ab97886211baf23aaab7cc43a6972766290aecc413e",
+    "config": "file:config.json@sha256:e37c0edde443e744aa443122e1a90e405df090ced4d2544c544c8f42b2a48b2c"
+  },
+  "summary": {
+    "value": "This plug-and-play generative upsampler doubles the width and height of MiniMax H3 video latents as they arrive. It adds fine detail for the downstream refiner, preserves the frame count, and uses only current and past frames.",
+    "source": "file:README.md@sha256:ed7b917138e1ba5a21035ab97886211baf23aaab7cc43a6972766290aecc413e"
+  },
+  "glance": {
+    "task": {
+      "value": "video-to-video",
+      "source": "api:pipeline_tag"
+    },
+    "parameters": {
+      "value": 182140312,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "LBH-123-AI/Minimax_h3_latent_Upscaler"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 380,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

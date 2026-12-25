@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "WaveCut/Qwen4-35B-A3B-UD-IQ4_XS-NInfer-all",
-  "revision": "8b9b81171545662df45815b77aed3d28c6fd16ab",
-  "manifest": "blake3:9c69b212db19af916b3732ec4332271e61529fda3891de1159e91d430b2b3bb4",
+  "revision": "38b9a3d03b29d1879b4d3c6142ab639eec748d36",
+  "manifest": "blake3:9cadf9a0adcd1c4dbda481f8dc0454f318cbcbc9b2c0c9406189400d5d817445",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/WaveCut/Qwen4-35B-A3B-UD-IQ4_XS-NInfer-all",
-    "readme": "file:README.md@sha256:ec8526fbeb1f8c3ec6147ea8a7f06a3860901d2ca7fd115b4343c4fdebd0fed4"
+    "readme": "file:README.md@sha256:b6ac7b4ce1cd3a493a5724ee60d4d461044eed0b71342f56d298ccea0bfdce78"
   },
   "summary": {
     "value": "A NInfer v3 artifact of Unsloth's Qwen4-35B-A3B UD-IQ4XS GGUF for NInfer-all, the master branch of iamwavecut/ninfer-all.",
-    "source": "file:README.md@sha256:ec8526fbeb1f8c3ec6147ea8a7f06a3860901d2ca7fd115b4343c4fdebd0fed4"
+    "source": "file:README.md@sha256:b6ac7b4ce1cd3a493a5724ee60d4d461044eed0b71342f56d298ccea0bfdce78"
   },
   "glance": {
     "task": {
@@ -58,7 +58,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-18",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
@@ -66,8 +66,24 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 121820,
+      "value": 128912,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

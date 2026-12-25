@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "pengsonal/DeepSeek-V4-All-Devices-GGUF",
+  "revision": "c9c3133638a9828115a8d02c203587867bc7a608",
+  "manifest": "blake3:feafba4892ec4e762a89c8ee1b605d67ba57a18b1ba3d6fcf91e6ca6c9794082",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/pengsonal/DeepSeek-V4-All-Devices-GGUF",
+    "readme": "file:README.md@sha256:2c62d9d9effe3fd5b1f9f2d91aca431f3e5fccbb455b4c53ccccf9ddd2b8ff5e"
+  },
+  "summary": {
+    "value": "Official and uncensored DeepSeek V4 and V4.1 models sorted by device. Match your RAM or VRAM, then click download.",
+    "source": "file:README.md@sha256:2c62d9d9effe3fd5b1f9f2d91aca431f3e5fccbb455b4c53ccccf9ddd2b8ff5e"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4326350848,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 64,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 101,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

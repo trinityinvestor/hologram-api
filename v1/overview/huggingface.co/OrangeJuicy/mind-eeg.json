@@ -1,0 +1,72 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OrangeJuicy/mind-eeg",
+  "revision": "dc02c9be036120c66f0bcf046879004fa4ec4b32",
+  "manifest": "blake3:a2d463ad1562a353eb6efd31052ed509ed97a12e1901d427908ea6084c4ab046",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OrangeJuicy/mind-eeg",
+    "readme": "file:README.md@sha256:c4b8bd01ca0fedbbb1596f2accb501bec2523aae3b3e7e114bfbefcd4a321710",
+    "config": "file:config.json@sha256:49ac2d5affc2f9aa3997d40867caabde141a29c25c5fb7c365636c4f2a0cf1f0"
+  },
+  "summary": {
+    "value": "MIND-EEG is an EEG foundation model pretrained on approximately 800,000 hours of recordings from 353 datasets. The encoder represents electrodes in a shared head coordinate system and encodes patch timing in seconds.",
+    "source": "file:README.md@sha256:c4b8bd01ca0fedbbb1596f2accb501bec2523aae3b3e7e114bfbefcd4a321710"
+  },
+  "glance": {
+    "task": {
+      "value": "Embeddings",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 11,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 196,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.24072",
+        "title": "MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data",
+        "first_author": "Zhige Chen",
+        "authors": 6,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

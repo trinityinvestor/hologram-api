@@ -4,7 +4,7 @@
   "revision": "4a6f256d268118832c62fa6e27aa2df9c3d3bd75",
   "manifest": "blake3:5c4a8998c97fa693b642079bda5b9b4db037c99e26102a74f89cd7ef42205675",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/Rhine-AI/basil-1b",
     "readme": "file:README.md@sha256:a540c5e2cc32452f11ddc433c17e3407dfe039f70524716ccd75f53c5e0e95e6",
@@ -51,6 +51,15 @@
       "value": "Safetensors",
       "source": "api:safetensors|gguf"
     },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
     "languages": {
       "value": [
         "en"
@@ -62,15 +71,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-08",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 69,
+      "value": 74,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2081,
+      "value": 3472,
       "source": "api:downloadsAllTime"
     }
   },
@@ -95,12 +104,14 @@
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "finetune": 3
       },
       "source": "api:childrenModelCount"

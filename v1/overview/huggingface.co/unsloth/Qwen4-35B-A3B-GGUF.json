@@ -4,7 +4,7 @@
   "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
   "manifest": "blake3:15137d6cabd76df0d2c7c75e7a3b11e29b7898151da97780780c7de6eb9fd459",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-GGUF",
     "readme": "file:README.md@sha256:5ef6b5573cbb545ac90f877ba31b7057e0f46b97324ee1c2352c3d7147578699"
@@ -78,41 +78,41 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 4176,
+      "value": 4793,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 33426285,
+      "value": 43338531,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 7,
+        "Adapter": 10,
         "Merged": 3,
-        "Quantized": 55,
-        "Fine tuned": 23
+        "Quantized": 74,
+        "Fine tuned": 27
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 7,
+        "adapter": 10,
         "merge": 3,
-        "quantized": 55,
-        "finetune": 23
+        "quantized": 74,
+        "finetune": 27
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 25,
+      "count": 38,
       "top": [
-        "webml-community/Qwen4-WebGPU",
+        "OpenEvals/local-llm-leaderboard",
         "VIDraft/AI-Model-Market",
-        "apathy-exe/Qwen4-35B-A3B"
+        "webml-community/Qwen4-WebGPU"
       ]
     },
     "source": "api:spaces"

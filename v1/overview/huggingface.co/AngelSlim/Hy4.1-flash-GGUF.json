@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "AngelSlim/Hy4.1-flash-GGUF",
-  "revision": "e700d49560371c0da32312544e7a45c85948dfc7",
-  "manifest": "blake3:80b1cda1ca00981996e1243ce1fbbaea738de46a74de45164b647049575d3017",
+  "revision": "68a67da720ac2fe79f950a713855cbf538ee4915",
+  "manifest": "blake3:de96e8d34f6c641d3bbe6b239d4429d4bacee524d8b81aa1b2c82e720de0d36e",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/AngelSlim/Hy4.1-flash-GGUF",
     "readme": "file:README.md@sha256:198cabdfcfcb4a7c9bb6220f3293cdfa9535f096204f9fc3a7399c2d71c76f91"
@@ -58,12 +58,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 8,
+      "value": 23,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 8,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

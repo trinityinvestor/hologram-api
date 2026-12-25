@@ -1,0 +1,155 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "vllm-sr/mobius-1",
+  "revision": "e8a96166e1260f4b3fde02396505a7c369d44ea6",
+  "manifest": "blake3:29d7805570441c373d12f9a5da6284c0ab7f400a590ee02bf1efbdbde6644fe9",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/vllm-sr/mobius-1",
+    "readme": "file:README.md@sha256:6b2cd3684e353b9273929719cac7ddd93a4f59db2a273cbb2068600dd2154562",
+    "config": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89"
+  },
+  "summary": {
+    "value": "MOBIUS-1 (30B) (vllm-sr/mobius-1) is the first model of MOBIUS 1.0, open foundation decision models. You describe each decision in plain words; it returns the answer and how sure it is.",
+    "source": "file:README.md@sha256:6b2cd3684e353b9273929719cac7ddd93a4f59db2a273cbb2068600dd2154562"
+  },
+  "glance": {
+    "task": {
+      "value": "Zero shot classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26509949440,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#model_type"
+    },
+    "architecture_id": {
+      "value": "muse_glimmer",
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 24,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 131,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 52,
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 6656,
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 202048,
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "muse_glimmer_vision",
+      "source": "file:config.json@sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "vllm-sr/mobius-1"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

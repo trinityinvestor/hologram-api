@@ -4,7 +4,7 @@
   "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
   "manifest": "blake3:b6cf4add0cc8d415c45c8d7846bc8cf25be8de8bb8f5ac3816a34a0078aeba99",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.8-27B-FP8",
     "readme": "file:README.md@sha256:a247d876f5398eed9ae898f32a984083552de57237b5e20714657e1675e26d2e",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 991,
+      "value": 975,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 23971984,
+      "value": 24600895,
       "source": "api:downloadsAllTime"
     }
   },
@@ -136,17 +136,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 5,
-        "Quantized": 10,
-        "Fine tuned": 13
+        "Adapter": 9,
+        "Quantized": 11,
+        "drafter": 1,
+        "Fine tuned": 12
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 5,
-        "quantized": 10,
-        "finetune": 13
+        "adapter": 9,
+        "quantized": 11,
+        "drafter": 1,
+        "finetune": 12
       },
       "source": "api:childrenModelCount"
     }
@@ -166,8 +168,8 @@
       "count": 27,
       "top": [
         "VIDraft/AI-Model-Market",
-        "red-hat-emerging-technologies/coding-agent-leaderboard",
-        "PEDROMMH3/xiaobai-xmum"
+        "embedl/hfviewer",
+        "nroggendorff/hugger-roaster-gradio"
       ]
     },
     "source": "api:spaces"

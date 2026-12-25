@@ -4,7 +4,7 @@
   "revision": "c3c324a47866455464ae4c119ff3b40a5df00706",
   "manifest": "blake3:701ec9a54fe55f30b642354d51aceea0ff26aee40e1f5f33e03b978479a228f9",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/AmphionLive/AmphionLive-1.0-9B",
     "readme": "file:README.md@sha256:14be41fc5a1531e51a6f606b330808db53e55f8af954544ca633e459db456279",
@@ -78,15 +78,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 29,
+      "value": 35,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 910,
+      "value": 1584,
       "source": "api:downloadsAllTime"
     }
   },
@@ -123,6 +123,7 @@
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Quantized": 2,
         "Fine tuned": 1
       },
@@ -130,6 +131,7 @@
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "quantized": 2,
         "finetune": 1
       },

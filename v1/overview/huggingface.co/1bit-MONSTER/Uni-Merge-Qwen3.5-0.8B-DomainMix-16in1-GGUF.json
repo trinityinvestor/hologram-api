@@ -1,0 +1,98 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "1bit-MONSTER/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF",
+  "revision": "08cecf3dcc8ec638c22282c8be6f63aa4496e6bc",
+  "manifest": "blake3:ddc78b300c1e14d87c58446a770b9e208ffa3000f4146cbc16f988259f1293a1",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/1bit-MONSTER/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF",
+    "readme": "file:README.md@sha256:9684729c44c1a3a2e5e535011c7dcb5eaaf9c354f779f6aea4b901ab7bed9ebc"
+  },
+  "summary": {
+    "value": "A 0.8B dense hybrid (gated delta-net linear attention + full attention) model built on Qwen/Qwen3.5-0.8B by merging sixteen Apache-2.0 open community checkpoints (10 General + 6 Vertical across LLM and MLLM) with ModuleFit (hierarchical FP64 activation fitting).",
+    "source": "file:README.md@sha256:9684729c44c1a3a2e5e535011c7dcb5eaaf9c354f779f6aea4b901ab7bed9ebc"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 772845888,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

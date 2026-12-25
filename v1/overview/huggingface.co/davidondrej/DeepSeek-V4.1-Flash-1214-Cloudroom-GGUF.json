@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF",
+  "revision": "49b1b66467d2694767b9719b40236e7259b6e75f",
+  "manifest": "blake3:9d4e18d808d657c785712149875ebd3c9d4667cc3bbba748fc41242f45343332",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF",
+    "readme": "file:README.md@sha256:925c05a96ad50cf754acfd4aeb67472bc1882af8514a4ed13b07bc31a5fb6251"
+  },
+  "summary": {
+    "value": "Uncensored (obliterated) 128 GB, 256 GB, and lossless 512 GB GGUF quantizations of deepseek-ai/DeepSeek-V4.1-Flash-1214 (pinned commit 1589ebaad349c28fa53ee02584ff0b48c1728522, MIT, 763.2B total parameters), built by Cloudroom with 3-state ffninput FP8-only surgical obliteration and llama.cpp #35179…",
+    "source": "file:README.md@sha256:925c05a96ad50cf754acfd4aeb67472bc1882af8514a4ed13b07bc31a5fb6251"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 551880794224,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 41",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek41",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 63,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 15115,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

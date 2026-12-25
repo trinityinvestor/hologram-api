@@ -4,7 +4,7 @@
   "revision": "a18e2a2f21398e3b870af86110804d551a6d216c",
   "manifest": "blake3:77e2f5b89644b33037254dd46c880b7702c1b0c507f820375ee94a9c6f21d0c2",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/dena-ai/Irodori-TTS-v5-Small-PDD-4step",
     "readme": "file:README.md@sha256:704aba19c23b9d799de8ddaf8fb3c171c114373c07c385c375a22a8b013bfa22"
@@ -75,12 +75,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 12,
+      "value": 28,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {
@@ -97,10 +113,9 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 1,
       "top": [
-        "dena-ai/irodori-tts-pdd-playground",
-        "KYUejp/radio-tts"
+        "dena-ai/irodori-tts-pdd-playground"
       ]
     },
     "source": "api:spaces"

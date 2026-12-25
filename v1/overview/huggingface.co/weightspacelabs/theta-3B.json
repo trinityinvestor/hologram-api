@@ -4,7 +4,7 @@
   "revision": "9b4d99992ce291f616db9218e8b4ba546d3dd9f2",
   "manifest": "blake3:834e91528ae14bbcc8845bba55405375d24446a9879832b19a59a766442ed1a1",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/weightspacelabs/theta-3B",
     "readme": "file:README.md@sha256:825c5355c42187f207d091144138775c93131ce58ccfd6587e9704519dea9928",
@@ -49,25 +49,27 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 571,
+      "value": 580,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4538,
+      "value": 5699,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 4,
+        "Merged": 3,
+        "Quantized": 5,
         "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 4,
+        "merge": 3,
+        "quantized": 5,
         "finetune": 2
       },
       "source": "api:childrenModelCount"
@@ -119,14 +121,5 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
-  },
-  "spaces": {
-    "value": {
-      "count": 1,
-      "top": [
-        "VIDraft/AI-Model-Market"
-      ]
-    },
-    "source": "api:spaces"
   }
 }

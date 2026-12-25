@@ -1,0 +1,771 @@
+{
+ "name": "Yoyojojo/APEX-Qwen4-35B-A3B-Phone",
+ "substrate": "huggingface.co",
+ "revision": "42655f440d84ec40dbaec1051a4692fcc6110d39",
+ "manifest": "blake3:af4e9d624b1f611fbbfeef14083adaecfab50f53e7887c79ec4bb874d62672db",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 8156,
+   "hub_etag": "gitsha1:32467eff255eb981986d5a42ead65029bc7808cd",
+   "address": "sha256:cf371e33edb04bf17510098878f2edfafbc84bd0bf182a69683497e6a01def7c",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11539,
+   "hub_etag": "gitsha1:1c378baa9a808a6b8bf85301a1d9ca2cc0565281",
+   "address": "sha256:233865af62bb52d7674c43c1478f1744c9022aee9561085296fdfbc7d1b384ea",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 18340,
+   "hub_etag": "gitsha1:9e105be93ae0f4c3a790c02bb2b55e3f74641b77",
+   "address": "sha256:9605579ff946b8327f977c51bb48e17fcb189521129386ba6daf499dd078fb46",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/README.md"
+  },
+  {
+   "path": "SHA256SUMS.txt",
+   "size": 4419,
+   "hub_etag": "gitsha1:b59f5b583876e17672c702acba1fa1a660fab155",
+   "address": "sha256:1fdbc730de3763d3764e687598e2fb905e2ee6684ef5c936057f09338095bc15",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/SHA256SUMS.txt"
+  },
+  {
+   "path": "assets/apex-agent-ui.jpg",
+   "size": 57328,
+   "hub_etag": "gitsha1:944f31611159fed642e9a23bed313c63461e98d5",
+   "address": "sha256:ff0cb46fbcd00fa2478075b1fd8c90bcf977af5954aabcc0fd4462d2e7113275",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/apex-agent-ui.jpg"
+  },
+  {
+   "path": "assets/apex-ui-agent.jpg",
+   "size": 97188,
+   "hub_etag": "gitsha1:774759befb648ac7c48ec017872d36224651f541",
+   "address": "sha256:a07d91e984e5f49058eff44571aeebcf87b183d2d23d2dc9d9dbf71cbb076dd9",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/apex-ui-agent.jpg"
+  },
+  {
+   "path": "assets/apex-ui-engine.jpg",
+   "size": 70320,
+   "hub_etag": "gitsha1:5b594c31890671981ff8f586af997dadb3d7093d",
+   "address": "sha256:c2ad25ec7f951ce8ef16be8b4e27fc1eb33cb405028512a66d92becf88b22712",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/apex-ui-engine.jpg"
+  },
+  {
+   "path": "assets/apex-ui-perf.jpg",
+   "size": 73993,
+   "hub_etag": "gitsha1:982fe0cfe7085271a13a0135fb40bc249b884299",
+   "address": "sha256:ec86b5224e76d517659d87d4da97194999fe7e4d4bcc2e214677a9d70971f7bb",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/apex-ui-perf.jpg"
+  },
+  {
+   "path": "assets/apex-ui-server.jpg",
+   "size": 146356,
+   "address": "sha256:3cbef0953ce872815f3f08d6be4cbb3059186c23de30ca7560b15f93b13c062f",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/apex-ui-server.jpg"
+  },
+  {
+   "path": "assets/apex-ui-system.jpg",
+   "size": 103953,
+   "address": "sha256:28a8a2652fc6c7fb7fbdcd498616a999d314f7329ea5b76a10b045401ad063b8",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/apex-ui-system.jpg"
+  },
+  {
+   "path": "assets/chart-drafting.png",
+   "size": 56197,
+   "hub_etag": "gitsha1:ea52149fbcdf9f5685043295cd2835aca84c3335",
+   "address": "sha256:162a0fb8138d4c35bed9f42bfc2afb399978f28218d19c21d5e0f7a1798f41d1",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/chart-drafting.png"
+  },
+  {
+   "path": "assets/chart-kernels.png",
+   "size": 65027,
+   "hub_etag": "gitsha1:0449cfa1ace26de029b0eedd5e5c2717e0970a14",
+   "address": "sha256:92d8a485f8a73b19a59694ea441be645742178bd729aeee11810d338ef0dda0b",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/chart-kernels.png"
+  },
+  {
+   "path": "assets/chart-memory.png",
+   "size": 56619,
+   "hub_etag": "gitsha1:c50cf9ac5412c4af25f6cc524c3223f6cdfe3358",
+   "address": "sha256:8dac4aad4979ef1aff9d7e86e7cae0e0bbb84d1009f0456f7263a7ce2fb4d348",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/chart-memory.png"
+  },
+  {
+   "path": "assets/diagram-context.png",
+   "size": 144456,
+   "address": "sha256:e64e7e46e240436e72dbc88539e3cdf5ed891d5bc077cd036cf4af7c3a01e7fb",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/diagram-context.png"
+  },
+  {
+   "path": "assets/diagram-features.png",
+   "size": 129890,
+   "address": "sha256:c2a5cfe7a46f3768c70e67741da26daa327957562c43da057a07bc2f39aa590b",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/diagram-features.png"
+  },
+  {
+   "path": "assets/diagram-forest.png",
+   "size": 127351,
+   "address": "sha256:f239749b0a627a4a03c78fbedd6a421205f4a81af7afd3e0f26bcd6dd2e99140",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/assets/diagram-forest.png"
+  },
+  {
+   "path": "draft/dflash2-q8.gguf",
+   "size": 420176672,
+   "address": "sha256:311340545fdec08c00acf5cdc1c21cb0a1ebdc85a901187d241e610d8faccf2c",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/draft/dflash2-q8.gguf"
+  },
+  {
+   "path": "install.sh",
+   "size": 8648,
+   "hub_etag": "gitsha1:29720618eec872a619decabbf017b45184a8ba82",
+   "address": "sha256:778fae2d480f5430685018c4a8d7e894b758cccc0458d9f77e56dffeff904cb6",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/install.sh"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-001of025",
+   "size": 536870912,
+   "address": "sha256:8b28f40ab37ac598602395804888943aa3c78b8885c26d52eadb5439419eb88c",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-001of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-002of025",
+   "size": 536870912,
+   "address": "sha256:d95324675856bb62a6811ccbe6bddc2407efa55cbd0204195cfb3fd9c33d13ab",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-002of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-003of025",
+   "size": 536870912,
+   "address": "sha256:09d8d1c7829e5552c01c3dcef166f79d936fdfeca4928977066d10a7e1ef2933",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-003of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-004of025",
+   "size": 536870912,
+   "address": "sha256:41a2edc6e43da803549eab3363aa10cd1e257694997286e59c7bfb85371415bc",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-004of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-005of025",
+   "size": 536870912,
+   "address": "sha256:65a6d3254e04b342f6b71c4654e96b941b4f95c51bfc78d96fd7c7a5d8b26bd8",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-005of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-006of025",
+   "size": 536870912,
+   "address": "sha256:5d085585b2937d870426f35f134e84c1f97c18e458523f8860c17880ef5ba51a",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-006of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-007of025",
+   "size": 536870912,
+   "address": "sha256:c1ee943e4b040198d55c746343268fef963997ac9d9c652a842c96fbe3a3c3c5",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-007of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-008of025",
+   "size": 536870912,
+   "address": "sha256:5ff8465ba69f564c8cbffb18cd4c28f1c97a55d39ffaefe80b5cf3ed3fa6de26",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-008of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-009of025",
+   "size": 536870912,
+   "address": "sha256:6abd09d1e91d71bdc3d2e0039a0d4ecc227c17b1841a1c2cda1397c86418a986",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-009of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-010of025",
+   "size": 536870912,
+   "address": "sha256:ee15302288a48af6fbce9a4081b8928046622413d4f5babcae12c5498e362d20",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-010of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-011of025",
+   "size": 536870912,
+   "address": "sha256:75c04390a5e743435330daa295956300ce8f08fd03ec19d1fc9bd20c4ced1930",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-011of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-012of025",
+   "size": 536870912,
+   "address": "sha256:b7c2f55b060f6a5eb4674b6c1a30b7a2d59592b06284cf72c31e4fca3908d025",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-012of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-013of025",
+   "size": 536870912,
+   "address": "sha256:b6bfd81868d02ad98154652f3bd2037dd7dac9416b0338629a04ce81a91160e1",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-013of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-014of025",
+   "size": 536870912,
+   "address": "sha256:8c999c9afc05e900d8c7c7360e612f4a8ae88497daa173c1f9f9f97e7e3a463b",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-014of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-015of025",
+   "size": 536870912,
+   "address": "sha256:d4471bda71c20152e8ac007feba3f4e39d068fc132176b0218569dcf3ff2e143",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-015of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-016of025",
+   "size": 536870912,
+   "address": "sha256:aaac0a65e8772e7eea09a751dbb15e91307e108dd994583e5a9db18b6318ae2b",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-016of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-017of025",
+   "size": 536870912,
+   "address": "sha256:10f8ff04d11aa6fa359a48637dbdf655019a36881a75aaa87bb9831c37f6219f",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-017of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-018of025",
+   "size": 536870912,
+   "address": "sha256:d8fd145785034483e269d05ddcc9ea11800fc17a288529f8f3f7c31eecc794d7",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-018of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-019of025",
+   "size": 536870912,
+   "address": "sha256:0ae568bdba890b4e9b9ffa25a39b79a85ae54794f2685f1dfb6ef118be4d2040",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-019of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-020of025",
+   "size": 536870912,
+   "address": "sha256:6f7dff8b6872d7cfc0da845fc3d76a05e5cc3b531c6356cd866d59dc2712915a",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-020of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-021of025",
+   "size": 536870912,
+   "address": "sha256:ded30c89fe8d462609342d07196d4dba6e2b585cd998822e3869c296cffaa3a1",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-021of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-022of025",
+   "size": 536870912,
+   "address": "sha256:1183ac4d7ac06c4c6b2cdc30d852dd5f1e289b59d4698334bdbdd73936c5c1cb",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-022of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-023of025",
+   "size": 536870912,
+   "address": "sha256:94af59121dfbc5bdcc8d7c985a0668faaabb4e0a14e3b9b5baaf0c17838ff375",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-023of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-024of025",
+   "size": 536870912,
+   "address": "sha256:3460ae39a1e64e0981bd565ef713991d81ca6698815891d238e2e9d27b225892",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-024of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-025of025",
+   "size": 234885120,
+   "address": "sha256:1270f8300b9f184c8974afaf7395d352db7090aa3cfa9c01e463b573a0b4fa72",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.gguf.experts-iq3r.bin.part-025of025"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-001of027",
+   "size": 536870912,
+   "address": "sha256:816720bee8f9ff68645ddcea55d69ee946ba3e243e4e6999e1fb6ccf2ee1487c",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-001of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-002of027",
+   "size": 536870912,
+   "address": "sha256:e49108a225e9516ed4c7ff87616a8384eabb1374b0554b6f250f6f71642014fb",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-002of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-003of027",
+   "size": 536870912,
+   "address": "sha256:1465541e6b8673bff08cd3a24c38cdfd7b3ddb89fe7ccfddd4076f7e955043a0",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-003of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-004of027",
+   "size": 536870912,
+   "address": "sha256:9c5527ebd4935a9cb4665228bdea72e0efcd667675aac1bcae976e4979e818b1",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-004of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-005of027",
+   "size": 536870912,
+   "address": "sha256:e1d2d8fdd8556c16288fe2b1d4aab9e406de7e581d7b3be5542abc48890b8d25",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-005of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-006of027",
+   "size": 536870912,
+   "address": "sha256:b3ff02915b1b9b797580a6ea5beafcee75434d67d0c7a973a49db8215dbd8402",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-006of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-007of027",
+   "size": 536870912,
+   "address": "sha256:b717e52dcc43bf762abbb7e7322751d8ada57730cb0bb2b6cbc89462024b108f",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-007of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-008of027",
+   "size": 536870912,
+   "address": "sha256:55b1d9e34a457b06c9423faa486572041f312aa478002c176efbd8f597341de8",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-008of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-009of027",
+   "size": 536870912,
+   "address": "sha256:3fdd355e5359da51379c45766124fefa58e4589244eedc7493ef617890f6027e",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-009of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-010of027",
+   "size": 536870912,
+   "address": "sha256:6c0158d9e3f87a2520e1303ae53609e3788378b50e6702d094c32444ef3b4f8d",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-010of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-011of027",
+   "size": 536870912,
+   "address": "sha256:eea650baade3dc9df9772cd73f714a350d05e7e10a59cfaca58d70f395f7adc4",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-011of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-012of027",
+   "size": 536870912,
+   "address": "sha256:718f8f81ee0767116e838723420f07f3a343b9b6dab2284bcde4bb851abee597",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-012of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-013of027",
+   "size": 536870912,
+   "address": "sha256:c604eb729c48425c171cdb0eeb32cf3649a2fbf285cb51a1913155b8b4e90e0e",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-013of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-014of027",
+   "size": 536870912,
+   "address": "sha256:312e0268cc2527041664c7912958509e61956841fb37be610198bbc3223d99ee",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-014of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-015of027",
+   "size": 536870912,
+   "address": "sha256:08cb6859fae9c267ca27a4617abdc3837fc68382869301a5949e08b20312ebda",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-015of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-016of027",
+   "size": 536870912,
+   "address": "sha256:7bb677114de1c786b2a52ca20a749df69ed9ea4a1f49409e45f0aa4272d73d6b",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-016of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-017of027",
+   "size": 536870912,
+   "address": "sha256:5d2cd0c44e5e58693063bd098cbd1ec3ffdc7bc8f176a9eccd76320db0db3b8e",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-017of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-018of027",
+   "size": 536870912,
+   "address": "sha256:646eda538aa63f8b72b2701fdf28404e1b648491f7436c52543abca74241c25b",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-018of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-019of027",
+   "size": 536870912,
+   "address": "sha256:1c2241b0156a165bcf48d2033ee6d4bac39ade386bfade8000054bf52edb26a4",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-019of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-020of027",
+   "size": 536870912,
+   "address": "sha256:3f55a3b3089808c351169371edcc13d7bedfe39def9798e0ba07e9e3009d5daf",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-020of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-021of027",
+   "size": 536870912,
+   "address": "sha256:ef525594d4954e6919ff839cfcf2531d59b1a7dfd717822c32733c5fb0d23ef8",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-021of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-022of027",
+   "size": 536870912,
+   "address": "sha256:8e618e32d7707689b70e604fd5a0632b21e42d2c8f856540fd46fa391aa63296",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-022of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-023of027",
+   "size": 536870912,
+   "address": "sha256:d7f56ced5ba17bb4078c68f4979211283137230a384f8ff2a24d88a4dac2b282",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-023of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-024of027",
+   "size": 536870912,
+   "address": "sha256:63ba685713a358f736d24578120e758d575bbc293d6eb835e4fad1cd9213a6f8",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-024of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-025of027",
+   "size": 536870912,
+   "address": "sha256:a49179d626eb85f8d6d9f5a8009945c2e8968b5bcb9ad87d7af2dfd682cdf117",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-025of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-026of027",
+   "size": 536870912,
+   "address": "sha256:5f56db06c8abf7736b6ac755e3bd5b635a12a632cd75450a8eb5b6e59bf7c5e0",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-026of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-027of027",
+   "size": 138514048,
+   "address": "sha256:9a01da9f24d7f644cf68cbd1d644d0790576f233722e57788f250fecc1c9f8d5",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-3bit.trunk.gguf.part-027of027"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-pack.strata.manifest.json",
+   "size": 4064,
+   "hub_etag": "gitsha1:b988aa2976500e15816e6cedd7d1c0b7d118bba3",
+   "address": "sha256:2dde01e5647efc16175f66e081f195c014a1568289e3501885af379370f1f3dc",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-pack.strata.manifest.json"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-pack.strata.sec2.tsv",
+   "size": 334,
+   "hub_etag": "gitsha1:a68d6ccf7ac43eb968aa23e7271a950918bffe94",
+   "address": "sha256:cddd7061643544d4bd5dc07b68ec5fe254164608a98cfbe41282307c85d7e2f7",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-pack.strata.sec2.tsv"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-pack.strata.tensors.tsv",
+   "size": 84935,
+   "hub_etag": "gitsha1:9de4565ed174f44e2b142fed1a84c5ec97ba03b5",
+   "address": "sha256:b59a712301abdc41562fc8311338daed7318de53c8ee77aace14dc1c15fa537b",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-pack.strata.tensors.tsv"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-pack2.strata",
+   "size": 741326848,
+   "address": "sha256:516e88fd606ea5fabe762c27e017f4d16ff8bc6ef0ea912590ac3ea4bce2e1cc",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-pack2.strata"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-pack2.strata.manifest.json",
+   "size": 4064,
+   "hub_etag": "gitsha1:b988aa2976500e15816e6cedd7d1c0b7d118bba3",
+   "address": "sha256:2dde01e5647efc16175f66e081f195c014a1568289e3501885af379370f1f3dc",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-pack2.strata.manifest.json"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-pack2.strata.sec2.tsv",
+   "size": 334,
+   "hub_etag": "gitsha1:a68d6ccf7ac43eb968aa23e7271a950918bffe94",
+   "address": "sha256:cddd7061643544d4bd5dc07b68ec5fe254164608a98cfbe41282307c85d7e2f7",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-pack2.strata.sec2.tsv"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Cloudroom-pack2.strata.tensors.tsv",
+   "size": 73421,
+   "hub_etag": "gitsha1:351dc878aefccd679aa4f338ce37658521dac368",
+   "address": "sha256:8af194a1c2f3a0c724a902fe30851e00e1a81a33e3c241a7a816223e9681140e",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Cloudroom-pack2.strata.tensors.tsv"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Compact.strata.manifest.json",
+   "size": 4064,
+   "hub_etag": "gitsha1:b988aa2976500e15816e6cedd7d1c0b7d118bba3",
+   "address": "sha256:2dde01e5647efc16175f66e081f195c014a1568289e3501885af379370f1f3dc",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Compact.strata.manifest.json"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Compact.strata.sec2.tsv",
+   "size": 334,
+   "hub_etag": "gitsha1:a68d6ccf7ac43eb968aa23e7271a950918bffe94",
+   "address": "sha256:cddd7061643544d4bd5dc07b68ec5fe254164608a98cfbe41282307c85d7e2f7",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Compact.strata.sec2.tsv"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-Compact.strata.tensors.tsv",
+   "size": 84935,
+   "hub_etag": "gitsha1:9de4565ed174f44e2b142fed1a84c5ec97ba03b5",
+   "address": "sha256:b59a712301abdc41562fc8311338daed7318de53c8ee77aace14dc1c15fa537b",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-Compact.strata.tensors.tsv"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-MTP-1207.strata",
+   "size": 375226368,
+   "address": "sha256:33251c4b0d37c7f1daae070c85d27636310a097a7353f5595f6e9114a4632248",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-MTP-1207.strata"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-MTP-1207.strata.manifest.json",
+   "size": 519,
+   "hub_etag": "gitsha1:9d5f69b1eccbf153f63fd28e669f7f3c16d02bcd",
+   "address": "sha256:de7194be1070b684c36f1ce8befee4374ec4fb29d7966efc2e1ca2ae6b0e7009",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-MTP-1207.strata.manifest.json"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-MTP-1207.strata.tensors.tsv",
+   "size": 2135,
+   "hub_etag": "gitsha1:48f650e8ab4d81724f23d3b4133613f8f25cac79",
+   "address": "sha256:069b6e55c07c3657c2c35eeefc5730c28d2fe69127d6162504aac9b58ec7ca95",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-MTP-1207.strata.tensors.tsv"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-MTP.strata",
+   "size": 375226368,
+   "address": "sha256:a88c15d27b271bb379ff03755c49bea761d5c17ec55ddb0b3ef36e1a3eebcbc2",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-MTP.strata"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-MTP.strata.manifest.json",
+   "size": 734,
+   "hub_etag": "gitsha1:29ffe80dd536f0d050877ff7db3df2da8c3c79ea",
+   "address": "sha256:0908a60d28cea2ec36028af85ce6c744361a0ec5fe873693e3a54f58cd7af5f4",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-MTP.strata.manifest.json"
+  },
+  {
+   "path": "model/Qwen4-35B-A3B-MTP.strata.tensors.tsv",
+   "size": 2135,
+   "hub_etag": "gitsha1:48f650e8ab4d81724f23d3b4133613f8f25cac79",
+   "address": "sha256:069b6e55c07c3657c2c35eeefc5730c28d2fe69127d6162504aac9b58ec7ca95",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/Qwen4-35B-A3B-MTP.strata.tensors.tsv"
+  },
+  {
+   "path": "model/qwen4-tokenizer.gguf",
+   "size": 10943648,
+   "address": "sha256:42e18626020770244e1d99ce9ef67e06b3b515874a3e689da83e535040e810e9",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/model/qwen4-tokenizer.gguf"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/SOC.txt",
+   "size": 11,
+   "hub_etag": "gitsha1:405d140e4c42a3994e7e21e04034e69ef35e36a1",
+   "address": "sha256:af7ed74989374d73692816d4fd122b4a9892b5df17f0e95065dcabe805593161",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/SOC.txt"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.0",
+   "size": 414778168,
+   "address": "sha256:951608abcc432b8fba4e979d7e0f610427b68a913c02a4427fdffc4dcee41db4",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.0"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.0.ids",
+   "size": 254,
+   "hub_etag": "gitsha1:746865adf17fa6eb5b03ebf8f8dac4a4a8ad003c",
+   "address": "sha256:57936215ac8e9617abae23a77b7f62d5377ccf08b26b71cf6c1c0af6ee356122",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.0.ids"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.1",
+   "size": 364290200,
+   "address": "sha256:e688e112cdfa315dcbb24b478545d7fc9a45a7fd448e46fc3c041c8d726a07be",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.1"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.1.ids",
+   "size": 298,
+   "hub_etag": "gitsha1:a7d1660bf2624ba3767c9a6881a2b09e911490fc",
+   "address": "sha256:c190a78ae27058fb3de8519ef7c4248e21a11cbfb9ab50bfddac049362980ad2",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.1.ids"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.2",
+   "size": 414778168,
+   "address": "sha256:9a2ff0d591efdae656aea0ddb735a6d7a7c61719710909d8c17e1e34ac239317",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.2"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.2.ids",
+   "size": 338,
+   "hub_etag": "gitsha1:94ee6835ba8a8500e616e0704d2c4fb5aad82341",
+   "address": "sha256:8eea146658469449cbb72b9158fc88f7050058298570caf9e92f0b4ff5fdefae",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.2.ids"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.3",
+   "size": 364290200,
+   "address": "sha256:5ce3a591cdd7f2cf488c05d7ff73efb19ea2df4d20dda00362c186d7c75486ab",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.3"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.3.ids",
+   "size": 312,
+   "hub_etag": "gitsha1:4b77971fbaffc94e1767d65c4ffc7ccb1beb18ca",
+   "address": "sha256:73fe1333b682437e54538cd3093261884c41049ebe73349e23725d99cbc2304e",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/cr10r_fp16.bin.3.ids"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.0",
+   "size": 583049304,
+   "address": "sha256:f455477389639fb6c13dc216daafb1fdad69ce79e1fe00b0adbfbb7904495ce4",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.0"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.0.ids",
+   "size": 360,
+   "hub_etag": "gitsha1:73028dee026d23cfad8a7358460e8db9ff7fd3e1",
+   "address": "sha256:7d638e5df257b525a5934aa7a96d6da7f8dc99bb38bf0799c5ad9fc56d7bb4ea",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.0.ids"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.1",
+   "size": 532561336,
+   "address": "sha256:a0dbcde5c5b1900e137d38d6a90b3833c96b3b1cb736d2ede2af09e0d4913c36",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.1"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.1.ids",
+   "size": 442,
+   "hub_etag": "gitsha1:b2c7ed82fc96872b11db3cb095f22142a27298f4",
+   "address": "sha256:b0edc6c89f45b77c6138fd195f31350e93e8ebaea13ea93c5e43ccec23b512d4",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.1.ids"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.2",
+   "size": 583049304,
+   "address": "sha256:88ccdafd7a0adbaa48f1867168657a28b4ce6fe581dd9a819ffb671ba04a0e41",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.2"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.2.ids",
+   "size": 468,
+   "hub_etag": "gitsha1:aa47c8c26fc0d175c84525161b1fccbca9ea33ad",
+   "address": "sha256:2dc7214f684d93b358af66325a2e8b3c902aba53bd00e5508b579bc076afaceb",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.2.ids"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.3",
+   "size": 532561336,
+   "address": "sha256:bb40859f22bd33e78ae9c27c7423a49c8e1e0531b414e05c30052f51ed3abb3c",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.3"
+  },
+  {
+   "path": "npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.3.ids",
+   "size": 442,
+   "hub_etag": "gitsha1:54d76f91f4f02cf99db1292e2491e9df1b97ab8b",
+   "address": "sha256:4515d398c72dc73af19659f8b358bafc654b40ca4db420bc89e2922952a751bc",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/npu-snapdragon-8-elite-gen5/trunk10o_fp16.bin.3.ids"
+  },
+  {
+   "path": "runtime/apex-runtime-termux-aarch64.tar.gz",
+   "size": 98828451,
+   "address": "sha256:5aac45a9e52f74e939e82f42a7a4d51e9bc95d9cd462d33e13779c60cfd0c8da",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/runtime/apex-runtime-termux-aarch64.tar.gz"
+  },
+  {
+   "path": "state/crfab_hot.txt",
+   "size": 33319,
+   "hub_etag": "gitsha1:d51aa5864621de13005334d6ce7829c741263527",
+   "address": "sha256:7c1317f3c47dc8b66c1742ccee239edc30b85813339da841da4e1e98a9f33f97",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/state/crfab_hot.txt"
+  },
+  {
+   "path": "state/crfab_hot.txt.cnt",
+   "size": 40972,
+   "hub_etag": "gitsha1:3c90cab1fbe835468c853efc2c6c8b8a8476b1a7",
+   "address": "sha256:c6594c14f3520cd1c0cd8fd40fda5b7b4f183f964b44e6d5d3b26e4194af15eb",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/state/crfab_hot.txt.cnt"
+  },
+  {
+   "path": "state/forest_hprior.txt",
+   "size": 467,
+   "hub_etag": "gitsha1:8ef1a1fa3d8a6b83f007f7d6832e87010eb6bc47",
+   "address": "sha256:cc2deb4e4b8dabb7b01c62d6b7f28a1dd2418c6a5bdaf06bf7ddfe0228cd01f4",
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/state/forest_hprior.txt"
+  },
+  {
+   "path": "vision/vis-q8-v2.gguf",
+   "size": 485724160,
+   "address": "sha256:9eaa0add0e1601cf678cc8ffbbaa22803c0e427651b1d9fc871d029f48fae433",
+   "weights": true,
+   "url": "https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone/resolve/42655f440d84ec40dbaec1051a4692fcc6110d39/vision/vis-q8-v2.gguf"
+  }
+ ]
+}

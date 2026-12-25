@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "third-intelligence/edama-petit-0.1-31b-a3b",
-  "revision": "acb8d1a0f250aee83fb3bb2666fb21b554fba2af",
-  "manifest": "blake3:de638b5abae75c824780349868eba1fa03c0efdab9d8e55ff815d7304cccf938",
+  "revision": "cb4dcb72d1900d1282078dbce0e7dd44727bcab7",
+  "manifest": "blake3:d136fca288970392ba1b51521e04a7cf604742eee8ab47a5df16bcd48b306029",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/third-intelligence/edama-petit-0.1-31b-a3b",
-    "readme": "file:README.md@sha256:8b85cbf6ebdeef1c544e606eae87b79d8cb9e7294f5c26d6d705fbfc1e7fbcc1",
+    "readme": "file:README.md@sha256:e67ee4989359538cb86e21a1b49f13abeea2edc02d9f8f8c711753296f6cbe17",
     "config": "file:config.json@sha256:2a9490d2d26dcb33b85ecbab06eabadcb8b4163a4a661ebc9fddd05dda00b677"
   },
   "summary": {
     "value": "edama-petit-0.1-31b-a3b is a reasoning language model trained from scratch by Third Intelligence, with a focus on Japanese and English. It is a hybrid Mamba-2 / attention Mixture-of-Experts model with 31.2B total and about 3.2B active parameters.",
-    "source": "file:README.md@sha256:8b85cbf6ebdeef1c544e606eae87b79d8cb9e7294f5c26d6d705fbfc1e7fbcc1"
+    "source": "file:README.md@sha256:e67ee4989359538cb86e21a1b49f13abeea2edc02d9f8f8c711753296f6cbe17"
   },
   "glance": {
     "task": {
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 33,
+      "value": 233,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 901,
+      "value": 2178,
       "source": "api:downloadsAllTime"
     }
   },
@@ -141,13 +141,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 5
+        "Adapter": 1,
+        "Quantized": 7,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 5
+        "adapter": 1,
+        "quantized": 7,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -180,5 +184,15 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "alfredplpl/edama-petit-0.1-31b-a3b"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

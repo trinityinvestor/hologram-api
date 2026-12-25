@@ -1,0 +1,164 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "cosmicstack/cosmic-lightning",
+  "revision": "b86faf7e65a618c75a36c31de658d57ef5c44ba3",
+  "manifest": "blake3:7360612707c7913bda6ef528bf0ed13ad901feeb6d4b0291220e992fa277f6f6",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/cosmicstack/cosmic-lightning",
+    "readme": "file:README.md@sha256:399cbddb65d96556776ffca9b4c76a77f990bed17ecea7a64d5055c4aac40817",
+    "config": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69"
+  },
+  "summary": {
+    "value": "⚡ Try Cosmic Lightning in your browser (sign in to Hugging Face for more messages)",
+    "source": "file:README.md@sha256:399cbddb65d96556776ffca9b4c76a77f990bed17ecea7a64d5055c4aac40817"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1728801536,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Lfm3",
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#model_type"
+    },
+    "architecture_id": {
+      "value": "lfm3",
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "LiquidAI/LFM3-1.7B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-10-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 22,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 207,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 128000,
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:968e03deb927961579950fc001765875ff1b95674e3d5477df1b716101229f69#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hotheadhacker/cosmic-lightning"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Green-Sky/FastWan2.2-TI2V-5B-FullAttn-GGUF",
+  "revision": "3e8fe5537b1200654868aa24ea8d0f4012fb3a1e",
+  "manifest": "blake3:5c48b0095d9fbc4d2a9c3d47efa5a8b85c507c8f45c29a5e17f8e889a9be876f",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Green-Sky/FastWan2.2-TI2V-5B-FullAttn-GGUF",
+    "readme": "file:README.md@sha256:4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7"
+  },
+  "summary": {
+    "value": "FastWan2.2-TI2V-5B-FullAttn-GGUF is a 5B model by Green-Sky, released Nov 2025, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "parameters": {
+      "value": 4999787712,
+      "source": "api:gguf.total"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2025-11-10",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-11-11",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 416039,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

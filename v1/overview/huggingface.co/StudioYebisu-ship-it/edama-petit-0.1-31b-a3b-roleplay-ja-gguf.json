@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
-  "revision": "d813b9009070cd61d4bd6bbb91e59a8511616b54",
-  "manifest": "blake3:7338add6a7484365cd531e96dd54d66f79f0a2a006f9120afffb5971fd2cec98",
+  "revision": "4012ff6659061584316d71ae9b79b22de9503a83",
+  "manifest": "blake3:96671cf2278a669bc72b97b748c3a2bef0857e19eb15740a570b48768ecd2d71",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
-    "readme": "file:README.md@sha256:c4dd529cb93eeeaf8a6e2fe192d412cf30f307fd15f685659d61e6693813c854"
+    "readme": "file:README.md@sha256:5f6365e1abdd73a6eecff5d4a543b6474494f71d716fde97770cacaec3f12b84"
   },
   "summary": {
     "value": "日本語ロールプレイ特化モデル StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja の GGUF 量子化・厳密3値化 ({-1, 0, +1}) バンドル です。特定キャラクターの人格は重みに固定されておらず、llama.cpp / LM Studio / KoboldCpp 等の -sys / system プロンプトへ好きなキャラ設定を渡すだけで利用できます。",
-    "source": "file:README.md@sha256:c4dd529cb93eeeaf8a6e2fe192d412cf30f307fd15f685659d61e6693813c854"
+    "source": "file:README.md@sha256:5f6365e1abdd73a6eecff5d4a543b6474494f71d716fde97770cacaec3f12b84"
   },
   "glance": {
     "task": {
@@ -84,15 +84,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1,
+      "value": 3,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2506,
+      "value": 6025,
       "source": "api:downloadsAllTime"
     }
   }

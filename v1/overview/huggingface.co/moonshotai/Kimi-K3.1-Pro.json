@@ -4,7 +4,7 @@
   "revision": "c51ef0766d2cef8b78c972f97710245f9866c939",
   "manifest": "blake3:580543015aa583e2331ecbe3218815765184c943983efcf6f5a6da01d972f6b2",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro",
     "readme": "file:README.md@sha256:5daa13793292c65cf198b2f4997c69a21378a1688c40c8b3dbdf48a27dd15085",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2327,
+      "value": 2648,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 223532,
+      "value": 278339,
       "source": "api:downloadsAllTime"
     }
   },
@@ -148,6 +148,33 @@
         "verified": false,
         "source": "https://omnicompass.netlify.app/#leaderboard",
         "notes": "OmniCompass-VL; Overall Cross-Specification Consistency Score on a 0-100 scale, higher is better. 64 video frames; paired Text and Text+Image; temporal grounding, spatial grounding and question answering. API evaluation of kimi-k3.1-pro on 820 videos and 4,920 requests, completed on October 27, 2026. All requests received successful responses; four unparseable answers are scored zero. Imported from the benchmark authors' published results, rounded to one decimal. This entry reports the existing API evaluation, not a new evaluation of downloaded weights. This submission does not claim HF verified status."
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall",
+        "value": 41.3,
+        "date": "2026-12-21T08:08:35.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_memory",
+        "value": 46,
+        "date": "2026-12-21T08:08:35.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_web",
+        "value": 18.6,
+        "date": "2026-12-21T08:08:35.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
       },
       {
         "dataset": "SeerRay-Lab/TAE-Bench",
@@ -672,17 +699,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
-        "Quantized": 37,
-        "Fine tuned": 45
+        "Adapter": 3,
+        "Quantized": 47,
+        "drafter": 3,
+        "Fine tuned": 51
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
-        "quantized": 37,
-        "finetune": 45
+        "adapter": 3,
+        "quantized": 47,
+        "drafter": 3,
+        "finetune": 51
       },
       "source": "api:childrenModelCount"
     }
@@ -725,17 +754,17 @@
           "task": "conversational"
         },
         {
-          "provider": "nebius",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
           "provider": "parasail",
           "status": "live",
           "task": "conversational"
         },
         {
           "provider": "reka",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "together",
           "status": "live",
           "task": "conversational"
         }
@@ -745,11 +774,11 @@
   },
   "spaces": {
     "value": {
-      "count": 54,
+      "count": 56,
       "top": [
         "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "lion-ai/MedClipstral"
+        "quantid/huggingface-official-benchmark-leaderboards"
       ]
     },
     "source": "api:spaces"

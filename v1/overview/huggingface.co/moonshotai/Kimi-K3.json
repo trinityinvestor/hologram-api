@@ -4,7 +4,7 @@
   "revision": "0352df43ab9ad7b90c37b473adbcdda2d4a7a66b",
   "manifest": "blake3:de9c37cbd395635557fdec457a7066d07e36eed0dc32bc12f723010168eba4a5",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/moonshotai/Kimi-K3",
     "readme": "file:README.md@sha256:466acd9fc8428e5a8522694bfe4969351ec547dc1ba29ee3735743d0f1cd2fc9",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 11946,
+      "value": 11904,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6738691,
+      "value": 6795800,
       "source": "api:downloadsAllTime"
     }
   },
@@ -1007,16 +1007,18 @@
     "children": {
       "value": {
         "Adapter": 7,
-        "Quantized": 59,
-        "Fine tuned": 59
+        "Quantized": 60,
+        "drafter": 8,
+        "Fine tuned": 51
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 7,
-        "quantized": 59,
-        "finetune": 59
+        "quantized": 60,
+        "drafter": 8,
+        "finetune": 51
       },
       "source": "api:childrenModelCount"
     }
@@ -1054,12 +1056,12 @@
           "task": "conversational"
         },
         {
-          "provider": "nebius",
+          "provider": "parasail",
           "status": "live",
           "task": "conversational"
         },
         {
-          "provider": "parasail",
+          "provider": "together",
           "status": "live",
           "task": "conversational"
         }
@@ -1072,8 +1074,8 @@
       "count": 100,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "FineEnvs/RL-Explorer",
-        "ginigen-ai/edge-ai-news"
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "quaedra/best-local-llm-for-your-gpu"
       ]
     },
     "source": "api:spaces"

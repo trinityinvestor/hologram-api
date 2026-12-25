@@ -4,7 +4,7 @@
   "revision": "be318befa087f71e4f8011dcb331e8fc64c5f4f8",
   "manifest": "blake3:aff8aab236821109190eece6b24dfa1d8cd09fbf238b41aae459b33708722a32",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/strangehuman/voltron-1.4-mini-abliterated",
     "readme": "file:README.md@sha256:9d038e7a772b525338023162f1a341bb383d41a15dd0d3dad432038e7f75c100",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 0,
+      "value": 1,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 693,
       "source": "api:downloadsAllTime"
     }
   },
@@ -120,6 +120,20 @@
     "tied": {
       "value": false,
       "source": "file:config.json@sha256:2237b280a5e10cac318fbd77c4684abf8c3f26fcd4096ae993dab4792c42c5a1#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {

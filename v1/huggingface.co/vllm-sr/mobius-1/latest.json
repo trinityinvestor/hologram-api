@@ -1,0 +1,834 @@
+{
+ "name": "vllm-sr/mobius-1",
+ "substrate": "huggingface.co",
+ "revision": "e8a96166e1260f4b3fde02396505a7c369d44ea6",
+ "manifest": "blake3:29d7805570441c373d12f9a5da6284c0ab7f400a590ee02bf1efbdbde6644fe9",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 2582,
+   "hub_etag": "gitsha1:7a735185422cbdb9686598d21ca92224d9ff2f7d",
+   "address": "sha256:012440e79860853fdb2de8d4184d64a11ec86407b1aa6117351d91d91c1f2499",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/.gitattributes"
+  },
+  {
+   "path": "EVALUATION.md",
+   "size": 11214,
+   "hub_etag": "gitsha1:a71114848cd763ada521761ab8bef856fa1e3977",
+   "address": "sha256:10bf2d4db8ada013bfd11194636ac828132607e3d5cc31f3250113eedad0c5a0",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/EVALUATION.md"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/LICENSE"
+  },
+  {
+   "path": "PROVENANCE.json",
+   "size": 154,
+   "hub_etag": "gitsha1:2d8286db05333d6a92b42a4332c13fa0aeca7e02",
+   "address": "sha256:76d98b5457b9023975ae0ac13330ce42ab072f54041e4184e27e50a71e1da17f",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/PROVENANCE.json"
+  },
+  {
+   "path": "README.md",
+   "size": 23354,
+   "hub_etag": "gitsha1:743ce1e814cba13009e0d02f413c11400415c032",
+   "address": "sha256:6b2cd3684e353b9273929719cac7ddd93a4f59db2a273cbb2068600dd2154562",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/README.md"
+  },
+  {
+   "path": "assets/architecture-extensions-light.png",
+   "size": 207132,
+   "address": "sha256:e136dbfeb82afab100076f0aee93d5baee100e68b682c23bcc0af6bbd9713934",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/architecture-extensions-light.png"
+  },
+  {
+   "path": "assets/architecture-heads-light.png",
+   "size": 142613,
+   "address": "sha256:d38f2d5fcb84e2ae2c0e990c553370bbb349faf42271ec579149d0a5f3d1e3a7",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/architecture-heads-light.png"
+  },
+  {
+   "path": "assets/architecture-light.png",
+   "size": 255919,
+   "address": "sha256:1bca2772cac163d981c97c2d9bc57383097e45cc9de7f1996c260b570d87db6b",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/architecture-light.png"
+  },
+  {
+   "path": "assets/architecture-one-read-light.png",
+   "size": 195855,
+   "address": "sha256:ec57a9878aa50120fea6377c3f6241e3c609c3e36fb9d6e20daeaa7c164592f4",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/architecture-one-read-light.png"
+  },
+  {
+   "path": "assets/card-box-track-light.png",
+   "size": 135779,
+   "address": "sha256:cc806587264ee51700bf29101ef76c2298eae6de0fc4e24cf9bc67a47a3d6a29",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/card-box-track-light.png"
+  },
+  {
+   "path": "assets/card-decisions-light.png",
+   "size": 143977,
+   "address": "sha256:2c8bd855ede61140176811ee36480959a7c181fd34cd2359dfdd2d911192e1c3",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/card-decisions-light.png"
+  },
+  {
+   "path": "assets/card-extract-light.png",
+   "size": 129607,
+   "address": "sha256:5e4e8614fbed61740ede8ff2d825e80517a07e7b8d59f6fc874647a04d2f4811",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/card-extract-light.png"
+  },
+  {
+   "path": "assets/card-relation-light.png",
+   "size": 145829,
+   "address": "sha256:70d58f5de1141ebd4552f75f019a4f393f45175c4601333b64635139ff219c71",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/card-relation-light.png"
+  },
+  {
+   "path": "assets/card-span-light.png",
+   "size": 163082,
+   "address": "sha256:c6b3cc7a5329e7770eee7da0c3ac0ca27fd7505dc3147fe78e2982e323d0d03f",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/card-span-light.png"
+  },
+  {
+   "path": "assets/card-verify-light.png",
+   "size": 192716,
+   "address": "sha256:11a3001083fa0fe1d7cd9ffb3984f7bbfc81bddc3cdaec0e5360e4dd724650ac",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/card-verify-light.png"
+  },
+  {
+   "path": "assets/decision-bench-pareto-light.png",
+   "size": 380145,
+   "address": "sha256:550b08e26b0f52c20f09bb36e392430df6b1217de348148b49010e1c4f5d245c",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/decision-bench-pareto-light.png"
+  },
+  {
+   "path": "assets/decision-bench-rank-light.png",
+   "size": 289431,
+   "address": "sha256:5be721baaec47837ed967a52d4792c5ec7954dfdf16f912f53df625fb7d30ed9",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/decision-bench-rank-light.png"
+  },
+  {
+   "path": "assets/hero.png",
+   "size": 313446,
+   "address": "sha256:b424b35e01b1d6367d7da31111e416bdee55d6f8417671f228de75315fcf4264",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/hero.png"
+  },
+  {
+   "path": "assets/one-read-light.png",
+   "size": 1051304,
+   "address": "sha256:baa38ec49e541c3232cb549a98e70e0653f16e05a571755aa5f6d1f37926e636",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/one-read-light.png"
+  },
+  {
+   "path": "assets/scenarios-light.png",
+   "size": 124417,
+   "address": "sha256:9da8895a4bd3afa70996da15465b817874dc26919fc2053f2186b60f07c2eaca",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/assets/scenarios-light.png"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 4654,
+   "hub_etag": "gitsha1:71e235c37f5084d449faf532e77928cf655197be",
+   "address": "sha256:34b83269c62c35dbad8e9ac8a6b9d38258d37ada868f48b611a5fb38a7d3fa89",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/config.json"
+  },
+  {
+   "path": "decision_config.json",
+   "size": 6076,
+   "hub_etag": "gitsha1:aa55500184220fb489d15a0a62351a38c4e14d42",
+   "address": "sha256:fb0f87f48149f9e1eb6fd128994c756804e1f76e7f04a39e4206fcb88b9a1da7",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/decision_config.json"
+  },
+  {
+   "path": "extensions/box/adapter.safetensors",
+   "size": 419260080,
+   "address": "sha256:0823808c496803a77a3272d23b46afc7c74a8dd51e428728208d478362daafe1",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/box/adapter.safetensors"
+  },
+  {
+   "path": "extensions/box/extension.json",
+   "size": 94916,
+   "hub_etag": "gitsha1:d9bb8bd176f7ec6f15d9b377dd9c88207ea48264",
+   "address": "sha256:55aad9ea32bfe683d969340ebdf9f303169fa4cbd144b9ceae87e2ebad4c0522",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/box/extension.json"
+  },
+  {
+   "path": "extensions/box/heads.safetensors",
+   "size": 6842684,
+   "address": "sha256:73c45b2a3429e1305eba4e878317fe7c6002038471561400291f2b24903b7ec9",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/box/heads.safetensors"
+  },
+  {
+   "path": "extensions/extract/adapter.safetensors",
+   "size": 419260080,
+   "address": "sha256:59162fa4cd83602a3ec3e86069f3f7f19b60dc58c052ddcc9a8449b39f927fde",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/extract/adapter.safetensors"
+  },
+  {
+   "path": "extensions/extract/extension.json",
+   "size": 790,
+   "hub_etag": "gitsha1:54ffb0123542069d98fff0e66b65516c5fe358e2",
+   "address": "sha256:27917f50434736a7f4ba661dc6d7b7378840b78a9d037bb09611b9ad82c0e21c",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/extract/extension.json"
+  },
+  {
+   "path": "extensions/extract/heads.safetensors",
+   "size": 20421024,
+   "address": "sha256:1bd93a323f0090ced428a0291489e94848b1e620c1642e2bf54ea37fbd93f825",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/extract/heads.safetensors"
+  },
+  {
+   "path": "extensions/relation/adapter.safetensors",
+   "size": 1257597224,
+   "address": "sha256:29f87d97159c37141c3d72471252126e08597a12766963dfdc1cb80bb4e1cf32",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/relation/adapter.safetensors"
+  },
+  {
+   "path": "extensions/relation/extension.json",
+   "size": 7886,
+   "hub_etag": "gitsha1:b51bc0978f800be24c8142b7b80e3369f48f804b",
+   "address": "sha256:13eed427a493c3988ac0bd870a62f76ce0336db09c510fcef77bba5d796cfd72",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/relation/extension.json"
+  },
+  {
+   "path": "extensions/relation/heads.safetensors",
+   "size": 20421024,
+   "address": "sha256:9d9ea52fb233180f943d32184764c67e1dd75c9fa5429118f7b82ed9b4e81dc3",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/relation/heads.safetensors"
+  },
+  {
+   "path": "extensions/span/adapter.safetensors",
+   "size": 419260080,
+   "address": "sha256:cef33f63d259f39a0aad905e4750e216b9b78e8d8873de4a861f21931636b791",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/span/adapter.safetensors"
+  },
+  {
+   "path": "extensions/span/extension.json",
+   "size": 711,
+   "hub_etag": "gitsha1:9cd72f3e2d8533fb3f98470e8e765e4bfc77223d",
+   "address": "sha256:fda473c13d26deca2e109041afa020e920b94e4ef3fcc9e03a3d9926992d543a",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/span/extension.json"
+  },
+  {
+   "path": "extensions/span/heads.safetensors",
+   "size": 20421024,
+   "address": "sha256:8322eaa05a7e1780f9cb9ae5e6365798d221cf9292997f9e7649f67c23bfca75",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/span/heads.safetensors"
+  },
+  {
+   "path": "extensions/track/adapter.safetensors",
+   "size": 419260080,
+   "address": "sha256:1f75fcd378b6e38dcb0f2264ef77f9ec8718c78a21192a8e0ec8ab47daf32562",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/track/adapter.safetensors"
+  },
+  {
+   "path": "extensions/track/extension.json",
+   "size": 504329,
+   "hub_etag": "gitsha1:9f9a8d13ece02692b989fbe8e7970ad48b39b5bc",
+   "address": "sha256:48c276ac5165fcaa0fdce7bd575ed83dde237a130572e53b7c39a580bd74419d",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/track/extension.json"
+  },
+  {
+   "path": "extensions/track/heads.safetensors",
+   "size": 6842684,
+   "address": "sha256:6f50ea1c49ba3053d9192c783dcfec061fc56a31b57ce6f1bbe9cee813df7daa",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/track/heads.safetensors"
+  },
+  {
+   "path": "extensions/verify/adapter.safetensors",
+   "size": 419260080,
+   "address": "sha256:d679244cb6822f2b9085cec022512583b316df7fc50e56ab4ba09d799c8cf7d7",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/verify/adapter.safetensors"
+  },
+  {
+   "path": "extensions/verify/extension.json",
+   "size": 660,
+   "hub_etag": "gitsha1:f4cfd8f77fa94f0052782f086f605873fa127d2b",
+   "address": "sha256:442201475598efd9762b5fe70cc73a4eac40ea1e0fd020c1b8476b4375672b58",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/verify/extension.json"
+  },
+  {
+   "path": "extensions/verify/heads.safetensors",
+   "size": 20421024,
+   "address": "sha256:402a6d085301420a3062c1e61fd634f2b0a00dc0917c1ca9e2c17c5e20dfd416",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/extensions/verify/heads.safetensors"
+  },
+  {
+   "path": "jev/PACKAGE.json",
+   "size": 11078,
+   "hub_etag": "gitsha1:df680103a3931b32d29ceafc5f30c5eef70d586d",
+   "address": "sha256:b4f6d956af4efc93c9984928f7d4eb2c606f090e27731c92bc9a5efb3da7ac54",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/PACKAGE.json"
+  },
+  {
+   "path": "jev/PARITY.json",
+   "size": 3641,
+   "hub_etag": "gitsha1:8d520bfebc88aa5044638dbece2105c009d57b17",
+   "address": "sha256:e12c8580579d41067574d7e68a7884c38bd63c18e60121d77048eb0b49ed30de",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/PARITY.json"
+  },
+  {
+   "path": "jev/README.md",
+   "size": 1435,
+   "hub_etag": "gitsha1:c6a387d04610709bb185fe9aac98a7a26179a776",
+   "address": "sha256:0c010329c1c8c60accf313577a3cbd952f57db1f1f973491bd93a715876b9397",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/README.md"
+  },
+  {
+   "path": "jev/engine/d4/__init__.py",
+   "size": 8,
+   "hub_etag": "gitsha1:198ce9cd6fa0b5bf32702cdedd225721b79748e7",
+   "address": "sha256:57a0231f3e994d2f92a0600a909697d3a6f6857806c756a1829b52d18291e802",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/__init__.py"
+  },
+  {
+   "path": "jev/engine/d4/answers.py",
+   "size": 12429,
+   "hub_etag": "gitsha1:2bb960c44e7fac25db747a89f7db61379c852387",
+   "address": "sha256:f6f7b64af3a3d34ddc17644059f2d209dd6a49840d65830a2eb235a7bb392dc9",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/answers.py"
+  },
+  {
+   "path": "jev/engine/d4/boxes.py",
+   "size": 11755,
+   "hub_etag": "gitsha1:60d4f6aad2cb9e83cb1d200981a52a6188533d86",
+   "address": "sha256:97dcf34d7657e0d7a7f45ce359399d514bfe5aedf9af0424f36fa3784fe23a6f",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/boxes.py"
+  },
+  {
+   "path": "jev/engine/d4/counts.py",
+   "size": 4081,
+   "hub_etag": "gitsha1:f05191bf72d703358eb745007fa7d2c9821db2ec",
+   "address": "sha256:deddecd0debbcb173e94024ef4143aa98c8b9982dcd802c7870bda2d848b1e37",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/counts.py"
+  },
+  {
+   "path": "jev/engine/d4/eval/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/eval/__init__.py"
+  },
+  {
+   "path": "jev/engine/d4/eval/engine.py",
+   "size": 15609,
+   "hub_etag": "gitsha1:769032948d7f44504e6d35f5199865773ad6d7b0",
+   "address": "sha256:f837646a999035d71e930f52065444e552b3df858868d4cd48ed76b018bce587",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/eval/engine.py"
+  },
+  {
+   "path": "jev/engine/d4/family.py",
+   "size": 4314,
+   "hub_etag": "gitsha1:31548f4f3eb1d4f0c1c0af16775f391a8432004c",
+   "address": "sha256:b027fd60782b7a70a48f3d28400592d82d3b1070f4c045bae4d85349f1625bd6",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/family.py"
+  },
+  {
+   "path": "jev/engine/d4/joint.py",
+   "size": 5264,
+   "hub_etag": "gitsha1:788c149c18a413cd8899a716b6954fc96289d145",
+   "address": "sha256:416a9723c01045be37de96248ce6767bf43e9df0bf41ae615a550f02fd29c2bd",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/joint.py"
+  },
+  {
+   "path": "jev/engine/d4/mg_vision.py",
+   "size": 14530,
+   "hub_etag": "gitsha1:dfc6a29e306555c026ccf6b6de11af7482b36f65",
+   "address": "sha256:276211144cac03ba48d34ae38c7ae513352d10e632e08966242f26bd8320b98a",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/mg_vision.py"
+  },
+  {
+   "path": "jev/engine/d4/model.py",
+   "size": 21718,
+   "hub_etag": "gitsha1:88ad9e7e542939a665dba5b6227adcc56fd5e421",
+   "address": "sha256:978ea4627ddf5d124c31b367a25165b42d0225dc1827c4a22ef375f541fcc7dc",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/model.py"
+  },
+  {
+   "path": "jev/engine/d4/ordinal.py",
+   "size": 3533,
+   "hub_etag": "gitsha1:9609dfbe98de002bc758c384956d250113f5b3ca",
+   "address": "sha256:7bbfa86936d7e93b1ff6317d2b3b065cf4c7e60c8295b04dbcf57a3ec0ad58be",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/ordinal.py"
+  },
+  {
+   "path": "jev/engine/d4/prompt.py",
+   "size": 14683,
+   "hub_etag": "gitsha1:be76af1a55637d093d1c414a4545748ab58a5737",
+   "address": "sha256:ee9fa2d5ff674ad30d6944908f480bc7496b3d99472cfdfca7e7cec7507f54a6",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/prompt.py"
+  },
+  {
+   "path": "jev/engine/d4/readout.py",
+   "size": 4550,
+   "hub_etag": "gitsha1:cf6dbf92c8227f49ee53c14a8b3e1a24f58bc37b",
+   "address": "sha256:cefa7e8181c2dc824132e2797894a50feddb4e687e59489654333099955ca883",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/readout.py"
+  },
+  {
+   "path": "jev/engine/d4/reference.py",
+   "size": 3284,
+   "hub_etag": "gitsha1:202d1371ca9a2cc855d9de287cae4bf9562ae705",
+   "address": "sha256:daa93e5a0d2ff04bfcaf407ae565e076a21585df1e2e69dd3392f9a7effb788f",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/reference.py"
+  },
+  {
+   "path": "jev/engine/d4/requests.py",
+   "size": 9989,
+   "hub_etag": "gitsha1:ff02b7da24bae96fd920d7f336d7c35b8b38b89a",
+   "address": "sha256:12938ff934ef570ebbfa4a4016aa9e9972f5c2814f0a820ea2dbbb9b9c29be87",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/requests.py"
+  },
+  {
+   "path": "jev/engine/d4/serve/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/serve/__init__.py"
+  },
+  {
+   "path": "jev/engine/d4/serve/calibration.py",
+   "size": 16044,
+   "hub_etag": "gitsha1:0cc990f0dcc502377347b21b951d2c8f702eb999",
+   "address": "sha256:12eaaa3a1f40afdc159b4d628f70dd6e9ddea64981f873b2c919100aa92c54f6",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/serve/calibration.py"
+  },
+  {
+   "path": "jev/engine/d4/serve/engine.py",
+   "size": 7728,
+   "hub_etag": "gitsha1:5ee26a617fef816fad888fb5c646c734bfe38347",
+   "address": "sha256:c7af38c0594a7cbe81d8c7c1fcec90ce808610e1e81b2723991d9f265658a2d5",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/serve/engine.py"
+  },
+  {
+   "path": "jev/engine/d4/serve/fingerprint.py",
+   "size": 7875,
+   "hub_etag": "gitsha1:7d0c3d035203d64311e51614038cd4476d6dfb2e",
+   "address": "sha256:bdb7a8f5da0d3d55085df2bd0c1d70486fb5af56e10dcad89c1d632c7291b9b9",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/serve/fingerprint.py"
+  },
+  {
+   "path": "jev/engine/d4/serve/kit_engine.py",
+   "size": 28965,
+   "hub_etag": "gitsha1:869573ef5357803966f2d79c7b5776523789ee8f",
+   "address": "sha256:b25d69ccd6bc6d45ea6b3df57cd3fd231870347fe2808c9e8f184d4e0d485378",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/serve/kit_engine.py"
+  },
+  {
+   "path": "jev/engine/d4/spans.py",
+   "size": 5944,
+   "hub_etag": "gitsha1:b77195f9d20f5c19353c0808fe48b00f3e22c84b",
+   "address": "sha256:b568db90260e594f0fb00536cbacea3d3761a82414010a04d14daae822a677b1",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/spans.py"
+  },
+  {
+   "path": "jev/engine/d4/stateonce.py",
+   "size": 60267,
+   "hub_etag": "gitsha1:d2368cebbd1d6b0fb4a8a6893995598e1d324e6e",
+   "address": "sha256:b4e28626bd28c022a4b5c1ab132e45e18525285600a8e55c82102e0125d0776a",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/stateonce.py"
+  },
+  {
+   "path": "jev/engine/d4/train/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/train/__init__.py"
+  },
+  {
+   "path": "jev/engine/d4/train/build.py",
+   "size": 14792,
+   "hub_etag": "gitsha1:b3023fe3ca29aca4f81970567297e87822f2fe21",
+   "address": "sha256:0f28cbdea51be80403c17b88dfed36ae68e9c7774c928caf4c580b41d004f561",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/train/build.py"
+  },
+  {
+   "path": "jev/engine/d4/train/fuse.py",
+   "size": 3832,
+   "hub_etag": "gitsha1:9ea777d4a44c23bb287638939bc9f882df134299",
+   "address": "sha256:c708a44eaa110c5043d411c1a9bc3792b6f4b1520477bcddc028ce6bd19201a5",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/train/fuse.py"
+  },
+  {
+   "path": "jev/engine/d4/train/lora.py",
+   "size": 4144,
+   "hub_etag": "gitsha1:56e1fe46457793c9c45675668d2337e273f5928d",
+   "address": "sha256:19543da9f02c9b3663be68db84e2ab50f7962ab740db534b910b2d19c2f14845",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/train/lora.py"
+  },
+  {
+   "path": "jev/engine/d4/values.py",
+   "size": 11444,
+   "hub_etag": "gitsha1:ef85728a4d12acb194acf7c0d7db1fe3ff0cdda0",
+   "address": "sha256:d2e0ae8f039934b04dbc9b1d9ef05071fff702cdffe9b184d8fe4acdeedb65cc",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/d4/values.py"
+  },
+  {
+   "path": "jev/engine/eval/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/eval/__init__.py"
+  },
+  {
+   "path": "jev/engine/eval/engines/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/eval/engines/__init__.py"
+  },
+  {
+   "path": "jev/engine/eval/engines/vision_mg15.py",
+   "size": 16175,
+   "hub_etag": "gitsha1:a096b7d537d4483ca3681c3a9f20b93f6dc399c0",
+   "address": "sha256:508aacb982a77e448cc5ff18a2332a94964598046a2ba1577fcaa4527b000a1a",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/eval/engines/vision_mg15.py"
+  },
+  {
+   "path": "jev/engine/pyproject.toml",
+   "size": 358,
+   "hub_etag": "gitsha1:379ebd6e349830f95437a79636c3408f0cc7140f",
+   "address": "sha256:455ab262bb74440e70d83378c5ca577a0b089c2b476cc10b8f6acfbe65737515",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/jev/engine/pyproject.toml"
+  },
+  {
+   "path": "mobius_answers.py",
+   "size": 12676,
+   "hub_etag": "gitsha1:df1412c16f6dcd323c1c1af41f100cb486870b12",
+   "address": "sha256:494d3d808f0a97b4424ccb555d9c88e6e17c788899ad5e3c4d4f6ce833563fc6",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_answers.py"
+  },
+  {
+   "path": "mobius_boxes.py",
+   "size": 12176,
+   "hub_etag": "gitsha1:4f1112f0e3f9c8cd268e3d38f543b55fdec101be",
+   "address": "sha256:69998399f46b74bf2c4e54133b414a757c802ba0db4c2aff5b7c3e8d58eecbc5",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_boxes.py"
+  },
+  {
+   "path": "mobius_ext_adapter.py",
+   "size": 24689,
+   "hub_etag": "gitsha1:85a30f452dbc4e20621ee99e46cdb23629f3b1c6",
+   "address": "sha256:c108ab7c34d724cb4f0547cee934095949e7ea84e68e15434ebc7460bb628fb5",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ext_adapter.py"
+  },
+  {
+   "path": "mobius_ext_boxes.py",
+   "size": 29321,
+   "hub_etag": "gitsha1:6c9109a575ac02b79e0ef5012e2daea58fd3b134",
+   "address": "sha256:0e86f52d868afca4ad03ecbbacedecfc2fd6b56a9c98dd9c9051a0ca7801e518",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ext_boxes.py"
+  },
+  {
+   "path": "mobius_ext_encode.py",
+   "size": 9714,
+   "hub_etag": "gitsha1:820789a0e06da247db5b43e4db61c4b55a32d67a",
+   "address": "sha256:521ec8f0a4d4d06cc86ae18f2d5634722673b0e9ceeed436a125b53652ee7f7d",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ext_encode.py"
+  },
+  {
+   "path": "mobius_ext_heads.py",
+   "size": 20722,
+   "hub_etag": "gitsha1:9f3bab4fab7af0163325f43323f8bc18d98b896b",
+   "address": "sha256:786e4b784810a45b2c6f4208e679fbbfa4a40fadf610cf2e81dbec98f71eda71",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ext_heads.py"
+  },
+  {
+   "path": "mobius_ext_package.py",
+   "size": 11036,
+   "hub_etag": "gitsha1:226967a45776ab7160b6dab312d6ec3513c8e256",
+   "address": "sha256:5017c362c56bbe612eb983f5f1ef4cdf980e2196625e31e305ccf9ca15e5afa9",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ext_package.py"
+  },
+  {
+   "path": "mobius_ext_score.py",
+   "size": 40637,
+   "hub_etag": "gitsha1:f5ed488cbec034e414aa745af34a3a4f0d8ea3a6",
+   "address": "sha256:0ddfbc6db6a048719ff39dd09204b147e3b4787ea619633ef876ba40035d5925",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ext_score.py"
+  },
+  {
+   "path": "mobius_ext_serve.py",
+   "size": 11075,
+   "hub_etag": "gitsha1:e309ae44b1ee34f5aafd062ee42d22966cbeed1f",
+   "address": "sha256:d1d86be72da31ad14137a9fde2dbc30ae1aabfbbff546fbf776a1213621a42f2",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ext_serve.py"
+  },
+  {
+   "path": "mobius_ext_spandecode.py",
+   "size": 10647,
+   "hub_etag": "gitsha1:5dd0dd48c608c925c954b7ca7a27d406f2996dbc",
+   "address": "sha256:2b6ccd5e2bb56c45e62ae192de1e59b57edeb52066517180f52ca13c45390bc4",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ext_spandecode.py"
+  },
+  {
+   "path": "mobius_ext_valuedecode.py",
+   "size": 6251,
+   "hub_etag": "gitsha1:d171706df2fc12091982abcf3d7fee7d64801ccd",
+   "address": "sha256:eef3bc546af8b9b96b7014ac465332e33e15d1b183e93e84f81ffdf0c95df2e5",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ext_valuedecode.py"
+  },
+  {
+   "path": "mobius_media.py",
+   "size": 57162,
+   "hub_etag": "gitsha1:b1a64a2d298780037023b334cd532cbdae28d44a",
+   "address": "sha256:d8a3f954bff3beb28fa38e26a56e469a4a5b33858a0e8937427bbb6260518126",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_media.py"
+  },
+  {
+   "path": "mobius_mg_vision.py",
+   "size": 14780,
+   "hub_etag": "gitsha1:015c8e1fa2c7f2db30ca5cae76e2005ddabab1ee",
+   "address": "sha256:8a678f4e5ead382acd1bfcdec07d0195d6de226366d495bd49f14729a0275d2a",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_mg_vision.py"
+  },
+  {
+   "path": "mobius_model.py",
+   "size": 21890,
+   "hub_etag": "gitsha1:ac004b70b64a73760e616ea0d202c22c3c72844e",
+   "address": "sha256:94abbabb450898dc2e76304861c857a06c52a347feec4547d4e6d6a967a05eba",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_model.py"
+  },
+  {
+   "path": "mobius_ordinal.py",
+   "size": 3533,
+   "hub_etag": "gitsha1:9609dfbe98de002bc758c384956d250113f5b3ca",
+   "address": "sha256:7bbfa86936d7e93b1ff6317d2b3b065cf4c7e60c8295b04dbcf57a3ec0ad58be",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_ordinal.py"
+  },
+  {
+   "path": "mobius_prompt.py",
+   "size": 15017,
+   "hub_etag": "gitsha1:088c739c9fab966243bfa40cc4c647e76f3ec011",
+   "address": "sha256:8650f96932b2f10c7510a7bca8f854081befda27c3d225baafb7f754194b9ab4",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_prompt.py"
+  },
+  {
+   "path": "mobius_quant.py",
+   "size": 7036,
+   "hub_etag": "gitsha1:b211c4140b7b9cc556747eb6a51f7f2230a3ef40",
+   "address": "sha256:a8edb4dbc7809cd603430942d2459db30ff8b034a6afb8e21fc7198e96f3a0d1",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_quant.py"
+  },
+  {
+   "path": "mobius_readout.py",
+   "size": 4555,
+   "hub_etag": "gitsha1:8634d0b2a5d4be95cac0af09eff6c1506cb48b4a",
+   "address": "sha256:7f8d7d36f51d6367ba64b885bdeaeed526332cd2fffb1f4d342b523bd16ddf9f",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_readout.py"
+  },
+  {
+   "path": "mobius_requests.py",
+   "size": 10477,
+   "hub_etag": "gitsha1:863eb97827170ec45ed762488881bde5b15a870c",
+   "address": "sha256:c953bc6cce7ced7ef6c2322b6e8dc0ace543d766e73c80759d138812f07b2923",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_requests.py"
+  },
+  {
+   "path": "mobius_spans.py",
+   "size": 6043,
+   "hub_etag": "gitsha1:f5fa36d321837951486470db840dc05be4dd717c",
+   "address": "sha256:f93d02e8a28aaa5d35ee03af6fe22bd33563b6140fc72b87e84d34e3a76d45ec",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_spans.py"
+  },
+  {
+   "path": "mobius_stateonce.py",
+   "size": 60412,
+   "hub_etag": "gitsha1:c1648887a8a33c3445bd3a95f32c592718cfd12d",
+   "address": "sha256:d999139e7b877680a4024f9d3c9766b5cc9a2b0eefb2ebe1b4cd742f452a0f62",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_stateonce.py"
+  },
+  {
+   "path": "mobius_values.py",
+   "size": 17037,
+   "hub_etag": "gitsha1:643516dcc200ed06276a6e16b34ec78c0b3de7b9",
+   "address": "sha256:35a5cb934ce6713d7f3bdbc611813fce487466aad0a6da47c0669d4aa4c2be3d",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/mobius_values.py"
+  },
+  {
+   "path": "model-00001-of-00013.safetensors",
+   "size": 4189195344,
+   "address": "sha256:8817896ebd8a0fce022612cdc664ddb076857b06630bd79f37cc3fb034f3ad7d",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00001-of-00013.safetensors"
+  },
+  {
+   "path": "model-00002-of-00013.safetensors",
+   "size": 4249876632,
+   "address": "sha256:b5e0eb14463be739e4a105a561005c1b4167bf266cab325bccc2276ec68dc740",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00002-of-00013.safetensors"
+  },
+  {
+   "path": "model-00003-of-00013.safetensors",
+   "size": 4195323640,
+   "address": "sha256:cc98b71c2c5dea172af559ae963676b95bcf9c91be01ae04f162d84be79a960a",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00003-of-00013.safetensors"
+  },
+  {
+   "path": "model-00004-of-00013.safetensors",
+   "size": 4137376112,
+   "address": "sha256:76d4f028189dbbf535705653fe6970ed045cb7ad4e278f5dfce908cb43944491",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00004-of-00013.safetensors"
+  },
+  {
+   "path": "model-00005-of-00013.safetensors",
+   "size": 4249876640,
+   "address": "sha256:b358b1764a24cdc7b4e959672948a7342a496551246e2443ba3c0d9f1ac7cccd",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00005-of-00013.safetensors"
+  },
+  {
+   "path": "model-00006-of-00013.safetensors",
+   "size": 4195323640,
+   "address": "sha256:129a1be5d16bcac541408ae33a7e707979a2e10dfbf4fbb2a67ecc54a1c4a9d8",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00006-of-00013.safetensors"
+  },
+  {
+   "path": "model-00007-of-00013.safetensors",
+   "size": 4137376112,
+   "address": "sha256:f8459cc4198bd841ab60dde494fce849b697e970bfb9e4e9418f1271ee2d72cc",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00007-of-00013.safetensors"
+  },
+  {
+   "path": "model-00008-of-00013.safetensors",
+   "size": 4249876640,
+   "address": "sha256:ce64c5fab16027c3b875d0d9e667a0ccab48ab6a2715b90c3e1a97065c27a3d4",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00008-of-00013.safetensors"
+  },
+  {
+   "path": "model-00009-of-00013.safetensors",
+   "size": 4195323632,
+   "address": "sha256:c870ba790da0f6159b88e34199d8bad2a3272704dfb51e6dd149e9c3ecf7a966",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00009-of-00013.safetensors"
+  },
+  {
+   "path": "model-00010-of-00013.safetensors",
+   "size": 4137376120,
+   "address": "sha256:381e5a210783c0ecfcb3209fe12b319fdaa46b634f3f8dec10595a22560296d9",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00010-of-00013.safetensors"
+  },
+  {
+   "path": "model-00011-of-00013.safetensors",
+   "size": 4249876640,
+   "address": "sha256:f1c010b4066f4b54855aaa480d9d2ad8c84176a355501f21695560ddff905900",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00011-of-00013.safetensors"
+  },
+  {
+   "path": "model-00012-of-00013.safetensors",
+   "size": 4195323616,
+   "address": "sha256:0286261e61046de7f39ac8f82cafea1d3773678d89ca7097da7f4a8fcec663dd",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00012-of-00013.safetensors"
+  },
+  {
+   "path": "model-00013-of-00013.safetensors",
+   "size": 2637857280,
+   "address": "sha256:36f3e6c9a6228647023d678d448934c048fdf582cfb9e86aed1d0029023497cb",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model-00013-of-00013.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 60915,
+   "hub_etag": "gitsha1:e21f11482d71d701f69688616727b66d8db78bb0",
+   "address": "sha256:754765ab0680602da38d17754aab345ff224cafead67649e0c6fa84515e47dea",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/model.safetensors.index.json"
+  },
+  {
+   "path": "modeling_mobius.py",
+   "size": 26561,
+   "hub_etag": "gitsha1:119dd2a9752422ba0c2b2506194617cdd7b07103",
+   "address": "sha256:526394d6bb0d52ed42a2633fa735b44a14411967184a3793c53bf7409cb13155",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/modeling_mobius.py"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/processor_config.json"
+  },
+  {
+   "path": "readout.safetensors",
+   "size": 6789232,
+   "address": "sha256:6886fe0d9dcf4e61339f379167dd65e0265c1d1875a801f58b1029bfd57b781f",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/readout.safetensors"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/tokenizer_config.json"
+  },
+  {
+   "path": "vision/VISION.json",
+   "size": 421,
+   "hub_etag": "gitsha1:85dc06a74485e5f4975285c7be3e868f663af344",
+   "address": "sha256:4123f221bf7f71aa82a655aed1e86e370a459aecb9fd79357154d0c50de16553",
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/vision/VISION.json"
+  },
+  {
+   "path": "vision/model.safetensors",
+   "size": 3843787312,
+   "address": "sha256:671af399974d8ccf9d8c5cc195c161d3e2a2ff50df1258b1cb945a9be9e5773e",
+   "weights": true,
+   "url": "https://huggingface.co/vllm-sr/mobius-1/resolve/e8a96166e1260f4b3fde02396505a7c369d44ea6/vision/model.safetensors"
+  }
+ ]
+}

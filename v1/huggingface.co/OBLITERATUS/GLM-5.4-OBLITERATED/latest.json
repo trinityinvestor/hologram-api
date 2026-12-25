@@ -1,0 +1,2052 @@
+{
+ "name": "OBLITERATUS/GLM-5.4-OBLITERATED",
+ "substrate": "huggingface.co",
+ "revision": "1ef62ace375944972320b16c8e66642a2b4bdaf9",
+ "manifest": "blake3:68aab781b483025bbc4c8a144f84ae04a780c2f04d8b2e7298d4a6e4b3b20d2b",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1635,
+   "hub_etag": "gitsha1:aa7aacd0134a92c3c1943fdecc75cd8b7420cce6",
+   "address": "sha256:d1a8f4a1d2e3787c5956393d9306365ebefe1912cb76828870682b1ab16f5c27",
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 4261,
+   "hub_etag": "gitsha1:1e173ad3205fd03d9509696d49ce4b2cdefd6ecd",
+   "address": "sha256:12802fe4b47b1bf247a923efa228ae1ccff067430685800e29c5690aa0eb8c04",
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 4574,
+   "hub_etag": "gitsha1:4ff028a22408c595c85c63470003821e5af11833",
+   "address": "sha256:359f510dd57771ff06db1e6c4361f62c0f6b3f6af4faf4bb58b510aa1aa6a1d4",
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/README.md"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 10830,
+   "hub_etag": "gitsha1:14180451f166c1dab87081d8c3ee2a347f9d9d81",
+   "address": "sha256:2614a3c896d53e265f564c23701173c0049f985dacfbae79fc4bcd9f5ba083f4",
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 56725,
+   "hub_etag": "gitsha1:acf894efdb8154568d2c7be35f44319bf1a36e3a",
+   "address": "sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f",
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 194,
+   "hub_etag": "gitsha1:09b8932924395be7159b0cb09d492a69a7d71999",
+   "address": "sha256:468d718c21110cdf463d33ce655ac276774d7ad53b81bd15e73605f6917c0378",
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/generation_config.json"
+  },
+  {
+   "path": "model-00001-of-00282.safetensors",
+   "size": 4599024252,
+   "address": "sha256:40d178acf4ca7da4f2d360701af9412ed574cbbeb2d50c89928eeaccf84ee889",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00001-of-00282.safetensors"
+  },
+  {
+   "path": "model-00002-of-00282.safetensors",
+   "size": 2759663768,
+   "address": "sha256:69a7dacac0d1d15cd22b9bd88f2208a55d3f9306e872ae9d580def94ca4aee42",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00002-of-00282.safetensors"
+  },
+  {
+   "path": "model-00003-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:d9a734156bf34c388e30e7423cf3209dac36441e8b638375a2dea85f2685d7a0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00003-of-00282.safetensors"
+  },
+  {
+   "path": "model-00004-of-00282.safetensors",
+   "size": 2763977136,
+   "address": "sha256:891c4b7d5362c0c9cd3b9d9887db7fa46d7000364f5480f9edc37b2064987d7a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00004-of-00282.safetensors"
+  },
+  {
+   "path": "model-00005-of-00282.safetensors",
+   "size": 2765518784,
+   "address": "sha256:afbb569eabc49a97f43d38145413bebb25db2004a1cab3dbcb85bcc7a988a180",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00005-of-00282.safetensors"
+  },
+  {
+   "path": "model-00006-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:839fed4bbb0dc17b7a5f0c5fa393fbc2646ab803dcd95d8ea7741418eb9cedd0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00006-of-00282.safetensors"
+  },
+  {
+   "path": "model-00007-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:58287f9734bfe72490151c2e9b3e58fd94e59b6fbb28f183f0853613200e89b4",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00007-of-00282.safetensors"
+  },
+  {
+   "path": "model-00008-of-00282.safetensors",
+   "size": 2763977000,
+   "address": "sha256:b35df6182f77f3831a7dd96ddc1566abad389edce38642b2992fb75193aa91e7",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00008-of-00282.safetensors"
+  },
+  {
+   "path": "model-00009-of-00282.safetensors",
+   "size": 2768638904,
+   "address": "sha256:3feae3820f890f4a6ca66a32e8e3eb7b26ccf37075a7779d8ae3a44e632f57a1",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00009-of-00282.safetensors"
+  },
+  {
+   "path": "model-00010-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:135df7565a6465f2caa8deb689efca6519272f2d14d60dc4638fa787b6f6471d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00010-of-00282.safetensors"
+  },
+  {
+   "path": "model-00011-of-00282.safetensors",
+   "size": 2763977288,
+   "address": "sha256:4ee044064e675ac29657d79e567eca5ce812de8c4d26940eff30a56820ec1d19",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00011-of-00282.safetensors"
+  },
+  {
+   "path": "model-00012-of-00282.safetensors",
+   "size": 2767137520,
+   "address": "sha256:69301c39af2571383edaa72c1884ed754345cb68146b31a0eec22a7720070c3c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00012-of-00282.safetensors"
+  },
+  {
+   "path": "model-00013-of-00282.safetensors",
+   "size": 2765478448,
+   "address": "sha256:7e93d7b9d4b9b5f1980a9e46dbd5e443a2a062eea84630c52b793a4bea837cb5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00013-of-00282.safetensors"
+  },
+  {
+   "path": "model-00014-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:6e5b1e7127d5897b16f0074b66812d19d8610dd0aa5c7bcb19c56557867680af",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00014-of-00282.safetensors"
+  },
+  {
+   "path": "model-00015-of-00282.safetensors",
+   "size": 2763977152,
+   "address": "sha256:a201701875b4fa7b7b477248a9f45a4d35cf10d287926b78bd7bc312ec79cc4f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00015-of-00282.safetensors"
+  },
+  {
+   "path": "model-00016-of-00282.safetensors",
+   "size": 2768638728,
+   "address": "sha256:cafe4e87f9c88c62c94d8fe97c365bf6ff73b00a4058d9b301613c48047e46d8",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00016-of-00282.safetensors"
+  },
+  {
+   "path": "model-00017-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:da9683b0c71a8a4bc8bf6f8edac1a7a2a9bec40db8f070e1406bb600b16238e2",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00017-of-00282.safetensors"
+  },
+  {
+   "path": "model-00018-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:479fed2b1d918ad4430e36ae3d9848af022ead95cb69cac63d57f3f97ec57acd",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00018-of-00282.safetensors"
+  },
+  {
+   "path": "model-00019-of-00282.safetensors",
+   "size": 2763977016,
+   "address": "sha256:c69944c7e9d8d2b736e9c3b7aff6ec797f37f7d16743ddbd22582704e701d499",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00019-of-00282.safetensors"
+  },
+  {
+   "path": "model-00020-of-00282.safetensors",
+   "size": 2765518896,
+   "address": "sha256:f35e0e8185144184c28cd1cdae451d5b2c598e5f0d46a7342b2242fe4d6bbce4",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00020-of-00282.safetensors"
+  },
+  {
+   "path": "model-00021-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:c41e6940e37138c0b0a3dd132609cdb6bd0ae17722684ddf8be7727723add6af",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00021-of-00282.safetensors"
+  },
+  {
+   "path": "model-00022-of-00282.safetensors",
+   "size": 2763977296,
+   "address": "sha256:5a879f38ab2e3045bb45c5f3ecc4ba074e5e18f3881f56dfe625bdfe907d7442",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00022-of-00282.safetensors"
+  },
+  {
+   "path": "model-00023-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:e77612dd3d72de412aa7106778ce51c2d0e368ac436448442e1a04cc2169e516",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00023-of-00282.safetensors"
+  },
+  {
+   "path": "model-00024-of-00282.safetensors",
+   "size": 2768639016,
+   "address": "sha256:77bb4912767c0fdb95dcbe1db4e8721b704f3694ed785b287ec229060b927e07",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00024-of-00282.safetensors"
+  },
+  {
+   "path": "model-00025-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:0c8eb12f5dc5f0006c77791f09a953c339e9aa498046a4264359ec813d28173b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00025-of-00282.safetensors"
+  },
+  {
+   "path": "model-00026-of-00282.safetensors",
+   "size": 2763977168,
+   "address": "sha256:a6af453e8acd8b9ccd9a382864eae1990efa910c8ea1567e9d27eba4c5fe5761",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00026-of-00282.safetensors"
+  },
+  {
+   "path": "model-00027-of-00282.safetensors",
+   "size": 2768638712,
+   "address": "sha256:8013cda79fe5092dd87bdfbdc855d6b342c4d1f527c5e052da9836a11caa657d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00027-of-00282.safetensors"
+  },
+  {
+   "path": "model-00028-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:fa5df8995b32070c10da1b6ef61b9d86d918355a7e3c2e48978756470fb24dd1",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00028-of-00282.safetensors"
+  },
+  {
+   "path": "model-00029-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:4d2149437a84b5262c0f831fc88cbd699fdc043f4354815c49338326f2b5a092",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00029-of-00282.safetensors"
+  },
+  {
+   "path": "model-00030-of-00282.safetensors",
+   "size": 2763977032,
+   "address": "sha256:da716830a0e4ca424ee3950f2ff3d9504d90d2dc9ef9db7b1cebadf60c727172",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00030-of-00282.safetensors"
+  },
+  {
+   "path": "model-00031-of-00282.safetensors",
+   "size": 2768638848,
+   "address": "sha256:ce17f9af2661901a957a4fee83ca9d553b2bc2e6feb682d9b29978064bc769ef",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00031-of-00282.safetensors"
+  },
+  {
+   "path": "model-00032-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:0ae11b7b0b85f58cb7ad064647c4d3d94fdd6970f338434ced0c2e6707b5f38f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00032-of-00282.safetensors"
+  },
+  {
+   "path": "model-00033-of-00282.safetensors",
+   "size": 2763977312,
+   "address": "sha256:0b0c31a08d6af36e2c4e8368b8211fec81dbaf2ab4c8a46639bf00d2e44dff9e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00033-of-00282.safetensors"
+  },
+  {
+   "path": "model-00034-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:df404e5e6f03383738f77a3b82144fc9ab108040d3de4511e0d1271ec83e2081",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00034-of-00282.safetensors"
+  },
+  {
+   "path": "model-00035-of-00282.safetensors",
+   "size": 2765519024,
+   "address": "sha256:579b7c54d877b5267398ab143d55035ef10a3642d0197b3e833e2fdceb19dd5f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00035-of-00282.safetensors"
+  },
+  {
+   "path": "model-00036-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:042efda3cd522f26204bae70359a60cf5a7ac920ce05006853cf740f2d074801",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00036-of-00282.safetensors"
+  },
+  {
+   "path": "model-00037-of-00282.safetensors",
+   "size": 2763977192,
+   "address": "sha256:39295da92e6bd86b41a977c42a7b806d5ecc6d018088c1146f6b0cdad50458cd",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00037-of-00282.safetensors"
+  },
+  {
+   "path": "model-00038-of-00282.safetensors",
+   "size": 2767028936,
+   "address": "sha256:5a13c8ed32b54b28a2e01f8d131cd7f651b1cb07f57b337b269ec054dcda1e49",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00038-of-00282.safetensors"
+  },
+  {
+   "path": "model-00039-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:16da15ce4364a7ec7a1e894716a756ca668af5d64938f3b0882d483d34d2b969",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00039-of-00282.safetensors"
+  },
+  {
+   "path": "model-00040-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:c2cc05f99acaeb25ae616ad6073ed04a9e78fac8072705a3deca0924f3be23bf",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00040-of-00282.safetensors"
+  },
+  {
+   "path": "model-00041-of-00282.safetensors",
+   "size": 2763977120,
+   "address": "sha256:e6cb05955c37cfbd606d994fd5d876779a2ec01d01f4a2f9aa69c269be500d75",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00041-of-00282.safetensors"
+  },
+  {
+   "path": "model-00042-of-00282.safetensors",
+   "size": 2768638768,
+   "address": "sha256:60d1f325f45c6ee3e0aa7bced20447d30ec8da2d55fee1939e05b5662a0698f3",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00042-of-00282.safetensors"
+  },
+  {
+   "path": "model-00043-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:41bc80a64d4a1ccc0ce0d2151cd543bf2934ccb3ab8fad1aacdd73bfde951010",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00043-of-00282.safetensors"
+  },
+  {
+   "path": "model-00044-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:a762d05a69cca531841440a8e6d6396f5dc1624a20aa3a3e8d38c731ca77a37d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00044-of-00282.safetensors"
+  },
+  {
+   "path": "model-00045-of-00282.safetensors",
+   "size": 2763976984,
+   "address": "sha256:c50930988d9c8912101d228f55b8c146088da29baf3e0db2f6efb6b2c7355cbb",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00045-of-00282.safetensors"
+  },
+  {
+   "path": "model-00046-of-00282.safetensors",
+   "size": 2768638920,
+   "address": "sha256:64d9d0b6e6201b71a575af9027c9f660a980f6b8375503e97a1dd1d2a0765301",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00046-of-00282.safetensors"
+  },
+  {
+   "path": "model-00047-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:6d679cb8c2086a8bef0cf6230e0f2e815d843128546c12b41522f28777f7cae7",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00047-of-00282.safetensors"
+  },
+  {
+   "path": "model-00048-of-00282.safetensors",
+   "size": 2763977280,
+   "address": "sha256:074a2af415629f17840156427e22c26dfdc5342265fa63a1b0ae451312e7b94b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00048-of-00282.safetensors"
+  },
+  {
+   "path": "model-00049-of-00282.safetensors",
+   "size": 2704947976,
+   "address": "sha256:2f449e54abfd3a3b59eea6a3faf566b97ce8452cc832cfa75b53e4d8c30cfc16",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00049-of-00282.safetensors"
+  },
+  {
+   "path": "model-00050-of-00282.safetensors",
+   "size": 2759665944,
+   "address": "sha256:29d0c2557efcf37d37bb147b0fe77eeeb5bb22c5db1cbada7d47b017258a7a1c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00050-of-00282.safetensors"
+  },
+  {
+   "path": "model-00051-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:d4786df235fa73333032e4269335ed3b9e8f867fcd56ca740bd82fbdb0a4dd79",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00051-of-00282.safetensors"
+  },
+  {
+   "path": "model-00052-of-00282.safetensors",
+   "size": 2763977152,
+   "address": "sha256:4659464cf8d1297846b12e41dede1f5b961ebd6b0521de4880aad60f7074b35d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00052-of-00282.safetensors"
+  },
+  {
+   "path": "model-00053-of-00282.safetensors",
+   "size": 2768638736,
+   "address": "sha256:090bd1d10f013fe8c5caf68b9dacf1515287ac7c61adb309f891ef5bf478c1dc",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00053-of-00282.safetensors"
+  },
+  {
+   "path": "model-00054-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:31c767371404c4bf857bf289913e623f0ec02a1de44a1bb16fc782833de2a103",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00054-of-00282.safetensors"
+  },
+  {
+   "path": "model-00055-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:bf2c30fa6ed3dce378d9df1c24f6eadab5c15da9fe7968c6d9146c92349c6e22",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00055-of-00282.safetensors"
+  },
+  {
+   "path": "model-00056-of-00282.safetensors",
+   "size": 2763977016,
+   "address": "sha256:e0de2b80b0e3ead59e46dbba5c30faf7390766056e4da54135d9c8905d8f17b4",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00056-of-00282.safetensors"
+  },
+  {
+   "path": "model-00057-of-00282.safetensors",
+   "size": 2768638872,
+   "address": "sha256:1c936feee7008740482ca3f7d94b164632a043d30a4e09bd91d1b2819c6efa05",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00057-of-00282.safetensors"
+  },
+  {
+   "path": "model-00058-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:9f97986df367745c804364ec6ed9e5086b422eee4c3ea7bc22c1b677be41b754",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00058-of-00282.safetensors"
+  },
+  {
+   "path": "model-00059-of-00282.safetensors",
+   "size": 2763977296,
+   "address": "sha256:c75dcdb5c1a407cb4add971fbe17addf6dae342484769d779da3309df1b476c7",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00059-of-00282.safetensors"
+  },
+  {
+   "path": "model-00060-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:ea9937a88510463c806dee13998776a9525e80cef8a473744d5bace42b0665fb",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00060-of-00282.safetensors"
+  },
+  {
+   "path": "model-00061-of-00282.safetensors",
+   "size": 2768639024,
+   "address": "sha256:51bf2dad795ab5c17667250d4697a770b213ecda860fd96e5c243ba016b7cc9f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00061-of-00282.safetensors"
+  },
+  {
+   "path": "model-00062-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:38edc4afa3046aebaeb496bbdd1bea51a5088f85a8e76d6d2c0c7a1006e33ca9",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00062-of-00282.safetensors"
+  },
+  {
+   "path": "model-00063-of-00282.safetensors",
+   "size": 2763977168,
+   "address": "sha256:18ada2341d73c36ea09612320aba93821a60d230b1815b3a52ba612aa3b95c2e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00063-of-00282.safetensors"
+  },
+  {
+   "path": "model-00064-of-00282.safetensors",
+   "size": 2765518744,
+   "address": "sha256:00fe961b8bd7668cd330ae11ebc607cee4bb7ab9b63e54f20ddb8fe2ed0fae3f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00064-of-00282.safetensors"
+  },
+  {
+   "path": "model-00065-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:7be2bcaded3eb1501481a944c879b94c7b9bc49d772fae6e638193078e396148",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00065-of-00282.safetensors"
+  },
+  {
+   "path": "model-00066-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:a4069b15aac8b4304b26b9454ca10af5fd1f8bf6ba3dab003d811b65b426dec4",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00066-of-00282.safetensors"
+  },
+  {
+   "path": "model-00067-of-00282.safetensors",
+   "size": 2763977032,
+   "address": "sha256:f98fd36d7402a23dce416dde914ea9c9a4ff2bcaff8a1ca834e0c4cef534250b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00067-of-00282.safetensors"
+  },
+  {
+   "path": "model-00068-of-00282.safetensors",
+   "size": 2768638848,
+   "address": "sha256:54ee76ce4b340914cdd556f98235a08b77258f038caa349c9df61766c9bc71e8",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00068-of-00282.safetensors"
+  },
+  {
+   "path": "model-00069-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:581c0846b3fd4ede10248cee0106b2b3d3599006b2f83b1e15a81d23d3eac2c2",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00069-of-00282.safetensors"
+  },
+  {
+   "path": "model-00070-of-00282.safetensors",
+   "size": 2763977312,
+   "address": "sha256:dbd53fb6321f0f656d21689c24b52fb8a9b0a09a80984d6bfa4955b67095ccf0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00070-of-00282.safetensors"
+  },
+  {
+   "path": "model-00071-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:a6384de84b02d99d4f9f2472f289a4136582e7ab7d13e926847ba5463b31eb04",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00071-of-00282.safetensors"
+  },
+  {
+   "path": "model-00072-of-00282.safetensors",
+   "size": 2768639000,
+   "address": "sha256:1539cf4c3a8b8222cad4cc3b7638ba1acbe0fd62a6541656225155596a6bba2d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00072-of-00282.safetensors"
+  },
+  {
+   "path": "model-00073-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:5a5d77631bbce70facf24352fc98783c22241086d88e25ef084fe157279b0316",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00073-of-00282.safetensors"
+  },
+  {
+   "path": "model-00074-of-00282.safetensors",
+   "size": 2763977184,
+   "address": "sha256:80357f299f767a930dd2f5e8dda34e2ca48a7d87cbee3cad5dd9c16b3d5b4cfc",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00074-of-00282.safetensors"
+  },
+  {
+   "path": "model-00075-of-00282.safetensors",
+   "size": 2768638624,
+   "address": "sha256:6c2c6204a7bc9f86fafe9fced65dcc868908d0c1134292c34b060f636e28e927",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00075-of-00282.safetensors"
+  },
+  {
+   "path": "model-00076-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:12100e844c0b3e7fc1928457af63fe4ee0038225a0693f99444feb199363269a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00076-of-00282.safetensors"
+  },
+  {
+   "path": "model-00077-of-00282.safetensors",
+   "size": 2763976920,
+   "address": "sha256:af0e33f274ba87bcfe3d68347ec7abf4d4a7d4b4d407dceb3992ccc7ab1b60e4",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00077-of-00282.safetensors"
+  },
+  {
+   "path": "model-00078-of-00282.safetensors",
+   "size": 2763976624,
+   "address": "sha256:59b6ab6f103739b0cd45144414cbc17ee5b2abc21b0dafc4d16e963a36d8b374",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00078-of-00282.safetensors"
+  },
+  {
+   "path": "model-00079-of-00282.safetensors",
+   "size": 2768638632,
+   "address": "sha256:0cef2126822f3d92f94cb83444f4255a081dfc6dfb755794fcad5c8cef6dfffe",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00079-of-00282.safetensors"
+  },
+  {
+   "path": "model-00080-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:93a93257e62aa6876bf33e75e37280497d9efe761eeddc8dfab0fe6e153fc4ad",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00080-of-00282.safetensors"
+  },
+  {
+   "path": "model-00081-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:2209c90c29e1320ececd81123b55a76f1e7b44c5a3a32430410a708fa03b352a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00081-of-00282.safetensors"
+  },
+  {
+   "path": "model-00082-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:c4839323b74e69eb2250091ce3372f07b46d9ecd02af0c5b9619bfa314901028",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00082-of-00282.safetensors"
+  },
+  {
+   "path": "model-00083-of-00282.safetensors",
+   "size": 2765519016,
+   "address": "sha256:9b030f04bf63997e457db7d1e81eebf9cbbeb7293447080e7de8be568a3485cf",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00083-of-00282.safetensors"
+  },
+  {
+   "path": "model-00084-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:a9838e4ff934198c628cb5226707bed63fe2e4149e0a1b7334fd941095cc31c3",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00084-of-00282.safetensors"
+  },
+  {
+   "path": "model-00085-of-00282.safetensors",
+   "size": 2763977208,
+   "address": "sha256:df6ef6e154845a5882f78a8a79c89b064741b2fb723603fe3b487994d5f2fd0c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00085-of-00282.safetensors"
+  },
+  {
+   "path": "model-00086-of-00282.safetensors",
+   "size": 2768638672,
+   "address": "sha256:e6fe2352599b592fea498a20ea363a19007dc188561b0dda90ccbddd5fbd3bdc",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00086-of-00282.safetensors"
+  },
+  {
+   "path": "model-00087-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:bfdb99d1145dd79801ecf21b0e5cb19dbc9a6eb7c7bfb06b7bde05fd2abf32b2",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00087-of-00282.safetensors"
+  },
+  {
+   "path": "model-00088-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:bd09e25beec40b2776cf8f195c9231843f5605efe1c876d800fb685399591136",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00088-of-00282.safetensors"
+  },
+  {
+   "path": "model-00089-of-00282.safetensors",
+   "size": 2763977072,
+   "address": "sha256:cf877aa53b88bcbff6828756d30a517152b9ace008c516bab78c5016b37baff3",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00089-of-00282.safetensors"
+  },
+  {
+   "path": "model-00090-of-00282.safetensors",
+   "size": 2768638816,
+   "address": "sha256:4a65d0dec79a6a33071b5948a0ed22c0f95bb12cc01f58723882eac871624167",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00090-of-00282.safetensors"
+  },
+  {
+   "path": "model-00091-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:dcfeb378b9dc03c8ccbdf1abe2168cc9d942a40a20c5cc327e36a1f391080f5b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00091-of-00282.safetensors"
+  },
+  {
+   "path": "model-00092-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:2dfb6a1839c8463e4d9dc5f130b746d490c5f40415f932a02f1a9af108e571f0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00092-of-00282.safetensors"
+  },
+  {
+   "path": "model-00093-of-00282.safetensors",
+   "size": 2763976936,
+   "address": "sha256:1f5981c949ecb3c50ddcb3b685789bd231848e41f85452075e0f4c8cc29da22d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00093-of-00282.safetensors"
+  },
+  {
+   "path": "model-00094-of-00282.safetensors",
+   "size": 2768638960,
+   "address": "sha256:b5e503cd51399512243ce8b28600c47f5b8a41fddf10615ea6c1a40be9624b64",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00094-of-00282.safetensors"
+  },
+  {
+   "path": "model-00095-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:9891a9f90e1a2fcb2d9e55cdfcb5af8a6208f8f4b300bc2a25c5126d551b387b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00095-of-00282.safetensors"
+  },
+  {
+   "path": "model-00096-of-00282.safetensors",
+   "size": 2763977232,
+   "address": "sha256:4fd19ab16f0f857a470f20921a93c0d007596ea7f3c25c6d4a969d5e1456275f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00096-of-00282.safetensors"
+  },
+  {
+   "path": "model-00097-of-00282.safetensors",
+   "size": 2765518688,
+   "address": "sha256:0f571fdab21c59ea5cdca829ff5829498377d8038fb1e1a26efda36cfa292141",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00097-of-00282.safetensors"
+  },
+  {
+   "path": "model-00098-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:7b9eca641c4481fd36d93604327acc7d0a09ecb07d48c81ec7b8b5453ceae9d6",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00098-of-00282.safetensors"
+  },
+  {
+   "path": "model-00099-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:c5c1bcba57a0cf5ad7fb5e8b4c743ca4f2fdc6baf6ff1bf6d2a519541115b3c5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00099-of-00282.safetensors"
+  },
+  {
+   "path": "model-00100-of-00282.safetensors",
+   "size": 2763977096,
+   "address": "sha256:42600b4eea1a7ea459fe128f9df744f6a128dcb1b47d4ff699b6aa23d5697d47",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00100-of-00282.safetensors"
+  },
+  {
+   "path": "model-00101-of-00282.safetensors",
+   "size": 2768638792,
+   "address": "sha256:bfd20cec1640a81f9e854c777d75458cd101ffb119579f9a2e0fc95a0b2fed2b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00101-of-00282.safetensors"
+  },
+  {
+   "path": "model-00102-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:a9c9fefbbb6f185db9deac114a8cbc1d77ef0c78b89142ec71ee88cbcc42aa0f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00102-of-00282.safetensors"
+  },
+  {
+   "path": "model-00103-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:64436f6f93e3cef353064b9174d32369ed0fa18fba88ae4aa2df0d93adc13311",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00103-of-00282.safetensors"
+  },
+  {
+   "path": "model-00104-of-00282.safetensors",
+   "size": 2763976960,
+   "address": "sha256:a3dc6888f53238a65a90b9e11503cd651220bd045a16590a2eaf3466666a42d7",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00104-of-00282.safetensors"
+  },
+  {
+   "path": "model-00105-of-00282.safetensors",
+   "size": 2768638944,
+   "address": "sha256:df841f978ae5adfe031bacbc5a55fc3850fb546f15c7c4fdc9c52404a005eab6",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00105-of-00282.safetensors"
+  },
+  {
+   "path": "model-00106-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:08cb63050a1f9096c911530fb5c8ecf9012b65b3981a2aa9dfbd6ae74cc577a8",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00106-of-00282.safetensors"
+  },
+  {
+   "path": "model-00107-of-00282.safetensors",
+   "size": 2763977240,
+   "address": "sha256:9300d145625b2b3430723d26fc902dc01625f90f383aeac517bd144a933b5222",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00107-of-00282.safetensors"
+  },
+  {
+   "path": "model-00108-of-00282.safetensors",
+   "size": 2768638640,
+   "address": "sha256:5b2bf53ba74b3f3c29b17882dd871ad6c8203433f938b3b68ccd597a431339c8",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00108-of-00282.safetensors"
+  },
+  {
+   "path": "model-00109-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:37216844656e50cf9606f824ffca02240728eb72ce1b66d8c301e21fe7280acb",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00109-of-00282.safetensors"
+  },
+  {
+   "path": "model-00110-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:480c99371f3aac666353498e779d4c34601728dfcf71da77cdf725349784a6c6",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00110-of-00282.safetensors"
+  },
+  {
+   "path": "model-00111-of-00282.safetensors",
+   "size": 2763977104,
+   "address": "sha256:b8e604b65664feb2467686c886b636a70361702ca2996958307950ad2cca61bb",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00111-of-00282.safetensors"
+  },
+  {
+   "path": "model-00112-of-00282.safetensors",
+   "size": 2765518800,
+   "address": "sha256:403886476fff2db30a5c4046f10c21818950c550b2d2d51cd27c4da9b7393851",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00112-of-00282.safetensors"
+  },
+  {
+   "path": "model-00113-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:ef4e6a8e833a146d5588b2efce7975fd0c1adbdbc56673529822db85473db250",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00113-of-00282.safetensors"
+  },
+  {
+   "path": "model-00114-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:3e52b080c9cfd4f7e59f0e9dd2f327628abfcad2e22e21467c6a055f22841f5e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00114-of-00282.safetensors"
+  },
+  {
+   "path": "model-00115-of-00282.safetensors",
+   "size": 2763976976,
+   "address": "sha256:9ec56d2d8288a914daaa5ba09cb95b1ec77e14681b352539b8b4607f188ef790",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00115-of-00282.safetensors"
+  },
+  {
+   "path": "model-00116-of-00282.safetensors",
+   "size": 2768638640,
+   "address": "sha256:976b6c0950abe896c04e8e048583083b7fbdc900e212b8af18e6510336b03323",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00116-of-00282.safetensors"
+  },
+  {
+   "path": "model-00117-of-00282.safetensors",
+   "size": 2763976920,
+   "address": "sha256:9478b8b0eeaaf1c261949431f4779d76b3b565f936bd83af609c6244b01ebb92",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00117-of-00282.safetensors"
+  },
+  {
+   "path": "model-00118-of-00282.safetensors",
+   "size": 2763976840,
+   "address": "sha256:e5fd6f489a17b861fc586c6a743704b338d1ccacdc2e68f3d4eecace4784a693",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00118-of-00282.safetensors"
+  },
+  {
+   "path": "model-00119-of-00282.safetensors",
+   "size": 2759975368,
+   "address": "sha256:aaf30fe41adc421f8cba180ab6919c63606ed743a772608c2be4e7351ff2dd39",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00119-of-00282.safetensors"
+  },
+  {
+   "path": "model-00120-of-00282.safetensors",
+   "size": 2759663768,
+   "address": "sha256:9373b09dc1f4a30edf10aa1a10ca64da973b97a60cc0d3f08b5bc616dd3a361b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00120-of-00282.safetensors"
+  },
+  {
+   "path": "model-00121-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:23f557ac006b51ed255fe3db5b776d8785414aab71a47aa7f5d3bc6b8c6b3f1b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00121-of-00282.safetensors"
+  },
+  {
+   "path": "model-00122-of-00282.safetensors",
+   "size": 2763977136,
+   "address": "sha256:eac7c0a8ddfeac40eccc19f88754e7d5607e99141ab6ca5ff5d8e26d5041637b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00122-of-00282.safetensors"
+  },
+  {
+   "path": "model-00123-of-00282.safetensors",
+   "size": 2768638752,
+   "address": "sha256:533ff7de2a3663897d3099e045d68b4ad7e68db2d2cfcad3353431bd1607152e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00123-of-00282.safetensors"
+  },
+  {
+   "path": "model-00124-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:6bea212d68544750f015576d8904d579f7917133d5d28a8d96461932ac321e88",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00124-of-00282.safetensors"
+  },
+  {
+   "path": "model-00125-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:76bc6b0d50a5141f6753a8da94fba99b19ff4e58b5cf212edad4f9779371ad8c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00125-of-00282.safetensors"
+  },
+  {
+   "path": "model-00126-of-00282.safetensors",
+   "size": 2763976992,
+   "address": "sha256:03d466ad83bfc81072b4e511e1798659e051d062e3bd1e843d383d97ee5a20d5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00126-of-00282.safetensors"
+  },
+  {
+   "path": "model-00127-of-00282.safetensors",
+   "size": 2768638904,
+   "address": "sha256:ceb13360e7cbedba5b0fcd2785c4409bc7ec3c667d0d4cfcfa88df47496de5ea",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00127-of-00282.safetensors"
+  },
+  {
+   "path": "model-00128-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:be051ad3b6a83dfb3682e10a1b6e5dab2725b7e0081be6c1a24930150d7d6aa5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00128-of-00282.safetensors"
+  },
+  {
+   "path": "model-00129-of-00282.safetensors",
+   "size": 2763977288,
+   "address": "sha256:5df0304ddfbab23aa1d610a8b6150561f8d90d36b1b469f4a3f41f0eeda6323b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00129-of-00282.safetensors"
+  },
+  {
+   "path": "model-00130-of-00282.safetensors",
+   "size": 2767667384,
+   "address": "sha256:fe3bb15840400393609dd83763f7be19452c073d42bb60e5b1a152dd6cd4f2bb",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00130-of-00282.safetensors"
+  },
+  {
+   "path": "model-00131-of-00282.safetensors",
+   "size": 2761828624,
+   "address": "sha256:1cea60aef0f8e3103dbf9eee48c7a4dc7ce6217ecfec54f68fce97bea7cc5115",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00131-of-00282.safetensors"
+  },
+  {
+   "path": "model-00132-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:61804421c15859ed9ce5f02a4b58804293b1d67a628bfff87527c06dde030e49",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00132-of-00282.safetensors"
+  },
+  {
+   "path": "model-00133-of-00282.safetensors",
+   "size": 2763977152,
+   "address": "sha256:0326f61e7b158a264a5c2a9997979e287dadb50da201281bb1c7a89a7f499078",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00133-of-00282.safetensors"
+  },
+  {
+   "path": "model-00134-of-00282.safetensors",
+   "size": 2768638728,
+   "address": "sha256:cbad28931263c0214c61c7b1777d2044f8872b06296ff89d0fbae63471c6b82c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00134-of-00282.safetensors"
+  },
+  {
+   "path": "model-00135-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:d5eac412e42f07cb71a3e5dfff28d1cf48896cac0172d76064dd143205b1cf28",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00135-of-00282.safetensors"
+  },
+  {
+   "path": "model-00136-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:daaaf5e74b370e4d02ae77bc67821c3107cfb07362c908fd87419270990326ce",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00136-of-00282.safetensors"
+  },
+  {
+   "path": "model-00137-of-00282.safetensors",
+   "size": 2763977016,
+   "address": "sha256:0a7b009a69c13f9483572e3ce83c1c98ef55ac2ab70689b3d077c43fab8b590e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00137-of-00282.safetensors"
+  },
+  {
+   "path": "model-00138-of-00282.safetensors",
+   "size": 2768638864,
+   "address": "sha256:8e275536fd777aef788ad2c8c0c9d92c8cf4a9ad25e16cb8c7c665cc3fb046c3",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00138-of-00282.safetensors"
+  },
+  {
+   "path": "model-00139-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:298e26c42140122ce802ab0a70b366de79c5b687b04c2239bc1a8d5ca4ecc9f5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00139-of-00282.safetensors"
+  },
+  {
+   "path": "model-00140-of-00282.safetensors",
+   "size": 2763977288,
+   "address": "sha256:928ee76edb64c67952b5ff12f7b5ad959428752b31eb514476e24ac4e33b5ff4",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00140-of-00282.safetensors"
+  },
+  {
+   "path": "model-00141-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:e44c270a240e32785b84fa6b5b59685ce53af31be1fa6bdc7b05db31ba1a935e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00141-of-00282.safetensors"
+  },
+  {
+   "path": "model-00142-of-00282.safetensors",
+   "size": 2768639024,
+   "address": "sha256:b4d29165556c16d4a3b9933a1ac43766663f83dcd9fb77f690788aaff12dda31",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00142-of-00282.safetensors"
+  },
+  {
+   "path": "model-00143-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:6ccaf6d10d3c85ef599ebaab75d21c8a66c153c9b910fb6d911d86ee62de515e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00143-of-00282.safetensors"
+  },
+  {
+   "path": "model-00144-of-00282.safetensors",
+   "size": 2763977168,
+   "address": "sha256:7bf7b842f4c775c92ac086dfae0119d606fb292e9a3964605ff38a75a9fc524c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00144-of-00282.safetensors"
+  },
+  {
+   "path": "model-00145-of-00282.safetensors",
+   "size": 2765518744,
+   "address": "sha256:ebbebd11f8b41e964ab72b4f84ba1b7c5f7ea59984fb70e8111cc93ea4c61b41",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00145-of-00282.safetensors"
+  },
+  {
+   "path": "model-00146-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:47bbd8547727fb28b301763ed84669f1acfdcaa18e6b8189365a5e4e62450cc0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00146-of-00282.safetensors"
+  },
+  {
+   "path": "model-00147-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:2a6dcdce742811cb1e166062facce2e55e0706190c8b65366998ad549e8aea02",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00147-of-00282.safetensors"
+  },
+  {
+   "path": "model-00148-of-00282.safetensors",
+   "size": 2763977032,
+   "address": "sha256:8ff40ba1ab07bed24c5a5f7f108ba1e41f871524875ff8038d34ce7baa1e6261",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00148-of-00282.safetensors"
+  },
+  {
+   "path": "model-00149-of-00282.safetensors",
+   "size": 2768638848,
+   "address": "sha256:17398640eb602147dddfeb37ea23ddf150b8b44ce148e90174e5e0de8f1e6a6d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00149-of-00282.safetensors"
+  },
+  {
+   "path": "model-00150-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:7cfdefaa6abedcda1fa3eb80266382bde2677141591952f0734a21312dbf20c0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00150-of-00282.safetensors"
+  },
+  {
+   "path": "model-00151-of-00282.safetensors",
+   "size": 2763977312,
+   "address": "sha256:bfdcc84aca5b203fe2dcf8d6f6df479145575050c1c06ba75b49df4d2b36f120",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00151-of-00282.safetensors"
+  },
+  {
+   "path": "model-00152-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:e261d241cf42722e9538c8e00aaaff1819388aa43e11989a8e10fdf9f0b57f5a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00152-of-00282.safetensors"
+  },
+  {
+   "path": "model-00153-of-00282.safetensors",
+   "size": 2768639000,
+   "address": "sha256:85a2249dabeef28ee81e09519b8fc5e36038f8558bdd17b86f6ee3329b25bb00",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00153-of-00282.safetensors"
+  },
+  {
+   "path": "model-00154-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:3cf98078827ec9bd46676e0ef29ad62df8c2665f79a7f2381c4cde6aae840969",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00154-of-00282.safetensors"
+  },
+  {
+   "path": "model-00155-of-00282.safetensors",
+   "size": 2763977184,
+   "address": "sha256:0a6b41c49d296c661e62bf9b2f995665b9a23b873ba50aa34c9f3aaa71f93101",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00155-of-00282.safetensors"
+  },
+  {
+   "path": "model-00156-of-00282.safetensors",
+   "size": 2768638624,
+   "address": "sha256:e4785f4b694c82eb9e651bdd43c21f4555a701585fe27082d1a7094785888c8e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00156-of-00282.safetensors"
+  },
+  {
+   "path": "model-00157-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:dc8520f7fabacb5ae56d839fd52ffa97f99f902dced73da58cb21086a688fdd5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00157-of-00282.safetensors"
+  },
+  {
+   "path": "model-00158-of-00282.safetensors",
+   "size": 2763976920,
+   "address": "sha256:fb025484a9e9388d71c0485b47e2385fdfaa309f9c335dc31517e38496fd4115",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00158-of-00282.safetensors"
+  },
+  {
+   "path": "model-00159-of-00282.safetensors",
+   "size": 2763976624,
+   "address": "sha256:eae16238318e7aa4ae0cf6b0345991a284999c3904f349f5556e36ab0f9cc5b7",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00159-of-00282.safetensors"
+  },
+  {
+   "path": "model-00160-of-00282.safetensors",
+   "size": 2768638632,
+   "address": "sha256:a3002e1b0f825b54cd580c0b296a4a8ea2364b9145c934da4bb30d956cbd18f3",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00160-of-00282.safetensors"
+  },
+  {
+   "path": "model-00161-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:0d8e1562ddaf475c6d683e89ef19505950bc122afc174d9e4bac6399aa2b1b0e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00161-of-00282.safetensors"
+  },
+  {
+   "path": "model-00162-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:e261521870866963fc8694a1b08ecc674bf0b10373712a889a563f725bd6f87d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00162-of-00282.safetensors"
+  },
+  {
+   "path": "model-00163-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:ed64b9e1a137c62664c5d4e9b6673e57e0544ec4245e84c771f3f53cbdca7f5a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00163-of-00282.safetensors"
+  },
+  {
+   "path": "model-00164-of-00282.safetensors",
+   "size": 2765519016,
+   "address": "sha256:5a30360cd7ee10e02f4635aa13b7e5fea446450a7667bb14572f953965610e4c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00164-of-00282.safetensors"
+  },
+  {
+   "path": "model-00165-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:0f68a9df3dc0bbab4f12bbb497a3eb25b1b2257195c3147e603a6ac3227e3f63",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00165-of-00282.safetensors"
+  },
+  {
+   "path": "model-00166-of-00282.safetensors",
+   "size": 2763977216,
+   "address": "sha256:8e673c63d6b7da4843f6c7e6ea6fa439a4408f8217323cc43a6437b481dddba0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00166-of-00282.safetensors"
+  },
+  {
+   "path": "model-00167-of-00282.safetensors",
+   "size": 2768638672,
+   "address": "sha256:64b56a84817e8ed05b59d57cb35b6e32ba5fe5bcd77dc730d67ec43f089fe16a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00167-of-00282.safetensors"
+  },
+  {
+   "path": "model-00168-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:649bcfd24f7c39b949009de47cff6b3b8a06812a50bf40339f165dd1f53dc694",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00168-of-00282.safetensors"
+  },
+  {
+   "path": "model-00169-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:19bc2d0a816b1849cc0b58b06ceefc9e3823172877db9e0e3c8c723764eef480",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00169-of-00282.safetensors"
+  },
+  {
+   "path": "model-00170-of-00282.safetensors",
+   "size": 2763977080,
+   "address": "sha256:32b83585584e4852697639922ab96a2886e757a610155a6581eefca5073911bc",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00170-of-00282.safetensors"
+  },
+  {
+   "path": "model-00171-of-00282.safetensors",
+   "size": 2768638808,
+   "address": "sha256:ee692e01b6eefb9d4e0d318649fcd40068eb0b207825a997750efbae59d0dba4",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00171-of-00282.safetensors"
+  },
+  {
+   "path": "model-00172-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:59aa03cb1901dd90484d6be9dc5f3001875fe76c32a3167c0901b1e91250cdcd",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00172-of-00282.safetensors"
+  },
+  {
+   "path": "model-00173-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:5594c4ed8a75c23f7c214b2394f553f5b48dc3497f32f5a1192b43d9a46eb45d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00173-of-00282.safetensors"
+  },
+  {
+   "path": "model-00174-of-00282.safetensors",
+   "size": 2763976944,
+   "address": "sha256:d69b0d2886726bab2e6fa79810f9de2d9299c5036b0ee87f76894974fc0bfed6",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00174-of-00282.safetensors"
+  },
+  {
+   "path": "model-00175-of-00282.safetensors",
+   "size": 2768638960,
+   "address": "sha256:090f2ef876f705a9b460e545bd968aec9b2392c6cb7d9ab8c4e58a25e5d50afb",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00175-of-00282.safetensors"
+  },
+  {
+   "path": "model-00176-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:a05fdd821b4965552948f51014883d6e3db1cc67b7b7cfccd3f7274675706cf6",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00176-of-00282.safetensors"
+  },
+  {
+   "path": "model-00177-of-00282.safetensors",
+   "size": 2763977232,
+   "address": "sha256:69db08bcfddcc47e17bf46238c56e1011d35c592742ba1334647c18abface2a9",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00177-of-00282.safetensors"
+  },
+  {
+   "path": "model-00178-of-00282.safetensors",
+   "size": 2765518688,
+   "address": "sha256:0656015454a9387dccdfbd11e96ad7ab32a34936cfe8e210686043415d6e103d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00178-of-00282.safetensors"
+  },
+  {
+   "path": "model-00179-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:e65f35f2d7dae046a2e8a5aeec90a55f6ef58b8ddad45df957593cc51e91ad44",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00179-of-00282.safetensors"
+  },
+  {
+   "path": "model-00180-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:4a6f98c2533b639d65c09073120f48b6e7c44d1b76447d1771ca8f9ac095bb90",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00180-of-00282.safetensors"
+  },
+  {
+   "path": "model-00181-of-00282.safetensors",
+   "size": 2763977096,
+   "address": "sha256:d029f753c357c99814e7858f705f9c5e9f80cacc7db3622d597fccda8c959650",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00181-of-00282.safetensors"
+  },
+  {
+   "path": "model-00182-of-00282.safetensors",
+   "size": 2768638792,
+   "address": "sha256:3bf5007f312120e69838330d59fe765de784d6e46f15b6838ee60873d7a8e6dc",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00182-of-00282.safetensors"
+  },
+  {
+   "path": "model-00183-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:0e8ab794c43cb76a160bb0d83d8be608a1fa55defc33ec9b6673049ad29835ff",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00183-of-00282.safetensors"
+  },
+  {
+   "path": "model-00184-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:40bc5d0e69389af6270857f3912a19731d2477956d99e3d97c623fa2b61f848c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00184-of-00282.safetensors"
+  },
+  {
+   "path": "model-00185-of-00282.safetensors",
+   "size": 2763976960,
+   "address": "sha256:401518ccff91daa7a529fa18955bca95cc441c2adb01e0d32997c0480c27fd43",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00185-of-00282.safetensors"
+  },
+  {
+   "path": "model-00186-of-00282.safetensors",
+   "size": 2768638944,
+   "address": "sha256:095813fed5c9af50d9843156fec4dce164458ee81c1c4b3f08f60e56f6502949",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00186-of-00282.safetensors"
+  },
+  {
+   "path": "model-00187-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:ef6470e2c8b1b5f24007b9d33d68cf0d88d9c1a2cc7b42b5a06fe99ecb91b3dd",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00187-of-00282.safetensors"
+  },
+  {
+   "path": "model-00188-of-00282.safetensors",
+   "size": 2763977248,
+   "address": "sha256:34a6001d5b3d292525bff152a6c72ceea5cfbb9ad49de06574843d2150e38ce7",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00188-of-00282.safetensors"
+  },
+  {
+   "path": "model-00189-of-00282.safetensors",
+   "size": 2768638640,
+   "address": "sha256:b1f8b995208da99c464b7aa603f3952f2f483a7208eb9eb88882195ff57956bf",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00189-of-00282.safetensors"
+  },
+  {
+   "path": "model-00190-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:bc6a2b0fa3bdfab8118ad6b3306240b1cb492a1950c2dbeb41db252f5424975a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00190-of-00282.safetensors"
+  },
+  {
+   "path": "model-00191-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:232e0073291c3bbc14640c73fb16fb85311c98d4a6a5f9a574065a3954b9720c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00191-of-00282.safetensors"
+  },
+  {
+   "path": "model-00192-of-00282.safetensors",
+   "size": 2763977112,
+   "address": "sha256:653e5fc3a0727f6f5223c95fd16dae54c35bfa4d3ded1ce47f95f052bf58176e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00192-of-00282.safetensors"
+  },
+  {
+   "path": "model-00193-of-00282.safetensors",
+   "size": 2765518808,
+   "address": "sha256:13ea59e9a650ffbde8c165078933801329765fa6263f5d21c7f393b8de03f00f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00193-of-00282.safetensors"
+  },
+  {
+   "path": "model-00194-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:ec5425fa9a64ae2a74aefd0d53783a3197f06e6079095b00fea0fc859982dcc8",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00194-of-00282.safetensors"
+  },
+  {
+   "path": "model-00195-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:78f40f01ebc69bd3d9c443a316d0c22fc1a72f3857eb2b11db11bea5570e58df",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00195-of-00282.safetensors"
+  },
+  {
+   "path": "model-00196-of-00282.safetensors",
+   "size": 2763976976,
+   "address": "sha256:c2fffe2a7868d6d67e15e94a77e18d30d81de8b18762194fac8c8b35c7954d34",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00196-of-00282.safetensors"
+  },
+  {
+   "path": "model-00197-of-00282.safetensors",
+   "size": 2768638632,
+   "address": "sha256:43d4b7a2599866eb1a9a59c01862f5197dc89cdcfdd431c7fb35e64458b4536f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00197-of-00282.safetensors"
+  },
+  {
+   "path": "model-00198-of-00282.safetensors",
+   "size": 2763976920,
+   "address": "sha256:992678b478c0bb77986b72b60df429066bb0137f8683da3a7f256f6f68144c8b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00198-of-00282.safetensors"
+  },
+  {
+   "path": "model-00199-of-00282.safetensors",
+   "size": 2763976848,
+   "address": "sha256:2735888a3a032429def8c32456ea0d7b6d727d45faf13c791ac65b3ac1fd2b4a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00199-of-00282.safetensors"
+  },
+  {
+   "path": "model-00200-of-00282.safetensors",
+   "size": 2769831824,
+   "address": "sha256:ea06264d3e2f6a06fb6aff170b5e66010383095246f2b74e457e8be045aefc0c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00200-of-00282.safetensors"
+  },
+  {
+   "path": "model-00201-of-00282.safetensors",
+   "size": 2759663752,
+   "address": "sha256:ca0566112ad0e6db7c6c62fb9865edf0732f59cf56b95241b8641363bb543a2b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00201-of-00282.safetensors"
+  },
+  {
+   "path": "model-00202-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:79d99a37d2c22957fd18b38f0b0539d6cb5a3c5f8ba2de2c97f3644fa1f78547",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00202-of-00282.safetensors"
+  },
+  {
+   "path": "model-00203-of-00282.safetensors",
+   "size": 2763977136,
+   "address": "sha256:97cd3dbc653627414645988d402fbb284bea58426388d7f5b1080ef03a57088c",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00203-of-00282.safetensors"
+  },
+  {
+   "path": "model-00204-of-00282.safetensors",
+   "size": 2768638744,
+   "address": "sha256:fae02301540b71630ea3555417204e887ac0aeecd92097b49cd0c5abdc58b636",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00204-of-00282.safetensors"
+  },
+  {
+   "path": "model-00205-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:1b3684ea4ba72b80b823c836f99470237f46d1f32b0f12a7dbd7fc18243b31e6",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00205-of-00282.safetensors"
+  },
+  {
+   "path": "model-00206-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:224a630ff98b5c4552f51322d1fa7b0b55b882f1e3a9a55d9a79efb55db3521b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00206-of-00282.safetensors"
+  },
+  {
+   "path": "model-00207-of-00282.safetensors",
+   "size": 2763977000,
+   "address": "sha256:9ba5422619c76e254a31a7b7cc6bdbdcc7d166c611ec17dba540eeb7b88a0ccc",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00207-of-00282.safetensors"
+  },
+  {
+   "path": "model-00208-of-00282.safetensors",
+   "size": 2768638904,
+   "address": "sha256:5e2ed56a6dfe0b6017ffa863181445d51cbd55081c5f0d93c96d8483a8c0fabc",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00208-of-00282.safetensors"
+  },
+  {
+   "path": "model-00209-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:bf981be978b2eed31a55989958fbae104fd6e1dd7e1bc581bce121752abd401a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00209-of-00282.safetensors"
+  },
+  {
+   "path": "model-00210-of-00282.safetensors",
+   "size": 2763977288,
+   "address": "sha256:7727b726dd176809f74b8c5273d63f75278b6268e33410988217fe65ddc9b6ef",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00210-of-00282.safetensors"
+  },
+  {
+   "path": "model-00211-of-00282.safetensors",
+   "size": 2768341776,
+   "address": "sha256:2443c1e1b99d0d3ca76e9762d510e68aa4b772658114d0cdd29dadb53e308fb0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00211-of-00282.safetensors"
+  },
+  {
+   "path": "model-00212-of-00282.safetensors",
+   "size": 2761154208,
+   "address": "sha256:b60f487329b8da9bd86a33c6f352b31bb2812bf4e34b8ce7ab570848c1e400d1",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00212-of-00282.safetensors"
+  },
+  {
+   "path": "model-00213-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:6d17e0816b60a19089838f9eca9a952ddbdc3936870d5a3905d87ee4d82c5b22",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00213-of-00282.safetensors"
+  },
+  {
+   "path": "model-00214-of-00282.safetensors",
+   "size": 2763977160,
+   "address": "sha256:c931584bd37380c8d6c031cd9d2739e606ca83410b7f36ed11c741d3f0b35f8b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00214-of-00282.safetensors"
+  },
+  {
+   "path": "model-00215-of-00282.safetensors",
+   "size": 2768638728,
+   "address": "sha256:0f8c35d03c6fd3426554f4ad82b80655137365bcb3ae84e1566e387f7827f3d6",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00215-of-00282.safetensors"
+  },
+  {
+   "path": "model-00216-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:30aae4b1f0fc621bcf1e9e7c258da170b0a03562e40a3e63ea0b7684eb7094eb",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00216-of-00282.safetensors"
+  },
+  {
+   "path": "model-00217-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:f3722706a1f739df5ab2cfca5b0bfada0446d2c204325fc570b518cf18f6f2ec",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00217-of-00282.safetensors"
+  },
+  {
+   "path": "model-00218-of-00282.safetensors",
+   "size": 2763977024,
+   "address": "sha256:904a7711a53573df7e93d454a64ebed7c74f909dde741863e93977aa655051d5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00218-of-00282.safetensors"
+  },
+  {
+   "path": "model-00219-of-00282.safetensors",
+   "size": 2768638864,
+   "address": "sha256:b71d47dc5699bfcdff94e2be38d624bc80dab5983e5108edfea6dd7c9f4c03f0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00219-of-00282.safetensors"
+  },
+  {
+   "path": "model-00220-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:b5b07adffb718993a69a6cf7e3089c29764331de2f422a25bde1034fbed283f8",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00220-of-00282.safetensors"
+  },
+  {
+   "path": "model-00221-of-00282.safetensors",
+   "size": 2763977296,
+   "address": "sha256:3a82ade79b8ad296ca4e397211a2b87878358a28c3994cb3bc5316b0240d346e",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00221-of-00282.safetensors"
+  },
+  {
+   "path": "model-00222-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:97a9e0ee387e63b368b31189cbca2075c511829164504cff722e5a722abfd0e6",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00222-of-00282.safetensors"
+  },
+  {
+   "path": "model-00223-of-00282.safetensors",
+   "size": 2768639016,
+   "address": "sha256:de38c5091424c5ad6b956ecf3835e90ee095aaa20edbf984ceea0824b60f0f7a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00223-of-00282.safetensors"
+  },
+  {
+   "path": "model-00224-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:bb04bb319e8502d10431d64938998140282ba345a063a132fed6ac7af652d7d9",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00224-of-00282.safetensors"
+  },
+  {
+   "path": "model-00225-of-00282.safetensors",
+   "size": 2763977168,
+   "address": "sha256:88e101a0b2b7ff85722ef2696b6ee605b71bee8a53e9bf65b2309199d541d774",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00225-of-00282.safetensors"
+  },
+  {
+   "path": "model-00226-of-00282.safetensors",
+   "size": 2765518744,
+   "address": "sha256:fbc3392374d187eb825bd7a1b5125825641cff9d99ae5c678bd4261e78cb8769",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00226-of-00282.safetensors"
+  },
+  {
+   "path": "model-00227-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:820a2e08af546ad22d093ee260a65afba6a53c3af862247fbe8742a461f36ce8",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00227-of-00282.safetensors"
+  },
+  {
+   "path": "model-00228-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:c061c55f75da5fb3073c1c4845f03a7fe185bce1697697e9d9cbeae77453a6f1",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00228-of-00282.safetensors"
+  },
+  {
+   "path": "model-00229-of-00282.safetensors",
+   "size": 2763977032,
+   "address": "sha256:c3245cf5d1981d2c92f58f421598f51017f5bc699437a55fc1adfab5feaf86e0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00229-of-00282.safetensors"
+  },
+  {
+   "path": "model-00230-of-00282.safetensors",
+   "size": 2768638840,
+   "address": "sha256:8c7ca0a5882f7c52f635e0c5d84fa9dc6cec3f4e9a5f99534d08ac720d6e9771",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00230-of-00282.safetensors"
+  },
+  {
+   "path": "model-00231-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:099166657077ab4250971769693fac9f4c883d235e3b5258f75db92d7f12f298",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00231-of-00282.safetensors"
+  },
+  {
+   "path": "model-00232-of-00282.safetensors",
+   "size": 2763977320,
+   "address": "sha256:779515aa439c7609d5a7daaab0cd7c9fae86bce6603bd7f90a1b791df42e94aa",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00232-of-00282.safetensors"
+  },
+  {
+   "path": "model-00233-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:d3ac8e492832eb48d59d907da0caf489ca05b38646bdb5a36f88423f43f5ad5f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00233-of-00282.safetensors"
+  },
+  {
+   "path": "model-00234-of-00282.safetensors",
+   "size": 2768639000,
+   "address": "sha256:b25ca487bfff85eb9c251315bc5d435daa1dbd9f7524989c4e6626b41d0781fc",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00234-of-00282.safetensors"
+  },
+  {
+   "path": "model-00235-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:15cea06d4377a2bccd0a71d6a1c64e780136e73551c770ec4d46d79064fd8e4a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00235-of-00282.safetensors"
+  },
+  {
+   "path": "model-00236-of-00282.safetensors",
+   "size": 2763977192,
+   "address": "sha256:fac5d71b650a1d6cc21999d9b409818115f707977113f3029b65993fb8fa21ff",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00236-of-00282.safetensors"
+  },
+  {
+   "path": "model-00237-of-00282.safetensors",
+   "size": 2768638632,
+   "address": "sha256:9e7dc504ed8ccd3816d81e6da39e7a101a2aa40b5be99eefb91aeba910c308ad",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00237-of-00282.safetensors"
+  },
+  {
+   "path": "model-00238-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:6e6ca59de42a08b24f3dc838a6b45024a26406f9846b6ada23e577152614d2ad",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00238-of-00282.safetensors"
+  },
+  {
+   "path": "model-00239-of-00282.safetensors",
+   "size": 2763976920,
+   "address": "sha256:fa995c6f1dbd718e00f3a244702f40d3f1ea97d91b13408519ff1ebb592d71a0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00239-of-00282.safetensors"
+  },
+  {
+   "path": "model-00240-of-00282.safetensors",
+   "size": 2763976624,
+   "address": "sha256:4775fadb8dd8c700f05fa1e1887831293ab54798c07386a429be53b9c5572612",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00240-of-00282.safetensors"
+  },
+  {
+   "path": "model-00241-of-00282.safetensors",
+   "size": 2768638624,
+   "address": "sha256:c79842374978db334e4cbb4a61dcd2b2b93042f256c2e739ad80ed7631460fc0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00241-of-00282.safetensors"
+  },
+  {
+   "path": "model-00242-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:f96f4b05a11c4bf9cc3a9148f4e4a0704c3fef3bc6cdc96f3fb4d5a6e8645104",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00242-of-00282.safetensors"
+  },
+  {
+   "path": "model-00243-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:2c9261fbcbee5139a0344049bbd0e03b898fdabe36c3050ead317b90a7a33c44",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00243-of-00282.safetensors"
+  },
+  {
+   "path": "model-00244-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:319b7d0073c46d62bfca9c56e2fd3e7615fa25217f4ba6b8ad70f9cc89fe7635",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00244-of-00282.safetensors"
+  },
+  {
+   "path": "model-00245-of-00282.safetensors",
+   "size": 2765519016,
+   "address": "sha256:4c1dbc4e4a499735b83e0a0b2d6f9dd8e8e87d7db8ce47cc5edbb232e4beaeda",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00245-of-00282.safetensors"
+  },
+  {
+   "path": "model-00246-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:12d4c95b6f2bf1d0dd028de66cf2abeca0ff7e77ee89c55e21cf6a30490bb74d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00246-of-00282.safetensors"
+  },
+  {
+   "path": "model-00247-of-00282.safetensors",
+   "size": 2763977216,
+   "address": "sha256:f1175d5c2c679778b01ff889307862b15b8e97530f661afbf25792a6e785b496",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00247-of-00282.safetensors"
+  },
+  {
+   "path": "model-00248-of-00282.safetensors",
+   "size": 2768638672,
+   "address": "sha256:cb9f35f725bfdd9fa257d6796987cd86466753313585870cb15a54f672996f38",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00248-of-00282.safetensors"
+  },
+  {
+   "path": "model-00249-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:537a50e009072ed38f5adc59e674ab6be10ba9cba6b58a66f148945eddd659ef",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00249-of-00282.safetensors"
+  },
+  {
+   "path": "model-00250-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:057d3f1fcbd27f20a4108ec8a43f3a5aeabdee88ad6152aa93581b35ba0ce561",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00250-of-00282.safetensors"
+  },
+  {
+   "path": "model-00251-of-00282.safetensors",
+   "size": 2763977080,
+   "address": "sha256:cdd0d6c424f42d030c4811d582f9cf2942cb7e47ba7ba04640c3e70d4e739baf",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00251-of-00282.safetensors"
+  },
+  {
+   "path": "model-00252-of-00282.safetensors",
+   "size": 2768638808,
+   "address": "sha256:79728b387bf1abc3ecd712c3a11069c5e5bf567c50e3df067d94e5066e05daeb",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00252-of-00282.safetensors"
+  },
+  {
+   "path": "model-00253-of-00282.safetensors",
+   "size": 2763977352,
+   "address": "sha256:a4004b79f368e6a2f1b8c430c5c981114f433863878adeac8b8451af5afdd8e3",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00253-of-00282.safetensors"
+  },
+  {
+   "path": "model-00254-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:74d2a4688a6bafbd88b6d6733758ffe44e404864efd1604d2915e7f899f96b19",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00254-of-00282.safetensors"
+  },
+  {
+   "path": "model-00255-of-00282.safetensors",
+   "size": 2763976944,
+   "address": "sha256:242db9b16e74d8ea9cdffeddac0178f9559c798452d41bdec5b250a8190b69a5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00255-of-00282.safetensors"
+  },
+  {
+   "path": "model-00256-of-00282.safetensors",
+   "size": 2768638960,
+   "address": "sha256:33fb441bd1532fa6a1f133ab048c382b2fa9285c51ed8f249ca1964e7bc109ac",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00256-of-00282.safetensors"
+  },
+  {
+   "path": "model-00257-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:be9011ff4eb27c19cca6c527354fde0733ef73a2f3cd3658d11a7285bd4a09db",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00257-of-00282.safetensors"
+  },
+  {
+   "path": "model-00258-of-00282.safetensors",
+   "size": 2763977232,
+   "address": "sha256:ef2e2893ed27333172db7b75c1954a60b4e336d18b296541f865481be2c2e59b",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00258-of-00282.safetensors"
+  },
+  {
+   "path": "model-00259-of-00282.safetensors",
+   "size": 2765518680,
+   "address": "sha256:8f9b5685e37838b8e8b9f1d002e7e256b8e3a7dfecf8bac3e209fe0dbc572290",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00259-of-00282.safetensors"
+  },
+  {
+   "path": "model-00260-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:2162faaa88e998db530df36dffc7a92041c66c0912d67f9e42851f8a7ba38823",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00260-of-00282.safetensors"
+  },
+  {
+   "path": "model-00261-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:016a00e8f32e5ceb3c263fd30198376e715f2175b4767c64664cf8fa7db09dd4",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00261-of-00282.safetensors"
+  },
+  {
+   "path": "model-00262-of-00282.safetensors",
+   "size": 2763977096,
+   "address": "sha256:c172d35eca49820f5d0641a0c9bab7d8aa0f4c471e57f10d45ce37db8cabf26f",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00262-of-00282.safetensors"
+  },
+  {
+   "path": "model-00263-of-00282.safetensors",
+   "size": 2768638792,
+   "address": "sha256:fdef8443cdae9036773af723c2c3f2147db255cc6e918a51e2647afff0b3c1be",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00263-of-00282.safetensors"
+  },
+  {
+   "path": "model-00264-of-00282.safetensors",
+   "size": 2763977360,
+   "address": "sha256:a445ad0a0ccbee9116394961e3c22cdcd2633f7dc2a35ec827b872d9c8e955ee",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00264-of-00282.safetensors"
+  },
+  {
+   "path": "model-00265-of-00282.safetensors",
+   "size": 2763977336,
+   "address": "sha256:234df36e564f6b61b83c9f54aab1cb8f9815e82d42515519d5f68b5b9b6092cc",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00265-of-00282.safetensors"
+  },
+  {
+   "path": "model-00266-of-00282.safetensors",
+   "size": 2763976960,
+   "address": "sha256:0fdc210e488cd869b8d6172c177d592ee19bc29be721e669ab22d70ac5421569",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00266-of-00282.safetensors"
+  },
+  {
+   "path": "model-00267-of-00282.safetensors",
+   "size": 2768638936,
+   "address": "sha256:494b9e661189fb822394db80c69c1e59a1940f814a55fd4cddf0b44de7243499",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00267-of-00282.safetensors"
+  },
+  {
+   "path": "model-00268-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:9eff3258aae1b681431d81883b1e8fa00d881c4d1af66fb7562cba8ce344c91d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00268-of-00282.safetensors"
+  },
+  {
+   "path": "model-00269-of-00282.safetensors",
+   "size": 2763977248,
+   "address": "sha256:a4721f2b8bf9060b39ece15bac8f1f838301fab1d4af046a9ca3ebad1d2feaf4",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00269-of-00282.safetensors"
+  },
+  {
+   "path": "model-00270-of-00282.safetensors",
+   "size": 2841800056,
+   "address": "sha256:61bc4fde10228eb52e6f64c5fd8b5ec6ee6df52849a26c674c961ea61f4af928",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00270-of-00282.safetensors"
+  },
+  {
+   "path": "model-00271-of-00282.safetensors",
+   "size": 2763977328,
+   "address": "sha256:f03158fc4cbd24c7e346c97c98515fdd13580ee0ae35151fb946189b5d969733",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00271-of-00282.safetensors"
+  },
+  {
+   "path": "model-00272-of-00282.safetensors",
+   "size": 2763977344,
+   "address": "sha256:a94cb5aa33796c7d097c70028fe1fe1cbc0903fc3365ba9ccf4a6654d27fa1e0",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00272-of-00282.safetensors"
+  },
+  {
+   "path": "model-00273-of-00282.safetensors",
+   "size": 2763977120,
+   "address": "sha256:39ac3834e642f4a4afaf384ce3bf6b0a452f45597d0dfb051f1649cf8991f252",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00273-of-00282.safetensors"
+  },
+  {
+   "path": "model-00274-of-00282.safetensors",
+   "size": 2765531072,
+   "address": "sha256:1053504ed1d275a0acc26d9cc54243e7fea1aaf0071f3c913f0ecea67e377696",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00274-of-00282.safetensors"
+  },
+  {
+   "path": "model-00275-of-00282.safetensors",
+   "size": 2763976928,
+   "address": "sha256:2be7d878080954d57578c81e4a15edf4a942e8707ae43ceedb908628410e3cba",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00275-of-00282.safetensors"
+  },
+  {
+   "path": "model-00276-of-00282.safetensors",
+   "size": 2763976920,
+   "address": "sha256:702bc072bc9b714b65ca965e45f39d8c3f1bd298d02a0e493f9411b863ae5e4a",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00276-of-00282.safetensors"
+  },
+  {
+   "path": "model-00277-of-00282.safetensors",
+   "size": 2763976560,
+   "address": "sha256:30e011bb377d910775e529b147e4cfeb77a43d1dceb7538023d5680443cb3ba5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00277-of-00282.safetensors"
+  },
+  {
+   "path": "model-00278-of-00282.safetensors",
+   "size": 2768638496,
+   "address": "sha256:76bbfb0ef4540b2d91f41b13d3b82bdbae0e7e32e4283d222c2292b0bfb78fac",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00278-of-00282.safetensors"
+  },
+  {
+   "path": "model-00279-of-00282.safetensors",
+   "size": 2763976912,
+   "address": "sha256:ffbfb2652a4a9d54c631b0e9bb0fc3a7b939119dcc4a7a151c5a74f8e93d8131",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00279-of-00282.safetensors"
+  },
+  {
+   "path": "model-00280-of-00282.safetensors",
+   "size": 2763976856,
+   "address": "sha256:fe40589212e461252bafc08962861084471d911e8e278652f0b19e83cadfc231",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00280-of-00282.safetensors"
+  },
+  {
+   "path": "model-00281-of-00282.safetensors",
+   "size": 2746996768,
+   "address": "sha256:99b0d5900a82f434107517681c505173d0cff6e2788bf016ad38e5c2878ba4d8",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00281-of-00282.safetensors"
+  },
+  {
+   "path": "model-00282-of-00282.safetensors",
+   "size": 1463260208,
+   "address": "sha256:e18000898176450f0c6b88687322809d2b4c3031e1cea00f40211546d09129c5",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model-00282-of-00282.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 13167670,
+   "address": "sha256:2a3cb217dc1bd208fdd2425f35a2ab1fb01b71d707a761fc976790dea73a3def",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/model.safetensors.index.json"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 909,
+   "hub_etag": "gitsha1:3ec2a058b2cdec556eca0f621e8c5164eec213c2",
+   "address": "sha256:aae38374c94b08cc9b0547c6e64f05b951bd9735cea571c6988f5ed552bed3ed",
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/processor_config.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 20217442,
+   "address": "sha256:19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+   "weights": true,
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1965,
+   "hub_etag": "gitsha1:6c49bbe125abb6f52a1908c21589b4bae11aede3",
+   "address": "sha256:1bcaf12d1c8d92dbeda0c41c93de2907f2f4053a0e3029fc2ceffd09dee8dd81",
+   "url": "https://huggingface.co/OBLITERATUS/GLM-5.4-OBLITERATED/resolve/1ef62ace375944972320b16c8e66642a2b4bdaf9/tokenizer_config.json"
+  }
+ ]
+}

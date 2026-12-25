@@ -1,0 +1,58 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "StuartRiffle/Hy4.1-Flash-Flashbang",
+  "revision": "e523eefc3b14f93e3306665e94bbed46937e31ef",
+  "manifest": "blake3:d2316c657bb2bc631d47adace85bfd87d2dea10122c5bc24c4105e4705508503",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/StuartRiffle/Hy4.1-Flash-Flashbang",
+    "readme": "file:README.md@sha256:a80db051278e7bb8d7564412aeac50e1bcfb53fa33c3ae21a4b993c4fc342ec9"
+  },
+  "summary": {
+    "value": "Packages of tencent/Hy4.1-flash-INT4 for the Flashbang inference engine: each is one uncompressed ZIP with the GGUF's tensor bytes as they are, its DFly drafter, the vision encoder, the tokenizer and the chat template.",
+    "source": "file:README.md@sha256:a80db051278e7bb8d7564412aeac50e1bcfb53fa33c3ae21a4b993c4fc342ec9"
+  },
+  "glance": {
+    "parameters": {
+      "value": 202373851,
+      "source": "api:gguf.total"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "tencent/Hy4.1-flash-INT4"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

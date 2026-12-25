@@ -1,0 +1,785 @@
+{
+ "name": "hoilai-ltd/Adhara2-0.3B",
+ "substrate": "huggingface.co",
+ "revision": "b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6",
+ "manifest": "blake3:18eb3903cb50956f9bfb8b32f82f3a8c22bea58ed56a698e55a582bfe7326d33",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 376,
+   "hub_etag": "gitsha1:31672b5666103b3f8f91ddf83e6cae16cbb34767",
+   "address": "sha256:ecf51b681f6e7fc203e68ac9a7d7d3248f75ad645a9fa04efcd21460c6c4334c",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/.gitattributes"
+  },
+  {
+   "path": ".github/workflows/test.yml",
+   "size": 1310,
+   "hub_etag": "gitsha1:554d0b3d6d2d9c55cbd2dbe9184cb254ba87abb8",
+   "address": "sha256:26823447919a4596480281031f5e6e00cd8f007d51a0fd7c619747f12ac9ad10",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/.github/workflows/test.yml"
+  },
+  {
+   "path": ".gitignore",
+   "size": 616,
+   "hub_etag": "gitsha1:8e5be838efe95f26cd7e210e3bfe6c5ea9f6b158",
+   "address": "sha256:54174dced3b541be1b99589340dbd89a5acc0a7b6a3e0c013c778dc3059b56a6",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/.gitignore"
+  },
+  {
+   "path": "ARCHITECTURE.md",
+   "size": 5312,
+   "hub_etag": "gitsha1:851914e0cb503a788ffb9bd5a17c6b1f4170efdd",
+   "address": "sha256:8f3648ad8476cf65a7e72d2cce8f0e3ba58481bbb05ff4ccb3dfc2a5bd820e8a",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/ARCHITECTURE.md"
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "size": 4317,
+   "hub_etag": "gitsha1:1134ea7eec3c38e72472d065f2773b37a3e4d7e2",
+   "address": "sha256:4025695aa85e0028077c767f5db1a379b6a81ca32ec1aa357a1b264cdef796b1",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/CONTRIBUTING.md"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11157,
+   "hub_etag": "gitsha1:2934b5407cb742eb253af1804ee23a598ac7d026",
+   "address": "sha256:4cdf983fc13e330ed9dd7adb8e4a47be9efdb663addd313b6af502609c11eb85",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/LICENSE"
+  },
+  {
+   "path": "MODEL_CARD.md",
+   "size": 6598,
+   "hub_etag": "gitsha1:7be8232e431da2536dec0241dd4558162adba7e0",
+   "address": "sha256:847b07ab1478fd9c5950e5751c5f6733269adcedb8e0600667e4a4e03f850f2d",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/MODEL_CARD.md"
+  },
+  {
+   "path": "README.md",
+   "size": 6598,
+   "hub_etag": "gitsha1:7be8232e431da2536dec0241dd4558162adba7e0",
+   "address": "sha256:847b07ab1478fd9c5950e5751c5f6733269adcedb8e0600667e4a4e03f850f2d",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/README.md"
+  },
+  {
+   "path": "README_EN.md",
+   "size": 7412,
+   "hub_etag": "gitsha1:11e6ef0f5a4be4300b2634fdd2a3b0020ad9ca4a",
+   "address": "sha256:ace06fbbe0081f9103bb6dc3ae2a6807900f088970410c510147e6f67857e339",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/README_EN.md"
+  },
+  {
+   "path": "README_ZH.md",
+   "size": 7185,
+   "hub_etag": "gitsha1:e7c1a972f76eb1f6e4dc31d338722337be36c012",
+   "address": "sha256:f82b335c5579f713c0d19998f178924ad6dc63cb039a08896d94b03fa7024fcb",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/README_ZH.md"
+  },
+  {
+   "path": "SHA256SUMS.txt",
+   "size": 627,
+   "hub_etag": "gitsha1:4566aa6984240636b4f71e50e4c451e2755fc545",
+   "address": "sha256:bc945ef95057429d4a9bcca845c38142bf6e38a4a49ff19c7ee3286cc3ec7605",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/SHA256SUMS.txt"
+  },
+  {
+   "path": "config.json",
+   "size": 564,
+   "hub_etag": "gitsha1:92622a339d2574f32718713a33a77695ca35d606",
+   "address": "sha256:75420483e49a5b6c90b3efb10c27374940201f14e5eca2c364994ebe2cbdf89b",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/config.json"
+  },
+  {
+   "path": "deploy/hf_space/Dockerfile",
+   "size": 749,
+   "hub_etag": "gitsha1:db209ee6c04098ef793836b4be635580e038acff",
+   "address": "sha256:3f830c8d3dbaabc566b1ba44094f9f3c5258432a78309334f5203214fdf67b58",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/deploy/hf_space/Dockerfile"
+  },
+  {
+   "path": "deploy/hf_space/README.md",
+   "size": 1307,
+   "hub_etag": "gitsha1:66a924d6bcc9fa48868312b382c0a1e99252c319",
+   "address": "sha256:0ce4bdef1cb78a001f29c44c208bb972e3bc406075e57490ab71b999619cf9fe",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/deploy/hf_space/README.md"
+  },
+  {
+   "path": "deploy/hf_space/entrypoint.py",
+   "size": 3640,
+   "hub_etag": "gitsha1:7135f47ef8d31dcf94ccf6b3395eeef5d0ca048a",
+   "address": "sha256:23bc823c8cd969bcfb95cd83edab75abe518a0a3bf4078c7ba6b12c253ac9ba8",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/deploy/hf_space/entrypoint.py"
+  },
+  {
+   "path": "docs/ADHARA_FRONTIER_ROADMAP.md",
+   "size": 14654,
+   "hub_etag": "gitsha1:a056f107061d222b566dcc6c7e09a09078bb103f",
+   "address": "sha256:343a82792b914791be976fe27f261bda71ad425b96c57fc53df81e3040193572",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/docs/ADHARA_FRONTIER_ROADMAP.md"
+  },
+  {
+   "path": "docs/ADHARA_HISTORY_ZH.md",
+   "size": 5910,
+   "hub_etag": "gitsha1:d869cf6c256f97c8cee9d0e11ab92b76fb31e77d",
+   "address": "sha256:01b6ca8cb72eedc72a8b42bef54c7c109d3262ffadd5525cebe9ac5ddb5e6695",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/docs/ADHARA_HISTORY_ZH.md"
+  },
+  {
+   "path": "eval_lifetime.json",
+   "size": 111654,
+   "hub_etag": "gitsha1:ccbd8b5c74ff68784eb6938cbac030d82f4abf85",
+   "address": "sha256:ac52aec982a3d77db47f802b3174230af05dfd09f759ab405c8c951424c84de8",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/eval_lifetime.json"
+  },
+  {
+   "path": "eval_recall.json",
+   "size": 17385,
+   "hub_etag": "gitsha1:d765226810179e0c1fbefe8ea1e14d4c4c413a37",
+   "address": "sha256:7cb48751b9add4d9cd710b8b72d0bc227b9e0a9cdb5b30d92e8c7a2d14ad3513",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/eval_recall.json"
+  },
+  {
+   "path": "eval_results/v101_continual_growth_audit.json",
+   "size": 85313,
+   "hub_etag": "gitsha1:e76b4e6972fd0910b77458a3b4f20d3ca9f84489",
+   "address": "sha256:1b750859b0a1eab196efdf366926c0a67c853ebfb1a618ce8c61b7fbe99106ca",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/eval_results/v101_continual_growth_audit.json"
+  },
+  {
+   "path": "evaluation/long_context.json",
+   "size": 1784,
+   "hub_etag": "gitsha1:49a24a55c8c9f8f20c7c94b050608149be07a718",
+   "address": "sha256:768833a639546e06cdf1dd62d0326374276329d6faf7ba73402351d83253e7ad",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/evaluation/long_context.json"
+  },
+  {
+   "path": "evaluation/recall_episodes.json",
+   "size": 16905,
+   "hub_etag": "gitsha1:c1c3387bc353bb2abc6d8d115e469c66fc4b5165",
+   "address": "sha256:31d09b0edb4622e45f74f9d9ffa077587088c93ee1bb457a5a619071e3df8d6e",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/evaluation/recall_episodes.json"
+  },
+  {
+   "path": "evaluation/sleep_probes.jsonl",
+   "size": 5781,
+   "hub_etag": "gitsha1:e216916243479d1411d9be31b262108722f71cb2",
+   "address": "sha256:076ec9489249ca2fe5526c199cc5b3c3a736b7bd1be32db5041eb09ce7ddae36",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/evaluation/sleep_probes.jsonl"
+  },
+  {
+   "path": "evaluation/weight_only_audit.json",
+   "size": 14564,
+   "hub_etag": "gitsha1:4fc387a2531f36f18990b3d82e07b6255620dcd5",
+   "address": "sha256:af1dafc0021c32685f5f9422a0d8866153e0c817f8a6aa64922c3a3adfaea814",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/evaluation/weight_only_audit.json"
+  },
+  {
+   "path": "meta.json",
+   "size": 1367,
+   "hub_etag": "gitsha1:be5b64c81d644f2e5f6e704d3712d28fdf73a379",
+   "address": "sha256:b17ddee3b05c85af81109afad75c9a301be3a8b2ab472d34cd425f937dfeea30",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/meta.json"
+  },
+  {
+   "path": "neural/__init__.py",
+   "size": 934,
+   "hub_etag": "gitsha1:84d28312a5f8ca0f92658600533f620894b59c70",
+   "address": "sha256:d753fbcc147a2b3810d75037abae682611268ebf1cda465b1cbc286868b5b138",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/__init__.py"
+  },
+  {
+   "path": "neural/_lab_runtime.py",
+   "size": 24096,
+   "hub_etag": "gitsha1:c84f0df22016f45a2b7098873b0b5baab72190fa",
+   "address": "sha256:55866ab3936c4c5c4f53a7a54e1e2f97a3030fe50bb0f1ebb25e8c7c2d4feb8c",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/_lab_runtime.py"
+  },
+  {
+   "path": "neural/config.py",
+   "size": 29696,
+   "hub_etag": "gitsha1:ebdc7e28ff846772c5b6b9f3452cd997648c0216",
+   "address": "sha256:9cdf6f9fe20b8e1066f0a8c9c2317f8c5c1c98c2aa62be2328e2c3f80aa730ed",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/config.py"
+  },
+  {
+   "path": "neural/continual.py",
+   "size": 7712,
+   "hub_etag": "gitsha1:241b982ca8f5637c9c4e33df2932cb77b84d8715",
+   "address": "sha256:ca2cb614a974e29d70c094fb952850b05007a295a654516be6dd37d1f64035a3",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/continual.py"
+  },
+  {
+   "path": "neural/corpus.py",
+   "size": 11663,
+   "hub_etag": "gitsha1:b715f6e1c08e9b35aa8e91c0919b7130386547a8",
+   "address": "sha256:74ff686255b71605d3239d32bd44dc0e4109651ef4ba48f635fa8bd2fc82efd4",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/corpus.py"
+  },
+  {
+   "path": "neural/device_utils.py",
+   "size": 18673,
+   "hub_etag": "gitsha1:5113a716ed628efff8a064f52b00acbe95a65f8f",
+   "address": "sha256:ee4b7f583f3c2e02507b183e48f2fadd2a6b54c9c730e0dba06e8ca65cb84484",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/device_utils.py"
+  },
+  {
+   "path": "neural/eval_continual.py",
+   "size": 7918,
+   "hub_etag": "gitsha1:e285f4836ecee7f083139ffa4adb8e50a0ded8c4",
+   "address": "sha256:701bdafc2116cd4f5c94d5baef3299e24747abed7e58e3c2fa8b64c9eef851cd",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/eval_continual.py"
+  },
+  {
+   "path": "neural/eval_lifetime.py",
+   "size": 15451,
+   "hub_etag": "gitsha1:6207862ec84c5c324b1c5e26ccdf9149062c8b36",
+   "address": "sha256:5fe45a9087468ac294a6ce8762b097547ec7affe22e9522b0ba1d7ab0423da4a",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/eval_lifetime.py"
+  },
+  {
+   "path": "neural/eval_recall.py",
+   "size": 8652,
+   "hub_etag": "gitsha1:2e4da5e9be97be900ea9bf01f9eaa2aacec8b5d7",
+   "address": "sha256:2530aa3f6641020e74c764623f42ec210c37a057a3a20d71fe69fe01fc490778",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/eval_recall.py"
+  },
+  {
+   "path": "neural/growth.py",
+   "size": 28501,
+   "hub_etag": "gitsha1:a0d05c9391fc0929ceece1fb4b44bba99416111a",
+   "address": "sha256:e132a7b822f0269b364de0a14336eba1b85cd0ec0924a3ca20f58b41004ea975",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/growth.py"
+  },
+  {
+   "path": "neural/homeostasis.py",
+   "size": 6746,
+   "hub_etag": "gitsha1:1fee149c07f89bbfce6fef3d2e3d18bb818cdaa6",
+   "address": "sha256:dfe816ce4f3ea77105ecdeb8ef8835bbbadecad10a638dc4fdaae983fc076928",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/homeostasis.py"
+  },
+  {
+   "path": "neural/learning.py",
+   "size": 16159,
+   "hub_etag": "gitsha1:eb2fab39b5b53fcc87ac1f0f7ff7ef6fe67c6856",
+   "address": "sha256:1c5c08ab86a1cd4bf103a2f4b468814ba3397259436eb05b5e5a822f22d0b8ec",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/learning.py"
+  },
+  {
+   "path": "neural/learning_lab.py",
+   "size": 13448,
+   "hub_etag": "gitsha1:9d44d2469637ac5b8cf52899386c16684beb72ff",
+   "address": "sha256:1b4224e32fb78554842fdb03c730a8697048d3e55292c20966ef88f47addc345",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/learning_lab.py"
+  },
+  {
+   "path": "neural/linear_delta.py",
+   "size": 26545,
+   "hub_etag": "gitsha1:5b369524bdec8642d13dc285a15b8dfbf49793b9",
+   "address": "sha256:002e85a21ce72ba2635168afa261190de28fe322fb12e0183108218777f14c3e",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/linear_delta.py"
+  },
+  {
+   "path": "neural/memory_layer.py",
+   "size": 37880,
+   "hub_etag": "gitsha1:30dc2a2adf3077020d51d8b5a5ae668ccb456e7f",
+   "address": "sha256:52853520b238d2c4627e5224cd24078cff516dfb6f83fb5b751bcc9df092a604",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/memory_layer.py"
+  },
+  {
+   "path": "neural/model.py",
+   "size": 167721,
+   "hub_etag": "gitsha1:171a355deaa463e6bdfedb862693749f25237964",
+   "address": "sha256:087381efdb5554df0f4acaeadbf8d2aa600870a08bf1559c2badd5e40f886164",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/model.py"
+  },
+  {
+   "path": "neural/monitor_app.py",
+   "size": 27309,
+   "hub_etag": "gitsha1:948353dc45560b7528f3551e3c2abe6566ed764c",
+   "address": "sha256:73deb9ba978e5d1a026b1fe38ce5695a73c4ac077164e6219573e21f64cb6260",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/monitor_app.py"
+  },
+  {
+   "path": "neural/neurogenic.py",
+   "size": 28700,
+   "hub_etag": "gitsha1:a415a85c2d9fe65466ac6bbb5ae11cb225798928",
+   "address": "sha256:b7336f127618dd5517648a0f878a0b3e3ef91e16410cb939b87440daed3cb795",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/neurogenic.py"
+  },
+  {
+   "path": "neural/numerics.py",
+   "size": 1964,
+   "hub_etag": "gitsha1:858f393af4717e7be1efdf195bce8629e0ef3cf6",
+   "address": "sha256:acd590ddc33908f1a7f56705a78e1d24d48f44b85a0dd0d34867f02d46c8cdc2",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/numerics.py"
+  },
+  {
+   "path": "neural/openai_compat.py",
+   "size": 13927,
+   "hub_etag": "gitsha1:467ba85228277861b23b88089c9e47d9a5edbad1",
+   "address": "sha256:0ace45cc1ef7f1d65f129375100de3b8cc067687fa515f28d61cd7faaf684c1f",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/openai_compat.py"
+  },
+  {
+   "path": "neural/practice.py",
+   "size": 7347,
+   "hub_etag": "gitsha1:85cb4ba7648aa16c6fbca61dee85b4b539fc1b97",
+   "address": "sha256:d6d2d6ec7825786a05c9c38efe86693cc3a14db3e72604f051f8b905efd38aa4",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/practice.py"
+  },
+  {
+   "path": "neural/preference.py",
+   "size": 15338,
+   "hub_etag": "gitsha1:b4dad09284c193e9f8403d6acd4d92ea9bfc9faf",
+   "address": "sha256:e604b41f6e944627d82400224dc8180ae4d8f4912e0457ee3628a8c28c1ae7eb",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/preference.py"
+  },
+  {
+   "path": "neural/recall.py",
+   "size": 9057,
+   "hub_etag": "gitsha1:610af21e94e26fafe661343e3e5c334ee08513d8",
+   "address": "sha256:9ecf9a7053ab7086426bce8a541d113c980b01e389cef952d04456bca90754e2",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/recall.py"
+  },
+  {
+   "path": "neural/rlvr.py",
+   "size": 97138,
+   "hub_etag": "gitsha1:4604435eb9605f9020bb7db9c81849fa660f3bf2",
+   "address": "sha256:8825e0f9e24f44f85fb10c1544efff0dff63137413089bf27c13418d8785ebe7",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/rlvr.py"
+  },
+  {
+   "path": "neural/serve.py",
+   "size": 69952,
+   "hub_etag": "gitsha1:d14ce848db511c5f98f9b7db18a9c1c9019314d4",
+   "address": "sha256:34d5725f81f8392e02965c3884a4a44c639c1bbf9d3b116db28ee254d4a80e57",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/serve.py"
+  },
+  {
+   "path": "neural/sleep_guard.py",
+   "size": 27675,
+   "hub_etag": "gitsha1:c3647e74b2acd80bb4806564d66b7001278c944d",
+   "address": "sha256:179bfb1be88fc29e597e7b988469f85c4b832621310e8242c2f9bb4c7d41ad86",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/sleep_guard.py"
+  },
+  {
+   "path": "neural/sleep_replay.py",
+   "size": 34413,
+   "hub_etag": "gitsha1:967221f12dbe3dd30e838e274a7a18cb12af7056",
+   "address": "sha256:01f230f67da42a2fd9399f3bf1932ca461fd337a6d570b444682f6a11e2497c9",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/sleep_replay.py"
+  },
+  {
+   "path": "neural/soul_bus.py",
+   "size": 30643,
+   "hub_etag": "gitsha1:3b6123d736ca9aecb7366927c4a144c64e0c4c7e",
+   "address": "sha256:b0b7a4734b54c061b2f2a5bf09ec124b71a07fb2f2c9fb75582a0cd0c3579a14",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/soul_bus.py"
+  },
+  {
+   "path": "neural/sparse_modules.py",
+   "size": 50516,
+   "hub_etag": "gitsha1:41bac97b4432d795eb64e061ac5d2461236cc375",
+   "address": "sha256:5d90e6ee1287b8c3221f5cc884709961da2dd3331635ed5207076a2b2edb29f1",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/sparse_modules.py"
+  },
+  {
+   "path": "neural/static/brain.html",
+   "size": 36801,
+   "hub_etag": "gitsha1:17b5011a0cb06e31a83c00ea801f80391e1e2a51",
+   "address": "sha256:94e682bdabf204629aca20980f2186033a25b400ac60d3a821dd811046673720",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/static/brain.html"
+  },
+  {
+   "path": "neural/static/chat.html",
+   "size": 76427,
+   "hub_etag": "gitsha1:acfa88334cb245a2dd4a2022e85844aff9dbf070",
+   "address": "sha256:f6429d06a04d61c674f405c9e39a299cd2742fecb5d3f6fb50d7a63d288fd7bf",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/static/chat.html"
+  },
+  {
+   "path": "neural/static/index.html",
+   "size": 16021,
+   "hub_etag": "gitsha1:88223bc4872ff7017e958b63c7cb5a1f7c0e7219",
+   "address": "sha256:72f6af1828723391639b22ab700c459f8060ed3827f45d0b3f65a792de0e00d0",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/static/index.html"
+  },
+  {
+   "path": "neural/static/monitor.html",
+   "size": 46831,
+   "hub_etag": "gitsha1:cc5f6a847ccf1dc6fe5a198c97544ed4ed7e5720",
+   "address": "sha256:6ceadae8ffa793422aab928ec63586d4d39e7be580a77b4fa3f257f31d1b10de",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/static/monitor.html"
+  },
+  {
+   "path": "neural/supervision.py",
+   "size": 3701,
+   "hub_etag": "gitsha1:c892d2b922688d18e1895646de6e462387ee11cb",
+   "address": "sha256:8d9cc084f42072bae4a98a877d77f77ea8fb92315d74a80eae663a456785a702",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/supervision.py"
+  },
+  {
+   "path": "neural/tenant_memory.py",
+   "size": 28236,
+   "hub_etag": "gitsha1:8e4dd53b22f8b8e47e51f8db6d811b5d1d6f144d",
+   "address": "sha256:5665772447cb6c5287f21bb14070de41ef59e91d921d0e144b1beb9ee2b1d08d",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/tenant_memory.py"
+  },
+  {
+   "path": "neural/tokenizer.py",
+   "size": 18406,
+   "hub_etag": "gitsha1:a641817d0233f86e51761b10ec76383a2b636292",
+   "address": "sha256:5554c19b8dc4193bba8e17b153ae9975337cfa7d2386cbc3646093aaa29552a6",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/tokenizer.py"
+  },
+  {
+   "path": "neural/train_memory.py",
+   "size": 3415,
+   "hub_etag": "gitsha1:ca05bf1c70bab32a65bebe6ed4ba20964de6ca0c",
+   "address": "sha256:b043f39c2b8a82603ea48fa5bf01935f8adfb35bb1f41c5ced29ebcaf27fa41f",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/train_memory.py"
+  },
+  {
+   "path": "neural/trainer.py",
+   "size": 96361,
+   "hub_etag": "gitsha1:0573c9835b046786ab1a9c7b8f3260efc269683b",
+   "address": "sha256:b4e3d2522e3f2ca116a7880b0b01dc55d06dd42e5443d9be36306f0aa0da95fd",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/trainer.py"
+  },
+  {
+   "path": "neural/webui_proxy.py",
+   "size": 5250,
+   "hub_etag": "gitsha1:5ffe29810c439d2812b03773b2e73a9546642e62",
+   "address": "sha256:57331183e710410964ac106b794674f03127104f2cd568a420654b66746ebf9e",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/neural/webui_proxy.py"
+  },
+  {
+   "path": "requirements-dev.txt",
+   "size": 93,
+   "hub_etag": "gitsha1:a45fe9e2f50356ef563dca8f3653f70ff67fba46",
+   "address": "sha256:cbe3be6d0d13fafefba4f9ddb7336f43f51bfa913e0fcc14e1fac1851bdde2d7",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/requirements-dev.txt"
+  },
+  {
+   "path": "requirements-gpu.txt",
+   "size": 337,
+   "hub_etag": "gitsha1:c9406bf07ea6e68fc2f8671f41dff53ba9e0b46f",
+   "address": "sha256:f0d4ef3fb57b7db3afea718388268377d7411095d2e52391e4e8ea51ddb63ebb",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/requirements-gpu.txt"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 110,
+   "hub_etag": "gitsha1:147c502efe8bed9815bdd72e4a16c4774a95626e",
+   "address": "sha256:11b9c8690341debeabf75af4588e4e55f5b565c964fc3dc5c21010a209536512",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/requirements.txt"
+  },
+  {
+   "path": "scripts/bench_adhara25.py",
+   "size": 11292,
+   "hub_etag": "gitsha1:50f3bc325994ac2d5f836a4ef67edf5a1f29fee5",
+   "address": "sha256:e49e15f45a15ca2f281ef8967d5814f83b64ef29f22c267dc65a386391c71401",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/bench_adhara25.py"
+  },
+  {
+   "path": "scripts/build_corpus.py",
+   "size": 38357,
+   "hub_etag": "gitsha1:7d1030fbf935d98599aff797ae8b7917aa6e875a",
+   "address": "sha256:4480d1de1b94b06d204f78203fd4eeee3a14bd5863833adadffaac108e448cc4",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/build_corpus.py"
+  },
+  {
+   "path": "scripts/build_long_context_corpus.py",
+   "size": 13504,
+   "hub_etag": "gitsha1:e9d297f8d0ce7fd3ed84c03cd48f9422e7f60762",
+   "address": "sha256:e58c7a6fb040183c7787ffe4a31f8cbb5acedd49a742c4f8137c21124a66abb1",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/build_long_context_corpus.py"
+  },
+  {
+   "path": "scripts/eval_adhara25_longctx.py",
+   "size": 14176,
+   "hub_etag": "gitsha1:cdd21b78a6a62eed632a60933aad61d9b67a88f9",
+   "address": "sha256:cb97cd8f7beab976f4b796056fd9de5593aaa68b6663da353e0bfdb73b3f9cd4",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/eval_adhara25_longctx.py"
+  },
+  {
+   "path": "scripts/eval_portable.py",
+   "size": 7054,
+   "hub_etag": "gitsha1:467b3a2cd7088b27a0cd29b1d6aeb86e1e8fb236",
+   "address": "sha256:75459256efb9efcb832d9117ea16d3f050a8cc250a5f19d20bf7c46a29e7483d",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/eval_portable.py"
+  },
+  {
+   "path": "scripts/export_model_release.py",
+   "size": 6676,
+   "hub_etag": "gitsha1:2ce5ed0b66d4babff1fd4fa6cd36209743f171eb",
+   "address": "sha256:05b6dc911e513e2bf6d623b516ca326c8936b9da46a94d68baa4eb8f430ad5ca",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/export_model_release.py"
+  },
+  {
+   "path": "scripts/merge_supplements.py",
+   "size": 7180,
+   "hub_etag": "gitsha1:8a410823a000c917e22a791374b07a361bde41c5",
+   "address": "sha256:73c79fd46e462981f73b6327e3059b1e6f21656b17411addb7bd2c100d983744",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/merge_supplements.py"
+  },
+  {
+   "path": "scripts/prep_ascend.sh",
+   "size": 4316,
+   "hub_etag": "gitsha1:ba57cf0334144f6eedf8e33fea385bd34d307c71",
+   "address": "sha256:2f5bb54522d386276fa14e2e1a283a58b098a5d17cfbace8bc4af4c0c90371af",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/prep_ascend.sh"
+  },
+  {
+   "path": "scripts/synthesize_corpus.py",
+   "size": 20170,
+   "hub_etag": "gitsha1:d25d4402b5b00065510e89da05cfc0943579dcf2",
+   "address": "sha256:1b7355ac0d2e44a647cbe722bb1960185a7ce8eb284de249de92e8daef90342d",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/synthesize_corpus.py"
+  },
+  {
+   "path": "scripts/train_4090.sh",
+   "size": 7238,
+   "hub_etag": "gitsha1:1fa0436d5f29db65c7890011e265bca3b2fde736",
+   "address": "sha256:76b751104807eceab8cd04d958e712946c236335461490b91920148da3fc5809",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/train_4090.sh"
+  },
+  {
+   "path": "scripts/train_a800.sh",
+   "size": 10391,
+   "hub_etag": "gitsha1:98dd96cf581e31fb2baa66dc7786e0359cb149a8",
+   "address": "sha256:88dde7b9380738ea26d40036f2f57e32c88480e7351c60c50a6a53fe43b21941",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/train_a800.sh"
+  },
+  {
+   "path": "scripts/train_ascend.sh",
+   "size": 14347,
+   "hub_etag": "gitsha1:be25514ea3e330c71e7e0195e22c5553ab7b9254",
+   "address": "sha256:dc6b0d7cf25159a7f5604f08601c4c228b6bdd4b7e02c6cbb1eece200f54d13e",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/scripts/train_ascend.sh"
+  },
+  {
+   "path": "soul.pt",
+   "size": 768851795,
+   "address": "sha256:c70a557008cfb7fe344eaa5654285e8d4f90a00084e16ee3c0234782dbba537b",
+   "weights": true,
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/soul.pt"
+  },
+  {
+   "path": "spec/continual_learning.md",
+   "size": 4606,
+   "hub_etag": "gitsha1:fa7dbe3b408226e06b502772bd3a119d994ed3cd",
+   "address": "sha256:c1cda5663631385872750b382fdbbfdc457e47ed7bb06fcf3246f5908932debd",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/spec/continual_learning.md"
+  },
+  {
+   "path": "spec/memory_recall.md",
+   "size": 4276,
+   "hub_etag": "gitsha1:2aad04fea22e32e11c717555ef9d5ec519f0e3dd",
+   "address": "sha256:636cbe4cc5599e9dd64a9152019d890a489789070467f80db9dfff9a48fd5c20",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/spec/memory_recall.md"
+  },
+  {
+   "path": "tests/conftest.py",
+   "size": 489,
+   "hub_etag": "gitsha1:5761d9fe1928a13be6fb90c55dfe5bc97d849624",
+   "address": "sha256:32858e6d17ccc7fbfcb9e8fb7b616dfcafcab038e01eaaccb4c267d77ea51f85",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/conftest.py"
+  },
+  {
+   "path": "tests/test_adhara25.py",
+   "size": 17861,
+   "hub_etag": "gitsha1:c232cf2b0e486719838069ce1427b1449215cbab",
+   "address": "sha256:e50c62a4a4c63153ac332defbf5ba966b4f87ba61baaae6cb56aea7c6407e413",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_adhara25.py"
+  },
+  {
+   "path": "tests/test_continual.py",
+   "size": 10420,
+   "hub_etag": "gitsha1:d379c3cd0fa5c8dcab878b11f641be9d389aef6e",
+   "address": "sha256:d4329fb84c18a45609c45ddb6d7ea1bc617af08413a29ba71b7dc6ab307a5660",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_continual.py"
+  },
+  {
+   "path": "tests/test_deep_reasoning.py",
+   "size": 16705,
+   "hub_etag": "gitsha1:748236c0104d5449853c9003a55bc331f32fc4ad",
+   "address": "sha256:f0dc4ad5dd4f7b240d53ad94ec1bdf96a1da2c097bf25ab1c820f047a7952d10",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_deep_reasoning.py"
+  },
+  {
+   "path": "tests/test_distributed_training.py",
+   "size": 6292,
+   "hub_etag": "gitsha1:7dcd097b479ae8fdaed354281e5499a5f74afc77",
+   "address": "sha256:afa1c287756745d769db95c4ed2d2756a313b2342617b971255b12d2611f9430",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_distributed_training.py"
+  },
+  {
+   "path": "tests/test_eval_lifetime.py",
+   "size": 13637,
+   "hub_etag": "gitsha1:c8342db4d6c8eb77739933463cf6604241312c97",
+   "address": "sha256:eacd79a5df81dc3df31863dc9a5378bc4eac6d4ba18b1d8c1f24db94d549b2b5",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_eval_lifetime.py"
+  },
+  {
+   "path": "tests/test_eval_recall.py",
+   "size": 11600,
+   "hub_etag": "gitsha1:69b8f32693e93833eab8b43aa2d456936430d5b0",
+   "address": "sha256:84dfedb8c0b31272dd41a73f13b648d20628029198bd2b5ade77630148211b6e",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_eval_recall.py"
+  },
+  {
+   "path": "tests/test_frontier_upgrades.py",
+   "size": 10226,
+   "hub_etag": "gitsha1:066355822618477cd4cc66c658d4cb80783890c1",
+   "address": "sha256:4440f45e4fa455760c6aa64b516fce520f9a0993909dc851e3a6f415b6c2dfda",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_frontier_upgrades.py"
+  },
+  {
+   "path": "tests/test_learning_lab.py",
+   "size": 11548,
+   "hub_etag": "gitsha1:04e8e28b6d139848602c05b82b7ba2f57ec007ca",
+   "address": "sha256:377f102d05a2ab70f58ae0cd2bec2b11af6be7c9787372be392c6910eac2f3f1",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_learning_lab.py"
+  },
+  {
+   "path": "tests/test_learning_service.py",
+   "size": 14021,
+   "hub_etag": "gitsha1:58063adfc55ed9a3ce2141f30d5232cecff47f0d",
+   "address": "sha256:86294a3e3f103abf8e1877b11a6749c2e08e3ec3bad648bcfdc12036f67cdf0f",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_learning_service.py"
+  },
+  {
+   "path": "tests/test_memory_layer.py",
+   "size": 7074,
+   "hub_etag": "gitsha1:f882a977b30928837f7ae15bba3b3f74132e9d3f",
+   "address": "sha256:736402735ebbc4daec997cac447ffe82ee0eb9aa8cf5be1cf004b26ca604a5b5",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_memory_layer.py"
+  },
+  {
+   "path": "tests/test_neural_brain.py",
+   "size": 66919,
+   "hub_etag": "gitsha1:8ea15100b3b21aa3cccb9cea13ecd7ed2f1f0ab6",
+   "address": "sha256:d33e1f70a95b45c932444c0c310cc1bbe48707642437a77e37acaca353246f8b",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_neural_brain.py"
+  },
+  {
+   "path": "tests/test_neurogenic_onsp.py",
+   "size": 10022,
+   "hub_etag": "gitsha1:6e4603ab005b05b81edcf5a2f566abce81776d4b",
+   "address": "sha256:33def9dc856d4413ce13e7172838f59dafd8d89b14eb40094f71ea2c4bf510b8",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_neurogenic_onsp.py"
+  },
+  {
+   "path": "tests/test_plan_c_complete.py",
+   "size": 14268,
+   "hub_etag": "gitsha1:9c3827c7f133ad1fafe7df6ddedfa683ffe58416",
+   "address": "sha256:e46a93ca71a14ed14ba573014948b0748fb4a3c0186adfc9518365b4dac7fa9a",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_plan_c_complete.py"
+  },
+  {
+   "path": "tests/test_portable.py",
+   "size": 6423,
+   "hub_etag": "gitsha1:87291a079787c85195e7666d6fdcff7845d5beca",
+   "address": "sha256:2920d8978ef57b1db745a314dac8a86440dc51ec108764b2376a5989e5568d27",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_portable.py"
+  },
+  {
+   "path": "tests/test_practice.py",
+   "size": 7841,
+   "hub_etag": "gitsha1:3a849c27f5b989ac8d4ddd85ee4d92a77b85b373",
+   "address": "sha256:6d17e25160dfdef1a4a4ebffdd5f873a2d1023aa8a958eaf6c5617f339636da4",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_practice.py"
+  },
+  {
+   "path": "tests/test_recall_data.py",
+   "size": 6219,
+   "hub_etag": "gitsha1:d6a83d0e2e5f22002be63a2401fc6bc8ed7ac9e9",
+   "address": "sha256:4f0da039370715bde0bd9b5d34eebd1b1be7d73c779ebe914ae592f5dc6e71aa",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_recall_data.py"
+  },
+  {
+   "path": "tests/test_recall_model.py",
+   "size": 5724,
+   "hub_etag": "gitsha1:34d1fd89b8200704070bf7b0dcae56d18dbc7597",
+   "address": "sha256:1f6271c1bd5df54f3138b24771b688bce4608fc43579b1f2a1f59dc3fdf40923",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_recall_model.py"
+  },
+  {
+   "path": "tests/test_recall_trainer.py",
+   "size": 10049,
+   "hub_etag": "gitsha1:8c39fd2416317a5a44e064ac17db9dc686bca8f7",
+   "address": "sha256:a841d1a78f206c2d70aee3d87260663c5c855ebf64f7725922ebe3c03c23cdfe",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_recall_trainer.py"
+  },
+  {
+   "path": "tests/test_self_growth.py",
+   "size": 16223,
+   "hub_etag": "gitsha1:b32ce295529d4d4e00a155611e58fcbe6a93f92b",
+   "address": "sha256:85806213aea6178ddaaa48960dc10b9c0be03b2eb989d34c75e72cd967eb5621",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_self_growth.py"
+  },
+  {
+   "path": "tests/test_sleep_guard.py",
+   "size": 14371,
+   "hub_etag": "gitsha1:db37980861ad57750d47b5f02917003b417956ce",
+   "address": "sha256:439513c716144e413a310354a57ddc4b50bc99f0d73f76c276f4a06c3a3b2f29",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_sleep_guard.py"
+  },
+  {
+   "path": "tests/test_soul_bus_gicsb.py",
+   "size": 16836,
+   "hub_etag": "gitsha1:f995cf71b1a00e9663e1dbc0754ccb731b23ef78",
+   "address": "sha256:ab6d31893565d823773c98a60089b06e50b6002ad551106ce3b05e905c34dee8",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_soul_bus_gicsb.py"
+  },
+  {
+   "path": "tests/test_source_policy.py",
+   "size": 4325,
+   "hub_etag": "gitsha1:1434eb5221db53dbacecff3cfbcd94d7f5581924",
+   "address": "sha256:2166f0bdd7e213901cb9c9d33ae50abea01d6939870c268c1da182025bc11a53",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_source_policy.py"
+  },
+  {
+   "path": "tests/test_supervision.py",
+   "size": 1640,
+   "hub_etag": "gitsha1:2894dc48504e2e5c14478782f258fd2f1c209dd1",
+   "address": "sha256:c9e325e70511eea37d8a678f486ded9f24850939fb918bace961bbfeb703db3b",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_supervision.py"
+  },
+  {
+   "path": "tests/test_text_ceiling_hardening.py",
+   "size": 28296,
+   "hub_etag": "gitsha1:fec1d343f6e9262e8533dc06c7d8b51ef5a2a593",
+   "address": "sha256:e999fde5a6f79ae5e876e0a50769883388b73f2b0cd25217f240090373281b24",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_text_ceiling_hardening.py"
+  },
+  {
+   "path": "tests/test_text_ceiling_v2.py",
+   "size": 22116,
+   "hub_etag": "gitsha1:f87789b100286a13d3c541100dae2d09d4291236",
+   "address": "sha256:c6621c8a8f33cf394e79d2cf97de17fd3093b45e209f42784b358d01ce9aa65c",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_text_ceiling_v2.py"
+  },
+  {
+   "path": "tests/test_text_ceiling_v3.py",
+   "size": 14562,
+   "hub_etag": "gitsha1:a9cdd2f0482982a0b73f3f45c787f05fb9e83337",
+   "address": "sha256:b3e317bda11c391bd39e52551355c8f8fef8b02d3b221847f8f641c0137a9ed4",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_text_ceiling_v3.py"
+  },
+  {
+   "path": "tests/test_training_integrity.py",
+   "size": 3896,
+   "hub_etag": "gitsha1:ad992867124f37e379839a0e31c545325cdc7cd0",
+   "address": "sha256:df329c2f4b24187081a15d0bc4dd263bcaf5d2ab9c422ae7554d43b65a127458",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tests/test_training_integrity.py"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 358247,
+   "hub_etag": "gitsha1:62d60c77111841e1303d2cc06b6a8c5b5143fde0",
+   "address": "sha256:5c905a185ada9bf686926cb34845af966015ca1c63b4d7e2dce5af743f156bcf",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara2-0.3B/resolve/b9641f3aa1bc4e04d3f55c951fa4ee19ed8380f6/tokenizer.json"
+  }
+ ]
+}

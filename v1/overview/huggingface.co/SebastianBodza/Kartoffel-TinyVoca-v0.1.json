@@ -4,7 +4,7 @@
   "revision": "a7ba7dc2417b00ec6d0aea0f24835e9b35635ef9",
   "manifest": "blake3:6195fd6d7c6494b499f22c6bd40fff9c51f82e240e16b1469dbf964e391b05a7",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/SebastianBodza/Kartoffel-TinyVoca-v0.1",
     "readme": "file:README.md@sha256:f4ddd4746f0c9aa75fde0fe454e14f91523d16f9109197b2ab7c4de8104d105f",
@@ -32,7 +32,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 6799144,
+      "value": 6840488,
       "source": "api:safetensors.total"
     },
     "precision": {
@@ -67,15 +67,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 26,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3,
+      "value": 1071,
       "source": "api:downloadsAllTime"
     }
   },
@@ -83,6 +83,20 @@
     "vocab": {
       "value": 73,
       "source": "file:config.json@sha256:ca6caaf9190668cce61acb58a4c2c378d7ea82353f2ef539f125cd376a0df867#vocab_size"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

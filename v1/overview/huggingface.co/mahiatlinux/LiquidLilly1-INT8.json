@@ -1,0 +1,64 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mahiatlinux/LiquidLilly1-INT8",
+  "revision": "6c0fcf4b836306303ebbae4a0fa3b7a43e449ff0",
+  "addressed": false,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mahiatlinux/LiquidLilly1-INT8",
+    "readme": "file:README.md@sha256:ff1a2566427acb936cb2db4f743eebbfb2be1b850a4b9283be43ae37b4b32827"
+  },
+  "summary": {
+    "value": "This is the 8-bit version of LiquidLilly1. It uses about 5.2 GiB of VRAM on my RTX 5060 Ti.",
+    "source": "file:README.md@sha256:ff1a2566427acb936cb2db4f743eebbfb2be1b850a4b9283be43ae37b4b32827"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "mahiatlinux/LiquidLilly1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "WeReCooking/LiquidLilly1-webgpu"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

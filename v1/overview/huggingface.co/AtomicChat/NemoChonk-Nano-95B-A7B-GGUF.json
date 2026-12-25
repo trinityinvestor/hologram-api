@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/NemoChonk-Nano-95B-A7B-GGUF",
-  "revision": "2c976a2ae843a4847bb681f62ece2e378c495f6e",
-  "manifest": "blake3:55919f0dd80918b174018643db301973f1420acbc608b665990b745135233090",
+  "revision": "bdfb367d5cc359c787bd7a92492c6751d737915c",
+  "manifest": "blake3:81565d896ea7609016a24adb6b7fbc60f363c250a3192a420af8583d1043c2d6",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/NemoChonk-Nano-95B-A7B-GGUF",
-    "readme": "file:README.md@sha256:9dd6b8c729cd8c3145a6e466e2041cd58e89397bab65c2100891a6c3f6da89d8"
+    "readme": "file:README.md@sha256:a8503d01ba27d4fd1d0f830afa546f66e99a53b0960cd9009047daabb42f0c87"
   },
   "summary": {
     "value": "Image and text input. For images, download the BF16 vision projector (3.38 GB) separately and load it with --mmproj.",
-    "source": "file:README.md@sha256:9dd6b8c729cd8c3145a6e466e2041cd58e89397bab65c2100891a6c3f6da89d8"
+    "source": "file:README.md@sha256:a8503d01ba27d4fd1d0f830afa546f66e99a53b0960cd9009047daabb42f0c87"
   },
   "glance": {
     "task": {
@@ -72,15 +72,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 63,
+      "value": 99,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 339025,
+      "value": 488230,
       "source": "api:downloadsAllTime"
     }
   },
@@ -100,9 +100,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "dev72372672/which-gguf-quant-fits-my-gpu",
+        "dev72372672/Mistral-5-Nano-NemoChonk-95B-GGUF-quant-fit-vram-speed"
       ]
     },
     "source": "api:spaces"

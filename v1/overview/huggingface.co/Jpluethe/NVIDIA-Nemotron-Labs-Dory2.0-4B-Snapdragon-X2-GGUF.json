@@ -1,0 +1,101 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Jpluethe/NVIDIA-Nemotron-Labs-Dory2.0-4B-Snapdragon-X2-GGUF",
+  "revision": "9871e1296e3da034a69153b191b192cc7a419808",
+  "manifest": "blake3:b59d961c513d0025013838d6d9da8819888cb29cf5689f1b80b4d5b723d8c5bb",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Jpluethe/NVIDIA-Nemotron-Labs-Dory2.0-4B-Snapdragon-X2-GGUF",
+    "readme": "file:README.md@sha256:afc71630659840722a51000d1c409f04a68644e20ba081271eb1a8920fdbb9e9"
+  },
+  "summary": {
+    "value": "The preview uses the existing v0.2 Select Q5/Q6 weights. It selects HMX for eligible prompt processing and HVX for recurrent token generation.",
+    "source": "file:README.md@sha256:afc71630659840722a51000d1c409f04a68644e20ba081271eb1a8920fdbb9e9"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4059,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "paulccg/nemotron-dory2-gguf"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "MeiGen-AI/LiveVAE",
+  "revision": "a3a89be422b9ff71cb142bd343f0f9827b66a37a",
+  "manifest": "blake3:bd57713731e74d9e352461abc8ced6b436edafaef6397e221e7ba58dcf656c79",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/MeiGen-AI/LiveVAE",
+    "readme": "file:README.md@sha256:43641e2e0bc1dcf2cd6736ca51f47a0a3e169f8d8640aa92f2a2bea9ce968bf8"
+  },
+  "summary": {
+    "value": "LiveVAE is a streaming video VAE: an encoder and a decoder built on causal window attention. It is distilled from a pretrained video VAE and keeps that VAE's latent space, so it replaces the original encoder and decoder directly, with no change to the diffusion model.",
+    "source": "file:README.md@sha256:43641e2e0bc1dcf2cd6736ca51f47a0a3e169f8d8640aa92f2a2bea9ce968bf8"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "MiniMaxAI/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.34912",
+        "title": "LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE",
+        "first_author": "Jiachen An",
+        "authors": 12,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

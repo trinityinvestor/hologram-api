@@ -1,0 +1,120 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "SakanaAI/longtail-tts",
+  "revision": "3b3882787e4ca1bf8ee3d2768d42c7f34fcd37b2",
+  "manifest": "blake3:e3f486f14cbb6581d5f97f02947e35f196b41fef5684f526b0a9150df912bc29",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/SakanaAI/longtail-tts",
+    "readme": "file:README.md@sha256:cf7d27fe4a82d8f8f1b85bf44b6b174fa8d0035e2aa6801ec347bd81a3cdf760",
+    "config": "file:config.json@sha256:fb577692bad156db682975182862b797b990f435eb387fe1a4e2d3ffb9085cb7"
+  },
+  "summary": {
+    "value": "LongTail-TTS is a Japanese text-to-speech model built on Qwen3-TTS 1.7B that accurately pronounces rare and literary kanji words directly from plain text without ruby annotations or pronunciation hints. It generates 24 kHz mono audio with a single built-in voice (refaudio).",
+    "source": "file:README.md@sha256:cf7d27fe4a82d8f8f1b85bf44b6b174fa8d0035e2aa6801ec347bd81a3cdf760"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1916676352,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3 TTS",
+      "source": "file:config.json@sha256:fb577692bad156db682975182862b797b990f435eb387fe1a4e2d3ffb9085cb7#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_tts",
+      "source": "file:config.json@sha256:fb577692bad156db682975182862b797b990f435eb387fe1a4e2d3ffb9085cb7#model_type"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 21,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 77,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:fb577692bad156db682975182862b797b990f435eb387fe1a4e2d3ffb9085cb7#tie_word_embeddings"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.37197",
+        "title": "Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis",
+        "first_author": "Hikaru Asano",
+        "authors": 3,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/longtail-tts"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

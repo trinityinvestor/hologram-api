@@ -4,7 +4,7 @@
   "revision": "c653bba46dfa06e9658dcc0b0dc87fe4685f14a2",
   "manifest": "blake3:131c9ea528e8da8a97e9d9824f3743ca450491c452cde4ccda1d58ac3b1b727d",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.6-35B-A3B-FP8",
     "readme": "file:README.md@sha256:24c5494fb559cdfda44abe396f71c18975fec69745aae4a94679316e6e80dbdb",
@@ -99,7 +99,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 52286250,
+      "value": 52685134,
       "source": "api:downloadsAllTime"
     }
   },
@@ -152,17 +152,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 10,
+        "Adapter": 11,
         "Quantized": 18,
-        "Fine tuned": 18
+        "drafter": 1,
+        "Fine tuned": 17
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 10,
+        "adapter": 11,
         "quantized": 18,
-        "finetune": 18
+        "drafter": 1,
+        "finetune": 17
       },
       "source": "api:childrenModelCount"
     }
@@ -182,8 +184,8 @@
       "count": 15,
       "top": [
         "VIDraft/AI-Model-Market",
-        "embedl/hfviewer",
-        "emanforhelp/model-pulse"
+        "quaedra/best-local-llm-for-your-gpu",
+        "embedl/hfviewer"
       ]
     },
     "source": "api:spaces"

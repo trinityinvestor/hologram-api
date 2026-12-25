@@ -4,7 +4,7 @@
   "revision": "6482c5a2dd90afd8170c7e946882a620f79fbded",
   "manifest": "blake3:03f57eb060c044956d9d7c7dafbb13d5a2fb026c7c02becf9c1f85191d322787",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/Akahsizrr/voltron-1.4-mini",
     "readme": "file:README.md@sha256:767b464922a5a7681f4b2d9e0581578c481038b68bbd76fbbe9f5506e4c6837d",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 16,
+      "value": 44,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 1252,
       "source": "api:downloadsAllTime"
     }
   },
@@ -125,13 +125,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Quantized": 6,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "quantized": 6,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

@@ -1,0 +1,344 @@
+{
+ "name": "audarai/Audar-ASR-V2-Edge",
+ "substrate": "huggingface.co",
+ "revision": "0a037b20106d57c1a5b22928ab9c77a9609c433f",
+ "manifest": "blake3:caaabecfcd979f58dbbd57b8e198d4862343a5bbbaaaa59f913a8d39d8aa4024",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 151,
+   "hub_etag": "gitsha1:f8e11915677c62a5bf0243c43c33e86e3b990e73",
+   "address": "sha256:0bcc39de8ff4f3832f3b10e1312f2f078aa23b1db4ed4e5389ef9444cece8ccf",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 246,
+   "hub_etag": "gitsha1:0f7ce183532d6dda54704062a0eec6b6a1ff03e8",
+   "address": "sha256:977a9481679e334c9a9c86ccd1560b3ee1b6aa1282f19c767b3ec5b275e9db2e",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/LICENSE"
+  },
+  {
+   "path": "MANIFEST.json",
+   "size": 6996,
+   "hub_etag": "gitsha1:b23acfc1a639d4032fa77bc55845ab29a489b63d",
+   "address": "sha256:c6c31341ed326fd2768344cf8ab0af83bacf32c8dd0b0e7e5abd512535cd51db",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/MANIFEST.json"
+  },
+  {
+   "path": "NOTICE",
+   "size": 736,
+   "hub_etag": "gitsha1:757fea122c686f3214a3ce78d8080764b0506a9c",
+   "address": "sha256:02ef347a791feb0116cbcce5c755a54c0396466496a98a50133cc1f47f6338d9",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 35578,
+   "hub_etag": "gitsha1:e8674563ce0524b3fee0482850d1fdd0d62c260e",
+   "address": "sha256:31cb44312887e5888a6e9e84ee4b577e514c029258a16989341089d06dc7c69e",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 753,
+   "hub_etag": "gitsha1:038008229f10590e7ab337368c03a4d9b0cedc31",
+   "address": "sha256:43a27d0a815fa3f5cb5923289dbeba3c8341adb2a1709e5c94f095b46dcfe674",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/SHA256SUMS"
+  },
+  {
+   "path": "assets/aa_apple_silicon_runtime.png",
+   "size": 327768,
+   "address": "sha256:cce85cb441c6d4671d6816ad26ea49ed269570ce55504d9d3f48fad09130a399",
+   "weights": true,
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/assets/aa_apple_silicon_runtime.png"
+  },
+  {
+   "path": "assets/aa_clinical_medical.png",
+   "size": 491854,
+   "address": "sha256:d1ec2d766694daad8812d2574e46ec2f5f58d0d6aa7a0ed190472dc05233385b",
+   "weights": true,
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/assets/aa_clinical_medical.png"
+  },
+  {
+   "path": "assets/aa_dialect_profile.png",
+   "size": 416101,
+   "address": "sha256:1b26ce5f7d0dd7ffd4b2a92462e447090fa0e91ba402841c8d2e9ac8dd4078fd",
+   "weights": true,
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/assets/aa_dialect_profile.png"
+  },
+  {
+   "path": "assets/aa_frontier_pareto.png",
+   "size": 465106,
+   "address": "sha256:8898d69da80d3ff537eb3879146d8795331536de778abbb21203a33a76d2e51f",
+   "weights": true,
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/assets/aa_frontier_pareto.png"
+  },
+  {
+   "path": "assets/aa_official_leaderboard.png",
+   "size": 382911,
+   "address": "sha256:9787f33882325b9707144d5c94a12b55d0b6b4d0a02a8c2cc527ee5b42845d01",
+   "weights": true,
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/assets/aa_official_leaderboard.png"
+  },
+  {
+   "path": "edge/__init__.py",
+   "size": 440,
+   "hub_etag": "gitsha1:28dc3c518ad919fdf99e550a0427ebb63ae00e20",
+   "address": "sha256:ec21733c78726d585fd13eb1407924876a4f86ed829ef68908c238619dcbbb2b",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/edge/__init__.py"
+  },
+  {
+   "path": "edge/__main__.py",
+   "size": 1143,
+   "hub_etag": "gitsha1:1dc4dbf4042f85d16a0ab97feccb7f8c8a9765ac",
+   "address": "sha256:819f97bf770bddd544d29a30ba4e6a99571ce0a8aeb483ddb8010430a6585ad4",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/edge/__main__.py"
+  },
+  {
+   "path": "edge/audio.py",
+   "size": 805,
+   "hub_etag": "gitsha1:9dea8a3e3cd5ddf437940c117e343a947bba06ed",
+   "address": "sha256:e91ebd520c1b55f82566405f9d4f2dd32c85bbe66f3ea8148b5432ec7dcd8fda",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/edge/audio.py"
+  },
+  {
+   "path": "edge/bilingual_itn.py",
+   "size": 19339,
+   "hub_etag": "gitsha1:4a3b8077f2e7304a6418cdf8007d8642cc4cb7c6",
+   "address": "sha256:5f76c0f48d11242ebc81c4805152730030add4aa37f164a81d888325f6dbf395",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/edge/bilingual_itn.py"
+  },
+  {
+   "path": "edge/index.html",
+   "size": 27103,
+   "hub_etag": "gitsha1:5a65cf66dd190f62b931e18aa83efbb9334879cb",
+   "address": "sha256:4d38baf8813f34ce1d2bf334aa3f07b3ff35eabb2ef5f2d807376b11fee170df",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/edge/index.html"
+  },
+  {
+   "path": "edge/integrity.py",
+   "size": 950,
+   "hub_etag": "gitsha1:4d5efb72298394044c93c943c77cc68a3a94cc25",
+   "address": "sha256:3e48dae8342ff08cf6a138096d288f2b61583f725de4297208057c5e365e0180",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/edge/integrity.py"
+  },
+  {
+   "path": "edge/runtime.py",
+   "size": 65618,
+   "hub_etag": "gitsha1:6af2fb1c2475e8f016183bd1ab40bef776f2978b",
+   "address": "sha256:0c0690e0ab8982097940022e5317c8aa03dc106fccb1bae8d066dbf9685b9243",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/edge/runtime.py"
+  },
+  {
+   "path": "edge/server.py",
+   "size": 33291,
+   "hub_etag": "gitsha1:acdb18528b88f1b0f9a3dc96d528c2a67ae60bf6",
+   "address": "sha256:38324df01c9cb093ce693eb831d44f6539e25535c4f32bb3f00d0e5080a12850",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/edge/server.py"
+  },
+  {
+   "path": "eval/metrics.json",
+   "size": 3334,
+   "hub_etag": "gitsha1:70833f67527ed3975c994083c409573a9e0a7919",
+   "address": "sha256:75b2d2ee887e78950048f2114cbcc6a4bfa6c4636f4c497b08b3ae84d9d22a43",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/eval/metrics.json"
+  },
+  {
+   "path": "eval/reproduce_arabic_elm_46848.py",
+   "size": 8748,
+   "hub_etag": "gitsha1:75c0eb8e523584b77250b0061576a8daa647e0e8",
+   "address": "sha256:ee7a0aa3e69785085fc39de4a2569cbb68fac9591c04f88fdb41ca5ed105aa93",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/eval/reproduce_arabic_elm_46848.py"
+  },
+  {
+   "path": "eval/reproduce_sully_arabic_medical.py",
+   "size": 4768,
+   "hub_etag": "gitsha1:90fc87d233f3f2e229e822ff3f2a4fcc586fe3c7",
+   "address": "sha256:05faeb5bdbfdf4d9e0a336970d15d1e7c5cd5e0bb61d455e00797d49a5520031",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/eval/reproduce_sully_arabic_medical.py"
+  },
+  {
+   "path": "eval/results/apple_silicon_native_latency.json",
+   "size": 424,
+   "hub_etag": "gitsha1:e177c7b8e9e0cf33d36b845461335e7d0edf724c",
+   "address": "sha256:f0a8659f8470d8ae73cfd92e4a062c3ff28e9882f593b74cf1f82e9fbf1eed25",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/eval/results/apple_silicon_native_latency.json"
+  },
+  {
+   "path": "eval/results/arabic_open_asr_46848.json",
+   "size": 1832,
+   "hub_etag": "gitsha1:81e52f95062865cc757457edd4dbe18c91f8174f",
+   "address": "sha256:4de9c3b0800afd9033814b814ab774c504980a58c1c2dcef1b0461ec4409c85d",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/eval/results/arabic_open_asr_46848.json"
+  },
+  {
+   "path": "eval/results/medical_arabic_gulf_sully.json",
+   "size": 2864,
+   "hub_etag": "gitsha1:88eb3a7fe8c43e9f55c259587b141c45e7ae4b25",
+   "address": "sha256:928bc457814a59dfd13fbcd7bfe575a7a5322f71e1be0922e7c8c6be15046014",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/eval/results/medical_arabic_gulf_sully.json"
+  },
+  {
+   "path": "examples/transcribe.py",
+   "size": 780,
+   "hub_etag": "gitsha1:0c9b44071630da7ea1e0b6f62574b1df2d075b74",
+   "address": "sha256:eb15fe8a381e83b568835d24fe2b89682c567cce12a4130c4bdf2f89228c203f",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/examples/transcribe.py"
+  },
+  {
+   "path": "gpu/batch.py",
+   "size": 24544,
+   "hub_etag": "gitsha1:bb639120535d6cb6c0c4503e4921944f02a5cfbe",
+   "address": "sha256:8897c4244c2fb3780c91e97a4d41202b842f83a9b2c8cfb8d46d8ff081bf5042",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/gpu/batch.py"
+  },
+  {
+   "path": "gpu/requirements.txt",
+   "size": 58,
+   "hub_etag": "gitsha1:747e8f670b3707b4905ef0481d666833405749d0",
+   "address": "sha256:2af0b200eb50998b380998eda7214f71cbad5e8bc79a2f37f747c6f00d72ee9c",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/gpu/requirements.txt"
+  },
+  {
+   "path": "gpu/runtime.py",
+   "size": 32718,
+   "hub_etag": "gitsha1:44730cf43e501303c147b4ebc3c0782054b06ead",
+   "address": "sha256:a46d1faca805ba671794c94cb1d4662168b8dfd8332b2a4ef6c382181139ea64",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/gpu/runtime.py"
+  },
+  {
+   "path": "requirements-server.txt",
+   "size": 132,
+   "hub_etag": "gitsha1:783169c3a1c9e1ce2976b4dec6d9444b78b5572d",
+   "address": "sha256:50910fdabb03cca87ae9d481593941bb27b80f301205bf8f246d61d5c372e45d",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/requirements-server.txt"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 130,
+   "hub_etag": "gitsha1:c047b864ae18ad03b2659e1ddeed9c6d85f590c1",
+   "address": "sha256:6f737d972eb770eccb4aae0b1459b0cab6276baee8c3a535b024bd5ace2e505d",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/requirements.txt"
+  },
+  {
+   "path": "serve.sh",
+   "size": 267,
+   "hub_etag": "gitsha1:437c13f898da8d2c7f8ffbba41c2c95fe18c0a59",
+   "address": "sha256:60b650ae554d3afc82b2701a8bc9210ded1d4a51a4b0e80d1f7699a06c278c53",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/serve.sh"
+  },
+  {
+   "path": "sglang_omni_mlx_native/CMakeLists.txt",
+   "size": 2426,
+   "hub_etag": "gitsha1:d5ac66eee91a25b079834f0037ea404e56d2d260",
+   "address": "sha256:e142472c63495689704f60cba5a799cbafe93374cf300e18486a1c83e563f462",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/sglang_omni_mlx_native/CMakeLists.txt"
+  },
+  {
+   "path": "sglang_omni_mlx_native/audar_edge/audar_edge_cli.cpp",
+   "size": 3463,
+   "hub_etag": "gitsha1:d503067832d9d5635dfee5f26ed9774b877cc7cf",
+   "address": "sha256:ccbb8ce9ad3670757ed87eedb1890b9755daec9da06514ecdac63c6d0ef8dbf3",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/sglang_omni_mlx_native/audar_edge/audar_edge_cli.cpp"
+  },
+  {
+   "path": "sglang_omni_mlx_native/audar_edge/audar_edge_model.cpp",
+   "size": 63809,
+   "hub_etag": "gitsha1:53b696004134ef35002d2e22f2e436d0519af7f6",
+   "address": "sha256:0118222c17be0a1c94fdb6d29095a99867a2775606ae8315f353ae59b439f685",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/sglang_omni_mlx_native/audar_edge/audar_edge_model.cpp"
+  },
+  {
+   "path": "sglang_omni_mlx_native/audar_edge/audar_edge_model.h",
+   "size": 8596,
+   "hub_etag": "gitsha1:1549b548408f516e9a6a410129481cb45172e172",
+   "address": "sha256:87b3e7efb0894901d807b7bca9b72c580289017cb06e43a97a78cf157a8f61c0",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/sglang_omni_mlx_native/audar_edge/audar_edge_model.h"
+  },
+  {
+   "path": "sglang_omni_mlx_native/audar_edge/audar_edge_server.cpp",
+   "size": 2366,
+   "hub_etag": "gitsha1:22319a8dedcd9a2177ae86846fd22d9a7327404d",
+   "address": "sha256:9e3f05bef67b87ac4fc65c08c528c42b3685625a9d812b3334c11897faa960e4",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/sglang_omni_mlx_native/audar_edge/audar_edge_server.cpp"
+  },
+  {
+   "path": "sglang_omni_mlx_native/build.sh",
+   "size": 6814,
+   "hub_etag": "gitsha1:a4be53e23260805e821fa675327e8ba3615ab492",
+   "address": "sha256:0f7e824c0f6ab9a9e083eba9a97be2646a829f06919772f9e6eb3114168c0b52",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/sglang_omni_mlx_native/build.sh"
+  },
+  {
+   "path": "sglang_omni_mlx_native/start_native_edge.sh",
+   "size": 572,
+   "hub_etag": "gitsha1:3811569dd272d12132d83388324682e99372b346",
+   "address": "sha256:e0b229c7e74bc0c7db9f6ccd5edbb3e762d081d05b8940b45a840b7116ad5816",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/sglang_omni_mlx_native/start_native_edge.sh"
+  },
+  {
+   "path": "tools/benchmark.py",
+   "size": 3495,
+   "hub_etag": "gitsha1:dfe55ba9be17367f1f94cc67c9cb699cc253b8e0",
+   "address": "sha256:4f7fbd82d7ae115fd68cbcada04e7c8142cfdb20faae02fa0ad0868e8ee13f03",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/tools/benchmark.py"
+  },
+  {
+   "path": "weights/donor_config.json",
+   "size": 2760,
+   "hub_etag": "gitsha1:cafac5c10c0426633875a8f9560188db49759ddf",
+   "address": "sha256:6ca74e770ac6daec32ce0ad143690129817ab8d4c7c44c2c7e8e4d4d30d83c94",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/weights/donor_config.json"
+  },
+  {
+   "path": "weights/edge_manifest.json",
+   "size": 124673,
+   "hub_etag": "gitsha1:1f53f0e0d76693bee9ac59765f8c8fe3f552e68a",
+   "address": "sha256:223d384b5f342f900e384cc61a5975519712096af79cb124675e81690b64eaaa",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/weights/edge_manifest.json"
+  },
+  {
+   "path": "weights/model.safetensors",
+   "size": 1857760040,
+   "address": "sha256:9cba1c0e1b0e2c185a9cc0ecb8ba40b129161a74992330b25ff08b9cfce6c951",
+   "weights": true,
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/weights/model.safetensors"
+  },
+  {
+   "path": "weights/preprocessor_config.json",
+   "size": 388,
+   "hub_etag": "gitsha1:8e1ee3773c9f90ba013545aecd688abde56a2e8b",
+   "address": "sha256:9a06db2ae1418be1b0e1c591d3ef2c992cf7f0c0a83d6601a42d9899a82806ee",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/weights/preprocessor_config.json"
+  },
+  {
+   "path": "weights/residual_bridge.safetensors",
+   "size": 13107288,
+   "address": "sha256:306b6d444be451d987ecb97e1ba3276a1369365634ef99a5f829f5cd1cda3858",
+   "weights": true,
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/weights/residual_bridge.safetensors"
+  },
+  {
+   "path": "weights/tokenizer.json",
+   "size": 11429544,
+   "address": "sha256:63f8e35e911612f1266ae056e69efc7eebeed90a3517fd3ca08937ce1c0e5e43",
+   "weights": true,
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/weights/tokenizer.json"
+  },
+  {
+   "path": "weights/tokenizer_config.json",
+   "size": 1129,
+   "hub_etag": "gitsha1:21ce68465edded73148cbbbb32c9f0fa54ed64e1",
+   "address": "sha256:56d05c462414582b1dec5a0fe0efd418bc5d604df35896ddefffb6ae2f9ea429",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/weights/tokenizer_config.json"
+  },
+  {
+   "path": "weights/vocab_meta.json",
+   "size": 724141,
+   "hub_etag": "gitsha1:1381a08d9d73e6360e35b49d3f9e968e5b5bb7aa",
+   "address": "sha256:86a343fe5d719ec293a6ac0f28399f3e50312e67802b07999d425a6d17642351",
+   "url": "https://huggingface.co/audarai/Audar-ASR-V2-Edge/resolve/0a037b20106d57c1a5b22928ab9c77a9609c433f/weights/vocab_meta.json"
+  }
+ ]
+}

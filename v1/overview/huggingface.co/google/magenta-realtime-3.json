@@ -4,7 +4,7 @@
   "revision": "d432ee581d834114ee99e1b11cca1b1d91f5b61b",
   "manifest": "blake3:b0d7353b08d1416adcfb90c7254aac1f382de67123646f17dac171326feec89a",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/magenta-realtime-3",
     "readme": "file:README.md@sha256:a731074c82186f62f3abd857c36a0f2d5d84a355037f2c2f0e7a5b8ac9be3a7a"
@@ -52,25 +52,25 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 635,
+      "value": 729,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 21217,
+      "value": 65921,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 6,
+        "Quantized": 7,
         "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 6,
+        "quantized": 7,
         "finetune": 3
       },
       "source": "api:childrenModelCount"
@@ -114,8 +114,8 @@
       "count": 4,
       "top": [
         "magenta-community/magenta-rt3",
-        "VIDraft/AI-Model-Market",
-        "akhaliq/magenta-realtime-3"
+        "akhaliq/magenta-realtime-3",
+        "JSCPPProgrammer/magenta-rt3"
       ]
     },
     "source": "api:spaces"

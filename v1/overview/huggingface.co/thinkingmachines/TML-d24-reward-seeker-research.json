@@ -1,0 +1,100 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "thinkingmachines/TML-d24-reward-seeker-research",
+  "revision": "859db0d0c57c7e1c92434135b116df3a846b51df",
+  "addressed": false,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/thinkingmachines/TML-d24-reward-seeker-research",
+    "readme": "file:README.md@sha256:17ffa847c92d4043c3c61353009d239b2767367727f17e7c4fc30ed1418729e0"
+  },
+  "summary": {
+    "value": "TML-d24-reward-seeker-research is an early, pre-alignment research checkpoint from the training lineage that later, after targeted alignment training, produced Inkling 2 Mini (as described in Taming Reward Seeking in Inkling 2 Small and Mini).",
+    "source": "file:README.md@sha256:17ffa847c92d4043c3c61353009d239b2767367727f17e7c4fc30ed1418729e0"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26388646440,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "api:config.model_type"
+    },
+    "precision": {
+      "value": "UINT8 77%, FP8 15%, BF16 7%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "thinkingmachines/Inkling-2-Mini-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 30,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

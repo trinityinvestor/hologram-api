@@ -4,7 +4,7 @@
   "revision": "f0d393261beae7d8d9214c6830b83f1c7a862eb0",
   "manifest": "blake3:e7a82b14aba2377c647cf81b7ce9cb95bcf63cc0768e8650fa2c167745dcfdd4",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/makes-sense/keyboard-36kb",
     "readme": "file:README.md@sha256:a91f9c4fe2f75aeb90ac53284ea3ddc13e3b5f2f7096154f90137cc6f89148cb"
@@ -54,16 +54,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-14",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 13,
+      "value": 19,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {
@@ -80,9 +94,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "makes-sense/keyboard"
+        "makes-sense/keyboard",
+        "SalimDoma/makes-sense-keyboard"
       ]
     },
     "source": "api:spaces"

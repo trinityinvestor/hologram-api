@@ -1,0 +1,582 @@
+{
+ "name": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+ "substrate": "huggingface.co",
+ "revision": "121ec54f91ea8dba8be38df4e8a5327236b52feb",
+ "manifest": "blake3:062fb6973bcadd1d2d29f518b0e9323dbd919e4cb91e716a6beb5d93e224945e",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1642,
+   "hub_etag": "gitsha1:11327c42b67fcf3b54cb05cde510cbfc03b415d0",
+   "address": "sha256:f19f3c10d6eca041ba96a304bc4e0fff3ee4af4327acd0921e4a4c740fdb535e",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/.gitattributes"
+  },
+  {
+   "path": "AI_AGENT_HOWTO_JA.md",
+   "size": 19070,
+   "hub_etag": "gitsha1:8fcb334760110f65bb335014e7d8456ccb69c768",
+   "address": "sha256:ed5a83affac7a4bc27198d6b5814ac038baec88e550feb86defbb9995d0b0e1c",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/AI_AGENT_HOWTO_JA.md"
+  },
+  {
+   "path": "CHARACTER_GUIDE_JA.md",
+   "size": 22408,
+   "hub_etag": "gitsha1:7290a5366a99ff24d31f7c548454fe5da0e7e11c",
+   "address": "sha256:1146b1352b929f120f21d22e2a91254881256f75edd1ca83c688ee563d53fb41",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/CHARACTER_GUIDE_JA.md"
+  },
+  {
+   "path": "README.md",
+   "size": 17471,
+   "hub_etag": "gitsha1:3346d5e336bf96e6df3260175cc8e89a668b7951",
+   "address": "sha256:d9e8d5d6be9033283f179b9712153e1b47b32ec0c90f6cf00c2f1c9202c6ea61",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/README.md"
+  },
+  {
+   "path": "adapters/edama-novel-ja-lora/README.md",
+   "size": 725,
+   "hub_etag": "gitsha1:075f3d8fe24a9f8d34fe99b61e744986bfa60927",
+   "address": "sha256:cd3c4799e0b10c77ad9acbdbb68339265ef0ff75652471c245554e6f6caa46b2",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-novel-ja-lora/README.md"
+  },
+  {
+   "path": "adapters/edama-novel-ja-lora/adapter_config.json",
+   "size": 1221,
+   "hub_etag": "gitsha1:77553564eb0e53db8e94067bf1ac3de4099d1af7",
+   "address": "sha256:398a2b4e68033f807c33e6c322de7f0fa36e0c3c1fa4edefb0d1652402b45a78",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-novel-ja-lora/adapter_config.json"
+  },
+  {
+   "path": "adapters/edama-novel-ja-lora/adapter_model.safetensors",
+   "size": 181773840,
+   "address": "sha256:67f63ec741a2c15cf52c6bd071915cfd3bd4902f575ffe1526d88e85e29172cd",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-novel-ja-lora/adapter_model.safetensors"
+  },
+  {
+   "path": "adapters/edama-novel-ja-lora/chat_template.jinja",
+   "size": 7946,
+   "hub_etag": "gitsha1:3498e194598010869ab08b48c7a2f9de9271f73c",
+   "address": "sha256:e64d4cba001e97b01b2eec1a8bdb4e57bf8de0579f06e05bcd1f428efd8c5359",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-novel-ja-lora/chat_template.jinja"
+  },
+  {
+   "path": "adapters/edama-novel-ja-lora/tokenizer.json",
+   "size": 5479556,
+   "hub_etag": "gitsha1:d3bcf77a84e2e4fef3c23f76c1b5e150dcacb6d1",
+   "address": "sha256:94d95d7e4b5d7b85cdb852eb8bbbfd7101d1378db0e35c3bec6f264bd84cab32",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-novel-ja-lora/tokenizer.json"
+  },
+  {
+   "path": "adapters/edama-novel-ja-lora/tokenizer_config.json",
+   "size": 381,
+   "hub_etag": "gitsha1:f644baa5a656afc2955bd08734649f36c3582eac",
+   "address": "sha256:0e83a9a76fdc6214855b9830a90c53507b162b25a2e20c1a79785d44625b4666",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-novel-ja-lora/tokenizer_config.json"
+  },
+  {
+   "path": "adapters/edama-novel-ja-lora/training_metrics.json",
+   "size": 2166,
+   "hub_etag": "gitsha1:a5344e664817961a3b458287e3e6320c8fb25c81",
+   "address": "sha256:5961443cbd01191d051abefb4516b001eaa851694397c757e7bcb252f764401c",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-novel-ja-lora/training_metrics.json"
+  },
+  {
+   "path": "adapters/edama-rp-engram-edited/chat_template.jinja",
+   "size": 7946,
+   "hub_etag": "gitsha1:3498e194598010869ab08b48c7a2f9de9271f73c",
+   "address": "sha256:e64d4cba001e97b01b2eec1a8bdb4e57bf8de0579f06e05bcd1f428efd8c5359",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram-edited/chat_template.jinja"
+  },
+  {
+   "path": "adapters/edama-rp-engram-edited/edit_report.json",
+   "size": 773,
+   "hub_etag": "gitsha1:48bdef8a7901661e3028fb43f959be873b694b2b",
+   "address": "sha256:56c15fadf00c037235d3ce987568d3b0125e7f5f443b74f85cc8db6ffba71861",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram-edited/edit_report.json"
+  },
+  {
+   "path": "adapters/edama-rp-engram-edited/engram.safetensors",
+   "size": 560927112,
+   "address": "sha256:b91bb4dc957c1e81c1372ca49240b9fa258ee3a0941ec7688413e2988a69838e",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram-edited/engram.safetensors"
+  },
+  {
+   "path": "adapters/edama-rp-engram-edited/engram_config.json",
+   "size": 390,
+   "hub_etag": "gitsha1:579acf50e4eb960f30049f8f2e1bde108d619489",
+   "address": "sha256:858472304e1bf40621c27b1d8bee717ce8101c0c7851ec81bbd8483c3cc3a860",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram-edited/engram_config.json"
+  },
+  {
+   "path": "adapters/edama-rp-engram-edited/tokenizer.json",
+   "size": 5479556,
+   "hub_etag": "gitsha1:d3bcf77a84e2e4fef3c23f76c1b5e150dcacb6d1",
+   "address": "sha256:94d95d7e4b5d7b85cdb852eb8bbbfd7101d1378db0e35c3bec6f264bd84cab32",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram-edited/tokenizer.json"
+  },
+  {
+   "path": "adapters/edama-rp-engram-edited/tokenizer_config.json",
+   "size": 381,
+   "hub_etag": "gitsha1:f644baa5a656afc2955bd08734649f36c3582eac",
+   "address": "sha256:0e83a9a76fdc6214855b9830a90c53507b162b25a2e20c1a79785d44625b4666",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram-edited/tokenizer_config.json"
+  },
+  {
+   "path": "adapters/edama-rp-engram/chat_template.jinja",
+   "size": 7946,
+   "hub_etag": "gitsha1:3498e194598010869ab08b48c7a2f9de9271f73c",
+   "address": "sha256:e64d4cba001e97b01b2eec1a8bdb4e57bf8de0579f06e05bcd1f428efd8c5359",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram/chat_template.jinja"
+  },
+  {
+   "path": "adapters/edama-rp-engram/engram.safetensors",
+   "size": 560927112,
+   "address": "sha256:62068de211c8e20cb84c6aa9f0cfb4293624f7b198ecb8c30c162f0013e151a2",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram/engram.safetensors"
+  },
+  {
+   "path": "adapters/edama-rp-engram/engram_config.json",
+   "size": 390,
+   "hub_etag": "gitsha1:579acf50e4eb960f30049f8f2e1bde108d619489",
+   "address": "sha256:858472304e1bf40621c27b1d8bee717ce8101c0c7851ec81bbd8483c3cc3a860",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram/engram_config.json"
+  },
+  {
+   "path": "adapters/edama-rp-engram/engram_metrics.json",
+   "size": 1835,
+   "hub_etag": "gitsha1:d612941d4892896977083c230dc2249f6c493eec",
+   "address": "sha256:381dd8ad286480726507c386bec351c77e7bf4f9dff643967085c8d83998a4eb",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram/engram_metrics.json"
+  },
+  {
+   "path": "adapters/edama-rp-engram/tokenizer.json",
+   "size": 5479556,
+   "hub_etag": "gitsha1:d3bcf77a84e2e4fef3c23f76c1b5e150dcacb6d1",
+   "address": "sha256:94d95d7e4b5d7b85cdb852eb8bbbfd7101d1378db0e35c3bec6f264bd84cab32",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram/tokenizer.json"
+  },
+  {
+   "path": "adapters/edama-rp-engram/tokenizer_config.json",
+   "size": 381,
+   "hub_etag": "gitsha1:f644baa5a656afc2955bd08734649f36c3582eac",
+   "address": "sha256:0e83a9a76fdc6214855b9830a90c53507b162b25a2e20c1a79785d44625b4666",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-engram/tokenizer_config.json"
+  },
+  {
+   "path": "adapters/edama-rp-ja-lora/README.md",
+   "size": 754,
+   "hub_etag": "gitsha1:f1bdb47a8a30d5f8836ff370f94601acf891479b",
+   "address": "sha256:71a8de67c67b0292f424f5f44ce2905c7a3f362ab3701ec9bdb05c19a7bb5250",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-ja-lora/README.md"
+  },
+  {
+   "path": "adapters/edama-rp-ja-lora/adapter_config.json",
+   "size": 1221,
+   "hub_etag": "gitsha1:4e43c03705b85e51f7c8230e9651ef4564a09238",
+   "address": "sha256:d792a2a187e21ed986dfc2ef9e05c0ac1d95e5091bb99bbb0a7a475ad1da6bc3",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-ja-lora/adapter_config.json"
+  },
+  {
+   "path": "adapters/edama-rp-ja-lora/adapter_model.safetensors",
+   "size": 181773840,
+   "address": "sha256:9ad1dd39cf91d29175f1ebda0e753334a3ee936716c3783955ca638cd6b3fe63",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-ja-lora/adapter_model.safetensors"
+  },
+  {
+   "path": "adapters/edama-rp-ja-lora/chat_template.jinja",
+   "size": 7946,
+   "hub_etag": "gitsha1:3498e194598010869ab08b48c7a2f9de9271f73c",
+   "address": "sha256:e64d4cba001e97b01b2eec1a8bdb4e57bf8de0579f06e05bcd1f428efd8c5359",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-ja-lora/chat_template.jinja"
+  },
+  {
+   "path": "adapters/edama-rp-ja-lora/tokenizer.json",
+   "size": 5479556,
+   "hub_etag": "gitsha1:d3bcf77a84e2e4fef3c23f76c1b5e150dcacb6d1",
+   "address": "sha256:94d95d7e4b5d7b85cdb852eb8bbbfd7101d1378db0e35c3bec6f264bd84cab32",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-ja-lora/tokenizer.json"
+  },
+  {
+   "path": "adapters/edama-rp-ja-lora/tokenizer_config.json",
+   "size": 381,
+   "hub_etag": "gitsha1:f644baa5a656afc2955bd08734649f36c3582eac",
+   "address": "sha256:0e83a9a76fdc6214855b9830a90c53507b162b25a2e20c1a79785d44625b4666",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-ja-lora/tokenizer_config.json"
+  },
+  {
+   "path": "adapters/edama-rp-ja-lora/training_metrics.json",
+   "size": 2160,
+   "hub_etag": "gitsha1:ef0a319cdbe20955d0619098e26473d051b5ee95",
+   "address": "sha256:7bcdd2f4c149b2b2c70cc49080efc5ba16d42a16c43c252855a5801ea077cce3",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/adapters/edama-rp-ja-lora/training_metrics.json"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7946,
+   "hub_etag": "gitsha1:3498e194598010869ab08b48c7a2f9de9271f73c",
+   "address": "sha256:e64d4cba001e97b01b2eec1a8bdb4e57bf8de0579f06e05bcd1f428efd8c5359",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 2842,
+   "hub_etag": "gitsha1:b77bd2a12da3f1753d54c4fda0989ac4549e6890",
+   "address": "sha256:83877b68ef0f9eb6e73e1854496af721e7b4d571f2b365a1d08463c4cb7437a8",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 68,
+   "hub_etag": "gitsha1:19092b6438a7994825e55937d615e7f557be9886",
+   "address": "sha256:a4945084b55a2383d55ef14ec99e69c8c16ff77db2ff944e4e11823eb33f5548",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/generation_config.json"
+  },
+  {
+   "path": "hero_rp_character_kit_ja.png",
+   "size": 3352784,
+   "address": "sha256:4c3c22722000ed8f40a2f954537f785f55a10081d4da2bc8f1c79257cf8490d3",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/hero_rp_character_kit_ja.png"
+  },
+  {
+   "path": "kit/AI_AGENT_HOWTO_JA.md",
+   "size": 19070,
+   "hub_etag": "gitsha1:8fcb334760110f65bb335014e7d8456ccb69c768",
+   "address": "sha256:ed5a83affac7a4bc27198d6b5814ac038baec88e550feb86defbb9995d0b0e1c",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/AI_AGENT_HOWTO_JA.md"
+  },
+  {
+   "path": "kit/CHARACTER_GUIDE_JA.md",
+   "size": 22360,
+   "hub_etag": "gitsha1:3082df283870dc097d9fd5856aedeb69211df1eb",
+   "address": "sha256:145d8fbe6559fc6d724d608c24921496931dc866a53a4521d27943e465932a48",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/CHARACTER_GUIDE_JA.md"
+  },
+  {
+   "path": "kit/README.md",
+   "size": 13982,
+   "hub_etag": "gitsha1:32941b6f3d65abe111af4cfd20a4c8f81f10ac00",
+   "address": "sha256:fcfd24e96e28ee749213362dd4574c99794e95087c5ec57bedfe50ca85ac97e6",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/README.md"
+  },
+  {
+   "path": "kit/colab/edama_base_vs_ft_showcase.ipynb",
+   "size": 12005,
+   "hub_etag": "gitsha1:8a7e1ff15a41751f963f18d82a5c5682151aec31",
+   "address": "sha256:576f052fd8e14a75c950376032794df34c72c927383227f921f7f69320f864ad",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/colab/edama_base_vs_ft_showcase.ipynb"
+  },
+  {
+   "path": "kit/colab/edama_character_lora_neon.ipynb",
+   "size": 31084,
+   "hub_etag": "gitsha1:fa03d67b01a86122745a4f57c5610b264cd2836a",
+   "address": "sha256:bde719474ae7795c8b02300bda8477f2640230503318ff5b1dd2c3cd6913579f",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/colab/edama_character_lora_neon.ipynb"
+  },
+  {
+   "path": "kit/examples/character_profile_template.json",
+   "size": 2113,
+   "hub_etag": "gitsha1:38490fe6c6338bbedd76d57ea0a43f7b043f7265",
+   "address": "sha256:f600822828c29f36dcf6eedfb0f63f6a15c77c0a94bc20659c8a45ee340be68f",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/examples/character_profile_template.json"
+  },
+  {
+   "path": "kit/examples/sample_character_dialogues.csv",
+   "size": 3919,
+   "hub_etag": "gitsha1:0a92e1cf44820beb2503e964b52ea3814c37b38e",
+   "address": "sha256:b82dba5e421544308484b6498fe56c998d80c9f21e2b6269fa728e08cbbc1ee4",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/examples/sample_character_dialogues.csv"
+  },
+  {
+   "path": "kit/examples/sample_character_lore.json",
+   "size": 1776,
+   "hub_etag": "gitsha1:e0b7f6f79db5865e461c0ed3cff4a15e0a04823f",
+   "address": "sha256:230135312388586779fe60c11e21f20d1d0f424f1a763a2ecb14af381d733d5f",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/examples/sample_character_lore.json"
+  },
+  {
+   "path": "kit/examples/sample_character_script.md",
+   "size": 3039,
+   "hub_etag": "gitsha1:1c7a6db5252a849a2305cdb40ca7222b71451877",
+   "address": "sha256:d5ce7e5c1f03d368ef80ca2d6913dd4de17015800d0ab9895c3d9b1da636df97",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/examples/sample_character_script.md"
+  },
+  {
+   "path": "kit/pyproject.toml",
+   "size": 832,
+   "hub_etag": "gitsha1:45135638be3e2d3685824ee87c88bd55a2e4e983",
+   "address": "sha256:4bc5998624ae0552c9319ebc06d3e95b77f774bd457c7f3a91cf2b4a7d4d7b53",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/pyproject.toml"
+  },
+  {
+   "path": "kit/src/edama_ft/__init__.py",
+   "size": 423,
+   "hub_etag": "gitsha1:1779bbca271e0fe6586670cbf7cf86f0fea633ed",
+   "address": "sha256:38805f0e57066cc050bd65859590eee607e2516b1e4e38af21aecd23bad945f6",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/__init__.py"
+  },
+  {
+   "path": "kit/src/edama_ft/character_dataset.py",
+   "size": 42355,
+   "hub_etag": "gitsha1:b44ec0638e905c278d226d737990985810203bb6",
+   "address": "sha256:ba55cf665c4eb861bf57e88f6f8c4036067720c4bcee318336a27e87698fbc1a",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/character_dataset.py"
+  },
+  {
+   "path": "kit/src/edama_ft/collator.py",
+   "size": 6046,
+   "hub_etag": "gitsha1:465be6cfae1e3832035c49f8eaf7d882e0f897ce",
+   "address": "sha256:0922bd8278bb807a9332dec23da63414657c9cdc0fd8482fab7d8d15def81fba",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/collator.py"
+  },
+  {
+   "path": "kit/src/edama_ft/compact_moe.py",
+   "size": 21372,
+   "hub_etag": "gitsha1:8e6298a79b90e46b9bb56842a51cd6c0e52040d9",
+   "address": "sha256:84ccb9926be0273dd51ed68e5d6449c1c7368c53f1c6f5ca33343700815bcc14",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/compact_moe.py"
+  },
+  {
+   "path": "kit/src/edama_ft/engram.py",
+   "size": 25324,
+   "hub_etag": "gitsha1:970665ed5addd94e19797149c4191ee6bc45cee0",
+   "address": "sha256:a1c160c56af0049a1cfdc3aad0d9a960ea93f697c68da49722d3bbc09a8829c4",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/engram.py"
+  },
+  {
+   "path": "kit/src/edama_ft/engram_edit.py",
+   "size": 23595,
+   "hub_etag": "gitsha1:069f0c1e3b4d352e5c44724aec58b45e15cabc96",
+   "address": "sha256:e172451113ad4c4ec865a12f2288553fe6099a13d937c57c0a1450bafb39a815",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/engram_edit.py"
+  },
+  {
+   "path": "kit/src/edama_ft/infer.py",
+   "size": 17402,
+   "hub_etag": "gitsha1:92fbfc128af4b4fd7d482f5c79bd521c8b6cf01a",
+   "address": "sha256:f7cf5db135f293acb4542b4ad251fd39b8da2f64630de349e144d1f2c11ec70d",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/infer.py"
+  },
+  {
+   "path": "kit/src/edama_ft/looped_lora.py",
+   "size": 13732,
+   "hub_etag": "gitsha1:9cb7dc7c0f25e92ad586417ea83ef760fff0b8ec",
+   "address": "sha256:78b4ea865aa95f7faa7f9b9e970b76cb9c7bbfda9d10a324e1a74f13b219ef4a",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/looped_lora.py"
+  },
+  {
+   "path": "kit/src/edama_ft/merge_lora_streaming.py",
+   "size": 9375,
+   "hub_etag": "gitsha1:c945847c2e43c17617bec09facd6a82c4b1f7a74",
+   "address": "sha256:807cd2cd90a789e78402b524f8912432a9cbd1b6ed1beefb53d19b282140b699",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/merge_lora_streaming.py"
+  },
+  {
+   "path": "kit/src/edama_ft/neon_character_kit.py",
+   "size": 22547,
+   "hub_etag": "gitsha1:0519f59a8604a504be01d32197fa4c096cfafbf7",
+   "address": "sha256:6181b8def983d9c08bbd91ec6238d7719bb70292429f00b65e213b2ea8cb8720",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/neon_character_kit.py"
+  },
+  {
+   "path": "kit/src/edama_ft/quantize_export.py",
+   "size": 62819,
+   "hub_etag": "gitsha1:2da387618776a709cf89401e457cada77f90f2bf",
+   "address": "sha256:3d5375da2e3fb08f4f96b66a23e82f9891be2fa5b80ead056c6733cedd0c319a",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/quantize_export.py"
+  },
+  {
+   "path": "kit/src/edama_ft/schema.py",
+   "size": 5914,
+   "hub_etag": "gitsha1:af8c23aa2464258a16f82f71a65833958f5da710",
+   "address": "sha256:7117296f28e0097a53e50294fd0e3838e4fce0287f558c31e8ebbb7e1865aa8a",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/schema.py"
+  },
+  {
+   "path": "kit/src/edama_ft/showcase_bench.py",
+   "size": 32003,
+   "hub_etag": "gitsha1:01963366092da71bfba122ab384d73153f300eb8",
+   "address": "sha256:9696ccf1901349f80ea4ef2b8da1c9461fd97b5a453bb0fa2f3ad24e60365145",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/showcase_bench.py"
+  },
+  {
+   "path": "kit/src/edama_ft/ternary_moe.py",
+   "size": 39819,
+   "hub_etag": "gitsha1:9088383356c69467e7c3156860a7977b64becd27",
+   "address": "sha256:edb91fc7a5a72aea800c0e5fae8317563603d340f57a3f2047f86d6e15ee8495",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/ternary_moe.py"
+  },
+  {
+   "path": "kit/src/edama_ft/text_utils.py",
+   "size": 853,
+   "hub_etag": "gitsha1:d908d21bbb79382dbb897a70c7ec72ee1cc92f16",
+   "address": "sha256:8c8649974f8832698cf1015188f2041f80e8f9421ad8966cf12a04a72e3efcdf",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/text_utils.py"
+  },
+  {
+   "path": "kit/src/edama_ft/train_engram.py",
+   "size": 10629,
+   "hub_etag": "gitsha1:636f48f4ec0eb62e2f97ef616e16dfcf351c1652",
+   "address": "sha256:15f5db1dde1dee429100d3655dae94240f54a282655cf2a5eae43c8e78c9f189",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/train_engram.py"
+  },
+  {
+   "path": "kit/src/edama_ft/train_lora.py",
+   "size": 31844,
+   "hub_etag": "gitsha1:03e7516c9de844b1db9a46d4cc1259c5effb29ed",
+   "address": "sha256:9f228d23ea1cd540b134cceb16a2568f2ff2dad1a834d2831ca4460bea351df3",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/train_lora.py"
+  },
+  {
+   "path": "kit/src/edama_ft/w4a8_moe.py",
+   "size": 20279,
+   "hub_etag": "gitsha1:e8fab342df9295fcd890f869d1bdac84d94c68ca",
+   "address": "sha256:1caac090ff875b2aabc7592f0e7bfd384ee74b012608918e3c67738a1c2f00cc",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/src/edama_ft/w4a8_moe.py"
+  },
+  {
+   "path": "kit/tests/test_character_kit.py",
+   "size": 41721,
+   "hub_etag": "gitsha1:b1c60e3473c361546e20d62dad1f51e73046c433",
+   "address": "sha256:52c286b5248cf9ba55dd4fc03f541f8ee0813dc26715f33834e58d5a339d7eb2",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/tests/test_character_kit.py"
+  },
+  {
+   "path": "kit/tests/test_quantize_ternary.py",
+   "size": 25204,
+   "hub_etag": "gitsha1:d3e9dcd1a100718cf17f746831239d57e81741fd",
+   "address": "sha256:90da568284b48d157b1550a90b824b404c612e9b5ac4bc1f375460955c86edd3",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/kit/tests/test_quantize_ternary.py"
+  },
+  {
+   "path": "merge_manifest.json",
+   "size": 662,
+   "hub_etag": "gitsha1:bc0f2fa5f4d492a96c2b174c25ca591b0e5f62d8",
+   "address": "sha256:9f1c5aa9d0deec4601d37aafaeddc62ac06fbff2a229380d7ef8a56132f0698f",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/merge_manifest.json"
+  },
+  {
+   "path": "model-00001-of-00012.safetensors",
+   "size": 5368233024,
+   "address": "sha256:8f96f314be1229d81c8b6ebe875304c8a41885f01678461f20dbc9be7bbde0a2",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00001-of-00012.safetensors"
+  },
+  {
+   "path": "model-00002-of-00012.safetensors",
+   "size": 5361787032,
+   "address": "sha256:e72c368b09d36c675912493af4b293136212ad694b77b6723995952d89164fb3",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00002-of-00012.safetensors"
+  },
+  {
+   "path": "model-00003-of-00012.safetensors",
+   "size": 5359453912,
+   "address": "sha256:671637074c8b4618fa3444ea9b1c10634362b1b4f65581b5b56dd56a7e2828f8",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00003-of-00012.safetensors"
+  },
+  {
+   "path": "model-00004-of-00012.safetensors",
+   "size": 5364878312,
+   "address": "sha256:c9cd176f6d8b232e3fe05c046753778bbf202f52bff9ea9c28fa7df1f6aa46f2",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00004-of-00012.safetensors"
+  },
+  {
+   "path": "model-00005-of-00012.safetensors",
+   "size": 5361787032,
+   "address": "sha256:250cbc8fde143ebb68dcb60e547c700436d93cd754cec62085aab9f47e898e4e",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00005-of-00012.safetensors"
+  },
+  {
+   "path": "model-00006-of-00012.safetensors",
+   "size": 5367211168,
+   "address": "sha256:19f72c9c46670bb0cbda27c2c2e0f062cd696dcd669fb9a49dc0aa130192a2c3",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00006-of-00012.safetensors"
+  },
+  {
+   "path": "model-00007-of-00012.safetensors",
+   "size": 5361787032,
+   "address": "sha256:8c114a42ea86127aa0ba31684a0d266cfe83a9a6377a4b655d53019e14fb52fc",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00007-of-00012.safetensors"
+  },
+  {
+   "path": "model-00008-of-00012.safetensors",
+   "size": 5362545184,
+   "address": "sha256:9106d82a063a31353995f0d104cc386eda419e2841271f4a1b0dd266b66aa28f",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00008-of-00012.safetensors"
+  },
+  {
+   "path": "model-00009-of-00012.safetensors",
+   "size": 5361787032,
+   "address": "sha256:6e060d570745a3adb8a96af9b6f13551251ab879fba80686fbb547c990526ce1",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00009-of-00012.safetensors"
+  },
+  {
+   "path": "model-00010-of-00012.safetensors",
+   "size": 5364878312,
+   "address": "sha256:1a0e1faea8bb1b5b4509f70c19a900cb16824bf920b602e68cdeb4fb4db4081b",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00010-of-00012.safetensors"
+  },
+  {
+   "path": "model-00011-of-00012.safetensors",
+   "size": 5364119912,
+   "address": "sha256:bdf62cc9e17a213f61435e0b297bf6d8e2ea15facca95b7bf4fd2a7eec6d9558",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00011-of-00012.safetensors"
+  },
+  {
+   "path": "model-00012-of-00012.safetensors",
+   "size": 3450825984,
+   "address": "sha256:5eb564447955f02fb5e9ed0279ae777b0201d88f6eb38576153e6638d775b01c",
+   "weights": true,
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model-00012-of-00012.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 594522,
+   "hub_etag": "gitsha1:a5cd91df936e0a9764e73a2b4ddf82d4f8c2b583",
+   "address": "sha256:03f53b8b4592a7691a474b5711729595b6c7fbf81354bbcdd3566ed55e64206a",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/model.safetensors.index.json"
+  },
+  {
+   "path": "reports/base_vs_ft_showcase.json",
+   "size": 89781,
+   "hub_etag": "gitsha1:6de608e77ed3cb7bd9fc8cacf3e76650c62766c4",
+   "address": "sha256:40b34e2578fc6a6497cc4c24d9f2a65a7cac45761b6fde729526e1be2ace1c5c",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/reports/base_vs_ft_showcase.json"
+  },
+  {
+   "path": "reports/base_vs_ft_showcase.md",
+   "size": 60877,
+   "hub_etag": "gitsha1:85fbb1c9ac9c33bf2f023260cc958f5c4bbe384d",
+   "address": "sha256:1ebb2d254d1975842ec972d32d83cab79ea760d172a4cccf9579a8f305d907c9",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/reports/base_vs_ft_showcase.md"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 5479556,
+   "hub_etag": "gitsha1:d3bcf77a84e2e4fef3c23f76c1b5e150dcacb6d1",
+   "address": "sha256:94d95d7e4b5d7b85cdb852eb8bbbfd7101d1378db0e35c3bec6f264bd84cab32",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 331,
+   "hub_etag": "gitsha1:eb585ef4f8bcb604b51793876014a342cdc1a2dd",
+   "address": "sha256:8d14cda8b3dd213a94331c0aef15bde79498d5e9704e95f026c595ea2aaedb75",
+   "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja/resolve/121ec54f91ea8dba8be38df4e8a5327236b52feb/tokenizer_config.json"
+  }
+ ]
+}

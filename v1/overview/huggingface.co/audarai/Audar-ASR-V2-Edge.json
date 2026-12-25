@@ -1,0 +1,129 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "audarai/Audar-ASR-V2-Edge",
+  "revision": "0a037b20106d57c1a5b22928ab9c77a9609c433f",
+  "manifest": "blake3:caaabecfcd979f58dbbd57b8e198d4862343a5bbbaaaa59f913a8d39d8aa4024",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/audarai/Audar-ASR-V2-Edge",
+    "readme": "file:README.md@sha256:31cb44312887e5888a6e9e84ee4b577e514c029258a16989341089d06dc7c69e"
+  },
+  "summary": {
+    "value": "17.60% Average WER · 1.73 GiB · Fully Offline · Apple Silicon",
+    "source": "file:README.md@sha256:31cb44312887e5888a6e9e84ee4b577e514c029258a16989341089d06dc7c69e"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "mlx",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ar",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "Open Universal Arabic ASR Benchmark (6 Datasets, 46,848 Clips)",
+        "task": "Average WER (%)",
+        "value": 17.6,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Open Universal Arabic ASR Benchmark (6 Datasets, 46,848 Clips)",
+        "task": "Average CER (%)",
+        "value": 6.84,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Open Universal Arabic ASR Benchmark (6 Datasets, 46,848 Clips)",
+        "task": "Average WER (%) with no_ta_ya Normalization",
+        "value": 16.09,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Casablanca - Emirati Arabic (813 Clips)",
+        "task": "WER (%)",
+        "value": 16.31,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Casablanca - Emirati Arabic (813 Clips)",
+        "task": "CER (%)",
+        "value": 5.08,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "SADA - Saudi Arabic (6,188 Clips)",
+        "task": "WER (%)",
+        "value": 26.89,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "SADA - Saudi Arabic (6,188 Clips)",
+        "task": "CER (%)",
+        "value": 12.23,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Open Clinical Conversations - UAE Arabic (10 Clinics)",
+        "task": "Clinical Arabic WER (%)",
+        "value": 10.15,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  }
+}

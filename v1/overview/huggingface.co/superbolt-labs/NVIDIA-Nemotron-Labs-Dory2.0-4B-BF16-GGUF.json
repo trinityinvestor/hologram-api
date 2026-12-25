@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "superbolt-labs/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF",
-  "revision": "b8f8a14da6ab9f668ac4a5c6ad83e80a304334d2",
-  "manifest": "blake3:a092530dd9f7cc1283614e6af0006013626525df2f87972b9dc2fb4b80361562",
+  "revision": "d7489baab5a2ae5fda81baefedbf9857c1370bcb",
+  "manifest": "blake3:7d425a1cb77726925a47e62b3178641ce614b4c74b00c34e709d4b691b11974a",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/superbolt-labs/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF",
-    "readme": "file:README.md@sha256:32920134ebefb57d4a1772bba64fec81af8eb2ef60c84af9790dc968ff84af65",
+    "readme": "file:README.md@sha256:f67ddfdc29636f4f6eac464e75d2d0773e8bd20de52876b6163cc75467458562",
     "config": "file:config.json@sha256:7fb26c7c33532b8274c150c00b412e771c2d8cd051cf92dbd269efbda3ee8105"
   },
   "summary": {
     "value": "Loop-aware SuperBolt Dynamic GGUF quantizations of nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 (NVIDIA, OpenMDW-1.1), calibrated, KLD-verified, and pre-configured at k=3 recurrent loops (14 input + 24 × 3 recurrent + 14 output = 100 virtual layers) — bundled with a matching k=1 Companion Self-Speculative Draft GGUF…",
-    "source": "file:README.md@sha256:32920134ebefb57d4a1772bba64fec81af8eb2ef60c84af9790dc968ff84af65"
+    "source": "file:README.md@sha256:f67ddfdc29636f4f6eac464e75d2d0773e8bd20de52876b6163cc75467458562"
   },
   "glance": {
     "task": {
@@ -76,15 +76,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 0,
+      "value": 3,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 8457,
       "source": "api:downloadsAllTime"
     }
   },
@@ -117,5 +117,14 @@
       "value": false,
       "source": "file:config.json@sha256:7fb26c7c33532b8274c150c00b412e771c2d8cd051cf92dbd269efbda3ee8105#tie_word_embeddings"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "paulccg/nemotron-dory2-gguf"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

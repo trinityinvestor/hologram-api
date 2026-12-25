@@ -1,0 +1,95 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "sensenova/SenseNova-Decision-4B-GGUF-Q8",
+  "revision": "24011ff4d5b20d55bdca65e3febbade836070d24",
+  "manifest": "blake3:e14cb1b1b4f6873e7634b1782711676fd5eabd272622ef4a6f2f6c20fe41c225",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/sensenova/SenseNova-Decision-4B-GGUF-Q8",
+    "readme": "file:README.md@sha256:d21e7fd66c448c9abb59aa94aa9b64992bb6e9225a3ee184231c82d8237a6ad1"
+  },
+  "summary": {
+    "value": "SenseNova Decision 4B is a lightweight multimodal decision model that unifies structured prediction, spatial grounding, and temporal grounding. The 4B-parameter model supports text, image, and video inputs and offers a context window of up to 256K tokens.",
+    "source": "file:README.md@sha256:d21e7fd66c448c9abb59aa94aa9b64992bb6e9225a3ee184231c82d8237a6ad1"
+  },
+  "glance": {
+    "task": {
+      "value": "Text classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4213637124,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "sensenova/SenseNova-Decision-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 545,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

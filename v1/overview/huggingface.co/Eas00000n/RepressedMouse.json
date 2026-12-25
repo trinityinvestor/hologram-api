@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Eas00000n/RepressedMouse",
-  "revision": "45b6d4e2db40277c678bbf05f507aec38a81dd21",
-  "manifest": "blake3:49c720b5b1671bfd15e3e8cb9ecbd6e4928d2a6343861faee82d7e208e2d1e98",
+  "revision": "2049d725f549a05fdbb5763dda14fe4de08f9ad3",
+  "manifest": "blake3:f9e2e05831a0d9f00f94e207b17b139b44eb8768a1529451d2f02ffdad51d698",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/Eas00000n/RepressedMouse",
-    "readme": "file:README.md@sha256:34958871e13d8bd404e0ddd99eb148fccb7c4f7e814610028aedffaedf031ae5",
+    "readme": "file:README.md@sha256:82d1d4e5db485d4300fbeaf1842bcc5500cf05361234cab30bf763a2e0b6cd58",
     "config": "file:config.json@sha256:478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9"
   },
   "summary": {
     "value": "最早用 Qwen3.5-9B 前后折腾了 9 个版本，踩遍了“思考链割裂正文”“AI 八股复读”“4-bit QLoRA 量化双重折损导致闭眼胡编”等各种坑。最后痛定思痛： 1. 换上新一代原生统一多模态基座 google/gemma-4-12B-it（12B 稠密架构，量化到 Q4KM 仅 6.9 GB，绝大多数笔电男大 / 12GB 显卡 / 16GB Mac 都能本地部署！） 2. 彻底推倒重写全套干净多模态语料 + 全程纯 bf16 两阶段微调（SFT + 多模态 DPO），练出了这版终极 RepressedMouse（压抑鼠鼠）。",
-    "source": "file:README.md@sha256:34958871e13d8bd404e0ddd99eb148fccb7c4f7e814610028aedffaedf031ae5"
+    "source": "file:README.md@sha256:82d1d4e5db485d4300fbeaf1842bcc5500cf05361234cab30bf763a2e0b6cd58"
   },
   "glance": {
     "task": {
@@ -86,15 +86,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 102,
+      "value": 176,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 49224,
       "source": "api:downloadsAllTime"
     }
   },
@@ -139,22 +139,25 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Quantized": 2,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "quantized": 2,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "IamTheStormThatIsApproaching/RepressedMouse-Chat"
       ]
     },
     "source": "api:spaces"

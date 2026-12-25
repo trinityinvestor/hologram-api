@@ -1,0 +1,165 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "zai-org/GLM-5.4-FP8",
+  "revision": "8821d1de13c36c09d7eb89c3b5c95dc6d24599cd",
+  "manifest": "blake3:9b0924f0d27a8be55a6e65c9095adf8e5a47107195f249d6d0dc2adb60e07662",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/zai-org/GLM-5.4-FP8",
+    "readme": "file:README.md@sha256:b498150013eca08b8e03701fb526bc5a5331e9066440137544b6cdcabc86e64f",
+    "config": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf"
+  },
+  "summary": {
+    "value": "GLM-5.4 is our first flagship model built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models.",
+    "source": "file:README.md@sha256:b498150013eca08b8e03701fb526bc5a5331e9066440137544b6cdcabc86e64f"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 753985860610,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "GLM Loop",
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#model_type"
+    },
+    "architecture_id": {
+      "value": "glm_loop",
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP8 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 449,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 78,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 6144,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 154880,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "fp8",
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "glm_loop_vision",
+      "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#vision_config"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSeq2SeqLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2602.15763",
+        "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+        "first_author": "GLM-5 Team",
+        "authors": 186,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

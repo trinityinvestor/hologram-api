@@ -1,0 +1,84 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "hum-ma/Wan2.2-TI2V-5B-Turbo-GGUF",
+  "revision": "9873ba175b4b204a81f4a43c9644e6c385ee4459",
+  "manifest": "blake3:054b98faa0863f9cdfa9a40177674c6f27e9f0855fe1c1280bd73e6323bf5f64",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/hum-ma/Wan2.2-TI2V-5B-Turbo-GGUF",
+    "readme": "file:README.md@sha256:8e78d90a098f47c559248f9b7862a5c70d0f55d46ec53e4e70302a1ff158a878"
+  },
+  "summary": {
+    "value": "Using https://github.com/city96/ComfyUI-GGUF/tree/main/tools converted https://huggingface.co/Kijai/WanVideocomfy/blob/main/Wan22-Turbo/Wan22-TI2V-5B-Turbofp16.safetensors to GGUF, then quantized and finally fixed 5d tensors.",
+    "source": "file:README.md@sha256:8e78d90a098f47c559248f9b7862a5c70d0f55d46ec53e4e70302a1ff158a878"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4999787712,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Wan",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "wan",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "quanhaol/Wan2.2-TI2V-5B-Turbo"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-11-16",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-12-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 73,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 641460,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "bartowski/cosmicstack_cosmic-lightning-GGUF",
+  "revision": "39b03203630f12719e20c4aa8b3c9782aedfa5bf",
+  "manifest": "blake3:f12a58d64959b0880043a108b37d9bccf600a382e0104ecf85cf38afe9d458cd",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/bartowski/cosmicstack_cosmic-lightning-GGUF",
+    "readme": "file:README.md@sha256:9e1ddd552998cdcbb4b0fd56f44f2209ced390c53dd7de21f70bda90aa2a712d"
+  },
+  "summary": {
+    "value": "Model details: - Parameter count: 2B (source checkpoint) - Input support: text - Speculative decoding: no - imatrix: yes - details",
+    "source": "file:README.md@sha256:9e1ddd552998cdcbb4b0fd56f44f2209ced390c53dd7de21f70bda90aa2a712d"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1728801600,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Lfm3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "lfm3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "cosmicstack/cosmic-lightning"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-10-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-10-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4645,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

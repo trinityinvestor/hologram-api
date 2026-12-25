@@ -4,7 +4,7 @@
   "revision": "ac95e7b1678c08ea6f4a2581a051e432ed63e9b7",
   "manifest": "blake3:cad44e6022d187e97a1c4f79cc2ed9003ead9df8fe5b479a5f86becb1412caf4",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Ming-3.0-asr-tiny",
     "readme": "file:README.md@sha256:afd691f1cb6e398e1c61330699e55861faefab7b516718a933dd01ecafb030f5",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 57,
+      "value": 58,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 20175,
+      "value": 22944,
       "source": "api:downloadsAllTime"
     }
   },
@@ -150,14 +150,16 @@
     "children": {
       "value": {
         "Quantized": 2,
-        "Fine tuned": 3
+        "drafter": 1,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 2,
-        "finetune": 3
+        "drafter": 1,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }

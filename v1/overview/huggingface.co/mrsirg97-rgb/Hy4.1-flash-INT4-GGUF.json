@@ -1,0 +1,50 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mrsirg97-rgb/Hy4.1-flash-INT4-GGUF",
+  "revision": "29a7510d28728a1ca3bf2e6fae8d1e80e7191289",
+  "manifest": "blake3:c10c6fd96479fd951dd33423025ddb5456da8df3bb77a4ff1bef8babe31bbde2",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mrsirg97-rgb/Hy4.1-flash-INT4-GGUF",
+    "readme": "file:README.md@sha256:e259ab97f93d87ec60dee7791364ca79796a10aae9d3e9ca46611fecf4fe4019"
+  },
+  "summary": {
+    "value": "Lossless 2-shard GGUF repack of tencent/Hy4.1-flash-INT4 (commit 511b3709fccd1889fbc2f5abb8b957fbdbaf1872) for libosmos (>= 0.38.0).",
+    "source": "file:README.md@sha256:e259ab97f93d87ec60dee7791364ca79796a10aae9d3e9ca46611fecf4fe4019"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "tencent/Hy4.1-flash-INT4"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

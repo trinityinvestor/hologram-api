@@ -4,7 +4,7 @@
   "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
   "manifest": "blake3:7fdf1fe9c1cd5a4ae8b3b5509cd6ffd38336399865dd13bc93634c5b721bad5c",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/ggml-org/Qwen3.8-27B-GGUF",
     "readme": "file:README.md@sha256:0dddae726785417a28b27f55a4b5c111a01a419c7d55bb6f207346ff7383d8d4"
@@ -78,17 +78,18 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 164,
+      "value": 165,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6148688,
+      "value": 6463683,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Merged": 1,
         "Quantized": 4,
         "Fine tuned": 1
       },
@@ -96,6 +97,7 @@
     },
     "children_raw": {
       "value": {
+        "merge": 1,
         "quantized": 4,
         "finetune": 1
       },
@@ -104,11 +106,11 @@
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 4,
       "top": [
+        "paulccg/which-gguf",
         "Anmol818/qwen38-27b-demo",
-        "AisoBBx/opencode-zerogpu",
-        "RexMundi420/QWEN_27B_Super_Adapter"
+        "AisoBBx/opencode-zerogpu"
       ]
     },
     "source": "api:spaces"

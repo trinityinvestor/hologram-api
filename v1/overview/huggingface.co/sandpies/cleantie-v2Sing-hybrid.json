@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "sandpies/cleantie-v2Sing-hybrid",
-  "revision": "48c9e236960e96e2180ca7d02c1e52c9a364ddd8",
-  "manifest": "blake3:da2ed8d65d8ad9dbfede80f8fcbb074a156218f73fecbc9a72c32e69d9023e8e",
+  "revision": "88973609e8f8736d1430da9f6593481954576f13",
+  "manifest": "blake3:8758217c3d631e97be9d63d362feb96989618562cfda74366f3438c686489d6e",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/sandpies/cleantie-v2Sing-hybrid",
-    "readme": "file:README.md@sha256:a54aedc89ed43111b869072038eb42f6940c19947f931647e2fda855c2f46727"
+    "readme": "file:README.md@sha256:9c0998ee2cecacd31148c6a3ec2d4519d480cc138ca15ad7db759e1e7fec8494"
   },
   "summary": {
-    "value": "8-step audio-safe MiniMax-H3 Ref2VA checkpoints for ComfyUI — built across two pruned 21 GiB spines (HeavyRef for 3+ concurrent voices &amp; CleanTie for 1–2 voices, motion, multi-RefMod, and 2D anime).",
-    "source": "file:README.md@sha256:a54aedc89ed43111b869072038eb42f6940c19947f931647e2fda855c2f46727"
+    "value": "8-step audio-safe MiniMax-H3 Ref2VA checkpoints for ComfyUI — featuring the vetted V2 dual-K flagship suite (v2/), the experimental V3 Singularity V3 ground-up rebase (experimentalv3/), and 24-item U-sigma Hessian super-quants down to 14.3 GiB.",
+    "source": "file:README.md@sha256:9c0998ee2cecacd31148c6a3ec2d4519d480cc138ca15ad7db759e1e7fec8494"
   },
   "glance": {
     "task": {
@@ -55,15 +55,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 40,
+      "value": 56,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 57797,
+      "value": 96577,
       "source": "api:downloadsAllTime"
     }
   },

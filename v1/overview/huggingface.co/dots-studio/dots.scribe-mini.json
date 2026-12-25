@@ -1,0 +1,123 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dots-studio/dots.scribe-mini",
+  "revision": "425a46947aa727bf9234daed0e4b4e8b45267dbf",
+  "manifest": "blake3:388655bdb0bbe020ca4c1e57e33ec6f9d38e07c3d588cfbcd7c9791c91be9fb6",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dots-studio/dots.scribe-mini",
+    "readme": "file:README.md@sha256:1665c5b7bed7f15aa162a4d5d7b4955d26ab3ed87cdd6e4527411a3770ab02f8",
+    "config": "file:config.json@sha256:e181d09fa76bfca869ac24873a8f6b36ec2a7b99c0bee0a1f05090a43c2254d5"
+  },
+  "summary": {
+    "value": "Up to 20 minutes with speech.cpp · Up to 40 minutes with offline vLLM",
+    "source": "file:README.md@sha256:1665c5b7bed7f15aa162a4d5d7b4955d26ab3ed87cdd6e4527411a3770ab02f8"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2349217408,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3 ASR",
+      "source": "file:config.json@sha256:e181d09fa76bfca869ac24873a8f6b36ec2a7b99c0bee0a1f05090a43c2254d5#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_asr",
+      "source": "file:config.json@sha256:e181d09fa76bfca869ac24873a8f6b36ec2a7b99c0bee0a1f05090a43c2254d5#model_type"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3-ASR-1.7B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 363,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:e181d09fa76bfca869ac24873a8f6b36ec2a7b99c0bee0a1f05090a43c2254d5#tie_word_embeddings"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.37240",
+        "title": "dots.scribe Technical Report",
+        "first_author": "Yufeng Ma",
+        "authors": 16,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/dots-scribe-mini"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

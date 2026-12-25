@@ -1,0 +1,98 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "webmp3/Sakura-Agent-Venus-125BA6B-TQ-GGUF",
+  "revision": "c5eabba9f5a085951ee2532107f4b47fd2e1b4e3",
+  "manifest": "blake3:330f960d3981b5b7fa04d637896d9ced3658b9eea4eb1d7bf87bc306c5795889",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/webmp3/Sakura-Agent-Venus-125BA6B-TQ-GGUF",
+    "readme": "file:README.md@sha256:68d324bdde663090aa6812cf015cf503dca2f55e8f7998e6bb53a5040cc05d21"
+  },
+  "summary": {
+    "value": "A 125B agent model for machines with about 38 GB of GPU memory: Agent-Venus-125BA6B as one file of 34.0 GB. The experts are stored in trellis codes at about 2 bits per weight.",
+    "source": "file:README.md@sha256:68d324bdde663090aa6812cf015cf503dca2f55e8f7998e6bb53a5040cc05d21"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 125743653760,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Agent-Venus-125BA6B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-  "revision": "20ece3f6aba09fad28fd9f85446b318861583333",
-  "manifest": "blake3:26762e4408314bb2cc66bcc638adfbea41b0b5e0c0f838a8306cace992a406aa",
+  "revision": "6f16393cbbf5ad26a29b52dbc61e57852aaeac87",
+  "manifest": "blake3:7c50636b55ec96b29b922af2df36bb8091ce84e6d8cfede7fefaa6407f099a74",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-    "readme": "file:README.md@sha256:fb0a486c3b6d5f906c0d25c0ba677d2c5df6f0cb311d3dc94977d6c96cdd9f20"
+    "readme": "file:README.md@sha256:ab6ad7f72574f305791c4681fd33b29ee3c29ebb2a65b521f70c65b4df644d97"
   },
   "summary": {
     "value": "GGUF quantized versions of nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF. Runs in llama.cpp and other GGUF-compatible tools.",
-    "source": "file:README.md@sha256:fb0a486c3b6d5f906c0d25c0ba677d2c5df6f0cb311d3dc94977d6c96cdd9f20"
+    "source": "file:README.md@sha256:ab6ad7f72574f305791c4681fd33b29ee3c29ebb2a65b521f70c65b4df644d97"
   },
   "glance": {
     "task": {
@@ -81,18 +81,19 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 8,
+      "value": 12,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 12,
       "source": "api:downloadsAllTime"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "niruai/Niru_ai",
         "paulccg/nemotron-dory2-gguf"
       ]
     },

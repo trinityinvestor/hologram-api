@@ -1,0 +1,130 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "TaichuAI/ZDTaichu5.1-4B",
+  "revision": "b281b375be3dd42af174d8e6e89a3e9220c6683d",
+  "manifest": "blake3:fae9ebd19235a2d3206d1427fb6b1fdf1f50ed3d59a65256fe1cf846b9c3dc14",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/TaichuAI/ZDTaichu5.1-4B",
+    "readme": "file:README.md@sha256:4767b05ba5c77ccdc93361534f61784ed5c785f50ca70e2bbd8879015e362a05",
+    "config": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330"
+  },
+  "summary": {
+    "value": "Project Page | GitHub | ModelScope | RUA-SFT Dataset | RUA-RL Dataset",
+    "source": "file:README.md@sha256:4767b05ba5c77ccdc93361534f61784ed5c785f50ca70e2bbd8879015e362a05"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 5652353536,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Zdtaichu5 1",
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#model_type"
+    },
+    "architecture_id": {
+      "value": "zdtaichu5_1",
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 118,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2632,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 10000000,
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "radio",
+      "source": "file:config.json@sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330#vision_config"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/zdtaichu5-1-4b"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

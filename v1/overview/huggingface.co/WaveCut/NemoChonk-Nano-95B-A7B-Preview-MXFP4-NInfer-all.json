@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "WaveCut/NemoChonk-Nano-95B-A7B-Preview-MXFP4-NInfer-all",
-  "revision": "55c9994c9eede4b72edbbdb9d7a66b7f0c0570c0",
-  "manifest": "blake3:df9256b8b6208dda9e8e8b1652c42bc1d8ace2b54ec3ae9885828a7badff8ac1",
+  "revision": "42599cd29695a7633f5e2bbd416a6aac703db790",
+  "manifest": "blake3:29d045abd77cdfd3fa01b52e274e22385add87b03e60b93b0838edd5f17f033c",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/WaveCut/NemoChonk-Nano-95B-A7B-Preview-MXFP4-NInfer-all",
-    "readme": "file:README.md@sha256:a099971cb983386c1774305d4a80f6cd3ee5fc7f7b7f6ff14bb7025e02960a44"
+    "readme": "file:README.md@sha256:ab313c212f4f1d08304bec0fc5350e72663ff82d7aedf08f9899eeca66284d5e"
   },
   "summary": {
     "value": "This is the NInfer v4 conversion of Mistral 5 Nano Preview, jointly pretrained by Mistral and NVIDIA. The model has 95.2B parameters and uses 6.7B per token.",
-    "source": "file:README.md@sha256:a099971cb983386c1774305d4a80f6cd3ee5fc7f7b7f6ff14bb7025e02960a44"
+    "source": "file:README.md@sha256:ab313c212f4f1d08304bec0fc5350e72663ff82d7aedf08f9899eeca66284d5e"
   },
   "glance": {
     "task": {
@@ -56,16 +56,32 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-18",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 13,
+      "value": 19,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 27696,
+      "value": 192763,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1,
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1,
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

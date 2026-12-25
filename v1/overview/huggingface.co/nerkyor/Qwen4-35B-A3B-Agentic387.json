@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "nerkyor/Qwen4-35B-A3B-Agentic387",
-  "revision": "d06a44907a9cf96669ca5e74057c3afc187eaea8",
-  "manifest": "blake3:61f10290ca7a9e1073830db33183b63ff71fc7dd677ef521278143fb7474b817",
+  "revision": "0064c7cab26769cc9a6d6f5b728a47e10ea1cd6f",
+  "manifest": "blake3:d14bf4c0e974315e719875e001a1dcf116237cb76c1f3a0ff7e6b0a9785f1bbb",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/nerkyor/Qwen4-35B-A3B-Agentic387",
-    "readme": "file:README.md@sha256:135dfe4f4e6f7187df21631b4a24c7da2bb5e5634de3e03a2715c169e92b1f08"
+    "readme": "file:README.md@sha256:55a065780653ff8bd38874b1e1626735a7037f431099db9ffd5b63158a12aaf6"
   },
   "summary": {
     "value": "Qwen4-35B-A3B-Agentic387 (champion checkpoint STEP9) is a post-trained multimodal reasoning & high-velocity Agentic model built on top of the official Qwen/Qwen4-35B-A3B (56.85B total stored parameters: 35.04B 40-layer 10 × (3 GDN + 1 QSA) sparse MoE trunk with 256 fine-grained routed experts choosing top-8 [3B…",
-    "source": "file:README.md@sha256:135dfe4f4e6f7187df21631b4a24c7da2bb5e5634de3e03a2715c169e92b1f08"
+    "source": "file:README.md@sha256:55a065780653ff8bd38874b1e1626735a7037f431099db9ffd5b63158a12aaf6"
   },
   "glance": {
     "task": {
@@ -89,12 +89,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 17,
+      "value": 23,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 20501,
+      "value": 28126,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Merged": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "merge": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {

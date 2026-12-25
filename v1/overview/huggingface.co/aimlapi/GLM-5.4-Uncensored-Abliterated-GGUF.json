@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "aimlapi/GLM-5.4-Uncensored-Abliterated-GGUF",
-  "revision": "34a57bd2f39313fbe5b50b4f72fc534f5a2b4611",
-  "manifest": "blake3:5fdfd0ea7c4103f19a141f16a9393c5bcc21e3b6924a86dcfca28fcb830fdcee",
+  "revision": "d5c89e06e032d694a7d3f6e5348a8e75f68a662f",
+  "manifest": "blake3:ad2f4c06540ab184c9961b647b85e19c43139698762ce08fd743fc23b5653b3d",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/aimlapi/GLM-5.4-Uncensored-Abliterated-GGUF",
-    "readme": "file:README.md@sha256:b1874be9377491a70cbc7790ac0b2221a4a9fc540085f46500bb78caecc47f82"
+    "readme": "file:README.md@sha256:46bdc096898e8d7d36fc9cca45d68796a0db38a748bdd1f4fedab67514bb46aa"
   },
   "summary": {
-    "value": "Z.ai's flagship GLM-5.4 with the refusals edited out of the weights, squeezed from about 780 GB to 185 GB. In a 32-prompt English test it refused once.",
-    "source": "file:README.md@sha256:b1874be9377491a70cbc7790ac0b2221a4a9fc540085f46500bb78caecc47f82"
+    "value": "Z.ai's flagship GLM-5.4 with the refusals edited out of the weights, squeezed from about 780 GB to 185 GB (IQ1M) or 211 GB (IQ2XXS). In a 32-prompt English test, IQ1M refused once and IQ2XXS refused 16 times.",
+    "source": "file:README.md@sha256:46bdc096898e8d7d36fc9cca45d68796a0db38a748bdd1f4fedab67514bb46aa"
   },
   "glance": {
     "task": {
@@ -82,15 +82,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 27,
+      "value": 31,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 543,
       "source": "api:downloadsAllTime"
     }
   }

@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "foldleftinc/Dory2.0-4B-GGUF",
+  "revision": "9b0c4643af3c5811f1dd10fb36da697033c19a54",
+  "manifest": "blake3:937142d12f526764922a2a177cab4b0c495bdbcbfbed7569cbb86c4992551afb",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/foldleftinc/Dory2.0-4B-GGUF",
+    "readme": "file:README.md@sha256:19f6122a10115f01609a6286a37334090b2689588b3e8cadccdcd97947c504a2"
+  },
+  "summary": {
+    "value": "A smaller version of NVIDIA's NVIDIA-Nemotron-Labs-Dory2.0-4B, 2.7 GB instead of 8.2 GB. Quantized by foldleft.",
+    "source": "file:README.md@sha256:19f6122a10115f01609a6286a37334090b2689588b3e8cadccdcd97947c504a2"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "openmdw-1.1",
+        "name": "OpenMDW 1.1",
+        "commercial": "yes",
+        "note": "Permissive, for models"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "smalinin/DeepSeek-V4.1-Flash-GGUF",
+  "revision": "d5e573c6d0a3fb3aa8c445f8b6e67639c86e5820",
+  "manifest": "blake3:074940de72a601a6a2a9fd9ca480ee6a6ae1a3b29a3d0ed44679fa4251a0f9a1",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/smalinin/DeepSeek-V4.1-Flash-GGUF",
+    "readme": "file:README.md@sha256:cf697e00b4268961286f02207269850939a7186a01d40af066747837e92ba3a9"
+  },
+  "summary": {
+    "value": "GGUF conversions and mixed-precision quantizations of deepseek-ai/DeepSeek-V4.1-Flash for the experimental DeepSeek-V4.1 runtime in smalinin/llama.cpp, branch mybuilddeepseek41. [! ONLYforCUDA ]",
+    "source": "file:README.md@sha256:cf697e00b4268961286f02207269850939a7186a01d40af066747837e92ba3a9"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 748494684784,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 41",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek41",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "deepseek-ai/DeepSeek-V4.1-Flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-09-12",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-10-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 59146,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

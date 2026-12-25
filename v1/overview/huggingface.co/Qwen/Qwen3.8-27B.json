@@ -4,7 +4,7 @@
   "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
   "manifest": "blake3:156ce9be44382ee0bad3ca727f0d2f5074ae38be3e1ff4a80e2edd11f8fff057",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.8-27B",
     "readme": "file:README.md@sha256:7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 21598,
+      "value": 21621,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 26935693,
+      "value": 28204584,
       "source": "api:downloadsAllTime"
     }
   },
@@ -1403,19 +1403,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 524,
+        "Adapter": 556,
         "Merged": 48,
-        "Quantized": 2173,
-        "Fine tuned": 1233
+        "Quantized": 2206,
+        "drafter": 22,
+        "Fine tuned": 1257
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 524,
+        "adapter": 556,
         "merge": 48,
-        "quantized": 2173,
-        "finetune": 1233
+        "quantized": 2206,
+        "drafter": 22,
+        "finetune": 1257
       },
       "source": "api:childrenModelCount"
     }
@@ -1452,11 +1454,6 @@
           "task": "conversational"
         },
         {
-          "provider": "nebius",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
           "provider": "parasail",
           "status": "live",
           "task": "conversational"
@@ -1480,8 +1477,8 @@
       "count": 100,
       "top": [
         "hf-audio/open_asr_leaderboard",
-        "trl-lib/trl-recipes",
-        "RioShiina/ImageGen"
+        "VIDraft/AI-Model-Market",
+        "apathy-exe/Qwen3.8-27B"
       ]
     },
     "source": "api:spaces"

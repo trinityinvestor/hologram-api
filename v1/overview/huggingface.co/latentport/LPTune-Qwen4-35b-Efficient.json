@@ -1,0 +1,69 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "latentport/LPTune-Qwen4-35b-Efficient",
+  "revision": "ef5fe5b3c7742e71df10bcf539b1dedc6fc4cd77",
+  "manifest": "blake3:149ce632fb8aaebe01086e48587ffc240736f569dbb1793b94658908f4c0046a",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/latentport/LPTune-Qwen4-35b-Efficient",
+    "readme": "file:README.md@sha256:c92e0dc6e08402c2f305c2e1ccb18135a51ff65c2f1ca1471efba49a08df6f0b",
+    "config": "file:config.json@sha256:314cc44fb2488398b748f3ed39b0fedf724af279f1cab84664f9bae8fc63068c"
+  },
+  "summary": {
+    "value": "LPTune is a free, open-source method that helps coding agents solve tasks with fewer output tokens. That can mean less time waiting for a fix and lower costs when you pay per token.",
+    "source": "file:README.md@sha256:c92e0dc6e08402c2f305c2e1ccb18135a51ff65c2f1ca1471efba49a08df6f0b"
+  },
+  "glance": {
+    "parameters": {
+      "value": 15851520,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "latentport",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

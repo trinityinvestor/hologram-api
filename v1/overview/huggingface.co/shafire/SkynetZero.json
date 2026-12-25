@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "shafire/SkynetZero",
+  "revision": "3a27b17b76ed6b2ac4a9281774565d990109c111",
+  "manifest": "blake3:2cf0c6b3365425fb858238264bc9cd324b57dff9c1c3bea5441b8854a36350bf",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/shafire/SkynetZero",
+    "readme": "file:README.md@sha256:2fbeac59f46230c5a0c81b7d52a5b1e00751d800750da644de621b946533ba90"
+  },
+  "summary": {
+    "value": "--- tags: - autotrain - text-generation-inference - text-generation - peft libraryname: transformers basemodel: meta-llama/Meta-Llama-3.1-8B widget: - messages: - role: user content: What is your favorite condiment? license: other ---",
+    "source": "file:README.md@sha256:2fbeac59f46230c5a0c81b7d52a5b1e00751d800750da644de621b946533ba90"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8030261248,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Llama",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "llama",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "meta-llama/Llama-3.1-8B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2024-09-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 9408,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

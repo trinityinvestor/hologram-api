@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "LoyalAI/Loyal-Puli-30B",
-  "revision": "4050012f91e3fb088446b4938b4fbb3553564bc0",
-  "manifest": "blake3:bf399f715139e2250dcfc338b5d6a420b9b9eed75ffa067d2942fa6c5f2c0906",
+  "revision": "c3f0671a235f6a97c7be62a547ed7cb2117b607a",
+  "manifest": "blake3:0adc72344bef694ed4523afa3d1ce24f365fbe0b1c5667a266be6cc94644c716",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/LoyalAI/Loyal-Puli-30B",
-    "readme": "file:README.md@sha256:bdabbf40dfbf68a6320190b45977e0046590b151bbe7addca483fdcdb4410441",
+    "readme": "file:README.md@sha256:a67f633c759492561157846c44ccc487ed2b6b303dbc38d9313c414159ee358c",
     "config": "file:config.json@sha256:5a9df2d8a385b3d361ab6ae68d73586f4e775033933bd0cd863fb7f3820e6a14"
   },
   "summary": {
     "value": "27.85B parameters · 131K context · Ternary weights · Thinking and tool calls · Text only · First checkpoint",
-    "source": "file:README.md@sha256:bdabbf40dfbf68a6320190b45977e0046590b151bbe7addca483fdcdb4410441"
+    "source": "file:README.md@sha256:a67f633c759492561157846c44ccc487ed2b6b303dbc38d9313c414159ee358c"
   },
   "glance": {
     "task": {
@@ -64,15 +64,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 50,
+      "value": 176,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 1306,
       "source": "api:downloadsAllTime"
     }
   },
@@ -113,23 +113,24 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 3,
-        "Fine tuned": 1
+        "Quantized": 4,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3,
-        "finetune": 1
+        "quantized": 4,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "VIDraft/AI-Model-Market",
         "paulccg/which-gguf"
       ]
     },

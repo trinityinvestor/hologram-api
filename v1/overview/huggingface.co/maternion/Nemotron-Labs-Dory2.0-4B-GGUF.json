@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "maternion/Nemotron-Labs-Dory2.0-4B-GGUF",
-  "revision": "b03679431df8debeac2620b9bcbebdaced8ce36f",
-  "manifest": "blake3:223b425ece684f992969ba21e2db5a5679586911ae452d7f2dc3551236d556d2",
+  "revision": "82f9f792d1194b9a57a201416a5fd491e70b924f",
+  "manifest": "blake3:ec960b64bec5aa67bb82236762f74df163eb48f6f4e2859daef2ea45f2f42f8d",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/maternion/Nemotron-Labs-Dory2.0-4B-GGUF",
-    "readme": "file:README.md@sha256:72daa9f9a287f5e769f2e7553bbf7dc4a32c47514bd1188801b0e654fa866f3c"
+    "readme": "file:README.md@sha256:8f2fec091ca8310e8f73458130f25b735abd215ea686a5ca377e1fc734b6c101"
   },
   "summary": {
     "value": "KLD measured against the BF16 base at 4 loops on wikitext-2 (100 × 512-token chunks); quant layouts are per-tensor measured-error allocations from the dynq ladder campaign.",
-    "source": "file:README.md@sha256:72daa9f9a287f5e769f2e7553bbf7dc4a32c47514bd1188801b0e654fa866f3c"
+    "source": "file:README.md@sha256:8f2fec091ca8310e8f73458130f25b735abd215ea686a5ca377e1fc734b6c101"
   },
   "glance": {
     "task": {
@@ -81,15 +81,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 10,
+      "value": 17,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4345,
+      "value": 16633,
       "source": "api:downloadsAllTime"
     }
   },

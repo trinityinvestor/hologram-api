@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "paulccg/Neutrino-2-GGUF",
+  "revision": "8aaeaf1a9100830f8331da4108bc4924cbe7ecd7",
+  "manifest": "blake3:34d02d3372ac936a9a2080a808a3fdd71259100a6d7082deb4400e8837e12469",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/paulccg/Neutrino-2-GGUF",
+    "readme": "file:README.md@sha256:252817e2b48d991ef7a1f0e77ec87301ffb389b9175f3c8df0ccc53aea557179"
+  },
+  "summary": {
+    "value": "Check RAM and VRAM · Download GGUF · Convert it yourself · Test results",
+    "source": "file:README.md@sha256:252817e2b48d991ef7a1f0e77ec87301ffb389b9175f3c8df0ccc53aea557179"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26065933824,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "FermionResearch/Neutrino-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "paulccg/which-gguf"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

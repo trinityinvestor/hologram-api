@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "webmp3/Sakura-Agent-Venus-125BA6B-GGUF",
+  "revision": "33d71c0a03a3c310e2861e721c740133ff729b77",
+  "manifest": "blake3:ee80d175517c3bb82457fb243b32a6b6ca3024e5dd59422e0cccfd7c4bce5489",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/webmp3/Sakura-Agent-Venus-125BA6B-GGUF",
+    "readme": "file:README.md@sha256:a79b8052b4cb44dacd473aee26693abab47acf63d9736a3d7773566084cc4f01"
+  },
+  "summary": {
+    "value": "Agent-Venus-125BA6B by the Venus Team of Ant Group is an agent model for tools, files, browsers and desktop control. It is built on Qwen3.8-Flash-Next (125B parameters, 6B active per token, mixture of experts, image input).",
+    "source": "file:README.md@sha256:a79b8052b4cb44dacd473aee26693abab47acf63d9736a3d7773566084cc4f01"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 51200245760,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Agent-Venus-125BA6B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

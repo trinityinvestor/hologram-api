@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AgentMaker/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+  "revision": "4af9831df13129a8baca9c61f8b52bc3f5cd13d3",
+  "manifest": "blake3:0e83832ac9d106093bc8b418eccc391bfc71fe77698882a1ea05d03afbfae6d5",
+  "addressed": true,
+  "generated": "2026-12-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AgentMaker/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "readme": "file:README.md@sha256:6e020c5344a843f57d03dbb33c7d0f6472a42a823a9a1cc86cb3af780331c516"
+  },
+  "summary": {
+    "value": "Run Dory locally on a CPU, without a GPU or a hosted API. AgentMaker quantized NVIDIA's original BF16 GGUF directly, without fine-tuning, an importance matrix or third-party weights.",
+    "source": "file:README.md@sha256:6e020c5344a843f57d03dbb33c7d0f6472a42a823a9a1cc86cb3af780331c516"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

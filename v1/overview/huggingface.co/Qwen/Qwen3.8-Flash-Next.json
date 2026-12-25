@@ -4,7 +4,7 @@
   "revision": "812d96e10a0dd82b69d749e68693698cf6c36daa",
   "manifest": "blake3:deecd7b249dcef3fcb75b3f44a7b4dae034325292dc864e55bc612218e1fdbd0",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.8-Flash-Next",
     "readme": "file:README.md@sha256:5c151489c5de6ba51318e5e03d9ffb80622f118b37e7af550a6c174c5a9fe104",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 7497,
+      "value": 7546,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6578699,
+      "value": 6612991,
       "source": "api:downloadsAllTime"
     }
   },
@@ -622,19 +622,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 15,
+        "Adapter": 17,
         "Merged": 34,
-        "Quantized": 805,
-        "Fine tuned": 187
+        "Quantized": 813,
+        "Fine tuned": 189
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 15,
+        "adapter": 17,
         "merge": 34,
-        "quantized": 805,
-        "finetune": 187
+        "quantized": 813,
+        "finetune": 189
       },
       "source": "api:childrenModelCount"
     }
@@ -651,11 +651,11 @@
   },
   "spaces": {
     "value": {
-      "count": 34,
+      "count": 33,
       "top": [
         "trl-lib/trl-recipes",
-        "VIDraft/AI-Model-Market",
-        "quantid/huggingface-official-benchmark-leaderboards"
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "quaedra/best-local-llm-for-your-gpu"
       ]
     },
     "source": "api:spaces"

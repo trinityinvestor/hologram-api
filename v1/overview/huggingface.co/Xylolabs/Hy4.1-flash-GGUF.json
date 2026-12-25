@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/Hy4.1-flash-GGUF",
-  "revision": "00d3570a46b48cc4ae59a20d911d9a7a072f5093",
-  "manifest": "blake3:ef2a71c57571d5b5e92e36599b70a61054bde4f11119dd86ab51fc48f421ef5a",
+  "revision": "0ae931e3a7aa20fc261a473268574b54d087a0fb",
+  "manifest": "blake3:d9319ea915a2c5804e44a633e4f64f9b2c533f1b0e902bd6d5bba7318f0ed75b",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/Hy4.1-flash-GGUF",
-    "readme": "file:README.md@sha256:665c52920964222e96904e8fb0e845cbb18cecc65b3d665bee5a59a6d9d44bef"
+    "readme": "file:README.md@sha256:1337d7bc85ec5476a0e825a775fa0aea3f1cacdb2287543a810c07b6f7beca53"
   },
   "summary": {
-    "value": "Tencent's Hy4.1-flash has 220 billion parameters and uses 12 billion of them per token. These llama.cpp files were quantized from its BF16 weights (revision 0db369642c) and read text and images.",
-    "source": "file:README.md@sha256:665c52920964222e96904e8fb0e845cbb18cecc65b3d665bee5a59a6d9d44bef"
+    "value": "Tencent's Hy4.1-flash has 220 billion parameters and uses 12 billion per token. These llama.cpp files were quantized from its BF16 weights and read text and images.",
+    "source": "file:README.md@sha256:1337d7bc85ec5476a0e825a775fa0aea3f1cacdb2287543a810c07b6f7beca53"
   },
   "glance": {
     "task": {
@@ -83,15 +83,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 3,
+      "value": 7,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 2,
       "source": "api:downloadsAllTime"
     }
   }

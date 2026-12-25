@@ -4,7 +4,7 @@
   "revision": "6e272b5611be78135b2b932682a4d701eb50eaae",
   "manifest": "blake3:846e20d850fa0c297d181b106d479098e18b01bdea4574204125b3bedd19ab2c",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/dempfi/redpen-slop-11m",
     "readme": "file:README.md@sha256:0b7e2103810bae577349f15a8f1cf6013a09904acddf81888c93af762ad5abe0",
@@ -76,7 +76,7 @@
     },
     "base": {
       "value": {
-        "relation": "Quantized from",
+        "relation": "Fine tuned from",
         "models": [
           "google/bert_uncased_L-4_H-256_A-4"
         ]
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-27",
+      "value": "2026-12-20",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 24,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1404,
+      "value": 1846,
       "source": "api:downloadsAllTime"
     }
   },
@@ -131,28 +131,28 @@
       {
         "dataset": "Held-out human verdicts",
         "task": "Precision (strict, threshold 0.99)",
-        "value": 0.97,
+        "value": 0.973,
         "verified": false,
         "source": "model card"
       },
       {
         "dataset": "Held-out human verdicts",
         "task": "ROC AUC",
-        "value": 0.901,
+        "value": 0.902,
         "verified": false,
         "source": "model card"
       },
       {
         "dataset": "Held-out human verdicts",
         "task": "Average precision",
-        "value": 0.91,
+        "value": 0.909,
         "verified": false,
         "source": "model card"
       },
       {
         "dataset": "Held-out human verdicts",
         "task": "F1 (threshold 0.5)",
-        "value": 0.802,
+        "value": 0.789,
         "verified": false,
         "source": "model card"
       }

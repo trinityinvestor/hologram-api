@@ -4,7 +4,7 @@
   "revision": "88b958391af7f29bcbbd166727d104d45391b713",
   "manifest": "blake3:62b0ea8714f6e6fd10bb9094bb2a40f50fcc2f0983c6d1b2dc24546a076fb925",
   "addressed": true,
-  "generated": "2026-12-17",
+  "generated": "2026-12-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/Amazon-FAR/Ora-BF16",
     "readme": "file:README.md@sha256:2f43728ab75f0098ede9e7bce3c3a6f2d4659cc3e280b501e0dd3b586f5877a3",
@@ -70,11 +70,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 25,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 136,
+      "value": 5562,
       "source": "api:downloadsAllTime"
     }
   },
@@ -115,14 +115,16 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2,
+        "Adapter": 2,
+        "Quantized": 9,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2,
+        "adapter": 2,
+        "quantized": 9,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -130,9 +132,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "Amazon-FAR/Ora"
+        "Amazon-FAR/Ora",
+        "Ryukijano/xraybot"
       ]
     },
     "source": "api:spaces"
