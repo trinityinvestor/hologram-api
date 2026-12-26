@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/DeepSeek-V4-Flash-0731-GGUF",
-  "revision": "c26d09ae2fd60de3efdd45a5839e75e2ca25b411",
-  "manifest": "blake3:1b66cda98e65527404d565e15c482aa83786eb563458ca9533bd606175eca1eb",
+  "revision": "7995cc5ce595d750ac90915cad246e0af1f1a488",
+  "manifest": "blake3:a244935c2f50d45d7ede5af370023a703ad11a85c8cafdbb604dc858c4c59f11",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/DeepSeek-V4-Flash-0731-GGUF",
-    "readme": "file:README.md@sha256:12d3a62daf5e92a3d2355083f40be454dd850ba8d5289c1fa255892f9c05fd87"
+    "readme": "file:README.md@sha256:13afd91cb6fc0ecba87f44853dcd916c5242960618c4ab7210ce048b54067af5"
   },
   "summary": {
     "value": "DeepSeek-V4-Flash is a 284B parameter mixture of experts model (13B active per token): 43 layers, 256 routed experts with 6 active, one shared expert, 1M context, vocabulary 129,280. It is quantization-aware-trained — the official checkpoint already stores its routed experts in MXFP4 and everything else in FP8 or BF16.",
-    "source": "file:README.md@sha256:12d3a62daf5e92a3d2355083f40be454dd850ba8d5289c1fa255892f9c05fd87"
+    "source": "file:README.md@sha256:13afd91cb6fc0ecba87f44853dcd916c5242960618c4ab7210ce048b54067af5"
   },
   "glance": {
     "task": {
@@ -84,7 +84,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
@@ -92,7 +92,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 155816,
+      "value": 158433,
       "source": "api:downloadsAllTime"
     }
   }

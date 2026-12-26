@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "tencent/Qwen4-35B-A3B-DSpine2-b8",
-  "revision": "e7ec19cd8be5e94168ba24c5403c9edcafe2aff4",
-  "manifest": "blake3:ec6294ba27adc273ea1b95443353823728a2cd8cf7f30a6ed1ee40cdc4764b80",
+  "revision": "8b1d19b17fe6ca9231eee11a6302c3782d5c97b7",
+  "manifest": "blake3:d6f9a5146e37272d68165e08caba1b12927de8e3b33c23b1d59e426154e16548",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Qwen4-35B-A3B-DSpine2-b8",
-    "readme": "file:README.md@sha256:a346ad2ad312eb6055cab6558fa843741ea54ebd6128663bf140a612f353619d",
-    "config": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742"
+    "readme": "file:README.md@sha256:51478b50a281e271f422af186fa90055c851f5e5af330b94d69661faa5e446e6",
+    "config": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad"
   },
   "summary": {
-    "value": "DSpine2 is a 0.6B draft model trained on 128K-token sequences for speculative decoding with Qwen4-35B-A3B. Each 8-token block pairs one anchor token with seven draft proposals.",
-    "source": "file:README.md@sha256:a346ad2ad312eb6055cab6558fa843741ea54ebd6128663bf140a612f353619d"
+    "value": "This repository contains the DSpine2 parallel speculative draft model (B = 7 draft tokens) for Qwen/Qwen4-35B-A3B.",
+    "source": "file:README.md@sha256:51478b50a281e271f422af186fa90055c851f5e5af330b94d69661faa5e446e6"
   },
   "glance": {
     "task": {
@@ -32,20 +32,20 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 608683518,
+      "value": 561003636,
       "source": "api:safetensors.total"
     },
     "architecture": {
       "value": "Qwen 3",
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#model_type"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#model_type"
     },
     "architecture_id": {
       "value": "qwen3",
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#model_type"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#model_type"
     },
     "context": {
       "value": 1048576,
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#max_position_embeddings"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#max_position_embeddings"
     },
     "precision": {
       "value": "BF16 100%",
@@ -64,55 +64,64 @@
       },
       "source": "api:cardData.license"
     },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
     "released": {
       "value": "2026-12-17",
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-22",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 31,
+      "value": 43,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4957,
+      "value": 7904,
       "source": "api:downloadsAllTime"
     }
   },
   "architecture": {
     "layers": {
       "value": 5,
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#num_hidden_layers"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#num_hidden_layers"
     },
     "hidden": {
       "value": 2048,
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#hidden_size"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#hidden_size"
     },
     "heads": {
       "value": 16,
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#num_attention_heads"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#num_attention_heads"
     },
     "kv_heads": {
       "value": 2,
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#num_key_value_heads"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#num_key_value_heads"
     },
     "vocab": {
       "value": 248320,
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#vocab_size"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#vocab_size"
     },
     "context": {
       "value": 1048576,
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#max_position_embeddings"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#max_position_embeddings"
     },
     "rope_theta": {
       "value": 10000000,
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#rope_theta"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#rope_theta"
     },
     "tied": {
       "value": false,
-      "source": "file:config.json@sha256:20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742#tie_word_embeddings"
+      "source": "file:config.json@sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad#tie_word_embeddings"
     }
   },
   "family": {

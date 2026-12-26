@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "0xMagnus/Looped-DeepSeek-V4.1-Flash-1214",
-  "revision": "6f869ec5cbde21527b6e0b90abc17cdbf73b33f1",
-  "manifest": "blake3:6e7a89b7598832fc6d8e04b2f512270e27e90ea43bdc72dadc7343004386f7ca",
+  "revision": "1e56f463c4beea5468265fa43f34b56c87b33b70",
+  "manifest": "blake3:c487159f7969d33585e353eeeae4429305322b3e4501c7fb9393d4de29fee7d0",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/0xMagnus/Looped-DeepSeek-V4.1-Flash-1214",
-    "readme": "file:README.md@sha256:7ef3bcdfd4fe2841f33ae5d9ff4f12e07058de52fbbfbdda8b4a7382f7c05ce9"
+    "readme": "file:README.md@sha256:f09a5cf70636fbab9e3f6e4fd8927971a15138c226f1c3b1c20286f68ab12ceb"
   },
   "summary": {
-    "value": "A 135 MiB (141.5 MB FP32 on disk, 35.4M parameters; 70.8 MB BF16) drop-in recurrent sidecar for DeepSeek-V4.1-Flash-1214 (MIT).",
-    "source": "file:README.md@sha256:7ef3bcdfd4fe2841f33ae5d9ff4f12e07058de52fbbfbdda8b4a7382f7c05ce9"
+    "value": "A tiny 135 MiB drop-in MIT-licensed \"thinking booster\" sidecar for DeepSeek-V4.1-Flash-1214 — giving the model extra internal thinking loops on hard questions without modifying a single weight in the base model.",
+    "source": "file:README.md@sha256:f09a5cf70636fbab9e3f6e4fd8927971a15138c226f1c3b1c20286f68ab12ceb"
   },
   "glance": {
     "task": {
@@ -61,11 +61,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 12,
+      "value": 15,
       "source": "api:likes"
     },
     "downloads_all_time": {

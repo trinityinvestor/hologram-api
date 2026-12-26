@@ -1,414 +1,582 @@
 {
  "name": "joshuaswarren/SelfForge-35B",
  "substrate": "huggingface.co",
- "revision": "96259d20f8aeee94ae5694587c353a9c1cbf81fc",
- "manifest": "blake3:1d047f4fa9d41b20845a8db7ecaa0dbb913c23dacf876b8d7e77a9ef78defab7",
+ "revision": "9eb9c32426bda6dd1ac9534d368f7e18b93a7149",
+ "manifest": "blake3:031777e1ba5e18e322a13b82cc199cf46511a0a1d7a09148bdd2d9d9b814adb4",
  "files": [
   {
    "path": ".gitattributes",
-   "size": 2718,
-   "hub_etag": "gitsha1:2b99c5f1cdbb846c581b9fa55bbcbd8cf6ac290f",
-   "address": "sha256:12ce3db4980bb030ab726444f928b3253a02b35968637a837d5c750173adb4b7",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/.gitattributes"
+   "size": 2992,
+   "hub_etag": "gitsha1:7d5f8b60de0ca9ff80ec6812e97bcaad41c95d4c",
+   "address": "sha256:ba6babff4fe37983303f7eddb11ac68666176d6f34901b5f0f89fe5e7842ebda",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/.gitattributes"
   },
   {
    "path": "README.md",
-   "size": 17095,
-   "hub_etag": "gitsha1:a7afe38960866cebde1ef3ed4444406918927b5c",
-   "address": "sha256:555ea9c71c5e13f8c9555e8620834a0a78c2a76ccc8650d47d603d6c1df8d3e0",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/README.md"
+   "size": 24330,
+   "hub_etag": "gitsha1:a190f6a7acca0aeda7f27ec47976b7e37bfcf786",
+   "address": "sha256:85fd96b8a1832f24887c422181f87788397432cd14d0f789ad08e3cbd242917d",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/README.md"
   },
   {
    "path": "SelfForge-35B-Gen6-F16-LoRA.gguf",
    "size": 262131776,
    "address": "sha256:31eae0cafdb78f692b05868917514f76d5eaf2a61530f5cac35e390d36290862",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-F16-LoRA.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-F16-LoRA.gguf"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/README.md",
    "size": 785,
    "hub_etag": "gitsha1:04956abea62839fa563bf54632fe41f54838b5c6",
    "address": "sha256:a86d3d500d4cff6501323e7fc4f829381d40955ab50a52556bf3cae23217b77c",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/README.md"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/README.md"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/chat_template.jinja",
    "size": 11670,
    "hub_etag": "gitsha1:4dada88856f447abf65ec4b2367af98e68ade2e9",
    "address": "sha256:fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/chat_template.jinja"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/chat_template.jinja"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/config.json",
    "size": 4476,
    "hub_etag": "gitsha1:572a9a3e6c04d4c2ad6a22f476ff55f4fcba0925",
    "address": "sha256:4b3cad8e7e936c720782313c8c745f78143307e0d0eb0b390220e504c2d3383f",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/config.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/config.json"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/encoding_qwen4.py",
    "size": 32745,
    "hub_etag": "gitsha1:ab094b2bfaa3c499007664ae8722eeaac3740ed6",
    "address": "sha256:65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/encoding_qwen4.py"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/encoding_qwen4.py"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/generation_config.json",
    "size": 214,
    "hub_etag": "gitsha1:4b7b9fd67c03ac77a3425c0efaf549c7d13a7003",
    "address": "sha256:ad0d4b09833a529d17847b4eb7ac932124ea43ecaf06a58f4f04f8d337c2981c",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/generation_config.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/generation_config.json"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/model-00001-of-00007.safetensors",
    "size": 4840536344,
    "address": "sha256:c88ebbabfba3b48acc70160c848273d29787f3f34ebbb07c331f84b3cf5d045e",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/model-00001-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/model-00001-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/model-00002-of-00007.safetensors",
    "size": 5040107381,
    "address": "sha256:03a56cb107d0bb3501f7190c49102b8459bba14c7e23349fac65a7395fbe4abe",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/model-00002-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/model-00002-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/model-00003-of-00007.safetensors",
    "size": 5309039364,
    "address": "sha256:ec8932a4ae6208ffc129b69924b90d64ae5968e62cbc35264d6288c75a701b37",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/model-00003-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/model-00003-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/model-00004-of-00007.safetensors",
    "size": 5269865056,
    "address": "sha256:afa985aff89d99b2dd16a1427db21d71403c5202a10aa3c54c2f0bd41104469c",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/model-00004-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/model-00004-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/model-00005-of-00007.safetensors",
    "size": 5266925486,
    "address": "sha256:f9881d47bf89c35c1d7bd9ea6b37bf0a2b2d71836d35c8819402a4d3a3e910f7",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/model-00005-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/model-00005-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/model-00006-of-00007.safetensors",
    "size": 5249237228,
    "address": "sha256:c722937d53df8ad58c4c521906efa8632f907ca554991cb06c99fffcd2bbacb0",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/model-00006-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/model-00006-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/model-00007-of-00007.safetensors",
    "size": 286064942,
    "address": "sha256:a5b505f63f885cfb349d5f5ca9c03b2d6e313a0e3d5fa7b1659a692cebb58f30",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/model-00007-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/model-00007-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/model.safetensors.index.json",
    "size": 220793,
    "hub_etag": "gitsha1:34f9ff21ffbba6ba95b63d584bb7a738b7683334",
    "address": "sha256:189aef351de2337359ca5f46db86de309162ced960caa1d306a557ce14d20ac2",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/model.safetensors.index.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/model.safetensors.index.json"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/processing_qwen4.py",
    "size": 31336,
    "hub_etag": "gitsha1:19d817396734e30033ec18022359490cedc1b7bb",
    "address": "sha256:8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/processing_qwen4.py"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/processing_qwen4.py"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/qwen4_detector.py",
    "size": 7781,
    "hub_etag": "gitsha1:d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
    "address": "sha256:c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/qwen4_detector.py"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/qwen4_detector.py"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/tokenization_qwen4.py",
    "size": 14766,
    "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
    "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/tokenization_qwen4.py"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/tokenization_qwen4.py"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/tokenizer.json",
    "size": 19989317,
    "address": "sha256:56ca6598031f546fdcc96fe408ca07831404490b236b4b4c82c7e3e0f8bd8308",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/tokenizer.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/tokenizer.json"
   },
   {
    "path": "SelfForge-35B-Gen6-MLX-4bit/tokenizer_config.json",
    "size": 2657,
    "hub_etag": "gitsha1:1f2a7410913eaa0c8f953fc45686dc65d73e56ad",
    "address": "sha256:092517d3389ba0d103cb36dc931e3e33fe54c9547ce5e2ad986b10ad2c7f49e2",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-MLX-4bit/tokenizer_config.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-MLX-4bit/tokenizer_config.json"
   },
   {
    "path": "SelfForge-35B-Gen6-Q4_K_M.gguf",
    "size": 35521117568,
    "address": "sha256:1fcaae0067e64f608199be46c4d0960f4bb0de0f1c038486426fe874f08ec9bd",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-Q4_K_M.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-Q4_K_M.gguf"
   },
   {
    "path": "SelfForge-35B-Gen6-Q8_0.gguf",
    "size": 59078076800,
    "address": "sha256:af1956452f2296536f5ec24026efd74e073508492ff2bfa0d010c32333c3289a",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-Gen6-Q8_0.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen6-Q8_0.gguf"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-F16-LoRA.gguf",
+   "size": 13768288,
+   "address": "sha256:ab7f08598a0b6069db56b7df941d065c8c6cecbd2d68ae7bb7035dcd2e9c8f9a",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-F16-LoRA.gguf"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/README.md",
+   "size": 1886,
+   "hub_etag": "gitsha1:cc96d4eec6e9099be85445424963ef02a4cc78b9",
+   "address": "sha256:b1513cd3719a1a7d15585ab577a9d2245b99c1f10399a715741d42eed536e17f",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/README.md"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/chat_template.jinja",
+   "size": 11897,
+   "hub_etag": "gitsha1:b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+   "address": "sha256:33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/chat_template.jinja"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/config.json",
+   "size": 3643,
+   "hub_etag": "gitsha1:3bd89c3761e7d7455db78a0c8484864e1c92790f",
+   "address": "sha256:e487bdc2ee6283a145e448c59c44fc327b4aaa84c8f7063a48cc2b6b1b2013d5",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/config.json"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/generation_config.json"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/merges.txt",
+   "size": 3600846,
+   "hub_etag": "gitsha1:082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+   "address": "sha256:c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/merges.txt"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/model-00001-of-00007.safetensors",
+   "size": 4840536296,
+   "address": "sha256:5e92b2bce2d6d16b1109e88368a5a9719742e28a30ff00ebe3d8fa8715ffaa46",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/model-00001-of-00007.safetensors"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/model-00002-of-00007.safetensors",
+   "size": 5040107375,
+   "address": "sha256:6394247eb54b945dd0d29cd29fc77a26573575d419c73c8b8075d63b89e89cbd",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/model-00002-of-00007.safetensors"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/model-00003-of-00007.safetensors",
+   "size": 5309039584,
+   "address": "sha256:e90dc45ddb937714eab8c53ee98881893fd93145a3c11058f9f407f01baf2dc5",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/model-00003-of-00007.safetensors"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/model-00004-of-00007.safetensors",
+   "size": 5269865052,
+   "address": "sha256:1b20807ecaf84a1f0d77cc4c91a9ab94924a085b12efa86befb5c74593f12754",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/model-00004-of-00007.safetensors"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/model-00005-of-00007.safetensors",
+   "size": 5266925500,
+   "address": "sha256:3e79c50509c5e27ea2c048ba76f62b4caf9a06cc5ec59df934917bb3e04711d8",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/model-00005-of-00007.safetensors"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/model-00006-of-00007.safetensors",
+   "size": 5249237138,
+   "address": "sha256:0935ebae211e821991e0e3e895369329da1d65e2f804efd384c671248dc06d16",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/model-00006-of-00007.safetensors"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/model-00007-of-00007.safetensors",
+   "size": 286064942,
+   "address": "sha256:3f348ab64063a7909b5aa1471c3315ece1d0385f6dcf42cea46f628bfa631739",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/model-00007-of-00007.safetensors"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/model.safetensors.index.json",
+   "size": 211694,
+   "hub_etag": "gitsha1:0c992e20153c401df2a4f54e1dbb4fd1838349b9",
+   "address": "sha256:401899fd105054fc43a156935dbc70145afc68620c658995571b138565a72bff",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/model.safetensors.index.json"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/tokenizer.json",
+   "size": 13305274,
+   "address": "sha256:acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/tokenizer.json"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/tokenizer_config.json",
+   "size": 8645,
+   "hub_etag": "gitsha1:3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca",
+   "address": "sha256:316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/tokenizer_config.json"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-MLX-4bit/vocab.json",
+   "size": 6970804,
+   "hub_etag": "gitsha1:c36b3f76fb349636411f482a284d25df1bf7fdd1",
+   "address": "sha256:af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-MLX-4bit/vocab.json"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-Q4_K_M.gguf",
+   "size": 36064675136,
+   "address": "sha256:d4c95f4f75d79f4b7f93b3b5d3a88eae40f3c7ce4c3b3ba1ceb08907f609e7a5",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-Q4_K_M.gguf"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-Q6_K.gguf",
+   "size": 51295238720,
+   "address": "sha256:3eea4f23068c34a0970d0c1d11ce2d7f1f84cdb697b17d7bd268e264b3fcaf73",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-Q6_K.gguf"
+  },
+  {
+   "path": "SelfForge-35B-Gen8.1-Q8_0.gguf",
+   "size": 59979714944,
+   "address": "sha256:04ce4e24773d1df267b42fbfeec1be360377c496bd8b544d9fefb6a372f05da0",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-Gen8.1-Q8_0.gguf"
   },
   {
    "path": "SelfForge-35B-gen3.2-IQ1_M.gguf",
    "size": 22450745472,
    "address": "sha256:b61dd0ba48b48f87fe63299e969ffc504f6b39a9bd2b25aaa7a601d918df5dbd",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen3.2-IQ1_M.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen3.2-IQ1_M.gguf"
   },
   {
    "path": "SelfForge-35B-gen3.2-IQ1_S.gguf",
    "size": 21695770752,
    "address": "sha256:33d5f84c40928bd85c7beade2c571081182c5cd11bebc7dccf787afae9d1c04a",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen3.2-IQ1_S.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen3.2-IQ1_S.gguf"
   },
   {
    "path": "SelfForge-35B-gen3.2-IQ2_S.gguf",
    "size": 23255411328,
    "address": "sha256:9e287708db83f6a0a4a63f3cb77bb26df79215083732eed19a57b49fd06ead14",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen3.2-IQ2_S.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen3.2-IQ2_S.gguf"
   },
   {
    "path": "SelfForge-35B-gen3.2-IQ2_XS.gguf",
    "size": 23137009024,
    "address": "sha256:a031a1a9f8d3f484c6a1b892fcf526e01e4b98f09b13b2a9322df23468207f3e",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen3.2-IQ2_XS.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen3.2-IQ2_XS.gguf"
   },
   {
    "path": "SelfForge-35B-gen3.2-Q4_K_M.gguf",
    "size": 36078192000,
    "address": "sha256:e7c326f1addc8224636511a25d9f1109a48ee8eee335e473c514b5bb1d080f79",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen3.2-Q4_K_M.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen3.2-Q4_K_M.gguf"
   },
   {
    "path": "SelfForge-35B-gen4-F16-LoRA.gguf",
    "size": 496985696,
    "address": "sha256:16041a889fd2c828edb336fcd2b505a13b30781ed210fd0a955f10f1e26ad0f7",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-F16-LoRA.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-F16-LoRA.gguf"
   },
   {
    "path": "SelfForge-35B-gen4-IQ2_XS.gguf",
    "size": 23137009056,
    "address": "sha256:3aa0ecdc80da3c3f6185ff0ad9579aee98c463515a505d8fb7e28b90119cc737",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-IQ2_XS.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-IQ2_XS.gguf"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/README.md",
    "size": 81,
    "hub_etag": "gitsha1:1046b24f144cdcbf5b1a83324969e4d0b03a7e52",
    "address": "sha256:748c964f9b7e5f2c3770ce013bbc0153be7c54311d9692c343b6188eefe77ac6",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/README.md"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/README.md"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/chat_template.jinja",
    "size": 11670,
    "hub_etag": "gitsha1:4dada88856f447abf65ec4b2367af98e68ade2e9",
    "address": "sha256:fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/chat_template.jinja"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/chat_template.jinja"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/config.json",
    "size": 4305,
    "hub_etag": "gitsha1:fe44f873bc6d8bac56474db5950a3157c097539e",
    "address": "sha256:562c9aa5ad0601c6fb325d165517fcd089d11685dd06fd90db45bcdb61ae2da5",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/config.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/config.json"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/generation_config.json",
    "size": 201,
    "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
    "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/generation_config.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/generation_config.json"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/model-00001-of-00007.safetensors",
    "size": 4840536296,
    "address": "sha256:c5f39271eb964d38eee9ce5aa3eacafb2a00c8505a05b0cd446ab97e8d7ef134",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/model-00001-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/model-00001-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/model-00002-of-00007.safetensors",
    "size": 5040107375,
    "address": "sha256:b71c684113c08d2469398a41e8864639f210519e8c27c12f326080b71ab8a1c6",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/model-00002-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/model-00002-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/model-00003-of-00007.safetensors",
    "size": 5309039490,
    "address": "sha256:a47e90e3574521107562c7a7e3f80c5e7a10a45fb41c4a711fd4cc2ef14cb01c",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/model-00003-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/model-00003-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/model-00004-of-00007.safetensors",
    "size": 5269865294,
    "address": "sha256:c5e2be3b60b77ac43d8e7bbed75c54af4219d5b79119d7cc64051d827e0526a3",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/model-00004-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/model-00004-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/model-00005-of-00007.safetensors",
    "size": 5266925558,
    "address": "sha256:931de2a04f4b27e73f3a27f858a93bd4069ee10e3c8753f3fe903405111257dd",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/model-00005-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/model-00005-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/model-00006-of-00007.safetensors",
    "size": 5271102201,
    "address": "sha256:4fb5aa84fab49311bb179e6069bf87368c37e86ada24fb18f7b5176c48577869",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/model-00006-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/model-00006-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/model-00007-of-00007.safetensors",
    "size": 747989552,
    "address": "sha256:bfe6057cab50b91ba8857ec28f8571890eeb4461d183bfad7194cff8e9171e57",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/model-00007-of-00007.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/model-00007-of-00007.safetensors"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/model.safetensors.index.json",
    "size": 227259,
    "hub_etag": "gitsha1:0e5c61bad2c5872020c5c9e1c509a5b296ee3a58",
    "address": "sha256:0c80fdab321589bd61250d02dd04f81156bd600dc5387dbf2a5979381cccc65b",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/model.safetensors.index.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/model.safetensors.index.json"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/tokenization_qwen4.py",
    "size": 14766,
    "hub_etag": "gitsha1:b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
    "address": "sha256:ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/tokenization_qwen4.py"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/tokenization_qwen4.py"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/tokenizer.json",
    "size": 19989317,
    "address": "sha256:56ca6598031f546fdcc96fe408ca07831404490b236b4b4c82c7e3e0f8bd8308",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/tokenizer.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/tokenizer.json"
   },
   {
    "path": "SelfForge-35B-gen4-MLX-4bit/tokenizer_config.json",
    "size": 2657,
    "hub_etag": "gitsha1:1f2a7410913eaa0c8f953fc45686dc65d73e56ad",
    "address": "sha256:092517d3389ba0d103cb36dc931e3e33fe54c9547ce5e2ad986b10ad2c7f49e2",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-MLX-4bit/tokenizer_config.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-MLX-4bit/tokenizer_config.json"
   },
   {
    "path": "SelfForge-35B-gen4-Q4_K_M.gguf",
    "size": 36078192032,
    "address": "sha256:d373f5ea48a9b126d75f8678c3d3be25765f045920b59382a07f7facd152d059",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/SelfForge-35B-gen4-Q4_K_M.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/SelfForge-35B-gen4-Q4_K_M.gguf"
   },
   {
    "path": "Swift-g32-heretic-IQ1_M.gguf",
    "size": 22450745536,
    "address": "sha256:78f737228eb5c7dfb0dc61631963446f395cb72c4e18f823accfdf3a0b61968f",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/Swift-g32-heretic-IQ1_M.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/Swift-g32-heretic-IQ1_M.gguf"
   },
   {
    "path": "Swift-g32-heretic-IQ1_S.gguf",
    "size": 21695770816,
    "address": "sha256:8e212869af2a87290ed185971a1f4d29a4ec4a6a162305751ce82094f9421bb9",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/Swift-g32-heretic-IQ1_S.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/Swift-g32-heretic-IQ1_S.gguf"
   },
   {
    "path": "Swift-g32-heretic-IQ2_XS.gguf",
    "size": 23137009088,
    "address": "sha256:c37b291a0fcb86c32778f273708f484f688aa643587498fb8de9566c9f0ab2cd",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/Swift-g32-heretic-IQ2_XS.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/Swift-g32-heretic-IQ2_XS.gguf"
   },
   {
    "path": "Swift-g32-heretic-Q8_0.gguf",
    "size": 59993231552,
    "address": "sha256:bc75d7e9d0a2d08f289e2fad929c2caa2a2a7999e0244d82079346b1737d548a",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/Swift-g32-heretic-Q8_0.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/Swift-g32-heretic-Q8_0.gguf"
   },
   {
    "path": "adapter_config.json",
-   "size": 1442,
-   "hub_etag": "gitsha1:0746527bad3a7c510ccec6ea012ab2c3508e45e9",
-   "address": "sha256:d0273642385199b76a53d641a3c1cb095ce9f3503242be441f47f918ca9de29a",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/adapter_config.json"
+   "size": 1183,
+   "hub_etag": "gitsha1:3cead580bee0e9810d8f6032f5de590443342155",
+   "address": "sha256:f90a75d82d22b92f36d87f11b2c7728c876b175b4c678e2f436758d0f7512efb",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/adapter_config.json"
   },
   {
    "path": "adapter_model.safetensors",
-   "size": 888599104,
-   "address": "sha256:890b7b9f526744a6013cebf262563189f25fa13d034f1de89da00b15fe93c098",
+   "size": 27535856,
+   "address": "sha256:8a1894e8669c109d1e262cb67c39d352d594712528aa4c0d9bd3d0f7c50211a5",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/adapter_model.safetensors"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/adapter_model.safetensors"
   },
   {
    "path": "chat_template.jinja",
    "size": 11670,
    "hub_etag": "gitsha1:4dada88856f447abf65ec4b2367af98e68ade2e9",
    "address": "sha256:fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/chat_template.jinja"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/chat_template.jinja"
   },
   {
    "path": "gen4/README.md",
    "size": 2208,
    "hub_etag": "gitsha1:49644c73b86ab24d9e2f287fca18c0aa98043b57",
    "address": "sha256:cbe82f5b8350d2722944a5cd0d1d360dc44fb694fd37ef9c960bec622b8b793b",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/gen4/README.md"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/gen4/README.md"
   },
   {
    "path": "gen4/SelfForge-35B-gen4-IQ1_M.gguf",
    "size": 22450745504,
    "address": "sha256:f5cbc532b20d9fdc41fb34896bf5961f498592d334fa9cef459dc1e5262bcd88",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/gen4/SelfForge-35B-gen4-IQ1_M.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/gen4/SelfForge-35B-gen4-IQ1_M.gguf"
   },
   {
    "path": "gen4/SelfForge-35B-gen4-IQ1_S.gguf",
    "size": 21695770784,
    "address": "sha256:e43f450e80dcc7cefd30a4fb2d8059ccfdd50947e51ce1a628c3298039074194",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/gen4/SelfForge-35B-gen4-IQ1_S.gguf"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/gen4/SelfForge-35B-gen4-IQ1_S.gguf"
+  },
+  {
+   "path": "gen8.1/adapter_config.json",
+   "size": 1183,
+   "hub_etag": "gitsha1:3cead580bee0e9810d8f6032f5de590443342155",
+   "address": "sha256:f90a75d82d22b92f36d87f11b2c7728c876b175b4c678e2f436758d0f7512efb",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/gen8.1/adapter_config.json"
+  },
+  {
+   "path": "gen8.1/adapter_model.safetensors",
+   "size": 27535856,
+   "address": "sha256:8a1894e8669c109d1e262cb67c39d352d594712528aa4c0d9bd3d0f7c50211a5",
+   "weights": true,
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/gen8.1/adapter_model.safetensors"
+  },
+  {
+   "path": "gen8.1/eval_receipt.json",
+   "size": 1883,
+   "hub_etag": "gitsha1:4f708c14cbbccf0de7fef9ff37991c4d9cb9649e",
+   "address": "sha256:45a4c4bb7377ea9032fee6005ca8cfd4171391d2d485b66da333751fecee62cf",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/gen8.1/eval_receipt.json"
+  },
+  {
+   "path": "gen8.1/soup_receipt.json",
+   "size": 418,
+   "hub_etag": "gitsha1:f6ca1a05ef68aab73d6587e96fd6a58e3224190b",
+   "address": "sha256:4cc016b6fdd1140a5a9f8c500f36370d85ab8d6f5eb945b47cf05afb6e1eb1e6",
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/gen8.1/soup_receipt.json"
   },
   {
    "path": "tokenizer.json",
    "size": 19989317,
    "address": "sha256:56ca6598031f546fdcc96fe408ca07831404490b236b4b4c82c7e3e0f8bd8308",
    "weights": true,
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/tokenizer.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/tokenizer.json"
   },
   {
    "path": "tokenizer_config.json",
    "size": 2620,
    "hub_etag": "gitsha1:2322ec7d1ab09f74defb154fdb6b8cfab800e282",
    "address": "sha256:1a48b7cb21c6791e80ddb3257f891227e9a9c4dcc8192e52e357d19552eb0318",
-   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/96259d20f8aeee94ae5694587c353a9c1cbf81fc/tokenizer_config.json"
+   "url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/9eb9c32426bda6dd1ac9534d368f7e18b93a7149/tokenizer_config.json"
   }
  ]
 }

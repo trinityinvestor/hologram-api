@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "ampixa/sanoTTS",
-  "revision": "9e70cf18f30607bde2aceffe77133e9bde9c3093",
-  "manifest": "blake3:1ca6fe87bd24fb724df89d17d9f2c9e7bcfbc418b154ed41c6d5ad292bcc3551",
+  "revision": "1b18567c3c86869bf3ce0eccb7db51bc18d06d35",
+  "manifest": "blake3:afa6e08e95a62c5e8a141ba7518ac3ac1c3a3372c0b1b44c9f6c4c99f1cc0481",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/ampixa/sanoTTS",
-    "readme": "file:README.md@sha256:224a9576bfd8b1c385a620fdc2205d4e4879e9bd5ced2583bb1192d0034c0017"
+    "readme": "file:README.md@sha256:d71550d34b39a64ce756a2f7fd0b630f37573293bbcbf8555afac7711f6ee099"
   },
   "summary": {
     "value": "heart-nano is our smallest English voice: a 104,215-parameter streaming voice plus a 96,511-parameter G2P model for words the dictionaries lack, 200,726 parameters from text to 24 kHz audio, in NumPy on one CPU thread.",
-    "source": "file:README.md@sha256:224a9576bfd8b1c385a620fdc2205d4e4879e9bd5ced2583bb1192d0034c0017"
+    "source": "file:README.md@sha256:d71550d34b39a64ce756a2f7fd0b630f37573293bbcbf8555afac7711f6ee099"
   },
   "glance": {
     "task": {
@@ -90,7 +90,27 @@
         "ko",
         "sv",
         "ur",
-        "fa"
+        "fa",
+        "af",
+        "hu",
+        "lv",
+        "sq",
+        "fi",
+        "ml",
+        "th",
+        "da",
+        "kn",
+        "gu",
+        "sl",
+        "si",
+        "eu",
+        "bg",
+        "ca",
+        "et",
+        "kk",
+        "sw",
+        "no",
+        "sk"
       ],
       "source": "api:cardData.language"
     },
@@ -99,15 +119,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 267,
+      "value": 268,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2018193,
+      "value": 2043010,
       "source": "api:downloadsAllTime"
     }
   },
@@ -127,11 +147,11 @@
   },
   "spaces": {
     "value": {
-      "count": 5,
+      "count": 6,
       "top": [
         "hf-audio/open_tts_leaderboard",
         "VIDraft/AI-Model-Market",
-        "mrfakename/sanotts-webgpu"
+        "KoelLabs/TTS-pronunciation-control-EN"
       ]
     },
     "source": "api:spaces"

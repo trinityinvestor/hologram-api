@@ -4,7 +4,7 @@
   "revision": "bd7574ed2482e425aea09d7df709e7618b72f8d9",
   "manifest": "blake3:2f4600fda8d8d34d00b836174d1a7bfcae0806a3d6022d91bdcd77a0ce2c4c04",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/cis-lmu/glotlid"
   },
@@ -2624,7 +2624,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4318417,
+      "value": 4342243,
       "source": "api:downloadsAllTime"
     }
   },
@@ -2644,18 +2644,6 @@
       "source": "api:childrenModelCount"
     }
   },
-  "papers": {
-    "value": [
-      {
-        "id": "2310.16248",
-        "title": "GlotLID: Language Identification for Low-Resource Languages",
-        "first_author": "Amir Hossein Kargaran",
-        "authors": 4,
-        "year": "2023"
-      }
-    ],
-    "source": "api:tags(arxiv)+api:papers"
-  },
   "datasets": {
     "value": [
       "cis-lmu/GlotSparse",
@@ -2668,9 +2656,9 @@
     "value": {
       "count": 17,
       "top": [
-        "marisaC/swiss-german-identifier",
         "facebook/bouquet",
-        "cis-lmu/glotlid-space"
+        "cis-lmu/glotlid-space",
+        "kargaranamir/language-identification"
       ]
     },
     "source": "api:spaces"

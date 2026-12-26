@@ -4,7 +4,7 @@
   "revision": "8945add6ba8ffced0e4ba5178ddda07b631a5df6",
   "manifest": "blake3:bf58b59481fab99f1efbf3d49e080181ac78469ad8e493f05f4cc056640a6cc7",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/autogluon/chronos-2",
     "readme": "file:README.md@sha256:2785145168cbb9e2ce243c9b77c449a8ee758aac657404820e53f4867919095e",
@@ -73,11 +73,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 58,
+      "value": 69,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 249044112,
+      "value": 282336649,
       "source": "api:downloadsAllTime"
     }
   },
@@ -101,6 +101,20 @@
     "rope_theta": {
       "value": 10000.0,
       "source": "file:config.json@sha256:ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031#rope_theta"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 2
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

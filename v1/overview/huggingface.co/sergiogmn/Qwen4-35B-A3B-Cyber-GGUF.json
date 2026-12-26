@@ -4,7 +4,7 @@
   "revision": "4a7254bd60caa6093cab3ca59bed1d59dae09bb0",
   "manifest": "blake3:60a3a39571861c16ec0287c36b615c94eb455efe0a26eebcdaa70a0e101f14fc",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
     "readme": "file:README.md@sha256:a01b6c7e4c48b30170009219d524177c13cc35114d1c2c6172be3eb58d16b1e7"
@@ -86,23 +86,25 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 673,
+      "value": 741,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1635309,
+      "value": 2883671,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -110,10 +112,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "VIDraft/AI-Model-Market",
-        "vinnj/taipan-vmm-qwen4-live"
+        "vinnj/taipan-vmm-qwen4-live",
+        "dev72372672/qwen4-which-quant-fits"
       ]
     },
     "source": "api:spaces"

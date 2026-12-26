@@ -1,0 +1,204 @@
+{
+ "name": "OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "7cb63c62ccc5eb5a09e4e669982453ed05354dba",
+ "manifest": "blake3:aaedfb1f91ee80e0d8da48b6f334c2de30fee670ac934f9a4a385fa733f5d132",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1673,
+   "hub_etag": "gitsha1:d65079635dfa2e71d5f71bb1555f5016e0b9e5ae",
+   "address": "sha256:e14fe869bcdb9286075c66abef0747b32bece9bb1680d2ca0c17d9e5798db749",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/LICENSE"
+  },
+  {
+   "path": "Qwen4-35B-A3B-Hybrid-00001-of-00002.gguf",
+   "size": 14272086368,
+   "address": "sha256:e7c7fc3654e3e98cd6fd6ab970bd5b7ff59910723574d825f092027b1c350727",
+   "weights": true,
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/Qwen4-35B-A3B-Hybrid-00001-of-00002.gguf"
+  },
+  {
+   "path": "Qwen4-35B-A3B-Hybrid-00002-of-00002.gguf",
+   "size": 21760487616,
+   "address": "sha256:537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+   "weights": true,
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/Qwen4-35B-A3B-Hybrid-00002-of-00002.gguf"
+  },
+  {
+   "path": "README.md",
+   "size": 5848,
+   "hub_etag": "gitsha1:17f63c1a06fe51c8aebabd9664869ce070d70f19",
+   "address": "sha256:be48a34a6f2b4b0eebbd02b9c730b1f1f42196316b26fe4bcb21c23f26b2a2d8",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 214,
+   "hub_etag": "gitsha1:4d46942a60857d1c5ab2a7de361021b4444da756",
+   "address": "sha256:8cc32b84d4168e83733e16587fb7304fa6de49957b9f8522656a7aa8a0c918ac",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/SHA256SUMS"
+  },
+  {
+   "path": "research/base.jsonl",
+   "size": 4999,
+   "hub_etag": "gitsha1:bc66b5635626124f438b1df472c9f0d022609e7b",
+   "address": "sha256:803a85e3f76c5990c154b88a5936b847cdae9a1f7d8cff1fe2d2ced490736e8f",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/base.jsonl"
+  },
+  {
+   "path": "research/base.think.jsonl",
+   "size": 341,
+   "hub_etag": "gitsha1:a161a4474aaaf7a56b1db941c75eee270d2c2413",
+   "address": "sha256:1150c8efcbf396ff52dd38cf0528696a1925143dc786e0d24a44171f56372ca1",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/base.think.jsonl"
+  },
+  {
+   "path": "research/bench.py",
+   "size": 2845,
+   "hub_etag": "gitsha1:fdd8e79ed653b0cd43809161926f08cf35368500",
+   "address": "sha256:b94bebdfcff20089c14d1e4229303bd7e3bef9b69ea7e2bb15822ced54b42860",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/bench.py"
+  },
+  {
+   "path": "research/compare.py",
+   "size": 721,
+   "hub_etag": "gitsha1:2d3b8bf284d22154c725a18cf69be184a4ef4065",
+   "address": "sha256:a21a5d3a3591a49ed3d2550ec3b15d700e811b06513462916c63d7b631c665b0",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/compare.py"
+  },
+  {
+   "path": "research/extra.py",
+   "size": 2113,
+   "hub_etag": "gitsha1:ab618f546c1f15dd3a8dfba77985af1070d2a5d8",
+   "address": "sha256:f465062a24d99dbd2c6ec6c4f9b1e12e5dee8f588235dfd6f162f213d37e03e8",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/extra.py"
+  },
+  {
+   "path": "research/fit.c",
+   "size": 1203,
+   "hub_etag": "gitsha1:c4b5e63b5114b78f9ad7684b2d5aa32d781850c7",
+   "address": "sha256:64322e2786f6693479f8f396980e370d93d6b6ba98c5ec8b83339d94f3407b2b",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/fit.c"
+  },
+  {
+   "path": "research/hybrid.extra.jsonl",
+   "size": 1285,
+   "hub_etag": "gitsha1:e0d22ec331d0d02cc126987df9f0bc878955808f",
+   "address": "sha256:f45797d4b83aa4c762a49de791b860ca6e2699419be9007682ad31d2aa0fd4e4",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/hybrid.extra.jsonl"
+  },
+  {
+   "path": "research/hybrid.jsonl",
+   "size": 5137,
+   "hub_etag": "gitsha1:c7ebbe7d596c13ac39f4d500cff739b18da136ca",
+   "address": "sha256:172256aa6dd73d9fb0f4c7996c7bca0895a8c13d9964538744f0d230bcbeb881",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/hybrid.jsonl"
+  },
+  {
+   "path": "research/hybrid.log",
+   "size": 1455,
+   "hub_etag": "gitsha1:1e186d5b0503731648988d29bca8b0382fd7b45d",
+   "address": "sha256:a8cf6629327258e0673bcbc0370ca461e3f1f035bfbfe7c0c1940b85397e0856",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/hybrid.log"
+  },
+  {
+   "path": "research/hybrid.py",
+   "size": 1866,
+   "hub_etag": "gitsha1:72ae0b493de0b8b4c06572d9b9c50cc5699dd74e",
+   "address": "sha256:cc2fd59cac918dcf4f0c5d0fe38184a45028cc02fe3d6c70be2d86c357619671",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/hybrid.py"
+  },
+  {
+   "path": "research/hybrid.think.jsonl",
+   "size": 338,
+   "hub_etag": "gitsha1:3dbcdc4ee87685bd6e2cfa93e326cd986661c92e",
+   "address": "sha256:7e0d80b334adf7b3ee1bf910bfe26e68639f8377dcc3eae609cc047b3a189966",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/hybrid.think.jsonl"
+  },
+  {
+   "path": "research/protocol.md",
+   "size": 1633,
+   "hub_etag": "gitsha1:d3342583f3df04811dcb1bc1e3b9600b56ba448b",
+   "address": "sha256:f61570d175eb2334f90a6648842df039bd336bf4657427f001db2b1ac13976bc",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/protocol.md"
+  },
+  {
+   "path": "research/repeat.extra.jsonl",
+   "size": 1351,
+   "hub_etag": "gitsha1:26b089baa52fdd5847a7b3531ce55405577a8c84",
+   "address": "sha256:d99f9dd276d2742c7b2bd1a22c9882031379f1e8618f31b3f4385e9e57b23d3e",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/repeat.extra.jsonl"
+  },
+  {
+   "path": "research/repeat.jsonl",
+   "size": 4999,
+   "hub_etag": "gitsha1:9fd38be2c49f5c86c0c6519623d8c92a6d00a02e",
+   "address": "sha256:43ad3e1ab503003be384a2d3c9393d15685716701459d65d49a54deca6b6fe1a",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/repeat.jsonl"
+  },
+  {
+   "path": "research/repeat.think.jsonl",
+   "size": 341,
+   "hub_etag": "gitsha1:7d70c2aa00435bd6680e9d866eae9fbd764990fc",
+   "address": "sha256:06e79e978118255bd3de88235bac467f1940c1f3c3b933fa7316af74868f21ff",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/repeat.think.jsonl"
+  },
+  {
+   "path": "research/reproduce.md",
+   "size": 2831,
+   "hub_etag": "gitsha1:6fbec15fa6dc6c4387961957c72f5ea9aa3c2112",
+   "address": "sha256:f8672c2ccbdeabf7131a353014a8926cbcc5b6e0db9c5d43f362dc01e6eb84cd",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/reproduce.md"
+  },
+  {
+   "path": "research/results.txt",
+   "size": 2831,
+   "hub_etag": "gitsha1:04060ce275f7e36efee5d99e57b0938cb1638498",
+   "address": "sha256:624a9d7f09538fe5c0918c5e8537e64ec6fafa0412662f367f7d46792c8638db",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/results.txt"
+  },
+  {
+   "path": "research/shapes.py",
+   "size": 2237,
+   "hub_etag": "gitsha1:941de27df8ef58542758cdadec4ff85f48a27b4f",
+   "address": "sha256:e42f9aed7a428c75e693c1549d60b536cad551b547fc35d91947058435f09606",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/shapes.py"
+  },
+  {
+   "path": "research/summary.py",
+   "size": 992,
+   "hub_etag": "gitsha1:0369050b606e125375ba894b0dee9fa410f44521",
+   "address": "sha256:71f1d97f95ef6ab6da528cf148ee2196505f7812642840784042febf5ac4e2b7",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/summary.py"
+  },
+  {
+   "path": "research/think.py",
+   "size": 871,
+   "hub_etag": "gitsha1:8804065d5bf91597d6507f71e22c975a00192da8",
+   "address": "sha256:864c2cad7018fbbe0d9bd2733c0c5ae1e0c3b2b77efa1b5e2aea53f5f67c87cd",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/think.py"
+  },
+  {
+   "path": "research/tq.jsonl",
+   "size": 6255,
+   "hub_etag": "gitsha1:12d2546a9b2c45faa76e9f10099bb17605a2606a",
+   "address": "sha256:1a5497df26957fef926cfba77ebb142813e6a70b642685aeb3b8b6987a918731",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/tq.jsonl"
+  },
+  {
+   "path": "research/tq.think.jsonl",
+   "size": 331,
+   "hub_etag": "gitsha1:e138916f50fd42ac373ac07601108864d331bac2",
+   "address": "sha256:12abf13bafd70c2235ec6006fd2a8c909555e9c80a846389adb97960353283bc",
+   "url": "https://huggingface.co/OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF/resolve/7cb63c62ccc5eb5a09e4e669982453ed05354dba/research/tq.think.jsonl"
+  }
+ ]
+}

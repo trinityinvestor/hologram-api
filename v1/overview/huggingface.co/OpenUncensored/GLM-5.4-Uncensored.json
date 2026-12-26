@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "OpenUncensored/GLM-5.4-Uncensored",
-  "revision": "8d1876f7d50a1fd6bc989d3e51c818c6f7ce47e1",
-  "manifest": "blake3:42a09104b546c50b7bb44faa8c5b2ccce8e38e91838ee17131299c2afa5c8efd",
+  "revision": "d4c15d1cde0f98ae7cd3713fd13fb57e156b9a30",
+  "manifest": "blake3:2f1de79e09655e6b6e25e40c36ab631e11d4550e67a9112340d89aa12f170797",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/GLM-5.4-Uncensored",
-    "readme": "file:README.md@sha256:9888f5c24a1237179512c36242d0ecb44732e186215413be0f915efbac33e482",
+    "readme": "file:README.md@sha256:1a89094027bec18744fc6c32ced8862dadebcd2ee2fae78a927eadfa6e28779e",
     "config": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f"
   },
   "summary": {
     "value": "Live now on the OpenUncensored API at 200+ tps and same cost as official GLM API",
-    "source": "file:README.md@sha256:9888f5c24a1237179512c36242d0ecb44732e186215413be0f915efbac33e482"
+    "source": "file:README.md@sha256:1a89094027bec18744fc6c32ced8862dadebcd2ee2fae78a927eadfa6e28779e"
   },
   "glance": {
     "task": {
@@ -95,15 +95,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 69,
+      "value": 92,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 667,
       "source": "api:downloadsAllTime"
     }
   },
@@ -156,13 +156,13 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -172,5 +172,14 @@
       "value": "AutoModelForSeq2SeqLM",
       "source": "api:transformersInfo.auto_model"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

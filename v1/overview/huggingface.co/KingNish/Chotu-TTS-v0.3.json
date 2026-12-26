@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "KingNish/Chotu-TTS-v0.3",
-  "revision": "cb381cebf3b28d32156789dd3f43fe87f6c2c764",
-  "manifest": "blake3:dadb43df8da7acdafa48d545e8476216340bcffe54181d959f7691c904eb326d",
+  "revision": "662392cb74844d8e829ca5a0a444a9cab77346ee",
+  "manifest": "blake3:a31a04f54b7059c98644776283b61341e2c0426c42f946d10f2ca2c6847b863a",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/KingNish/Chotu-TTS-v0.3",
     "readme": "file:README.md@sha256:190e07c8041ba90b8e650ae3c0306049e9f34f5a35b4b80eccb394d044ad55d4",
@@ -55,39 +55,41 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 232,
+      "value": 430,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1209,
+      "value": 2973,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 3
+        "Quantized": 5,
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3
+        "quantized": 5,
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 9,
       "top": [
         "KingNish/Chotu-TTS",
-        "VIDraft/AI-Model-Market",
-        "Jesse93311/Chotu-TTS"
+        "mantes/chotu-tts",
+        "VIDraft/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

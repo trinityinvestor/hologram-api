@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "third-intelligence/edama-petit-0.1-31b-a3b",
-  "revision": "cb4dcb72d1900d1282078dbce0e7dd44727bcab7",
-  "manifest": "blake3:d136fca288970392ba1b51521e04a7cf604742eee8ab47a5df16bcd48b306029",
+  "revision": "15269aceba000a84f845d3d95a29697ccceca53b",
+  "manifest": "blake3:a945ab65d11f659f770fd6b61a7c73eb7d61801932b674262f832c5b9a076994",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/third-intelligence/edama-petit-0.1-31b-a3b",
-    "readme": "file:README.md@sha256:e67ee4989359538cb86e21a1b49f13abeea2edc02d9f8f8c711753296f6cbe17",
+    "readme": "file:README.md@sha256:1279121f1d838b0e70e723da157d3feda3a9a9938d6d13958cd0f4c3bac67559",
     "config": "file:config.json@sha256:2a9490d2d26dcb33b85ecbab06eabadcb8b4163a4a661ebc9fddd05dda00b677"
   },
   "summary": {
     "value": "edama-petit-0.1-31b-a3b is a reasoning language model trained from scratch by Third Intelligence, with a focus on Japanese and English. It is a hybrid Mamba-2 / attention Mixture-of-Experts model with 31.2B total and about 3.2B active parameters.",
-    "source": "file:README.md@sha256:e67ee4989359538cb86e21a1b49f13abeea2edc02d9f8f8c711753296f6cbe17"
+    "source": "file:README.md@sha256:1279121f1d838b0e70e723da157d3feda3a9a9938d6d13958cd0f4c3bac67559"
   },
   "glance": {
     "task": {
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 233,
+      "value": 239,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2178,
+      "value": 2593,
       "source": "api:downloadsAllTime"
     }
   },
@@ -142,16 +142,16 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 7,
-        "Fine tuned": 2
+        "Quantized": 8,
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 7,
-        "finetune": 2
+        "quantized": 8,
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }

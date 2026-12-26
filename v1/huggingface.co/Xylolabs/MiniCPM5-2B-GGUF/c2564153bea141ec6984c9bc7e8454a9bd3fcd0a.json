@@ -1,0 +1,239 @@
+{
+ "name": "Xylolabs/MiniCPM5-2B-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "c2564153bea141ec6984c9bc7e8454a9bd3fcd0a",
+ "manifest": "blake3:23e75c818961349183322b7ebb40d9233336bccbd7f758f1874e66d8a4ee5c75",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 3162,
+   "hub_etag": "gitsha1:15433150c304f8ef42718554e31c2fa5dd753085",
+   "address": "sha256:4d8ecb425b832d89e184870d57d23abe9fa16ab370d23c588db7f125a5eb3240",
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/.gitattributes"
+  },
+  {
+   "path": "BENCHMARKS.md",
+   "size": 40060,
+   "hub_etag": "gitsha1:29bd9ad5eb09443f31be95d52aca7fece6395cec",
+   "address": "sha256:fa161ea87ddf3eb42c799f10bcb8593f6733de80b1defdbb03c2dc78aa5e9213",
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/BENCHMARKS.md"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11335,
+   "hub_etag": "gitsha1:b5ff00dcf3d8024db285692aecd4340017875c06",
+   "address": "sha256:202d02b14796563546e1a1d1e761410fa9e399bf7e1b85d8b43c972658341202",
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/LICENSE"
+  },
+  {
+   "path": "MANIFEST",
+   "size": 3074,
+   "hub_etag": "gitsha1:bb31f1f37b0286dee7904ddc0979fed10a2a62cc",
+   "address": "sha256:f143fb8083c199611316355db1a4da83524a9596b9c106697e22db114177483c",
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MANIFEST"
+  },
+  {
+   "path": "MiniCPM5-2B-IQ1_M.gguf",
+   "size": 732257952,
+   "address": "sha256:5f5b42157b9cdbd427751f9738041cd03c9d3a8ccf5734bc139685d251ef594a",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-IQ1_M.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-IQ1_S.gguf",
+   "size": 691928736,
+   "address": "sha256:a770461c2c1cda28ed7617d46006c694321345b726cdaed030afad851ff4c17a",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-IQ1_S.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-IQ2_M.gguf",
+   "size": 969752224,
+   "address": "sha256:f3e3ca7f69a05ddca4b312f3d9c0e49f9d56917bff92a92f67c061dc506edda2",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-IQ2_M.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-IQ2_S.gguf",
+   "size": 917069472,
+   "address": "sha256:db9d2485465f1990c66366a6c1ffde7cac93146a8bbda8a465a5496e0b6310dd",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-IQ2_S.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-IQ2_XS.gguf",
+   "size": 858750624,
+   "address": "sha256:4606db21139c1771f34c9495e9974e9e3f2d9a47a52f9060ea21c6e336929990",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-IQ2_XS.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-IQ2_XXS.gguf",
+   "size": 799473312,
+   "address": "sha256:9f7a9532056f3181da809354e9920d96d902ea412e1fe4dd45aca765aa24d591",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-IQ2_XXS.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-IQ3_XXS.gguf",
+   "size": 1063050912,
+   "address": "sha256:b5f3adc93d2b042b869148c8e3edb8bda7a7318ea833388b51b7793dc5739460",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-IQ3_XXS.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-IQ3_M.gguf",
+   "size": 1224158880,
+   "address": "sha256:b619fcab8e57db6c2e54904d3c36c430720a31f59f87f61088b7f0a68785b195",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-IQ3_M.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-IQ3_S.gguf",
+   "size": 1194176160,
+   "address": "sha256:652934dcf16cc86eab1f3d2a7a7fc08697fee90d3c172eba1e6bdea6294a09e2",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-IQ3_S.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-IQ4_NL.gguf",
+   "size": 1500934048,
+   "address": "sha256:739cc8743c54ff0c726f91b36c2da2bd0e09fddd19c213eec6ecb6f7744cd88b",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-IQ4_NL.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-IQ4_XS.gguf",
+   "size": 1433337760,
+   "address": "sha256:237331917540d491f35cf920d302bdd676624afa9657f7e61f4c6897c4faf8d3",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-IQ4_XS.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q2_K.gguf",
+   "size": 1039921056,
+   "address": "sha256:32a22fc2b3c64b4710b527e3843142036a2bc625c248cfadfcc87ea2c2cb111e",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q2_K.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q3_K_L.gguf",
+   "size": 1378959264,
+   "address": "sha256:6c95456ce0b1fcda22a9db9cfe7cbde53aeece4dc9157bdc7e7fa0a697e66888",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q3_K_L.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q3_K_M.gguf",
+   "size": 1291407264,
+   "address": "sha256:7c329bbcea185a7a463db54bcb2197b65b64d07322cd96614b54b7b7647409ac",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q3_K_M.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q3_K_S.gguf",
+   "size": 1191620512,
+   "address": "sha256:ad72761543154aa1e6c0ca477f76b12603929672b3646c6d38e4bdb70a1b4275",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q3_K_S.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q4_0.gguf",
+   "size": 1488125856,
+   "address": "sha256:185383934345668481cdb1e70c854acac8740918e41bc131c18aec65036478af",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q4_0.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q4_K_M.gguf",
+   "size": 1561284512,
+   "address": "sha256:eeb7f8992ca7c87b5f081257700572a27061f125470b325fa23c11dff5ca0265",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q4_K_M.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q4_K_S.gguf",
+   "size": 1496678048,
+   "address": "sha256:5666c93e9110ebeb58f827116da98263917caa8609713929e08769edf795d775",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q4_K_S.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q5_K_M.gguf",
+   "size": 1808043936,
+   "address": "sha256:c61da1170c9e1a2bd469adab5dd5944a1a8d8ac9471d64cca398a31ad935033c",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q5_K_M.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q5_K_S.gguf",
+   "size": 1771474848,
+   "address": "sha256:e1e70352dc0f9e529aa6e1849b2d8907b1db7a2982401a36a9b287807382428e",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q5_K_S.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-MIX-Q6_K.gguf",
+   "size": 2070183840,
+   "address": "sha256:1ecef1ca9ef3ef1c454c526f00cde69f264973b2487e731b3b6ce8869aefadcf",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-MIX-Q6_K.gguf"
+  },
+  {
+   "path": "MiniCPM5-2B-Q8_0.gguf",
+   "size": 2679709600,
+   "address": "sha256:0943e4e53a43aa2585407d943c5a691ee1acb1dab0763c03e4f7057910f98749",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/MiniCPM5-2B-Q8_0.gguf"
+  },
+  {
+   "path": "NOTICE",
+   "size": 866,
+   "hub_etag": "gitsha1:51235215d3f52fad0e0792800654f956e6aa346b",
+   "address": "sha256:12893c89f95c67a526ebff0843a2331b6661d11c197240fa825ef420461a4623",
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 115601,
+   "hub_etag": "gitsha1:991cd0f48fd31b87b2a0b7da72ae956de4b7aa61",
+   "address": "sha256:69067df0366c9b7093b63bc7f6e1f76706b6bbc49cc71107eb1e3136614be748",
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 2674,
+   "hub_etag": "gitsha1:183c3e288aca1a0aa63b77b8a5b2a32631c4e45f",
+   "address": "sha256:74bc18b691263a29c431ac50ac5cc01ae6605d6921e9df01026d14204cea8a67",
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/SHA256SUMS"
+  },
+  {
+   "path": "accuracy-by-size.csv",
+   "size": 84277,
+   "hub_etag": "gitsha1:e592221a504cee11bb9746efdba0811389041075",
+   "address": "sha256:491201b6b0a16eb82b4fd763abea303719c1060c9b486a0e0009a3306f5cfbdb",
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/accuracy-by-size.csv"
+  },
+  {
+   "path": "accuracy-mean-kl-dark.png",
+   "size": 323356,
+   "address": "sha256:1fbc0b0b508688473fc41f42a6619fcbc66a79e5243e34fe4bb4c447a1f6aac7",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/accuracy-mean-kl-dark.png"
+  },
+  {
+   "path": "accuracy-top1-dark.png",
+   "size": 287722,
+   "address": "sha256:658b9f0ed9c05b12cf319f4cf6b938029559777b5b46ac9139d05a0fe570c3a5",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/accuracy-top1-dark.png"
+  },
+  {
+   "path": "imatrix.gguf",
+   "size": 6309248,
+   "address": "sha256:71f29cafc1c9ea49a8dcc7cdc7400255f8bb23da400105b598a4c2293e7fd442",
+   "weights": true,
+   "url": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF/resolve/c2564153bea141ec6984c9bc7e8454a9bd3fcd0a/imatrix.gguf"
+  }
+ ]
+}

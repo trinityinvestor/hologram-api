@@ -1,0 +1,111 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "prithivMLmods/Clotho-4B-GGUF",
+  "revision": "e55e8c744a0d45dcede0d6220236325a0391cb2a",
+  "manifest": "blake3:2be2942d7840d3872e011a3235e71b35e506dbb03a0677777fd2ea33b4a2fc4e",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/prithivMLmods/Clotho-4B-GGUF",
+    "readme": "file:README.md@sha256:8406d95e878026e84b204592751e414b3846a1b793c629e3a6b444cf6aae4f45"
+  },
+  "summary": {
+    "value": "Clotho-4B-GGUF is a 4.3B Qwen 35 model for vision language by prithivMLmods, released Dec 2026, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4326350848,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en",
+        "ja",
+        "fr",
+        "de",
+        "es",
+        "ru"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ModaLeap/Clotho-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 3,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6127,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

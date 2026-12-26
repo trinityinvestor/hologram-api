@@ -1,0 +1,407 @@
+{
+ "name": "ModaLeap/Clotho-4B",
+ "substrate": "huggingface.co",
+ "revision": "3fce655e7cb49c077f60f604217207b3fdb4317c",
+ "manifest": "blake3:f95df6bf11811383222cf50217f3460598beabfb4fe4edf02dae05cb895c15e1",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1756,
+   "hub_etag": "gitsha1:c10a9b330ac9d4446dbbac4702bfbc3180d047d0",
+   "address": "sha256:9ba6158950ea7f38a3ba5e6f6e7c42e1eb8e1e45fdc708e5d00c3b32846488f1",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 3169,
+   "hub_etag": "gitsha1:945cb14ff90305c694c203df8cb5f067afc77669",
+   "address": "sha256:ca56138a3cbb43952159c4717e003d110ad38af4858c6e270c39bacb989e678c",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 20864,
+   "hub_etag": "gitsha1:fc837436c7607d1a28268550c3734568e09a4b74",
+   "address": "sha256:38555bc6d568ef71ee03ebf7e1965e8e01031f6fc66069b0253caa55f78615d9",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/README.md"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7756,
+   "hub_etag": "gitsha1:a585dec894e63da457d9440ec6aa7caa16d20860",
+   "address": "sha256:a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/chat_template.jinja"
+  },
+  {
+   "path": "clotho_benchmark_card.png",
+   "size": 231055,
+   "address": "sha256:f80cabba938e12f576b0e5ed255d8266a58d756e992dddba85554e80e10b5e1e",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/clotho_benchmark_card.png"
+  },
+  {
+   "path": "clotho_cli.py",
+   "size": 26335,
+   "hub_etag": "gitsha1:2f0e5f4954b2a8e9ffbc77ed0fbb14f26aeaa0fc",
+   "address": "sha256:748dc16122c18668fd0e04fbec39eda27cda907e55008d985347532472fc8eef",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/clotho_cli.py"
+  },
+  {
+   "path": "clotho_config.json",
+   "size": 299,
+   "hub_etag": "gitsha1:3484e99e14f91ab5ad6a06fc65e6b29db7537db7",
+   "address": "sha256:e6458661f2d57ea64ec5068c68c120009037d41d4181f03415628bf413559c7d",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/clotho_config.json"
+  },
+  {
+   "path": "clotho_dsl.py",
+   "size": 17954,
+   "hub_etag": "gitsha1:3abf9d666993c55f9a80d610c0e676f86cc63533",
+   "address": "sha256:cbbd47755c408c365681e8b5c90be336b18fe3706771c242f7db7b8d7625a31e",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/clotho_dsl.py"
+  },
+  {
+   "path": "clotho_heads.safetensors",
+   "size": 31264456,
+   "address": "sha256:5c7a7b9d31763b86c3582de3db891f1ca113997418972e89908a397028848bf5",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/clotho_heads.safetensors"
+  },
+  {
+   "path": "config.json",
+   "size": 3161,
+   "hub_etag": "gitsha1:557d961b205319c6a7da5f757f565b69b3967b7d",
+   "address": "sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/config.json"
+  },
+  {
+   "path": "merges.txt",
+   "size": 3353259,
+   "hub_etag": "gitsha1:a494e019ca1502219fd0128658b979e5f05ae8e8",
+   "address": "sha256:a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/merges.txt"
+  },
+  {
+   "path": "mlx-4bit/chat_template.jinja",
+   "size": 7756,
+   "hub_etag": "gitsha1:a585dec894e63da457d9440ec6aa7caa16d20860",
+   "address": "sha256:a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/chat_template.jinja"
+  },
+  {
+   "path": "mlx-4bit/clotho_config.json",
+   "size": 299,
+   "hub_etag": "gitsha1:3484e99e14f91ab5ad6a06fc65e6b29db7537db7",
+   "address": "sha256:e6458661f2d57ea64ec5068c68c120009037d41d4181f03415628bf413559c7d",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/clotho_config.json"
+  },
+  {
+   "path": "mlx-4bit/clotho_heads.safetensors",
+   "size": 31264456,
+   "address": "sha256:5c7a7b9d31763b86c3582de3db891f1ca113997418972e89908a397028848bf5",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/clotho_heads.safetensors"
+  },
+  {
+   "path": "mlx-4bit/clotho_mlx.py",
+   "size": 25184,
+   "hub_etag": "gitsha1:15dcab407241c2da6003e96960be9ce2c879741e",
+   "address": "sha256:6f749eb3e26c6b2ca7712937bd7def9ece835a11d8818ee81da2021aa4ac9c67",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/clotho_mlx.py"
+  },
+  {
+   "path": "mlx-4bit/config.json",
+   "size": 3391,
+   "hub_etag": "gitsha1:d96968bd421828df1a73e46cad9b1272c0da9440",
+   "address": "sha256:45de26c103cc699e651049091ade007166e5d078f4b546aa1859cc1348a37fce",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/config.json"
+  },
+  {
+   "path": "mlx-4bit/manga_bubble_zoom.py",
+   "size": 15889,
+   "hub_etag": "gitsha1:6f71bc4892ab2c8b16e133df96c8a4202c1ae759",
+   "address": "sha256:bc50a65dfef71b6c27196b4a4c91d483c101be2fa744ab6bc2b8d70b49f13319",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/manga_bubble_zoom.py"
+  },
+  {
+   "path": "mlx-4bit/model.safetensors",
+   "size": 3034300695,
+   "address": "sha256:3177bedfe77e883be4897d4c32ac67852e3bd48a95fffcbda778797f9e45f006",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/model.safetensors"
+  },
+  {
+   "path": "mlx-4bit/model.safetensors.index.json",
+   "size": 101944,
+   "hub_etag": "gitsha1:40196ba58595ef9b3fad25a8a6daf3288b953c19",
+   "address": "sha256:52e534c41f7b97708329c85f762e5882bf48bd5955a422c6ae74eba321e6048a",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/model.safetensors.index.json"
+  },
+  {
+   "path": "mlx-4bit/modeling_clotho.py",
+   "size": 4790,
+   "hub_etag": "gitsha1:184852bef2a0783766391056ad252afcb046c08a",
+   "address": "sha256:b82a9153529a114f143f2e0e3b6825bbb1bd7cd6d6d242dc8ca2815720ba08e0",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/modeling_clotho.py"
+  },
+  {
+   "path": "mlx-4bit/preprocessor_config.json",
+   "size": 390,
+   "hub_etag": "gitsha1:2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+   "address": "sha256:27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/preprocessor_config.json"
+  },
+  {
+   "path": "mlx-4bit/processor_config.json",
+   "size": 991,
+   "hub_etag": "gitsha1:8f29fe38a79a9d8367009ebebd25c35b1f3c4e40",
+   "address": "sha256:45fc17c8dd2474af6b493b52483c26c0584b0082d368c480f9fa611e73070040",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/processor_config.json"
+  },
+  {
+   "path": "mlx-4bit/schema-v3.json",
+   "size": 13804,
+   "hub_etag": "gitsha1:0e8d801e098decb845335c3eb93b25cd7b9134d1",
+   "address": "sha256:0d06f75a1bc0d061190bd88079f2559cf7999171e146cc34c8e916ed5278ef32",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/schema-v3.json"
+  },
+  {
+   "path": "mlx-4bit/thin_kernel.py",
+   "size": 11728,
+   "hub_etag": "gitsha1:4c20d75b84b706f7ccbb6ea9892563b62d85e3e2",
+   "address": "sha256:a6b8c16c52cd155125a71d81a2e399ba9b3aea0f7b58a40837cc714ea237d81f",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/thin_kernel.py"
+  },
+  {
+   "path": "mlx-4bit/tokenizer.json",
+   "size": 12809321,
+   "address": "sha256:64267fb0ff932779d9d86768096cdddd05c24e31c23efc5b5a6feb2bd21e04e4",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/tokenizer.json"
+  },
+  {
+   "path": "mlx-4bit/tokenizer_config.json",
+   "size": 1506,
+   "hub_etag": "gitsha1:4d465a76c11541f47e986c4cf119038fc91a2fb4",
+   "address": "sha256:44d30b6b485384681a21b3de5073e58439aab66cb650f30f2d3d1073da429af0",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/tokenizer_config.json"
+  },
+  {
+   "path": "mlx-4bit/video_preprocessor_config.json",
+   "size": 385,
+   "hub_etag": "gitsha1:3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+   "address": "sha256:7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/video_preprocessor_config.json"
+  },
+  {
+   "path": "mlx-4bit/vocab.json",
+   "size": 6722759,
+   "hub_etag": "gitsha1:0aa0ce0658d60ac4a5d609f4eadb0e8e43514176",
+   "address": "sha256:ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-4bit/vocab.json"
+  },
+  {
+   "path": "mlx-mtp-4bit/config.json",
+   "size": 2235,
+   "hub_etag": "gitsha1:de4a67cdd2a8c9e2404001356ccb61b42fbb22c1",
+   "address": "sha256:bb5b0033348163371a351f1915a93dc78a982ca9b8a432143221abb119136443",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-mtp-4bit/config.json"
+  },
+  {
+   "path": "mlx-mtp-4bit/model.safetensors",
+   "size": 67859492,
+   "address": "sha256:bd559412871cad86d60afd583cad4ec3cec4e2dd4e356d826988574ec16b3787",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-mtp-4bit/model.safetensors"
+  },
+  {
+   "path": "mlx-mtp-4bit/tokenizer.json",
+   "size": 12807982,
+   "address": "sha256:5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-mtp-4bit/tokenizer.json"
+  },
+  {
+   "path": "mlx-mtp-4bit/tokenizer_config.json",
+   "size": 16710,
+   "hub_etag": "gitsha1:eda48d3e75a8e59a8479ee4ec8b37f76e711d9c1",
+   "address": "sha256:316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-mtp-4bit/tokenizer_config.json"
+  },
+  {
+   "path": "mlx-mtp-4bit/vocab.json",
+   "size": 6722759,
+   "hub_etag": "gitsha1:0aa0ce0658d60ac4a5d609f4eadb0e8e43514176",
+   "address": "sha256:ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/mlx-mtp-4bit/vocab.json"
+  },
+  {
+   "path": "model.safetensors-00001-of-00002.safetensors",
+   "size": 5329398720,
+   "address": "sha256:6b706b3920b50ef34344c19dec751a35fbd35282e045646199beb77579fe94ba",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/model.safetensors-00001-of-00002.safetensors"
+  },
+  {
+   "path": "model.safetensors-00002-of-00002.safetensors",
+   "size": 3990429440,
+   "address": "sha256:f165e67617b9d01b5892f05c3f04c5c61ceb9bd0cac88747b172851f44f47e4c",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/model.safetensors-00002-of-00002.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 76196,
+   "hub_etag": "gitsha1:fddda6039f7c1d17260c9e923b8a72fd025d9a86",
+   "address": "sha256:cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/model.safetensors.index.json"
+  },
+  {
+   "path": "modeling_clotho.py",
+   "size": 4790,
+   "hub_etag": "gitsha1:184852bef2a0783766391056ad252afcb046c08a",
+   "address": "sha256:b82a9153529a114f143f2e0e3b6825bbb1bd7cd6d6d242dc8ca2815720ba08e0",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/modeling_clotho.py"
+  },
+  {
+   "path": "omni-audio/audio_encoder.py",
+   "size": 16846,
+   "hub_etag": "gitsha1:4653386938488edd01a1c7ca812173bf9f7c2e0a",
+   "address": "sha256:7c0802b40f3916d4e1e9fab4b84fa8d89c9c8051a794c77b0581c203b98bae1a",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/audio_encoder.py"
+  },
+  {
+   "path": "omni-audio/audio_frontend.py",
+   "size": 5336,
+   "hub_etag": "gitsha1:b7682eae30bf8f53ac814a2a4f9a24274537c646",
+   "address": "sha256:185c8fc11eb2a71e48b2321077c3c56e4f18e9d600abab58d2aedfb2f7bb42cd",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/audio_frontend.py"
+  },
+  {
+   "path": "omni-audio/audio_lora/README.md",
+   "size": 5186,
+   "hub_etag": "gitsha1:0e662455a8f2f8aff9227fbbfb40f76f3a3bdb9e",
+   "address": "sha256:8bf178966b7eee015b8228adb9c85dc7d2a305df0ee1ab5644b5b50a2b63487d",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/audio_lora/README.md"
+  },
+  {
+   "path": "omni-audio/audio_lora/adapter_config.json",
+   "size": 1313,
+   "hub_etag": "gitsha1:efdee0e1d3bc51e3cea4260f7a4af1455a702f35",
+   "address": "sha256:448cfebf8d608bbedc7e5c1c9545001a2e067b702565aee2942ac9bab7a57c03",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/audio_lora/adapter_config.json"
+  },
+  {
+   "path": "omni-audio/audio_lora/adapter_model.safetensors",
+   "size": 78667672,
+   "address": "sha256:a60fee5d3fb1160c8b3c308b49dc992c1006c9ee6fdbaa58cb07ba8997238e87",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/audio_lora/adapter_model.safetensors"
+  },
+  {
+   "path": "omni-audio/audio_projector.safetensors",
+   "size": 31498120,
+   "address": "sha256:c633cfaa3ea0b1b8515a916e3d3b68bdf3a26540be926094a888623c843b604a",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/audio_projector.safetensors"
+  },
+  {
+   "path": "omni-audio/clotho_av_report.py",
+   "size": 13535,
+   "hub_etag": "gitsha1:a878ef98e36eefea850ea17d14149aeb7f662a4d",
+   "address": "sha256:98e5062a5f9750bdb1e24048946dbfd586ca497740b07633e9cf88e59018c967",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/clotho_av_report.py"
+  },
+  {
+   "path": "omni-audio/clotho_omni_mlx.py",
+   "size": 31083,
+   "hub_etag": "gitsha1:acb7d3112c9177e54c7b6830431c9e4afcfd3efb",
+   "address": "sha256:597ff585daedf7e594bbcba099979c9071261bc85429044435fdbb974a4fce1a",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/clotho_omni_mlx.py"
+  },
+  {
+   "path": "omni-audio/clotho_omni_torch.py",
+   "size": 9536,
+   "hub_etag": "gitsha1:b8a957112a93c87d41310e69f6904cc8abd4dcd1",
+   "address": "sha256:4138e95a7c02926033fdb93917085e6f52e97bd8c567cfef36e311a70abf427d",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/clotho_omni_torch.py"
+  },
+  {
+   "path": "omni-audio/mlx_audio_stream.py",
+   "size": 2780,
+   "hub_etag": "gitsha1:ba46de13a04f1fc00cfa56677722551ac690a12f",
+   "address": "sha256:c7c6ea0fef7d5ef236d58c24871f33df1b127aa4e23c5d2da5c3eca8ad1e7aaa",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/mlx_audio_stream.py"
+  },
+  {
+   "path": "omni-audio/mlx_whisper_encoder.py",
+   "size": 10769,
+   "hub_etag": "gitsha1:6dac421a6020fef4a5624fe40d3ccf93d21d2e6a",
+   "address": "sha256:26cbac914bc600a26ee76c9c9de8277d87bfcfe8f9a3834bc251fc82cae5d530",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/mlx_whisper_encoder.py"
+  },
+  {
+   "path": "omni-audio/omni_config.json",
+   "size": 761,
+   "hub_etag": "gitsha1:b8c46e1544d7471b8368ad5b76fd0ff8535350ba",
+   "address": "sha256:b93a7bce64adf892f6718f1a84ea62048b977982da566aaf8c8b166c1ed13639",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/omni_config.json"
+  },
+  {
+   "path": "omni-audio/whisper_lora.safetensors",
+   "size": 1971120,
+   "address": "sha256:fcbced3a3799b116bcbbd0481183fddad9fee88cb6d1569b79c9362c7f85a629",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/omni-audio/whisper_lora.safetensors"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 390,
+   "hub_etag": "gitsha1:2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+   "address": "sha256:27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/preprocessor_config.json"
+  },
+  {
+   "path": "schema-v3.json",
+   "size": 13804,
+   "hub_etag": "gitsha1:0e8d801e098decb845335c3eb93b25cd7b9134d1",
+   "address": "sha256:0d06f75a1bc0d061190bd88079f2559cf7999171e146cc34c8e916ed5278ef32",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/schema-v3.json"
+  },
+  {
+   "path": "thin_kernel.py",
+   "size": 11728,
+   "hub_etag": "gitsha1:4c20d75b84b706f7ccbb6ea9892563b62d85e3e2",
+   "address": "sha256:a6b8c16c52cd155125a71d81a2e399ba9b3aea0f7b58a40837cc714ea237d81f",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/thin_kernel.py"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 12807982,
+   "address": "sha256:5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+   "weights": true,
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 16710,
+   "hub_etag": "gitsha1:eda48d3e75a8e59a8479ee4ec8b37f76e711d9c1",
+   "address": "sha256:316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/tokenizer_config.json"
+  },
+  {
+   "path": "video_preprocessor_config.json",
+   "size": 385,
+   "hub_etag": "gitsha1:3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+   "address": "sha256:7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/video_preprocessor_config.json"
+  },
+  {
+   "path": "vocab.json",
+   "size": 6722759,
+   "hub_etag": "gitsha1:0aa0ce0658d60ac4a5d609f4eadb0e8e43514176",
+   "address": "sha256:ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+   "url": "https://huggingface.co/ModaLeap/Clotho-4B/resolve/3fce655e7cb49c077f60f604217207b3fdb4317c/vocab.json"
+  }
+ ]
+}

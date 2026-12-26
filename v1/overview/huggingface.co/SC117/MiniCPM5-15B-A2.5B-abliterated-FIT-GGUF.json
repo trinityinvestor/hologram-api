@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF",
+  "revision": "be71f6fefbc29cdd47815b44ee98620ccede7cc9",
+  "manifest": "blake3:eaaa76e72f3d66e1213a1fcaafc6f7fc99fe82d967c691ecf00c37118ec0214a",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF",
+    "readme": "file:README.md@sha256:32d34f6ccb49af3bb010eee20d2607dc45d51c298d414e82e5214ba772136d21"
+  },
+  "summary": {
+    "value": "MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF is a 15B MiniCPM 5 MoE model for text generation by SC117, released Dec 2026, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 15002556640,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "MiniCPM 5 MoE",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "minicpm5_moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 524288,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "openbmb/MiniCPM5-15B-A2.5B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 26304,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

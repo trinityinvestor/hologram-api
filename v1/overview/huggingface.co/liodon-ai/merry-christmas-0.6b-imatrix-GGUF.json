@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "liodon-ai/merry-christmas-0.6b-imatrix-GGUF",
+  "revision": "51286fbfaa0899213fd9677d50e4b843591b48ba",
+  "manifest": "blake3:40c18b26457867894cfd698c9f8779f0f834bf6204cea7f8d023cbd390bd0e76",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/liodon-ai/merry-christmas-0.6b-imatrix-GGUF",
+    "readme": "file:README.md@sha256:111b737c590454a48767eeda7941862ea2f9c47c37780f7e5263fd5371d6a843"
+  },
+  "summary": {
+    "value": "Standard quantization treats all weights equally. iMatrix runs 128 calibration chunks through the full-precision model to find which weights matter most, then allocates more precision where it counts. At Q2/Q3/Q4 this means noticeably better coherence and instruction-following — same file size, better output.",
+    "source": "file:README.md@sha256:111b737c590454a48767eeda7941862ea2f9c47c37780f7e5263fd5371d6a843"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 596049920,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "offbeatport/merry-christmas-0.6b"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

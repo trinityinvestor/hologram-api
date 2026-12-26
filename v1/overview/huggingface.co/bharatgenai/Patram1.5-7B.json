@@ -3,7 +3,7 @@
   "name": "bharatgenai/Patram1.5-7B",
   "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
   "addressed": false,
-  "generated": "2026-12-06",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/bharatgenai/Patram1.5-7B",
     "readme": "file:README.md@sha256:ea06e052a874f44cd5b5d68e6a6521b4b31e82548af83676bcf07f090284fd5b"
@@ -78,26 +78,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 43,
+      "value": 64,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7717,
+      "value": 17206,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Adapter": 2,
         "Quantized": 2,
-        "Fine tuned": 2
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "adapter": 2,
         "quantized": 2,
-        "finetune": 2
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
@@ -107,5 +109,16 @@
       "value": "AutoModelForImageTextToText",
       "source": "api:transformersInfo.auto_model"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 3,
+      "top": [
+        "scareinferno/test-agent-docMind",
+        "shardul797/satya-check",
+        "alanmik/sunao"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

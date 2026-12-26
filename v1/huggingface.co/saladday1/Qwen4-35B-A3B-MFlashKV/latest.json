@@ -1,0 +1,435 @@
+{
+ "name": "saladday1/Qwen4-35B-A3B-MFlashKV",
+ "substrate": "huggingface.co",
+ "revision": "440f90085538b38930a887e8146c03d71d37760e",
+ "manifest": "blake3:ea21315160a5196a2a1b4d256ab367ba7f2fae85198f17ec84b152f2c8c9d9ef",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1576,
+   "hub_etag": "gitsha1:93d57f0b2d2f21960f66494984767be4477ebdee",
+   "address": "sha256:90b813da7c24c94619549a2443714d3bccf470884b0752a36ad62d1cb5f38bde",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 1065,
+   "hub_etag": "gitsha1:c3e362ecc19b9b4b7f612682d4d800db27214adf",
+   "address": "sha256:93e6f90e6f8be0268e6265c6c8ef6ee0c55c6b3e6b27cfe5d0ca9d65756d7201",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 1985,
+   "hub_etag": "gitsha1:1e2bfd2ccef731b4045a68caab82936f815a9f81",
+   "address": "sha256:92d6cf58818bc79f32e8b2b33ccc7ddcf24658925fa27218d6aae734048a01d5",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/README.md"
+  },
+  {
+   "path": "assets/inference.gif",
+   "size": 1449206,
+   "address": "sha256:ae03a2406d53ab5df442e7c681d2506e87abb465a89e59ec08a1bf115fdca058",
+   "weights": true,
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/assets/inference.gif"
+  },
+  {
+   "path": "assets/mflashkv-github-badge.svg",
+   "size": 5298,
+   "hub_etag": "gitsha1:8d8a60ce71b2ea97d913a9875c39bdc53d9a5829",
+   "address": "sha256:ddb32dc2ac10254d6472d89c3201347a3ca21efbf0a3c2256f71ba4edb8c7eb0",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/assets/mflashkv-github-badge.svg"
+  },
+  {
+   "path": "assets/read-the-blog-badge.svg",
+   "size": 7890,
+   "hub_etag": "gitsha1:e420ee57f99c479594406890d4b168ba50f3a6f3",
+   "address": "sha256:d06b39c27b423d0bec6a97241d596c50d5dbc88a74b717f4c5bbc53869474d56",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/assets/read-the-blog-badge.svg"
+  },
+  {
+   "path": "engine/Makefile",
+   "size": 1147,
+   "hub_etag": "gitsha1:47fdf8baa4ab02fb3e2228343414f94c40df0aba",
+   "address": "sha256:40a8801bc82e44a7d7481fde4cdf086011314822d3968797129ca6d27a3cd42b",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/Makefile"
+  },
+  {
+   "path": "engine/runtime/LICENSE",
+   "size": 11346,
+   "hub_etag": "gitsha1:9c422689c8f5c317c7c65153b1209349ec57007e",
+   "address": "sha256:1495e1e757ef4d0925a2350563cf5754bb23c51701a8ec4fb3c5cdcbedae6747",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/LICENSE"
+  },
+  {
+   "path": "engine/runtime/NOTICE",
+   "size": 1172,
+   "hub_etag": "gitsha1:f0fdd50572bcb41591c2eb48b3fce4e4d8f28246",
+   "address": "sha256:ca6a03e3c509d779bdf3c00854eafd37c9153f6b68fa758af3a6be851e59851e",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/NOTICE"
+  },
+  {
+   "path": "engine/runtime/exp/bridge.py",
+   "size": 50,
+   "hub_etag": "gitsha1:bced4339885d6d5b9e462e80d577212af0777ab7",
+   "address": "sha256:39ea1319fc85a353cc09faed3dfa1cce4ba40daea381f1de044e3f8a876f7695",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/exp/bridge.py"
+  },
+  {
+   "path": "engine/runtime/exp/qsa_direct.py",
+   "size": 9479,
+   "hub_etag": "gitsha1:52cff292a1c1605a347798a2a7c48eb4b3f1b7bc",
+   "address": "sha256:851f0b1b49f23889df5da62c643d74f9f8d34bc8f4ae37ee9d0fb44eb15d957c",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/exp/qsa_direct.py"
+  },
+  {
+   "path": "engine/runtime/exp/qsa_sparse_paged.cu",
+   "size": 5227,
+   "hub_etag": "gitsha1:782164e30f8a4571d0ad278f0ee852da325ad451",
+   "address": "sha256:476447c2b6c021368d90b878863c29f4c9c490ca17568336a37492d3cc1abbca",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/exp/qsa_sparse_paged.cu"
+  },
+  {
+   "path": "engine/runtime/exp/qsa_sparse_paged.cuh",
+   "size": 41606,
+   "hub_etag": "gitsha1:f7ae150b7d0ec6f2e7c32ce30258fb86c7849e2d",
+   "address": "sha256:0dc042d26b5b9cd5e955354c2493e40a0643af5aa894b13133cb8ab2fe8d2a9e",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/exp/qsa_sparse_paged.cuh"
+  },
+  {
+   "path": "engine/runtime/exp/qsa_sparse_paged_jit_binding.cu",
+   "size": 1314,
+   "hub_etag": "gitsha1:3b101fcc25f9283b58f5bde837c9c47c7fc97cbf",
+   "address": "sha256:c407a3b27e4784b11de575f1a3b8603218d91037cb867c14ef8f920286d0c236",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/exp/qsa_sparse_paged_jit_binding.cu"
+  },
+  {
+   "path": "engine/runtime/exp/tvm_ffi_utils.h",
+   "size": 23894,
+   "hub_etag": "gitsha1:9318d09f0ec7b5118b0f23aabd3f2f4ec53210a6",
+   "address": "sha256:d07494e507f49ae64d11f6fed7c342dc2c90e46fe90dd016ff586ca830172826",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/exp/tvm_ffi_utils.h"
+  },
+  {
+   "path": "engine/runtime/prepare.py",
+   "size": 1472,
+   "hub_etag": "gitsha1:304880fad3ccc2de60caf9fe0463f82b5d71a7fe",
+   "address": "sha256:caf6fbc8e4fce9ae42c05e7379bf0c1f378e789f45c63168cb2f35fc9fa0f596",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/prepare.py"
+  },
+  {
+   "path": "engine/runtime/run.sh",
+   "size": 3156,
+   "hub_etag": "gitsha1:6f0560c0611fdfa143f3dd61a965bc45ec41df48",
+   "address": "sha256:033046892f8181fd42fbdafcc6cc4b7aaa68438f69652131ce5181ae6f4af357",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/run.sh"
+  },
+  {
+   "path": "engine/runtime/tiles/N=12288,K=2048,device_name=NVIDIA_GeForce_RTX_5090,dtype=fp8_w8a8_channelwise.json",
+   "size": 435,
+   "hub_etag": "gitsha1:9a89a4070b0187d01d224e02c6fed9c234cde5d2",
+   "address": "sha256:3034b72316184eb404a64e38aefa06ddf2572c74cbf7f9c71f0be1d412ef2dde",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/tiles/N%3D12288%2CK%3D2048%2Cdevice_name%3DNVIDIA_GeForce_RTX_5090%2Cdtype%3Dfp8_w8a8_channelwise.json"
+  },
+  {
+   "path": "engine/runtime/tiles/N=2048,K=4096,device_name=NVIDIA_GeForce_RTX_5090,dtype=fp8_w8a8_channelwise.json",
+   "size": 435,
+   "hub_etag": "gitsha1:623c88781d5f0f1e14567b1fbb64b87a0d604608",
+   "address": "sha256:c42bfdca164b0da04c2a25e7cc1944f2e26ac70b7bf22030025860927fd5fa56",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/tiles/N%3D2048%2CK%3D4096%2Cdevice_name%3DNVIDIA_GeForce_RTX_5090%2Cdtype%3Dfp8_w8a8_channelwise.json"
+  },
+  {
+   "path": "engine/runtime/tiles/N=248320,K=2048,device_name=NVIDIA_GeForce_RTX_5090,dtype=fp8_w8a8_channelwise.json",
+   "size": 224,
+   "hub_etag": "gitsha1:a1f799834e7c3d93ab741048eab8e21cd525bb94",
+   "address": "sha256:9459a6d49a050cf3238c159654959ca028f9be6294ec4726d4772515bc511def",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/runtime/tiles/N%3D248320%2CK%3D2048%2Cdevice_name%3DNVIDIA_GeForce_RTX_5090%2Cdtype%3Dfp8_w8a8_channelwise.json"
+  },
+  {
+   "path": "engine/scripts/early_index.py",
+   "size": 4777,
+   "hub_etag": "gitsha1:65a00a9abf85a91626e00441228bf4d9838802d3",
+   "address": "sha256:741200bd1677b8a901e56ca4123311de27fc918bffd21f94cc99d0f93dc1c1de",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/scripts/early_index.py"
+  },
+  {
+   "path": "engine/scripts/linear_fp8.py",
+   "size": 3839,
+   "hub_etag": "gitsha1:c1ead72621d4b135d80bc78e189599ee95234d43",
+   "address": "sha256:2f2badbc00878d6574a7dd6b3d244ae0db81f9456e4dec9693b77eeb2816b710",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/scripts/linear_fp8.py"
+  },
+  {
+   "path": "engine/scripts/lookahead.py",
+   "size": 3325,
+   "hub_etag": "gitsha1:429e4a5fbe2ae27c57dfca6bd11e1ea68fbbe98e",
+   "address": "sha256:1732b6ef7cdf1c415cf5a83e157aa4f97d303cfdc370f68f29868f89ff63df87",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/scripts/lookahead.py"
+  },
+  {
+   "path": "engine/scripts/mflashkv_runtime.py",
+   "size": 61662,
+   "hub_etag": "gitsha1:87312fab3b29a77549d5e57a8ea0236d71c175bc",
+   "address": "sha256:a66720ca8ee362f33eb88eb5ba373a5c41f9ada40688ddd636fd3a702b355c0a",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/scripts/mflashkv_runtime.py"
+  },
+  {
+   "path": "engine/scripts/page_window.py",
+   "size": 9856,
+   "hub_etag": "gitsha1:d100c9eb6d21b6a1ddee90133fcd38513d499588",
+   "address": "sha256:8ee3d6e3f3647e0990341ca246cf05716bf5e438f1aa6ee3329ac7d7354047d5",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/scripts/page_window.py"
+  },
+  {
+   "path": "engine/scripts/prompt_batch.py",
+   "size": 655,
+   "hub_etag": "gitsha1:b048fe99abc2157b73e4c6fb5227d3668e8aea21",
+   "address": "sha256:97b7216e6af846e0ec246d522537f8ac15bd55427d7484a0a59904122dbbe49a",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/scripts/prompt_batch.py"
+  },
+  {
+   "path": "engine/scripts/serve.py",
+   "size": 7985,
+   "hub_etag": "gitsha1:08c6bdc580cc0734209ea8163cdafbea36ca5bb7",
+   "address": "sha256:e941a141f4a77c16928fc1fdd37665a4c9d342f2de09f6a194ab1dcc41d097f4",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/scripts/serve.py"
+  },
+  {
+   "path": "engine/scripts/ssd_embedding.py",
+   "size": 4251,
+   "hub_etag": "gitsha1:af00264a2fc86729b0377bcddbb970d75900c215",
+   "address": "sha256:7c86025865805220cd6ce9cc5d554188fb7d52f372d62669ba2dec4d4fa74bd7",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/scripts/ssd_embedding.py"
+  },
+  {
+   "path": "engine/scripts/text_generation.py",
+   "size": 2609,
+   "hub_etag": "gitsha1:f55f2221d503859b7553f355214ce5b90f217dd6",
+   "address": "sha256:6875dc6b4fee2a69c69eea912f5ffe4e4257defd2fc0effa16913605da012771",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/scripts/text_generation.py"
+  },
+  {
+   "path": "engine/src/mflashkv_qwen4_local.cu",
+   "size": 26958,
+   "hub_etag": "gitsha1:09f7c9136a26eaea02aa74692cc800b037c3102f",
+   "address": "sha256:112db3bb71b13907492e602eafb2272bc53c3d6f39239ff8f410309d13752108",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/src/mflashkv_qwen4_local.cu"
+  },
+  {
+   "path": "engine/src/qwen_pack.cuh",
+   "size": 7530,
+   "hub_etag": "gitsha1:49ff90e0f1172575ebf6cb1d083e037fbee82cc0",
+   "address": "sha256:77eb6edc8eb42682eb77da4636948081c96882dfcb66283daab38c2515cf99c6",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/src/qwen_pack.cuh"
+  },
+  {
+   "path": "engine/src/qwen_pure_lru.cuh",
+   "size": 7023,
+   "hub_etag": "gitsha1:1603451b848d45fcaee9e36ff6bc4e7cd759e216",
+   "address": "sha256:c01946fe147a175c15ccbf4677303e5cc64a4fe022c6bbdef52878f9ff65ad8b",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/engine/src/qwen_pure_lru.cuh"
+  },
+  {
+   "path": "setup/README.md",
+   "size": 7770,
+   "hub_etag": "gitsha1:8742b8b6e4e9b00226b16e596de722f0dc1f874b",
+   "address": "sha256:a0c3a0cf71242885f7e602143f3ead51295d8aff1ffa42bb86b5fcdfa518f9b8",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/setup/README.md"
+  },
+  {
+   "path": "setup/check.py",
+   "size": 10261,
+   "hub_etag": "gitsha1:2c8dba1d59f8c0503d5b8d7e2c052a600792167a",
+   "address": "sha256:e37436ae1ec046c8b325215c6e86a7e7a19502a902ef9024667892c6702976d3",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/setup/check.py"
+  },
+  {
+   "path": "setup/install.py",
+   "size": 7658,
+   "hub_etag": "gitsha1:eb37dafe90c0169a73a32848e1f48c31dacf389e",
+   "address": "sha256:3d88f4d1925fd4ff53ccffa9d469a1e18a860e7ae45156f65128da3f3986ac83",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/setup/install.py"
+  },
+  {
+   "path": "setup/model.sha256",
+   "size": 2310,
+   "hub_etag": "gitsha1:6b76e0c83f60eff429edf3bb698c8738a902041e",
+   "address": "sha256:01e61913d66161b5d1334b231aa219e49ee79c1c4c85aa9a2131f6656ec4f8b8",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/setup/model.sha256"
+  },
+  {
+   "path": "training/README.md",
+   "size": 3523,
+   "hub_etag": "gitsha1:9a380b594b5f4e3291dd4c5a10906b417fa2a299",
+   "address": "sha256:3c0bd06cf96a206397cedcc7146901cf247a52b1ee504b1a1200edb52996500d",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/README.md"
+  },
+  {
+   "path": "training/audit.py",
+   "size": 9554,
+   "hub_etag": "gitsha1:192c87785fd2ecfbbd51d8c0d4bf0754495d74b5",
+   "address": "sha256:48d9b8d4f0475065a4d8883ff74ba6bbcff18692e94013281a6de426d80be6a9",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/audit.py"
+  },
+  {
+   "path": "training/backbone.py",
+   "size": 10512,
+   "hub_etag": "gitsha1:34577bb6a4b8cbf406c1a471937eee7fb89a0fd5",
+   "address": "sha256:c4735e6e0b56e034b55cfe78ac85a8be4967dcf0e0cc93d5fbf4e535cf3ca740",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/backbone.py"
+  },
+  {
+   "path": "training/capture.py",
+   "size": 8468,
+   "hub_etag": "gitsha1:2e357a4035dbcb875bdfe2d698f22658c33c9b14",
+   "address": "sha256:e46637c37f93576b2f15cec89997a8abd5d0fb7793664fb834934fa126cbec62",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/capture.py"
+  },
+  {
+   "path": "training/datasets.json",
+   "size": 19948,
+   "hub_etag": "gitsha1:93d429d94601317715ec9fdfe162b310d8b5b434",
+   "address": "sha256:480154004f8c525729e30f8b49e8caf7acbedbdaeaf7f417d6b96002345aa326",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/datasets.json"
+  },
+  {
+   "path": "training/documents.py",
+   "size": 11054,
+   "hub_etag": "gitsha1:3436b1c90142e55c1b29e3f8fb1af095cb2217a7",
+   "address": "sha256:bfafc16ded0d4239d017b405167ed20caee9931fcc7edcfc4864ea5555a30d29",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/documents.py"
+  },
+  {
+   "path": "training/fetch.py",
+   "size": 1315,
+   "hub_etag": "gitsha1:14b49cf22b44525df6a9eb1af36895b5a363d7e7",
+   "address": "sha256:466e32bc3629c68ef1029ab82dfb2fcafdd03af8b4fb196f7bf3fae0294d6fb9",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/fetch.py"
+  },
+  {
+   "path": "training/fingerprints.py",
+   "size": 954,
+   "hub_etag": "gitsha1:c68d4e71b2fe5a1421b44c3f56d60e66c769e392",
+   "address": "sha256:1630f4006efad398079c57e2d05a758d66ed85eb4dca6343250f6a33b3e857cf",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/fingerprints.py"
+  },
+  {
+   "path": "training/joint/examples.py",
+   "size": 12363,
+   "hub_etag": "gitsha1:ba6f99aae393438bafb7b05a5867ddc6d15c986f",
+   "address": "sha256:0727565c8892c8171e9eeedc7406f543ef0a8ed36a39b68ead705bda1c308a63",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/joint/examples.py"
+  },
+  {
+   "path": "training/joint/fit.py",
+   "size": 10261,
+   "hub_etag": "gitsha1:4a383e8e59e690558ae93c5186c847ebd552df43",
+   "address": "sha256:5d2314acdfd6e240807d2fa8e5a2efe88c70a2cedf1b74da79abef4e621b4a29",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/joint/fit.py"
+  },
+  {
+   "path": "training/joint/mapped-pages.patch",
+   "size": 3681,
+   "hub_etag": "gitsha1:8bf2269c60963a042291b43248c59a6660b2d2a6",
+   "address": "sha256:c8e938fd0ab70dbcbfa840d1670365a31d5bbbc37828d368da9b9989ef263d02",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/joint/mapped-pages.patch"
+  },
+  {
+   "path": "training/joint/model.py",
+   "size": 16172,
+   "hub_etag": "gitsha1:07d376a5da2033ded7b3a12bbc469c08c2e465b9",
+   "address": "sha256:03c63ed84b4b5ab0a8e8094a62a16c837ec74acbf8391ca9247ba29cec532347",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/joint/model.py"
+  },
+  {
+   "path": "training/joint/prefix.py",
+   "size": 7041,
+   "hub_etag": "gitsha1:f26300d3cf5c84eb02f265fcbe6a57295bd11a56",
+   "address": "sha256:9c0bb150afc6f32f69e773f22db8f88df539fd439b37345270cd0f3f6da963d6",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/joint/prefix.py"
+  },
+  {
+   "path": "training/joint/replay.py",
+   "size": 6411,
+   "hub_etag": "gitsha1:768eff7f3536d050cbc23261e799de5e64a7c384",
+   "address": "sha256:cc565fba076d710267072ae3aeb7c57e36ca19248cae861c6efb325a0cf46858",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/joint/replay.py"
+  },
+  {
+   "path": "training/joint/rollout.py",
+   "size": 3666,
+   "hub_etag": "gitsha1:e292b1fda933e257f24d46da319c9dff71fddd42",
+   "address": "sha256:f81d91f994a66ccbaf624916bf693452c3b6a990ae7cc4e1655642ee5d92651d",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/joint/rollout.py"
+  },
+  {
+   "path": "training/joint/turns.py",
+   "size": 6238,
+   "hub_etag": "gitsha1:2e3689ec4d4fe7cdacbce6b9d527edd941e86b13",
+   "address": "sha256:696717d97f9653c561f1389db41aa285ea2e8922540f46009110461b5d4e66d8",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/joint/turns.py"
+  },
+  {
+   "path": "training/measure.py",
+   "size": 2374,
+   "hub_etag": "gitsha1:edbd2088ffa5fb1d45696b109beb5216a8afe4e7",
+   "address": "sha256:c7be939d0017c4acc8c992d13b9880a9c387033fa94924a2391f968e51da9781",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/measure.py"
+  },
+  {
+   "path": "training/prepare.py",
+   "size": 12501,
+   "hub_etag": "gitsha1:31a43a8882d91997b9836e5d84d4747a74587dfc",
+   "address": "sha256:7f08f29bcd1cf9fbd6dbdc31222f23b82c951bc1db69f7d49d9e8c373c52a134",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/prepare.py"
+  },
+  {
+   "path": "training/review_exclusions.json",
+   "size": 384,
+   "hub_etag": "gitsha1:7651e84499c74c21395b5b2d935fa715a1bfc985",
+   "address": "sha256:cb53274ca777afd84df4390f774ae66045792441fb551f0a6350a587d0b8f957",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/review_exclusions.json"
+  },
+  {
+   "path": "training/search_trace.py",
+   "size": 2165,
+   "hub_etag": "gitsha1:6724212fae3109d6d7f89b1a12c9b0166af4fc0f",
+   "address": "sha256:324d46ba5798b637399b900b536aea6ac76cd83750d31bc3e2cc87dd534cbb4c",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/training/search_trace.py"
+  },
+  {
+   "path": "weights/LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/weights/LICENSE"
+  },
+  {
+   "path": "weights/NOTICE",
+   "size": 677,
+   "hub_etag": "gitsha1:85edbb372a2d3413ea93c7d9aa8003cc97bf059a",
+   "address": "sha256:825eb06b56ff001201d81607f28b7db85339e8ddd5f449ae50e579372eebc3e7",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/weights/NOTICE"
+  },
+  {
+   "path": "weights/SHA256SUMS",
+   "size": 315,
+   "hub_etag": "gitsha1:d1b880b9aabc44f4f5f8675c9b6c59b5a2220e7d",
+   "address": "sha256:d7a399ac4e21edc766be58ceca36c295f2d1dcce981277ef7c67d48c5974b6ef",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/weights/SHA256SUMS"
+  },
+  {
+   "path": "weights/models.json",
+   "size": 839,
+   "hub_etag": "gitsha1:61f6dd72ffcc747651968f8c6b6bc41930b8b71e",
+   "address": "sha256:5525e63929ae157aabfce2b4d82d889b915c90aa7d834ec1faa3ef62c3d05d7a",
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/weights/models.json"
+  },
+  {
+   "path": "weights/qwen4-index.safetensors",
+   "size": 68160040,
+   "address": "sha256:df76e046e5f693fbac02a12783dfd8d4deded80e07896b4dc251bb7050a2b55d",
+   "weights": true,
+   "url": "https://huggingface.co/saladday1/Qwen4-35B-A3B-MFlashKV/resolve/440f90085538b38930a887e8146c03d71d37760e/weights/qwen4-index.safetensors"
+  }
+ ]
+}

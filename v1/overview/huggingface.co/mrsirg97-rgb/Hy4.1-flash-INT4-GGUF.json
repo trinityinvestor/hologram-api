@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "mrsirg97-rgb/Hy4.1-flash-INT4-GGUF",
-  "revision": "29a7510d28728a1ca3bf2e6fae8d1e80e7191289",
-  "manifest": "blake3:c10c6fd96479fd951dd33423025ddb5456da8df3bb77a4ff1bef8babe31bbde2",
+  "revision": "6a27b5d0360639f0283f84d18f6e5531cb1b6013",
+  "manifest": "blake3:1afbe2f0714c5be7df98d57e1b55da0b816487de87b4c9674acb230b6df76c72",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/mrsirg97-rgb/Hy4.1-flash-INT4-GGUF",
     "readme": "file:README.md@sha256:e259ab97f93d87ec60dee7791364ca79796a10aae9d3e9ca46611fecf4fe4019"
@@ -14,6 +14,26 @@
     "source": "file:README.md@sha256:e259ab97f93d87ec60dee7791364ca79796a10aae9d3e9ca46611fecf4fe4019"
   },
   "glance": {
+    "parameters": {
+      "value": 218938353741,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Hy V4 Flash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "hy_v4_flash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
     "license": {
       "value": {
         "id": "other",

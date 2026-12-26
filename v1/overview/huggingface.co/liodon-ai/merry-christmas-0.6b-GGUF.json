@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "liodon-ai/merry-christmas-0.6b-GGUF",
+  "revision": "e079e2d8b9b8bb8a5ef1d7fe089807df828de9a4",
+  "manifest": "blake3:8d8e9c6498fdfdd7b8867a242115213f07195b7726b57b7a5a9de8c975c86020",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/liodon-ai/merry-christmas-0.6b-GGUF",
+    "readme": "file:README.md@sha256:373930ffe887b8ee97bc6df8927c0f4e2425dfb4c99e14ffdbbc891d027bd90d"
+  },
+  "summary": {
+    "value": "merry-christmas-0.6b-GGUF is a 596M Qwen 3 model for text generation by liodon-ai, released Dec 2026.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 596049920,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "offbeatport/merry-christmas-0.6b"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

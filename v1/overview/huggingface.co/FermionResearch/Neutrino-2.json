@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "FermionResearch/Neutrino-2",
-  "revision": "8b242b071c7ff77d34a57c42deb4450d36ce7c27",
-  "manifest": "blake3:7cd5662adc6f29c2c2d5d559d02619a5bc1ef812877c6475d9422a9eaf9bb717",
+  "revision": "0a587556e5ed6d59e482aa1f9718447ff9deb47f",
+  "manifest": "blake3:e04fccd24f747e11043757f1159020cbfc28f0b03703b36c5564835aad5c986b",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/FermionResearch/Neutrino-2",
     "readme": "file:README.md@sha256:830a98e968626f07698ed3505a1803f8061dad871782de5ace7438070dfefc60",
@@ -80,15 +80,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 122,
+      "value": 462,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 5666,
       "source": "api:downloadsAllTime"
     }
   },
@@ -105,22 +105,28 @@
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 1
+        "Adapter": 1,
+        "Quantized": 5,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 1
+        "adapter": 1,
+        "quantized": 5,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 3,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "paulccg/which-gguf",
+        "townbox/artifact-neutrino-72d3d2944f80e90aaaf90289bf60f914"
       ]
     },
     "source": "api:spaces"

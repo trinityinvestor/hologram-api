@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "models": {
     "0bserverx/Muse-Glimmer-30B-Heretic-Uncensored-GGUF": [
       {
@@ -390,6 +390,15 @@
       }
     ],
     "1bit-MONSTER/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 4,
+        "files": 4,
+        "weights_identical": 2,
+        "weights": 2
+      }
+    ],
+    "1bit-MONSTER/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 4,
@@ -896,9 +905,9 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 13,
+        "identical": 22,
         "files": 23,
-        "weights_identical": 4,
+        "weights_identical": 10,
         "weights": 10
       }
     ],
@@ -2230,17 +2239,17 @@
     "Alissonerdx/Minimax-H3-ComfyUI": [
       {
         "kind": "huggingface.co",
-        "identical": 143,
-        "files": 143,
-        "weights_identical": 102,
-        "weights": 102
+        "identical": 169,
+        "files": 169,
+        "weights_identical": 124,
+        "weights": 124
       },
       {
         "kind": "modelscope.cn",
-        "identical": 142,
-        "files": 143,
+        "identical": 137,
+        "files": 169,
         "weights_identical": 102,
-        "weights": 102
+        "weights": 124
       }
     ],
     "Alissonerdx/Molmo2-8B-Minimax-H3": [
@@ -2640,9 +2649,9 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 10,
+        "identical": 11,
         "files": 12,
-        "weights_identical": 8,
+        "weights_identical": 9,
         "weights": 9
       }
     ],
@@ -3504,6 +3513,15 @@
         "weights": 28
       }
     ],
+    "AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA": [
+      {
+        "kind": "huggingface.co",
+        "identical": 42,
+        "files": 42,
+        "weights_identical": 4,
+        "weights": 4
+      }
+    ],
     "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": [
       {
         "kind": "huggingface.co",
@@ -3612,7 +3630,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 44,
+        "identical": 45,
         "files": 46,
         "weights_identical": 18,
         "weights": 18
@@ -3755,8 +3773,8 @@
     "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 208,
-        "files": 208,
+        "identical": 212,
+        "files": 212,
         "weights_identical": 133,
         "weights": 133
       }
@@ -7601,6 +7619,15 @@
         "weights": 5
       }
     ],
+    "DavidAU/NemoChonk-Nano-95B-A7B-Heretic-Uncensored-Turbo-Brilliance-V2.0-200x-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 7,
+        "weights": 7
+      }
+    ],
     "DavidAU/Qwen3-128k-30B-A3B-NEO-MAX-Imatrix-gguf": [
       {
         "kind": "huggingface.co",
@@ -7947,37 +7974,37 @@
     "DeepBeepMeep/LTX-2": [
       {
         "kind": "huggingface.co",
-        "identical": 174,
-        "files": 174,
-        "weights_identical": 131,
-        "weights": 131
+        "identical": 159,
+        "files": 159,
+        "weights_identical": 116,
+        "weights": 116
       }
     ],
     "DeepBeepMeep/MiniMax-H3": [
       {
         "kind": "huggingface.co",
-        "identical": 233,
-        "files": 233,
-        "weights_identical": 165,
-        "weights": 165
+        "identical": 215,
+        "files": 215,
+        "weights_identical": 147,
+        "weights": 147
       }
     ],
     "DeepBeepMeep/Wan2.1": [
       {
         "kind": "huggingface.co",
-        "identical": 430,
-        "files": 430,
-        "weights_identical": 285,
-        "weights": 285
+        "identical": 386,
+        "files": 386,
+        "weights_identical": 241,
+        "weights": 241
       }
     ],
     "DeepBeepMeep/Wan2.2": [
       {
         "kind": "huggingface.co",
-        "identical": 158,
-        "files": 158,
-        "weights_identical": 110,
-        "weights": 110
+        "identical": 156,
+        "files": 156,
+        "weights_identical": 108,
+        "weights": 108
       }
     ],
     "DeepHat/DeepHat-V1-7B": [
@@ -8044,10 +8071,10 @@
     "DevQuasar-10/openai-community.gpt2-large-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 13,
-        "files": 13,
-        "weights_identical": 11,
-        "weights": 11
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "DevQuasar-13/defog.sqlcoder-7b-2-GGUF": [
@@ -8180,6 +8207,15 @@
         "files": 126,
         "weights_identical": 124,
         "weights": 124
+      }
+    ],
+    "DevQuasar/PrimeIntellect.INTELLECT-4-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 10,
+        "files": 10,
+        "weights_identical": 8,
+        "weights": 8
       }
     ],
     "DevQuasar/XiaomiMiMo.MiMo-V2.6-Pro-RL-GGUF": [
@@ -9403,6 +9439,15 @@
         "weights": 7
       }
     ],
+    "ExclusiveMoviesOfficial/Qwen2.5-0.5B-Instruct-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 17,
+        "files": 17,
+        "weights_identical": 11,
+        "weights": 11
+      }
+    ],
     "F16/krea2-turbo-sda": [
       {
         "kind": "huggingface.co",
@@ -9731,6 +9776,15 @@
         "weights": 4
       }
     ],
+    "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 14,
+        "files": 14,
+        "weights_identical": 7,
+        "weights": 7
+      }
+    ],
     "FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF": [
       {
         "kind": "huggingface.co",
@@ -9880,10 +9934,10 @@
     "FeanorLabs/Kirinki-110M": [
       {
         "kind": "huggingface.co",
-        "identical": 63,
-        "files": 63,
-        "weights_identical": 31,
-        "weights": 31
+        "identical": 65,
+        "files": 65,
+        "weights_identical": 32,
+        "weights": 32
       }
     ],
     "FedericoFB/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4-GGUF": [
@@ -10031,8 +10085,24 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 10,
+        "identical": 9,
         "files": 11,
+        "weights_identical": 3,
+        "weights": 3
+      }
+    ],
+    "FermionResearch/Neutrino-2-Draft": [
+      {
+        "kind": "huggingface.co",
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 3,
+        "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 8,
+        "files": 9,
         "weights_identical": 3,
         "weights": 3
       }
@@ -10988,8 +11058,8 @@
     "HCHs/Muse-Glimmer-1.5-30B-INT4-FFN-1.58bit-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 32,
-        "files": 32,
+        "identical": 33,
+        "files": 33,
         "weights_identical": 4,
         "weights": 4
       }
@@ -11206,6 +11276,15 @@
         "kind": "huggingface.co",
         "identical": 21,
         "files": 21,
+        "weights_identical": 13,
+        "weights": 13
+      }
+    ],
+    "HauhauCS/Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-BF16": [
+      {
+        "kind": "huggingface.co",
+        "identical": 27,
+        "files": 27,
         "weights_identical": 13,
         "weights": 13
       }
@@ -14258,17 +14337,10 @@
     "KamilPyc/gemma-4-E2B-skyfall-coreai": [
       {
         "kind": "huggingface.co",
-        "identical": 4,
-        "files": 4,
-        "weights_identical": 2,
-        "weights": 2
-      },
-      {
-        "kind": "modelscope.cn",
-        "identical": 3,
-        "files": 4,
-        "weights_identical": 2,
-        "weights": 2
+        "identical": 6,
+        "files": 6,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "KarLexAI/Kimi-K3.1-Pro-GGUF": [
@@ -14513,17 +14585,17 @@
     "KingNish/Chotu-TTS-v0.3": [
       {
         "kind": "huggingface.co",
-        "identical": 30,
-        "files": 30,
-        "weights_identical": 22,
-        "weights": 22
+        "identical": 41,
+        "files": 41,
+        "weights_identical": 32,
+        "weights": 32
       },
       {
         "kind": "modelscope.cn",
         "identical": 29,
-        "files": 30,
+        "files": 41,
         "weights_identical": 22,
-        "weights": 22
+        "weights": 32
       }
     ],
     "KittenML/kitten-tts-2": [
@@ -14761,6 +14833,15 @@
         "weights": 16
       }
     ],
+    "Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 8,
+        "files": 8,
+        "weights_identical": 4,
+        "weights": 4
+      }
+    ],
     "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF": [
       {
         "kind": "huggingface.co",
@@ -14943,6 +15024,15 @@
         "files": 24,
         "weights_identical": 12,
         "weights": 12
+      }
+    ],
+    "Lankdev/Qwen4-35B-A3B-ngram-Q8_0-LankDev": [
+      {
+        "kind": "huggingface.co",
+        "identical": 4,
+        "files": 4,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "LastMachine/Qwen3-8B-ZeroZero-Heretic": [
@@ -16159,6 +16249,15 @@
         "files": 55,
         "weights_identical": 30,
         "weights": 30
+      }
+    ],
+    "LokeshParzival/LFM3-1.7B-Latent8-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 8,
+        "files": 8,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "LokkenJP/Qwen3-VL-H3_optimized_learned": [
@@ -18270,6 +18369,31 @@
         "weights": 1
       }
     ],
+    "ModaLeap/Clotho-4B": [
+      {
+        "kind": "huggingface.co",
+        "identical": 57,
+        "files": 57,
+        "weights_identical": 13,
+        "weights": 13
+      }
+    ],
+    "ModelsLab/MiniMax-H3-Looped": [
+      {
+        "kind": "huggingface.co",
+        "identical": 87,
+        "files": 87,
+        "weights_identical": 59,
+        "weights": 59
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 85,
+        "files": 87,
+        "weights_identical": 59,
+        "weights": 59
+      }
+    ],
     "MohammadAminDHM/Molmo3-4B-GGUF": [
       {
         "kind": "huggingface.co",
@@ -19855,6 +19979,15 @@
         "weights": 9
       }
     ],
+    "OS-Software/Muse-Glimmer-1.5-30B-Uncensored-Heretic-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 20,
+        "files": 20,
+        "weights_identical": 14,
+        "weights": 14
+      }
+    ],
     "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF": [
       {
         "kind": "huggingface.co",
@@ -20207,6 +20340,15 @@
         "weights": 1433
       }
     ],
+    "OneNexus/GLM-5.4-MXFP4": [
+      {
+        "kind": "huggingface.co",
+        "identical": 293,
+        "files": 293,
+        "weights_identical": 284,
+        "weights": 284
+      }
+    ],
     "Oneiros90/limite-1b-violetto-gguf": [
       {
         "kind": "huggingface.co",
@@ -20493,6 +20635,15 @@
         "kind": "huggingface.co",
         "identical": 10,
         "files": 10,
+        "weights_identical": 2,
+        "weights": 2
+      }
+    ],
+    "OrneryD/Qwen4-35B-A3B-GSQ-RCO-Hybrid-TQ1-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 28,
+        "files": 28,
         "weights_identical": 2,
         "weights": 2
       }
@@ -25651,7 +25802,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 290,
+        "identical": 292,
         "files": 293,
         "weights_identical": 284,
         "weights": 284
@@ -26428,6 +26579,15 @@
         "weights": 8
       }
     ],
+    "RinneCODER/Swift-Ora-Frontier-Qwen4-35B-A3B-v1": [
+      {
+        "kind": "huggingface.co",
+        "identical": 23,
+        "files": 23,
+        "weights_identical": 7,
+        "weights": 7
+      }
+    ],
     "Robert1212star/TaoMate-H3-3Step-ComfyUI": [
       {
         "kind": "huggingface.co",
@@ -26636,6 +26796,15 @@
         "files": 9,
         "weights_identical": 6,
         "weights": 6
+      }
+    ],
+    "SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 15,
+        "files": 15,
+        "weights_identical": 9,
+        "weights": 9
       }
     ],
     "SC117/Ornith-1.0-35B-MTP-APEX-GGUF": [
@@ -28358,6 +28527,15 @@
         "weights": 17
       }
     ],
+    "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf": [
+      {
+        "kind": "huggingface.co",
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 4,
+        "weights": 4
+      }
+    ],
     "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf": [
       {
         "kind": "huggingface.co",
@@ -29330,6 +29508,15 @@
         "weights": 1
       }
     ],
+    "TensorForger/AyVAE-2D": [
+      {
+        "kind": "huggingface.co",
+        "identical": 33,
+        "files": 33,
+        "weights_identical": 24,
+        "weights": 24
+      }
+    ],
     "TensorForger/Steppe-Flux.2": [
       {
         "kind": "huggingface.co",
@@ -29877,6 +30064,15 @@
         "weights": 2
       }
     ],
+    "TinyNX/TinyNX-1.0-145M": [
+      {
+        "kind": "huggingface.co",
+        "identical": 23,
+        "files": 23,
+        "weights_identical": 2,
+        "weights": 2
+      }
+    ],
     "TizzyT566/LFM3-VL-2B-NVFP4-GGUF": [
       {
         "kind": "huggingface.co",
@@ -30365,6 +30561,24 @@
         "kind": "huggingface.co",
         "identical": 5,
         "files": 5,
+        "weights_identical": 3,
+        "weights": 3
+      }
+    ],
+    "V3sr/Ling-3.3-flash-chonk-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 34,
+        "files": 34,
+        "weights_identical": 29,
+        "weights": 29
+      }
+    ],
+    "V3sr/Ling-3.3-flash-dspark-chonk-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 7,
+        "files": 7,
         "weights_identical": 3,
         "weights": 3
       }
@@ -31975,6 +32189,22 @@
         "weights": 5
       }
     ],
+    "Xylolabs/Cyber-Frost-35B-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 19,
+        "files": 19,
+        "weights_identical": 12,
+        "weights": 12
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
+        "files": 19,
+        "weights_identical": 10,
+        "weights": 12
+      }
+    ],
     "Xylolabs/DaisyRose-27B-GGUF": [
       {
         "kind": "huggingface.co",
@@ -32010,17 +32240,17 @@
     "Xylolabs/GLM-5.4-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 38,
-        "files": 38,
-        "weights_identical": 29,
-        "weights": 29
+        "identical": 45,
+        "files": 45,
+        "weights_identical": 38,
+        "weights": 38
       },
       {
         "kind": "modelscope.cn",
-        "identical": 12,
-        "files": 38,
-        "weights_identical": 10,
-        "weights": 29
+        "identical": 31,
+        "files": 45,
+        "weights_identical": 29,
+        "weights": 38
       }
     ],
     "Xylolabs/GigaChat4-37B-A4B-GGUF": [
@@ -32081,9 +32311,9 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 12,
+        "identical": 11,
         "files": 31,
-        "weights_identical": 11,
+        "weights_identical": 10,
         "weights": 25
       }
     ],
@@ -32092,15 +32322,15 @@
         "kind": "huggingface.co",
         "identical": 31,
         "files": 31,
-        "weights_identical": 23,
-        "weights": 23
+        "weights_identical": 24,
+        "weights": 24
       },
       {
         "kind": "modelscope.cn",
-        "identical": 17,
+        "identical": 25,
         "files": 31,
-        "weights_identical": 15,
-        "weights": 23
+        "weights_identical": 22,
+        "weights": 24
       }
     ],
     "Xylolabs/INTELLECT-4-GGUF": [
@@ -32113,7 +32343,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 16,
+        "identical": 12,
         "files": 17,
         "weights_identical": 8,
         "weights": 8
@@ -32151,6 +32381,22 @@
         "weights": 12
       }
     ],
+    "Xylolabs/Ling-3.3-flash-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 55,
+        "files": 55,
+        "weights_identical": 47,
+        "weights": 47
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 27,
+        "files": 55,
+        "weights_identical": 27,
+        "weights": 47
+      }
+    ],
     "Xylolabs/LingSante-3.1-flash-GGUF": [
       {
         "kind": "huggingface.co",
@@ -32161,7 +32407,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 34,
+        "identical": 32,
         "files": 38,
         "weights_identical": 31,
         "weights": 31
@@ -32177,9 +32423,9 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 17,
+        "identical": 13,
         "files": 18,
-        "weights_identical": 11,
+        "weights_identical": 9,
         "weights": 11
       }
     ],
@@ -32193,7 +32439,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 29,
+        "identical": 32,
         "files": 33,
         "weights_identical": 25,
         "weights": 25
@@ -32209,9 +32455,9 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 32,
+        "identical": 25,
         "files": 33,
-        "weights_identical": 25,
+        "weights_identical": 23,
         "weights": 25
       }
     ],
@@ -32378,17 +32624,17 @@
     "Xylolabs/Unlimited-SVG-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 20,
-        "files": 20,
-        "weights_identical": 12,
-        "weights": 12
+        "identical": 18,
+        "files": 18,
+        "weights_identical": 10,
+        "weights": 10
       },
       {
         "kind": "modelscope.cn",
-        "identical": 19,
-        "files": 20,
-        "weights_identical": 12,
-        "weights": 12
+        "identical": 13,
+        "files": 18,
+        "weights_identical": 8,
+        "weights": 10
       }
     ],
     "Xylolabs/ZAYA1.5-8B-Diffusion-GGUF": [
@@ -32446,6 +32692,13 @@
         "files": 23,
         "weights_identical": 16,
         "weights": 16
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
+        "files": 23,
+        "weights_identical": 14,
+        "weights": 16
       }
     ],
     "Xylolabs/gemma-4-31B-GGUF": [
@@ -32458,7 +32711,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 24,
+        "identical": 23,
         "files": 30,
         "weights_identical": 21,
         "weights": 22
@@ -32483,9 +32736,16 @@
     "Xylolabs/hydra-1-flash-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 69,
-        "files": 69,
+        "identical": 68,
+        "files": 68,
         "weights_identical": 60,
+        "weights": 60
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 64,
+        "files": 68,
+        "weights_identical": 59,
         "weights": 60
       }
     ],
@@ -32499,9 +32759,9 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 22,
+        "identical": 18,
         "files": 23,
-        "weights_identical": 15,
+        "weights_identical": 13,
         "weights": 15
       }
     ],
@@ -32728,6 +32988,13 @@
         "files": 16,
         "weights_identical": 13,
         "weights": 13
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
+        "files": 16,
+        "weights_identical": 13,
+        "weights": 13
       }
     ],
     "Youssofal/Qwen3.8-27B-MTPLX-Optimized-Speed": [
@@ -32737,12 +33004,26 @@
         "files": 18,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
+        "files": 18,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "Youssofal/Qwen4-35B-A3B-MTPLX-Optimized-Speed": [
       {
         "kind": "huggingface.co",
         "identical": 33,
+        "files": 33,
+        "weights_identical": 11,
+        "weights": 11
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 31,
         "files": 33,
         "weights_identical": 11,
         "weights": 11
@@ -32764,12 +33045,26 @@
         "files": 15,
         "weights_identical": 10,
         "weights": 10
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 13,
+        "files": 15,
+        "weights_identical": 10,
+        "weights": 10
       }
     ],
     "YuyaoTechnology/MatterSeek-New-Materials-Reverse-Design": [
       {
         "kind": "huggingface.co",
         "identical": 15,
+        "files": 15,
+        "weights_identical": 10,
+        "weights": 10
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 13,
         "files": 15,
         "weights_identical": 10,
         "weights": 10
@@ -32800,12 +33095,26 @@
         "files": 21,
         "weights_identical": 2,
         "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 19,
+        "files": 21,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "ZefanCai/Open-Jev-9B": [
       {
         "kind": "huggingface.co",
         "identical": 19,
+        "files": 19,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 16,
         "files": 19,
         "weights_identical": 2,
         "weights": 2
@@ -32944,12 +33253,26 @@
         "files": 55,
         "weights_identical": 48,
         "weights": 48
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 54,
+        "files": 55,
+        "weights_identical": 48,
+        "weights": 48
       }
     ],
     "Zyphra/ZAYA1.5-8B-Diffusion-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 7,
+        "files": 7,
+        "weights_identical": 5,
+        "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 6,
         "files": 7,
         "weights_identical": 5,
         "weights": 5
@@ -32962,6 +33285,13 @@
         "files": 377,
         "weights_identical": 304,
         "weights": 304
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 376,
+        "files": 377,
+        "weights_identical": 304,
+        "weights": 304
       }
     ],
     "Zyphra/ZONOS3-Mini-hf": [
@@ -32971,12 +33301,26 @@
         "files": 17,
         "weights_identical": 2,
         "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 16,
+        "files": 17,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "Zyphra/ZONOS3-Small": [
       {
         "kind": "huggingface.co",
         "identical": 144,
+        "files": 144,
+        "weights_identical": 120,
+        "weights": 120
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 143,
         "files": 144,
         "weights_identical": 120,
         "weights": 120
@@ -33025,6 +33369,13 @@
         "files": 76,
         "weights_identical": 50,
         "weights": 50
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 74,
+        "files": 76,
+        "weights_identical": 50,
+        "weights": 50
       }
     ],
     "abacusai/Smaug-Humanizer": [
@@ -33034,12 +33385,26 @@
         "files": 18,
         "weights_identical": 10,
         "weights": 10
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 17,
+        "files": 18,
+        "weights_identical": 10,
+        "weights": 10
       }
     ],
     "abacusai/Smaug-Humanizer-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 8,
+        "files": 8,
+        "weights_identical": 5,
+        "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
         "files": 8,
         "weights_identical": 5,
         "weights": 5
@@ -33070,12 +33435,26 @@
         "files": 20,
         "weights_identical": 16,
         "weights": 16
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 19,
+        "files": 20,
+        "weights_identical": 16,
+        "weights": 16
       }
     ],
     "abenzerps/Clef-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 17,
+        "files": 17,
+        "weights_identical": 13,
+        "weights": 13
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 16,
         "files": 17,
         "weights_identical": 13,
         "weights": 13
@@ -33088,12 +33467,26 @@
         "files": 12,
         "weights_identical": 8,
         "weights": 8
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
+        "files": 12,
+        "weights_identical": 8,
+        "weights": 8
       }
     ],
     "abenzerps/Holo4-35B-A3B-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 12,
+        "files": 12,
+        "weights_identical": 8,
+        "weights": 8
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
         "files": 12,
         "weights_identical": 8,
         "weights": 8
@@ -33106,11 +33499,25 @@
         "files": 7,
         "weights_identical": 3,
         "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 5,
+        "files": 7,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "abenzerps/Hy-Memory-30B-A3B-Quantized": [
       {
         "kind": "huggingface.co",
+        "identical": 14,
+        "files": 14,
+        "weights_identical": 10,
+        "weights": 10
+      },
+      {
+        "kind": "modelscope.cn",
         "identical": 14,
         "files": 14,
         "weights_identical": 10,
@@ -33124,12 +33531,26 @@
         "files": 11,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
+        "files": 11,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "abenzerps/K2-Horizon-3.7B-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 11,
+        "files": 11,
+        "weights_identical": 6,
+        "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
         "files": 11,
         "weights_identical": 6,
         "weights": 6
@@ -33151,12 +33572,26 @@
         "files": 11,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
+        "files": 11,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "abenzerps/Nemotron-3.5-Bolt-E4B-GSQ-RCO-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 11,
+        "files": 11,
+        "weights_identical": 8,
+        "weights": 8
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
         "files": 11,
         "weights_identical": 8,
         "weights": 8
@@ -33178,6 +33613,13 @@
         "files": 23,
         "weights_identical": 19,
         "weights": 19
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 21,
+        "files": 23,
+        "weights_identical": 19,
+        "weights": 19
       }
     ],
     "abenzerps/Ornith-1.5-9B-DFlash-GGUF": [
@@ -33187,12 +33629,26 @@
         "files": 8,
         "weights_identical": 4,
         "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
+        "files": 8,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "abenzerps/Ornith-1.5-9B-GSQ-RCO-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 16,
+        "files": 16,
+        "weights_identical": 13,
+        "weights": 13
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
         "files": 16,
         "weights_identical": 13,
         "weights": 13
@@ -33241,12 +33697,26 @@
         "files": 11,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
+        "files": 11,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "abenzerps/Spark-X2.6-4B-Quantized": [
       {
         "kind": "huggingface.co",
         "identical": 12,
+        "files": 12,
+        "weights_identical": 9,
+        "weights": 9
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 11,
         "files": 12,
         "weights_identical": 9,
         "weights": 9
@@ -33268,12 +33738,26 @@
         "files": 10,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
+        "files": 10,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "abenzerps/ZDTaichu5.0-9B-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 14,
+        "files": 14,
+        "weights_identical": 10,
+        "weights": 10
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 13,
         "files": 14,
         "weights_identical": 10,
         "weights": 10
@@ -33412,12 +33896,26 @@
         "files": 8,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
+        "files": 8,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "agentionai/Qwen3.8-27B-AP-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 24,
+        "files": 24,
+        "weights_identical": 15,
+        "weights": 15
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 23,
         "files": 24,
         "weights_identical": 15,
         "weights": 15
@@ -33430,6 +33928,13 @@
         "files": 3,
         "weights_identical": 1,
         "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 1,
+        "files": 3,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "agentionai/Qwen3.8-Flash-Next-Gyro-Coder-GGUF": [
@@ -33439,12 +33944,26 @@
         "files": 8,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 6,
+        "files": 8,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "agentionai/Qwen3.8-Flash-Next-Gyro-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 30,
+        "files": 30,
+        "weights_identical": 10,
+        "weights": 10
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 29,
         "files": 30,
         "weights_identical": 10,
         "weights": 10
@@ -33466,12 +33985,26 @@
         "files": 6,
         "weights_identical": 4,
         "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 4,
+        "files": 6,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "agentionai/Qwen4-35B-A3B-AP-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 18,
+        "files": 18,
+        "weights_identical": 13,
+        "weights": 13
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 16,
         "files": 18,
         "weights_identical": 13,
         "weights": 13
@@ -33484,6 +34017,13 @@
         "files": 17,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 16,
+        "files": 17,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "agentionai/Signal-3.8-27B-GGUF": [
@@ -33493,12 +34033,26 @@
         "files": 14,
         "weights_identical": 11,
         "weights": 11
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 11,
+        "files": 14,
+        "weights_identical": 11,
+        "weights": 11
       }
     ],
     "agentionai/Signal-3.8-Flash-Next-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 8,
+        "files": 8,
+        "weights_identical": 5,
+        "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 6,
         "files": 8,
         "weights_identical": 5,
         "weights": 5
@@ -33637,12 +34191,26 @@
         "files": 16,
         "weights_identical": 3,
         "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
+        "files": 16,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "ai-forever/FRIDA-Decisions": [
       {
         "kind": "huggingface.co",
         "identical": 9,
+        "files": 9,
+        "weights_identical": 3,
+        "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
         "files": 9,
         "weights_identical": 3,
         "weights": 3
@@ -33655,12 +34223,26 @@
         "files": 24,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 23,
+        "files": 24,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "ai-forever/OrbitLM-1.8B-Thinking": [
       {
         "kind": "huggingface.co",
         "identical": 19,
+        "files": 19,
+        "weights_identical": 3,
+        "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 18,
         "files": 19,
         "weights_identical": 3,
         "weights": 3
@@ -33673,12 +34255,26 @@
         "files": 4,
         "weights_identical": 1,
         "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 3,
+        "files": 4,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "ai-forever/Viridian-1-8B-Preview-SFT": [
       {
         "kind": "huggingface.co",
         "identical": 38,
+        "files": 38,
+        "weights_identical": 9,
+        "weights": 9
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 37,
         "files": 38,
         "weights_identical": 9,
         "weights": 9
@@ -33691,12 +34287,26 @@
         "files": 40,
         "weights_identical": 10,
         "weights": 10
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 39,
+        "files": 40,
+        "weights_identical": 10,
+        "weights": 10
       }
     ],
     "ai-sage/Giga-Embeddings-instruct": [
       {
         "kind": "huggingface.co",
         "identical": 16,
+        "files": 16,
+        "weights_identical": 4,
+        "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
         "files": 16,
         "weights_identical": 4,
         "weights": 4
@@ -33709,12 +34319,26 @@
         "files": 10,
         "weights_identical": 4,
         "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
+        "files": 10,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "ai-sage/GigaAM-v3": [
       {
         "kind": "huggingface.co",
         "identical": 6,
+        "files": 6,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 5,
         "files": 6,
         "weights_identical": 2,
         "weights": 2
@@ -33727,12 +34351,26 @@
         "files": 10,
         "weights_identical": 4,
         "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
+        "files": 10,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "ai-sage/GigaChat3.5-432B-A28B-Reasoning": [
       {
         "kind": "huggingface.co",
         "identical": 39,
+        "files": 39,
+        "weights_identical": 29,
+        "weights": 29
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 38,
         "files": 39,
         "weights_identical": 29,
         "weights": 29
@@ -33745,12 +34383,26 @@
         "files": 41,
         "weights_identical": 30,
         "weights": 30
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 40,
+        "files": 41,
+        "weights_identical": 30,
+        "weights": 30
       }
     ],
     "ai-sage/GigaChat4-37B-A4B": [
       {
         "kind": "huggingface.co",
         "identical": 16,
+        "files": 16,
+        "weights_identical": 5,
+        "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
         "files": 16,
         "weights_identical": 5,
         "weights": 5
@@ -33763,6 +34415,13 @@
         "files": 8,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
+        "files": 8,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "ai-sage/GigaChat4-37B-A4B-base": [
@@ -33772,12 +34431,26 @@
         "files": 15,
         "weights_identical": 6,
         "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 14,
+        "files": 15,
+        "weights_identical": 6,
+        "weights": 6
       }
     ],
     "ai-sage/GigaChat4-37B-A4B-bf16": [
       {
         "kind": "huggingface.co",
         "identical": 18,
+        "files": 18,
+        "weights_identical": 7,
+        "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 17,
         "files": 18,
         "weights_identical": 7,
         "weights": 7
@@ -33806,6 +34479,13 @@
         "files": 74,
         "weights_identical": 71,
         "weights": 71
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 73,
+        "files": 74,
+        "weights_identical": 71,
+        "weights": 71
       }
     ],
     "ai-sage/GigaChat4-708B-A41B-base": [
@@ -33815,12 +34495,26 @@
         "files": 100,
         "weights_identical": 91,
         "weights": 91
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 99,
+        "files": 100,
+        "weights_identical": 91,
+        "weights": 91
       }
     ],
     "ai-sage/GigaEdge-LLM": [
       {
         "kind": "huggingface.co",
         "identical": 13,
+        "files": 13,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 12,
         "files": 13,
         "weights_identical": 2,
         "weights": 2
@@ -33870,10 +34564,10 @@
     "aidevgen/Durian-Qwen4-35B-A3B-Uncensored-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 8,
-        "files": 8,
-        "weights_identical": 3,
-        "weights": 3
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "aimeigaoshou/agent-jev": [
@@ -35064,17 +35758,17 @@
     "ampixa/sanoTTS": [
       {
         "kind": "huggingface.co",
-        "identical": 716,
-        "files": 716,
-        "weights_identical": 254,
-        "weights": 254
+        "identical": 969,
+        "files": 969,
+        "weights_identical": 336,
+        "weights": 336
       },
       {
         "kind": "modelscope.cn",
-        "identical": 558,
-        "files": 716,
-        "weights_identical": 203,
-        "weights": 254
+        "identical": 712,
+        "files": 969,
+        "weights_identical": 254,
+        "weights": 336
       }
     ],
     "ampixa/talkinghead": [
@@ -35306,19 +36000,19 @@
     "antirez/mistral-5-flash-gguf": [
       {
         "kind": "huggingface.co",
-        "identical": 6,
-        "files": 6,
-        "weights_identical": 3,
-        "weights": 3
+        "identical": 7,
+        "files": 7,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "antirez/mistral-5-nano-gguf": [
       {
         "kind": "huggingface.co",
-        "identical": 7,
-        "files": 7,
-        "weights_identical": 4,
-        "weights": 4
+        "identical": 8,
+        "files": 8,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "antirez/qwen3.8-flash-next-gguf": [
@@ -35960,7 +36654,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 30,
+        "identical": 29,
         "files": 34,
         "weights_identical": 20,
         "weights": 23
@@ -35976,9 +36670,9 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 664,
+        "identical": 666,
         "files": 667,
-        "weights_identical": 535,
+        "weights_identical": 536,
         "weights": 536
       }
     ],
@@ -36732,6 +37426,15 @@
         "files": 4,
         "weights_identical": 2,
         "weights": 2
+      }
+    ],
+    "backbox-labs/BackBox-LLM-1.0-9B-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 8,
+        "files": 8,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "badtheorylabs/Tinfield-1": [
@@ -40803,6 +41506,15 @@
         "files": 138,
         "weights_identical": 124,
         "weights": 124
+      }
+    ],
+    "benANONYMOUS/Muse-Glimmer-1.5-30B-Uncensored-GGUF.MLX": [
+      {
+        "kind": "huggingface.co",
+        "identical": 13,
+        "files": 13,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "benANONYMOUS/Qwopus-3.5-9B-Uncensored-GGUF": [
@@ -45464,10 +46176,10 @@
     "desert-ant-labs/clear": [
       {
         "kind": "huggingface.co",
-        "identical": 27,
-        "files": 27,
-        "weights_identical": 16,
-        "weights": 16
+        "identical": 21,
+        "files": 21,
+        "weights_identical": 14,
+        "weights": 14
       }
     ],
     "desert-ant-labs/clips": [
@@ -45883,6 +46595,15 @@
         "weights": 12
       }
     ],
+    "dongfangshuo/Dongfangshuo-Qwen4-35B-A3B-NSFW-v1-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 34,
+        "files": 34,
+        "weights_identical": 16,
+        "weights": 16
+      }
+    ],
     "donghanasd/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated-KO-Ridge-3.7bpw-GGUF": [
       {
         "kind": "huggingface.co",
@@ -46042,6 +46763,15 @@
         "kind": "huggingface.co",
         "identical": 10,
         "files": 10,
+        "weights_identical": 3,
+        "weights": 3
+      }
+    ],
+    "dragosroua/Uni-Merge-Qwen3.5-0.8B-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 5,
+        "files": 5,
         "weights_identical": 3,
         "weights": 3
       }
@@ -46308,7 +47038,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 14,
+        "identical": 15,
         "files": 16,
         "weights_identical": 5,
         "weights": 5
@@ -47968,10 +48698,10 @@
     "fidel1234/Krea2": [
       {
         "kind": "huggingface.co",
-        "identical": 408,
-        "files": 408,
-        "weights_identical": 406,
-        "weights": 406
+        "identical": 410,
+        "files": 410,
+        "weights_identical": 408,
+        "weights": 408
       }
     ],
     "fidel1234/Krea2_Asian_Character": [
@@ -48061,7 +48791,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 23,
+        "identical": 24,
         "files": 25,
         "weights_identical": 5,
         "weights": 5
@@ -48077,7 +48807,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 21,
+        "identical": 22,
         "files": 23,
         "weights_identical": 16,
         "weights": 16
@@ -48154,10 +48884,10 @@
     "foldleftinc/Dory2.0-4B-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 5,
-        "files": 5,
-        "weights_identical": 2,
-        "weights": 2
+        "identical": 7,
+        "files": 7,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "forkjoin-ai/dolphin-2.9.1-yi-1.5-34b-gguf": [
@@ -50024,7 +50754,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 132,
+        "identical": 131,
         "files": 133,
         "weights_identical": 79,
         "weights": 79
@@ -52605,6 +53335,15 @@
         "weights": 11
       }
     ],
+    "huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 23,
+        "files": 23,
+        "weights_identical": 18,
+        "weights": 18
+      }
+    ],
     "huihui-ai/Huihui-Ornith-1.0-9B-abliterated-MTP-GGUF": [
       {
         "kind": "huggingface.co",
@@ -52774,6 +53513,15 @@
         "files": 17,
         "weights_identical": 5,
         "weights": 5
+      }
+    ],
+    "hululuzhu/chinese-couplet-t5-mengzi-finetune": [
+      {
+        "kind": "huggingface.co",
+        "identical": 8,
+        "files": 8,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "hum-ma/Qwen3.8-27B-Humanlike-Chat-MTP-IQ2-GGUF": [
@@ -54024,7 +54772,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 29,
+        "identical": 23,
         "files": 30,
         "weights_identical": 14,
         "weights": 14
@@ -54044,6 +54792,31 @@
         "files": 71,
         "weights_identical": 55,
         "weights": 55
+      }
+    ],
+    "inclusionAI/Ling-3.3-flash": [
+      {
+        "kind": "huggingface.co",
+        "identical": 71,
+        "files": 71,
+        "weights_identical": 54,
+        "weights": 54
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 69,
+        "files": 71,
+        "weights_identical": 54,
+        "weights": 54
+      }
+    ],
+    "inclusionAI/Ling-3.3-flash-dspark": [
+      {
+        "kind": "huggingface.co",
+        "identical": 5,
+        "files": 5,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "inclusionAI/LingSante-3.1-air-VL": [
@@ -54334,6 +55107,15 @@
         "files": 11,
         "weights_identical": 2,
         "weights": 2
+      }
+    ],
+    "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1": [
+      {
+        "kind": "huggingface.co",
+        "identical": 17,
+        "files": 17,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "inclusionAI/ZoomGain-9B": [
@@ -55729,6 +56511,22 @@
         "weights": 2
       }
     ],
+    "jesdga/Hy4.1-flash-Basalt": [
+      {
+        "kind": "huggingface.co",
+        "identical": 5,
+        "files": 5,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 4,
+        "files": 5,
+        "weights_identical": 2,
+        "weights": 2
+      }
+    ],
     "jesdga/Inkling-2-Mini-Basalt": [
       {
         "kind": "huggingface.co",
@@ -56456,10 +57254,10 @@
     "joshuaswarren/SelfForge-35B": [
       {
         "kind": "huggingface.co",
-        "identical": 58,
-        "files": 58,
-        "weights_identical": 35,
-        "weights": 35
+        "identical": 82,
+        "files": 82,
+        "weights_identical": 48,
+        "weights": 48
       }
     ],
     "jpedro-fsgs/lumi-4b-GGUF": [
@@ -57098,10 +57896,10 @@
     "kentskooking/MiniMax-H3-Motion-LoRAs": [
       {
         "kind": "huggingface.co",
-        "identical": 10,
-        "files": 10,
-        "weights_identical": 3,
-        "weights": 3
+        "identical": 11,
+        "files": 11,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "kernelpool/MiMo-V2.6-Flash-MOPD-MXFP4-GGUF": [
@@ -58874,6 +59672,24 @@
         "weights": 7
       }
     ],
+    "liodon-ai/merry-christmas-0.6b-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 7,
+        "weights": 7
+      }
+    ],
+    "liodon-ai/merry-christmas-0.6b-imatrix-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 7,
+        "weights": 7
+      }
+    ],
     "liodon-ai/novel-humanize-4b-GGUF": [
       {
         "kind": "huggingface.co",
@@ -59319,6 +60135,22 @@
         "files": 5,
         "weights_identical": 3,
         "weights": 3
+      }
+    ],
+    "llm-jp/llm-jp-4.2-8b-thinking": [
+      {
+        "kind": "huggingface.co",
+        "identical": 11,
+        "files": 11,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
+        "files": 11,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "llm-semantic-router/Decision-1.0-Nox-4B": [
@@ -61268,6 +62100,15 @@
         "weights": 1
       }
     ],
+    "lucasgelfond/LFM3-1.7B-DFlash2-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 4,
+        "files": 4,
+        "weights_identical": 1,
+        "weights": 1
+      }
+    ],
     "lucidml/gta": [
       {
         "kind": "huggingface.co",
@@ -61830,6 +62671,15 @@
         "weights": 8
       }
     ],
+    "mahiatlinux/LiquidLilly1-INT8": [
+      {
+        "kind": "huggingface.co",
+        "identical": 14,
+        "files": 14,
+        "weights_identical": 7,
+        "weights": 7
+      }
+    ],
     "makes-sense/keyboard-36kb": [
       {
         "kind": "huggingface.co",
@@ -61964,6 +62814,15 @@
         "kind": "huggingface.co",
         "identical": 15,
         "files": 15,
+        "weights_identical": 4,
+        "weights": 4
+      }
+    ],
+    "master-is-six/Jumping-Forge-Muse-Glimmer-1.5-30B-Uncensored-UltraLowVRAM-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 8,
+        "files": 8,
         "weights_identical": 4,
         "weights": 4
       }
@@ -65461,6 +66320,24 @@
         "weights": 25
       }
     ],
+    "mradermacher/Clotho-4B-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 16,
+        "files": 16,
+        "weights_identical": 14,
+        "weights": 14
+      }
+    ],
+    "mradermacher/Clotho-4B-i1-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 27,
+        "files": 27,
+        "weights_identical": 25,
+        "weights": 25
+      }
+    ],
     "mradermacher/CodeLlama-7b-hf-GGUF": [
       {
         "kind": "huggingface.co",
@@ -68173,6 +69050,15 @@
         "weights": 25
       }
     ],
+    "mradermacher/Total-Recall-8B-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 14,
+        "files": 14,
+        "weights_identical": 12,
+        "weights": 12
+      }
+    ],
     "mradermacher/TwIL-8B-GGUF": [
       {
         "kind": "huggingface.co",
@@ -68207,6 +69093,15 @@
         "files": 27,
         "weights_identical": 25,
         "weights": 25
+      }
+    ],
+    "mradermacher/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 16,
+        "files": 16,
+        "weights_identical": 14,
+        "weights": 14
       }
     ],
     "mradermacher/UserRepGen-4B-GGUF": [
@@ -69252,10 +70147,10 @@
     "mrsirg97-rgb/Hy4.1-flash-INT4-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 2,
-        "files": 2,
-        "weights_identical": 0,
-        "weights": 0
+        "identical": 5,
+        "files": 5,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "mrsirg97-rgb/Qwen4-35B-A3B-FP8-GGUF": [
@@ -70287,10 +71182,19 @@
     "netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 18,
-        "files": 18,
-        "weights_identical": 10,
-        "weights": 10
+        "identical": 16,
+        "files": 16,
+        "weights_identical": 8,
+        "weights": 8
+      }
+    ],
+    "netprojects/Nemotron-Labs-Dory2.0-4B-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 17,
+        "files": 17,
+        "weights_identical": 9,
+        "weights": 9
       }
     ],
     "netprojects/Qwen3.8-27B-hermes-adapted-GGUF": [
@@ -72517,6 +73421,13 @@
         "files": 17,
         "weights_identical": 2,
         "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 16,
+        "files": 17,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "obi/deid_roberta_i2b2": [
@@ -72544,12 +73455,26 @@
         "files": 21,
         "weights_identical": 8,
         "weights": 8
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 20,
+        "files": 21,
+        "weights_identical": 8,
+        "weights": 8
       }
     ],
     "occ-ai/OCC-4B-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 13,
+        "files": 13,
+        "weights_identical": 9,
+        "weights": 9
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 12,
         "files": 13,
         "weights_identical": 9,
         "weights": 9
@@ -72643,6 +73568,15 @@
         "files": 16,
         "weights_identical": 13,
         "weights": 13
+      }
+    ],
+    "offbeatport/merry-christmas-0.6b": [
+      {
+        "kind": "huggingface.co",
+        "identical": 14,
+        "files": 14,
+        "weights_identical": 6,
+        "weights": 6
       }
     ],
     "offmonreal/Ornith-1.0-35B-MaxQuality-MTP-GGUF": [
@@ -72753,6 +73687,15 @@
         "weights": 4
       }
     ],
+    "onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-Abliterated-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 8,
+        "files": 8,
+        "weights_identical": 5,
+        "weights": 5
+      }
+    ],
     "onemunanoyo/Olala-v1.0-mini-7A1B-Abliterated-GGUF": [
       {
         "kind": "huggingface.co",
@@ -72787,12 +73730,26 @@
         "files": 68,
         "weights_identical": 63,
         "weights": 63
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 68,
+        "files": 68,
+        "weights_identical": 63,
+        "weights": 63
       }
     ],
     "onnx-community/embeddinggemma-2-ONNX": [
       {
         "kind": "huggingface.co",
         "identical": 39,
+        "files": 39,
+        "weights_identical": 31,
+        "weights": 31
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 38,
         "files": 39,
         "weights_identical": 31,
         "weights": 31
@@ -72805,6 +73762,13 @@
         "files": 21,
         "weights_identical": 14,
         "weights": 14
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 20,
+        "files": 21,
+        "weights_identical": 14,
+        "weights": 14
       }
     ],
     "open-athena/Marin-Mochi-535B-A23B": [
@@ -72814,12 +73778,26 @@
         "files": 208,
         "weights_identical": 194,
         "weights": 194
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
+        "files": 208,
+        "weights_identical": 1,
+        "weights": 194
       }
     ],
     "openai-community/gpt2": [
       {
         "kind": "huggingface.co",
         "identical": 26,
+        "files": 26,
+        "weights_identical": 11,
+        "weights": 11
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 25,
         "files": 26,
         "weights_identical": 11,
         "weights": 11
@@ -72832,12 +73810,26 @@
         "files": 29,
         "weights_identical": 13,
         "weights": 13
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 28,
+        "files": 29,
+        "weights_identical": 13,
+        "weights": 13
       }
     ],
     "openai-community/roberta-base-openai-detector": [
       {
         "kind": "huggingface.co",
         "identical": 11,
+        "files": 11,
+        "weights_identical": 4,
+        "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
         "files": 11,
         "weights_identical": 4,
         "weights": 4
@@ -72976,12 +73968,26 @@
         "files": 14,
         "weights_identical": 2,
         "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 13,
+        "files": 14,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "openbmb/MiniCPM-OCR-1.0-DSpark": [
       {
         "kind": "huggingface.co",
         "identical": 4,
+        "files": 4,
+        "weights_identical": 1,
+        "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 2,
         "files": 4,
         "weights_identical": 1,
         "weights": 1
@@ -72994,12 +74000,26 @@
         "files": 14,
         "weights_identical": 12,
         "weights": 12
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 12,
+        "files": 14,
+        "weights_identical": 12,
+        "weights": 12
       }
     ],
     "openbmb/MiniCPM-OCR-Jev": [
       {
         "kind": "huggingface.co",
         "identical": 10,
+        "files": 10,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
         "files": 10,
         "weights_identical": 2,
         "weights": 2
@@ -73012,12 +74032,26 @@
         "files": 18,
         "weights_identical": 16,
         "weights": 16
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 17,
+        "files": 18,
+        "weights_identical": 16,
+        "weights": 16
       }
     ],
     "openbmb/MiniCPM-V-4.6": [
       {
         "kind": "huggingface.co",
         "identical": 9,
+        "files": 9,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
         "files": 9,
         "weights_identical": 2,
         "weights": 2
@@ -73030,6 +74064,13 @@
         "files": 14,
         "weights_identical": 12,
         "weights": 12
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 12,
+        "files": 14,
+        "weights_identical": 12,
+        "weights": 12
       }
     ],
     "openbmb/MiniCPM-V-4.7-1B": [
@@ -73039,11 +74080,25 @@
         "files": 10,
         "weights_identical": 2,
         "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
+        "files": 10,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "openbmb/MiniCPM-V-4.7-1B-DSpark": [
       {
         "kind": "huggingface.co",
+        "identical": 4,
+        "files": 4,
+        "weights_identical": 1,
+        "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
         "identical": 4,
         "files": 4,
         "weights_identical": 1,
@@ -73057,12 +74112,26 @@
         "files": 13,
         "weights_identical": 11,
         "weights": 11
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 1,
+        "files": 13,
+        "weights_identical": 0,
+        "weights": 11
       }
     ],
     "openbmb/MiniCPM-V-4.7-1B-gguf": [
       {
         "kind": "huggingface.co",
         "identical": 35,
+        "files": 35,
+        "weights_identical": 33,
+        "weights": 33
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 34,
         "files": 35,
         "weights_identical": 33,
         "weights": 33
@@ -73075,11 +74144,25 @@
         "files": 28,
         "weights_identical": 17,
         "weights": 17
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 24,
+        "files": 28,
+        "weights_identical": 17,
+        "weights": 17
       }
     ],
     "openbmb/MiniCPM-V-4.7-35B-A3B-DSpark": [
       {
         "kind": "huggingface.co",
+        "identical": 4,
+        "files": 4,
+        "weights_identical": 1,
+        "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
         "identical": 4,
         "files": 4,
         "weights_identical": 1,
@@ -73093,12 +74176,26 @@
         "files": 13,
         "weights_identical": 11,
         "weights": 11
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 12,
+        "files": 13,
+        "weights_identical": 11,
+        "weights": 11
       }
     ],
     "openbmb/MiniCPM-V-4.7-35B-A3B-FP8": [
       {
         "kind": "huggingface.co",
         "identical": 13,
+        "files": 13,
+        "weights_identical": 3,
+        "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
         "files": 13,
         "weights_identical": 3,
         "weights": 3
@@ -73111,12 +74208,26 @@
         "files": 38,
         "weights_identical": 35,
         "weights": 35
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 37,
+        "files": 38,
+        "weights_identical": 35,
+        "weights": 35
       }
     ],
     "openbmb/MiniCPM-o-2_6": [
       {
         "kind": "huggingface.co",
         "identical": 40,
+        "files": 40,
+        "weights_identical": 12,
+        "weights": 12
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 38,
         "files": 40,
         "weights_identical": 12,
         "weights": 12
@@ -73129,12 +74240,26 @@
         "files": 54,
         "weights_identical": 34,
         "weights": 34
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 52,
+        "files": 54,
+        "weights_identical": 34,
+        "weights": 34
       }
     ],
     "openbmb/MiniCPM5-15B-A2.5B": [
       {
         "kind": "huggingface.co",
         "identical": 16,
+        "files": 16,
+        "weights_identical": 6,
+        "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
         "files": 16,
         "weights_identical": 6,
         "weights": 6
@@ -73147,12 +74272,26 @@
         "files": 5,
         "weights_identical": 1,
         "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 4,
+        "files": 5,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "openbmb/MiniCPM5-15B-A2.5B-DSpark-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 4,
+        "files": 4,
+        "weights_identical": 1,
+        "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 3,
         "files": 4,
         "weights_identical": 1,
         "weights": 1
@@ -73165,12 +74304,26 @@
         "files": 6,
         "weights_identical": 3,
         "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 5,
+        "files": 6,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "openbmb/MiniCPM5-15B-A2.5B-LiteRT": [
       {
         "kind": "huggingface.co",
         "identical": 12,
+        "files": 12,
+        "weights_identical": 9,
+        "weights": 9
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 11,
         "files": 12,
         "weights_identical": 9,
         "weights": 9
@@ -73183,12 +74336,26 @@
         "files": 11,
         "weights_identical": 1,
         "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 8,
+        "files": 11,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 5,
+        "files": 5,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 2,
         "files": 5,
         "weights_identical": 2,
         "weights": 2
@@ -73201,12 +74368,26 @@
         "files": 17,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 14,
+        "files": 17,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "openbmb/MiniCPM5-1B": [
       {
         "kind": "huggingface.co",
         "identical": 11,
+        "files": 11,
+        "weights_identical": 1,
+        "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
         "files": 11,
         "weights_identical": 1,
         "weights": 1
@@ -73219,12 +74400,26 @@
         "files": 11,
         "weights_identical": 1,
         "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
+        "files": 11,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "openbmb/MiniCPM5-2B-DSpark": [
       {
         "kind": "huggingface.co",
         "identical": 4,
+        "files": 4,
+        "weights_identical": 1,
+        "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 3,
         "files": 4,
         "weights_identical": 1,
         "weights": 1
@@ -73237,12 +74432,26 @@
         "files": 3,
         "weights_identical": 1,
         "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 1,
+        "files": 3,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "openbmb/MiniCPM5-2B-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 6,
+        "files": 6,
+        "weights_identical": 3,
+        "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 5,
         "files": 6,
         "weights_identical": 3,
         "weights": 3
@@ -73255,12 +74464,26 @@
         "files": 10,
         "weights_identical": 1,
         "weights": 1
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 8,
+        "files": 10,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "openbmb/VoxCPM2": [
       {
         "kind": "huggingface.co",
         "identical": 9,
+        "files": 9,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 8,
         "files": 9,
         "weights_identical": 2,
         "weights": 2
@@ -73291,12 +74514,26 @@
         "files": 36,
         "weights_identical": 9,
         "weights": 9
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 31,
+        "files": 36,
+        "weights_identical": 9,
+        "weights": 9
       }
     ],
     "openjev/openjev": [
       {
         "kind": "huggingface.co",
         "identical": 34,
+        "files": 34,
+        "weights_identical": 17,
+        "weights": 17
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 33,
         "files": 34,
         "weights_identical": 17,
         "weights": 17
@@ -73372,6 +74609,13 @@
         "files": 11,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
+        "files": 11,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF": [
@@ -73381,12 +74625,26 @@
         "files": 10,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
+        "files": 10,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "oracomputing/Qwen4-35B-A3B-Ora-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 12,
+        "files": 12,
+        "weights_identical": 6,
+        "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 11,
         "files": 12,
         "weights_identical": 6,
         "weights": 6
@@ -73435,12 +74693,26 @@
         "files": 30,
         "weights_identical": 19,
         "weights": 19
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 29,
+        "files": 30,
+        "weights_identical": 19,
+        "weights": 19
       }
     ],
     "ornith-ai/Ornith-1.0-35B-FP8": [
       {
         "kind": "huggingface.co",
         "identical": 30,
+        "files": 30,
+        "weights_identical": 19,
+        "weights": 19
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 29,
         "files": 30,
         "weights_identical": 19,
         "weights": 19
@@ -73453,12 +74725,26 @@
         "files": 9,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 8,
+        "files": 9,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "ornith-ai/Ornith-1.0-9B": [
       {
         "kind": "huggingface.co",
         "identical": 18,
+        "files": 18,
+        "weights_identical": 7,
+        "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 17,
         "files": 18,
         "weights_identical": 7,
         "weights": 7
@@ -73471,12 +74757,26 @@
         "files": 9,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 8,
+        "files": 9,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "ornith-ai/Ornith-1.5-122B": [
       {
         "kind": "huggingface.co",
         "identical": 77,
+        "files": 77,
+        "weights_identical": 65,
+        "weights": 65
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 76,
         "files": 77,
         "weights_identical": 65,
         "weights": 65
@@ -73489,12 +74789,26 @@
         "files": 77,
         "weights_identical": 65,
         "weights": 65
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 76,
+        "files": 77,
+        "weights_identical": 65,
+        "weights": 65
       }
     ],
     "ornith-ai/Ornith-1.5-122B-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 10,
+        "files": 10,
+        "weights_identical": 8,
+        "weights": 8
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
         "files": 10,
         "weights_identical": 8,
         "weights": 8
@@ -73507,12 +74821,26 @@
         "files": 23,
         "weights_identical": 12,
         "weights": 12
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 22,
+        "files": 23,
+        "weights_identical": 12,
+        "weights": 12
       }
     ],
     "ornith-ai/Ornith-1.5-35B-A3B": [
       {
         "kind": "huggingface.co",
         "identical": 33,
+        "files": 33,
+        "weights_identical": 19,
+        "weights": 19
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 31,
         "files": 33,
         "weights_identical": 19,
         "weights": 19
@@ -73525,12 +74853,26 @@
         "files": 7,
         "weights_identical": 3,
         "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 5,
+        "files": 7,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "ornith-ai/Ornith-1.5-35B-A3B-FP8": [
       {
         "kind": "huggingface.co",
         "identical": 31,
+        "files": 31,
+        "weights_identical": 19,
+        "weights": 19
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 30,
         "files": 31,
         "weights_identical": 19,
         "weights": 19
@@ -73543,12 +74885,26 @@
         "files": 10,
         "weights_identical": 8,
         "weights": 8
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
+        "files": 10,
+        "weights_identical": 8,
+        "weights": 8
       }
     ],
     "ornith-ai/Ornith-1.5-35B-A3B-MLX": [
       {
         "kind": "huggingface.co",
         "identical": 24,
+        "files": 24,
+        "weights_identical": 17,
+        "weights": 17
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 23,
         "files": 24,
         "weights_identical": 17,
         "weights": 17
@@ -73561,12 +74917,26 @@
         "files": 14,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 13,
+        "files": 14,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "ornith-ai/Ornith-1.5-35B-A3B-NVFP4": [
       {
         "kind": "huggingface.co",
         "identical": 22,
+        "files": 22,
+        "weights_identical": 6,
+        "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 18,
         "files": 22,
         "weights_identical": 6,
         "weights": 6
@@ -73579,12 +74949,26 @@
         "files": 138,
         "weights_identical": 126,
         "weights": 126
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 137,
+        "files": 138,
+        "weights_identical": 126,
+        "weights": 126
       }
     ],
     "ornith-ai/Ornith-1.5-397B-FP8": [
       {
         "kind": "huggingface.co",
         "identical": 140,
+        "files": 140,
+        "weights_identical": 127,
+        "weights": 127
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 139,
         "files": 140,
         "weights_identical": 127,
         "weights": 127
@@ -73597,12 +74981,26 @@
         "files": 9,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 1,
+        "files": 9,
+        "weights_identical": 1,
+        "weights": 7
       }
     ],
     "ornith-ai/Ornith-1.5-397B-NVFP4": [
       {
         "kind": "huggingface.co",
         "identical": 49,
+        "files": 49,
+        "weights_identical": 37,
+        "weights": 37
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 48,
         "files": 49,
         "weights_identical": 37,
         "weights": 37
@@ -73615,12 +75013,26 @@
         "files": 18,
         "weights_identical": 7,
         "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 17,
+        "files": 18,
+        "weights_identical": 7,
+        "weights": 7
       }
     ],
     "ornith-ai/Ornith-1.5-9B-DFlash": [
       {
         "kind": "huggingface.co",
         "identical": 6,
+        "files": 6,
+        "weights_identical": 3,
+        "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 5,
         "files": 6,
         "weights_identical": 3,
         "weights": 3
@@ -73633,12 +75045,26 @@
         "files": 10,
         "weights_identical": 8,
         "weights": 8
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
+        "files": 10,
+        "weights_identical": 8,
+        "weights": 8
       }
     ],
     "ornith-ai/Ornith-1.5-9B-MLX": [
       {
         "kind": "huggingface.co",
         "identical": 13,
+        "files": 13,
+        "weights_identical": 7,
+        "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 12,
         "files": 13,
         "weights_identical": 7,
         "weights": 7
@@ -73651,12 +75077,26 @@
         "files": 10,
         "weights_identical": 4,
         "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
+        "files": 10,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "ornith-ai/Ornith-1.5-9B-MLX-6bit": [
       {
         "kind": "huggingface.co",
         "identical": 11,
+        "files": 11,
+        "weights_identical": 5,
+        "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
         "files": 11,
         "weights_identical": 5,
         "weights": 5
@@ -73669,12 +75109,26 @@
         "files": 11,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
+        "files": 11,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "ornith-ai/Ornith-1.5-9B-NVFP4": [
       {
         "kind": "huggingface.co",
         "identical": 17,
+        "files": 17,
+        "weights_identical": 4,
+        "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
         "files": 17,
         "weights_identical": 4,
         "weights": 4
@@ -73696,6 +75150,13 @@
         "files": 301,
         "weights_identical": 21,
         "weights": 21
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 299,
+        "files": 301,
+        "weights_identical": 21,
+        "weights": 21
       }
     ],
     "oruk/oruk-loop-153M": [
@@ -73705,12 +75166,26 @@
         "files": 19,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 17,
+        "files": 19,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "oruk/orukeet": [
       {
         "kind": "huggingface.co",
         "identical": 198,
+        "files": 198,
+        "weights_identical": 28,
+        "weights": 28
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 196,
         "files": 198,
         "weights_identical": 28,
         "weights": 28
@@ -73741,6 +75216,13 @@
         "files": 5,
         "weights_identical": 2,
         "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 4,
+        "files": 5,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "ostris/ostris_mgit_preview": [
@@ -73750,12 +75232,26 @@
         "files": 16,
         "weights_identical": 4,
         "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
+        "files": 16,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "ostris/primal_vae": [
       {
         "kind": "huggingface.co",
         "identical": 14,
+        "files": 14,
+        "weights_identical": 6,
+        "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 13,
         "files": 14,
         "weights_identical": 6,
         "weights": 6
@@ -73813,6 +75309,13 @@
         "files": 583,
         "weights_identical": 114,
         "weights": 114
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 579,
+        "files": 583,
+        "weights_identical": 114,
+        "weights": 114
       }
     ],
     "ozgurguler/ahenk-tts-tr": [
@@ -73831,6 +75334,13 @@
         "files": 10,
         "weights_identical": 3,
         "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
+        "files": 10,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "p4ulbr4dl3y/unlimited-ocr-2-ru-gguf": [
@@ -73846,6 +75356,13 @@
       {
         "kind": "huggingface.co",
         "identical": 18,
+        "files": 18,
+        "weights_identical": 16,
+        "weights": 16
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 17,
         "files": 18,
         "weights_identical": 16,
         "weights": 16
@@ -73939,6 +75456,15 @@
         "files": 19,
         "weights_identical": 3,
         "weights": 3
+      }
+    ],
+    "paulccg/Loyal-6GB-TQ1_0-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 17,
+        "files": 17,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "paulccg/Loyal-Puli-1.5-30B-GGUF": [
@@ -74079,10 +75605,10 @@
     "peasantsmith/Hy4.1-Flash-Maya-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 12,
-        "files": 12,
-        "weights_identical": 8,
-        "weights": 8
+        "identical": 14,
+        "files": 14,
+        "weights_identical": 10,
+        "weights": 10
       }
     ],
     "peasantsmith/Inkling-2-Small-GGUF": [
@@ -74164,12 +75690,26 @@
         "files": 22,
         "weights_identical": 20,
         "weights": 20
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 21,
+        "files": 22,
+        "weights_identical": 20,
+        "weights": 20
       }
     ],
     "peculiar-ragdoll/Nail-Qwen3.6-35B-A3B-GGUF-MTP": [
       {
         "kind": "huggingface.co",
         "identical": 20,
+        "files": 20,
+        "weights_identical": 18,
+        "weights": 18
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 19,
         "files": 20,
         "weights_identical": 18,
         "weights": 18
@@ -74182,12 +75722,26 @@
         "files": 17,
         "weights_identical": 14,
         "weights": 14
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 16,
+        "files": 17,
+        "weights_identical": 14,
+        "weights": 14
       }
     ],
     "peculiar-ragdoll/Qwen-Sharp-Chat-Templates": [
       {
         "kind": "huggingface.co",
         "identical": 41,
+        "files": 41,
+        "weights_identical": 6,
+        "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 37,
         "files": 41,
         "weights_identical": 6,
         "weights": 6
@@ -74200,12 +75754,26 @@
         "files": 6,
         "weights_identical": 0,
         "weights": 0
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 5,
+        "files": 6,
+        "weights_identical": 0,
+        "weights": 0
       }
     ],
     "peculiar-ragdoll/Sharp-MiniCPM5-2B-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 12,
+        "files": 12,
+        "weights_identical": 9,
+        "weights": 9
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 11,
         "files": 12,
         "weights_identical": 9,
         "weights": 9
@@ -74218,12 +75786,26 @@
         "files": 11,
         "weights_identical": 8,
         "weights": 8
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 10,
+        "files": 11,
+        "weights_identical": 8,
+        "weights": 8
       }
     ],
     "peculiar-ragdoll/Sharp-Spark-X2.6-4B-GGUF": [
       {
         "kind": "huggingface.co",
         "identical": 10,
+        "files": 10,
+        "weights_identical": 7,
+        "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
         "files": 10,
         "weights_identical": 7,
         "weights": 7
@@ -74236,12 +75818,26 @@
         "files": 21,
         "weights_identical": 19,
         "weights": 19
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 20,
+        "files": 21,
+        "weights_identical": 19,
+        "weights": 19
       }
     ],
     "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP": [
       {
         "kind": "huggingface.co",
         "identical": 19,
+        "files": 19,
+        "weights_identical": 17,
+        "weights": 17
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 18,
         "files": 19,
         "weights_identical": 17,
         "weights": 17
@@ -74299,6 +75895,13 @@
         "files": 9,
         "weights_identical": 3,
         "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 8,
+        "files": 9,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "peonist-ai/halogen-qwen3.8-flash-next": [
@@ -74308,12 +75911,26 @@
         "files": 18,
         "weights_identical": 11,
         "weights": 11
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
+        "files": 18,
+        "weights_identical": 10,
+        "weights": 11
       }
     ],
     "peonist-ai/halogen-qwen4-35b-a3b-ht4": [
       {
         "kind": "huggingface.co",
         "identical": 15,
+        "files": 15,
+        "weights_identical": 7,
+        "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 13,
         "files": 15,
         "weights_identical": 7,
         "weights": 7
@@ -74335,12 +75952,26 @@
         "files": 8,
         "weights_identical": 2,
         "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
+        "files": 8,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "perplexity-ai/hydra-1-flash": [
       {
         "kind": "huggingface.co",
         "identical": 74,
+        "files": 74,
+        "weights_identical": 65,
+        "weights": 65
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 73,
         "files": 74,
         "weights_identical": 65,
         "weights": 65
@@ -74353,12 +75984,26 @@
         "files": 25,
         "weights_identical": 4,
         "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 22,
+        "files": 25,
+        "weights_identical": 3,
+        "weights": 4
       }
     ],
     "perplexity-ai/pplx-decider-flash-v1.3": [
       {
         "kind": "huggingface.co",
         "identical": 29,
+        "files": 29,
+        "weights_identical": 6,
+        "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 27,
         "files": 29,
         "weights_identical": 6,
         "weights": 6
@@ -74371,6 +76016,13 @@
         "files": 49,
         "weights_identical": 13,
         "weights": 13
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 44,
+        "files": 49,
+        "weights_identical": 13,
+        "weights": 13
       }
     ],
     "perplexity-ai/pplx-decider-v1.1-27b": [
@@ -74379,6 +76031,13 @@
         "identical": 48,
         "files": 48,
         "weights_identical": 13,
+        "weights": 13
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 44,
+        "files": 48,
+        "weights_identical": 12,
         "weights": 13
       }
     ],
@@ -74389,6 +76048,13 @@
         "files": 35,
         "weights_identical": 13,
         "weights": 13
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 32,
+        "files": 35,
+        "weights_identical": 12,
+        "weights": 13
       }
     ],
     "perplexity-ai/pplx-decider-v1.3": [
@@ -74398,12 +76064,26 @@
         "files": 38,
         "weights_identical": 15,
         "weights": 15
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 35,
+        "files": 38,
+        "weights_identical": 14,
+        "weights": 15
       }
     ],
     "perplexity-ai/pplx-embed-v2-context-0.6b": [
       {
         "kind": "huggingface.co",
         "identical": 13,
+        "files": 13,
+        "weights_identical": 3,
+        "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 11,
         "files": 13,
         "weights_identical": 3,
         "weights": 3
@@ -74416,12 +76096,26 @@
         "files": 19,
         "weights_identical": 9,
         "weights": 9
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 18,
+        "files": 19,
+        "weights_identical": 9,
+        "weights": 9
       }
     ],
     "perplexity-ai/pplx-embed-v2-context-9b-preview": [
       {
         "kind": "huggingface.co",
         "identical": 18,
+        "files": 18,
+        "weights_identical": 9,
+        "weights": 9
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 17,
         "files": 18,
         "weights_identical": 9,
         "weights": 9
@@ -74434,12 +76128,26 @@
         "files": 17,
         "weights_identical": 3,
         "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
+        "files": 17,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "perplexity-ai/pplx-embed-v2-late-9b": [
       {
         "kind": "huggingface.co",
         "identical": 17,
+        "files": 17,
+        "weights_identical": 3,
+        "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
         "files": 17,
         "weights_identical": 3,
         "weights": 3
@@ -74488,12 +76196,26 @@
         "files": 234,
         "weights_identical": 65,
         "weights": 65
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 227,
+        "files": 234,
+        "weights_identical": 64,
+        "weights": 65
       }
     ],
     "pfnet/plamo-3-translate-0.8b": [
       {
         "kind": "huggingface.co",
         "identical": 16,
+        "files": 16,
+        "weights_identical": 3,
+        "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 11,
         "files": 16,
         "weights_identical": 3,
         "weights": 3
@@ -74506,12 +76228,26 @@
         "files": 12,
         "weights_identical": 6,
         "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
+        "files": 12,
+        "weights_identical": 6,
+        "weights": 6
       }
     ],
     "pfnet/plamo-3-translate-2b": [
       {
         "kind": "huggingface.co",
         "identical": 18,
+        "files": 18,
+        "weights_identical": 4,
+        "weights": 4
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 13,
         "files": 18,
         "weights_identical": 4,
         "weights": 4
@@ -74524,12 +76260,26 @@
         "files": 12,
         "weights_identical": 6,
         "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
+        "files": 12,
+        "weights_identical": 6,
+        "weights": 6
       }
     ],
     "pfnet/plamo-3-translate-31b": [
       {
         "kind": "huggingface.co",
         "identical": 30,
+        "files": 30,
+        "weights_identical": 16,
+        "weights": 16
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 25,
         "files": 30,
         "weights_identical": 16,
         "weights": 16
@@ -74542,6 +76292,13 @@
         "files": 20,
         "weights_identical": 6,
         "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 15,
+        "files": 20,
+        "weights_identical": 6,
+        "weights": 6
       }
     ],
     "pfnet/plamo-3-translate-8b-GGUF": [
@@ -74551,12 +76308,26 @@
         "files": 11,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 6,
+        "files": 11,
+        "weights_identical": 5,
+        "weights": 5
       }
     ],
     "pfnet/plamo-embedding-1b": [
       {
         "kind": "huggingface.co",
         "identical": 28,
+        "files": 28,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 26,
         "files": 28,
         "weights_identical": 2,
         "weights": 2
@@ -74575,6 +76346,13 @@
       {
         "kind": "huggingface.co",
         "identical": 10,
+        "files": 10,
+        "weights_identical": 6,
+        "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 9,
         "files": 10,
         "weights_identical": 6,
         "weights": 6
@@ -74641,12 +76419,26 @@
         "files": 6,
         "weights_identical": 3,
         "weights": 3
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 5,
+        "files": 6,
+        "weights_identical": 3,
+        "weights": 3
       }
     ],
     "pipecat-ai/phonellm-alpha-1": [
       {
         "kind": "huggingface.co",
         "identical": 34,
+        "files": 34,
+        "weights_identical": 19,
+        "weights": 19
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 32,
         "files": 34,
         "weights_identical": 19,
         "weights": 19
@@ -74665,6 +76457,13 @@
       {
         "kind": "huggingface.co",
         "identical": 22,
+        "files": 22,
+        "weights_identical": 7,
+        "weights": 7
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 19,
         "files": 22,
         "weights_identical": 7,
         "weights": 7
@@ -74690,6 +76489,13 @@
       {
         "kind": "huggingface.co",
         "identical": 5,
+        "files": 5,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 4,
         "files": 5,
         "weights_identical": 2,
         "weights": 2
@@ -74833,6 +76639,13 @@
         "files": 8,
         "weights_identical": 5,
         "weights": 5
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 2,
+        "files": 8,
+        "weights_identical": 1,
+        "weights": 5
       }
     ],
     "poolside/Laguna-S-2.1-NVFP4": [
@@ -74842,12 +76655,26 @@
         "files": 61,
         "weights_identical": 50,
         "weights": 50
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 60,
+        "files": 61,
+        "weights_identical": 50,
+        "weights": 50
       }
     ],
     "poolside/Laguna-XS-2.1": [
       {
         "kind": "huggingface.co",
         "identical": 29,
+        "files": 29,
+        "weights_identical": 14,
+        "weights": 14
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 28,
         "files": 29,
         "weights_identical": 14,
         "weights": 14
@@ -75367,6 +77194,22 @@
         "files": 11,
         "weights_identical": 9,
         "weights": 9
+      }
+    ],
+    "prithivMLmods/Clotho-4B-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 33,
+        "files": 33,
+        "weights_identical": 31,
+        "weights": 31
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 32,
+        "files": 33,
+        "weights_identical": 31,
+        "weights": 31
       }
     ],
     "prithivMLmods/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF": [
@@ -78316,6 +80159,15 @@
         "weights": 5
       }
     ],
+    "saladday1/Qwen4-35B-A3B-MFlashKV": [
+      {
+        "kind": "huggingface.co",
+        "identical": 61,
+        "files": 61,
+        "weights_identical": 2,
+        "weights": 2
+      }
+    ],
     "salesforce-sovereign-intelligence/SOV-Omni-1-Mini": [
       {
         "kind": "huggingface.co",
@@ -78389,6 +80241,15 @@
         "files": 10,
         "weights_identical": 6,
         "weights": 6
+      }
+    ],
+    "samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt": [
@@ -78927,15 +80788,15 @@
     "sensenova/SenseNova-Decision-4B": [
       {
         "kind": "huggingface.co",
-        "identical": 87,
-        "files": 87,
+        "identical": 96,
+        "files": 96,
         "weights_identical": 14,
         "weights": 14
       },
       {
         "kind": "modelscope.cn",
-        "identical": 82,
-        "files": 87,
+        "identical": 64,
+        "files": 96,
         "weights_identical": 14,
         "weights": 14
       }
@@ -78950,10 +80811,26 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 25,
+        "identical": 27,
         "files": 28,
         "weights_identical": 12,
         "weights": 12
+      }
+    ],
+    "sensenova/SenseNova-Decision-4B-GGUF-Q4": [
+      {
+        "kind": "huggingface.co",
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 2,
+        "weights": 2
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 8,
+        "files": 9,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "sensenova/SenseNova-Decision-4B-GGUF-Q8": [
@@ -79513,6 +81390,15 @@
         "weights": 5
       }
     ],
+    "seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit": [
+      {
+        "kind": "huggingface.co",
+        "identical": 19,
+        "files": 19,
+        "weights_identical": 5,
+        "weights": 5
+      }
+    ],
     "sevren-ai/Embla1-4bit": [
       {
         "kind": "huggingface.co",
@@ -79558,6 +81444,15 @@
         "weights": 70
       }
     ],
+    "shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 8,
+        "files": 8,
+        "weights_identical": 3,
+        "weights": 3
+      }
+    ],
     "shafire/Qwen4-35B-A3B-Uncensored-TALKTOAICODE": [
       {
         "kind": "huggingface.co",
@@ -79574,6 +81469,15 @@
         "files": 8,
         "weights_identical": 3,
         "weights": 3
+      }
+    ],
+    "shafire/talktoaiQ": [
+      {
+        "kind": "huggingface.co",
+        "identical": 12,
+        "files": 12,
+        "weights_identical": 2,
+        "weights": 2
       }
     ],
     "shalev396/calorie-lens": [
@@ -81732,6 +83636,15 @@
         "weights": 4
       }
     ],
+    "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8": [
+      {
+        "kind": "huggingface.co",
+        "identical": 11,
+        "files": 11,
+        "weights_identical": 5,
+        "weights": 5
+      }
+    ],
     "tencent/HY-MT1.5-1.8B-GGUF": [
       {
         "kind": "huggingface.co",
@@ -82068,10 +83981,10 @@
     "tencent/Qwen4-35B-A3B-DSpine2-b8": [
       {
         "kind": "huggingface.co",
-        "identical": 9,
-        "files": 9,
-        "weights_identical": 2,
-        "weights": 2
+        "identical": 13,
+        "files": 13,
+        "weights_identical": 6,
+        "weights": 6
       }
     ],
     "tencent/WeMM-Ecom-35B-A3B": [
@@ -87852,6 +89765,15 @@
         "weights": 20
       }
     ],
+    "vgel/eim1-daughter": [
+      {
+        "kind": "huggingface.co",
+        "identical": 19,
+        "files": 19,
+        "weights_identical": 4,
+        "weights": 4
+      }
+    ],
     "vibekernels/Qwen3.5-9B-GGUF": [
       {
         "kind": "huggingface.co",
@@ -88304,7 +90226,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 115,
+        "identical": 117,
         "files": 118,
         "weights_identical": 43,
         "weights": 43
@@ -88412,6 +90334,15 @@
         "weights": 12
       }
     ],
+    "voyager-so/TRELLIS.2-Turbo": [
+      {
+        "kind": "huggingface.co",
+        "identical": 32,
+        "files": 32,
+        "weights_identical": 13,
+        "weights": 13
+      }
+    ],
     "voyager-so/shot-reader-8b": [
       {
         "kind": "huggingface.co",
@@ -88478,6 +90409,22 @@
         "weights": 3
       }
     ],
+    "vrgamedevgirl84/minimaxh3_image_Enhancer": [
+      {
+        "kind": "huggingface.co",
+        "identical": 8,
+        "files": 8,
+        "weights_identical": 6,
+        "weights": 6
+      },
+      {
+        "kind": "modelscope.cn",
+        "identical": 7,
+        "files": 8,
+        "weights_identical": 6,
+        "weights": 6
+      }
+    ],
     "vultr/Hy3-GGUF": [
       {
         "kind": "huggingface.co",
@@ -88530,6 +90477,15 @@
         "files": 13,
         "weights_identical": 11,
         "weights": 11
+      }
+    ],
+    "vycecrash/gemma4-26b-a4b-iq2-vyce": [
+      {
+        "kind": "huggingface.co",
+        "identical": 5,
+        "files": 5,
+        "weights_identical": 1,
+        "weights": 1
       }
     ],
     "vycecrash/qwen36-35b-iq2-vyce": [
@@ -88788,8 +90744,8 @@
     "webmp3/Sakura-Agent-Venus-125BA6B-TQ-GGUF": [
       {
         "kind": "huggingface.co",
-        "identical": 6,
-        "files": 6,
+        "identical": 7,
+        "files": 7,
         "weights_identical": 2,
         "weights": 2
       }
@@ -89492,17 +91448,17 @@
     "wushuang98/Direct3D-V3-1.1": [
       {
         "kind": "huggingface.co",
-        "identical": 208,
-        "files": 208,
-        "weights_identical": 194,
-        "weights": 194
+        "identical": 210,
+        "files": 210,
+        "weights_identical": 195,
+        "weights": 195
       },
       {
         "kind": "modelscope.cn",
-        "identical": 205,
-        "files": 208,
-        "weights_identical": 194,
-        "weights": 194
+        "identical": 209,
+        "files": 210,
+        "weights_identical": 195,
+        "weights": 195
       }
     ],
     "wxsys/qwen-servitor": [
@@ -89799,6 +91755,15 @@
         "files": 3,
         "weights_identical": 1,
         "weights": 1
+      }
+    ],
+    "yangyang686/Qwen4-35B-A3B-abliterated-GSQ-RCO-IQ3_XXS-GGUF": [
+      {
+        "kind": "huggingface.co",
+        "identical": 9,
+        "files": 9,
+        "weights_identical": 4,
+        "weights": 4
       }
     ],
     "yaruti/nsfwvision-v4_qwen3.5-9b-gguf": [
@@ -90434,7 +92399,7 @@
       },
       {
         "kind": "modelscope.cn",
-        "identical": 52,
+        "identical": 51,
         "files": 54,
         "weights_identical": 38,
         "weights": 38

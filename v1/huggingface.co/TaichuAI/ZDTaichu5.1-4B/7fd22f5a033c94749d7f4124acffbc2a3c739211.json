@@ -1,0 +1,211 @@
+{
+ "name": "TaichuAI/ZDTaichu5.1-4B",
+ "substrate": "huggingface.co",
+ "revision": "7fd22f5a033c94749d7f4124acffbc2a3c739211",
+ "manifest": "blake3:bb40ce3dd3592b79a74d569e575f2e300f899b5d9e721651b6e451ce5b82f18c",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1570,
+   "hub_etag": "gitsha1:52373fe24473b1aa44333d318f578ae6bf04b49b",
+   "address": "sha256:34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 11357,
+   "hub_etag": "gitsha1:54ac329d6ec6e656d965be3cd499fbf43cc12a90",
+   "address": "sha256:ef9841c5d34b70f6aa6b7c050b06fe991b2230b48370316d83163a14f76c8fae",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/README.md"
+  },
+  {
+   "path": "__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/__init__.py"
+  },
+  {
+   "path": "assets/architecture-en.svg",
+   "size": 4374,
+   "hub_etag": "gitsha1:ce4023ff220ca76ac4364864d072da86c4f70064",
+   "address": "sha256:4f354b4dd201019bb86b210c7db982a36a745888660eb350e83d6c83cf9bc498",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/assets/architecture-en.svg"
+  },
+  {
+   "path": "assets/embodied-en.svg",
+   "size": 3728,
+   "hub_etag": "gitsha1:6ac46e0df9eb44809180e202fd1e9632b1292f15",
+   "address": "sha256:4df9f326be772d1fb913f9d37eb80028385e254ab9d05e9e8bde93aefee7a1f0",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/assets/embodied-en.svg"
+  },
+  {
+   "path": "assets/manipulation-en.svg",
+   "size": 6501,
+   "hub_etag": "gitsha1:71880a73ea0acb246d90fceb43243d8efe6018d9",
+   "address": "sha256:2c0874eaa2e3d36d26ddf38824cf779c111fb17141f5e27cf451606f375ef217",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/assets/manipulation-en.svg"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7757,
+   "hub_etag": "gitsha1:f8af7e450486fe3e13aa46dcbdba49b98d761758",
+   "address": "sha256:d2cb9a5730cdd5f44bce3ada2dc1b0e00c6c59788b6d1c4d8d49c40a274dffb0",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 5101,
+   "hub_etag": "gitsha1:92acc4010d9b1c4538c34b5213d47fab40120a52",
+   "address": "sha256:0177d41e67122998d9f20d4a56a10f9b9ad4e040149a647bf6b1fb4268516330",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/config.json"
+  },
+  {
+   "path": "configuration.py",
+   "size": 9808,
+   "hub_etag": "gitsha1:c562f25b541d9594cc756ca21c4c6a46029a837e",
+   "address": "sha256:3e1214e4cd0311921d91e91216869ecde7550fd77be3faad60aa2d1d3007bca3",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/configuration.py"
+  },
+  {
+   "path": "cradio_config.py",
+   "size": 2049,
+   "hub_etag": "gitsha1:d6000b43043d9886a0ba8f8d2c53e8d4bdc506be",
+   "address": "sha256:4971a6d6c0abb55eaddd0cb94753f4941f50928804b1766c09d7b9bb98f51dfe",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/cradio_config.py"
+  },
+  {
+   "path": "cradio_model.py",
+   "size": 29014,
+   "hub_etag": "gitsha1:939f0160f7c189fb20e45c1087a76958a83e985b",
+   "address": "sha256:a560137ad9882c6b5b3c3056f1cc515721d442a6b949690a54b49c66f11bc140",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/cradio_model.py"
+  },
+  {
+   "path": "dynamic_resolution.py",
+   "size": 9704,
+   "hub_etag": "gitsha1:7f57303cb88498ca90f0be3e4e7b0fa33e04cbfc",
+   "address": "sha256:ca33de437565e38773b7162ddde1d28712fac861f7d0428a145cea0a1ff58bca",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/dynamic_resolution.py"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 247,
+   "hub_etag": "gitsha1:31ee996473381c606cadada46ab94db11ef986a6",
+   "address": "sha256:7e83a808aeca4507c25e50985726f1a47b35ebbe3a5e6042fb1fd1419f55754b",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/generation_config.json"
+  },
+  {
+   "path": "image_processing.py",
+   "size": 7635,
+   "hub_etag": "gitsha1:9a4572fa2e34edea2629da26bade13a3207d7f56",
+   "address": "sha256:fee3e3a35f32153422be87a9a188480ad432f58cbfa6a62490e1c29998de265d",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/image_processing.py"
+  },
+  {
+   "path": "model-1-of-3.safetensors",
+   "size": 4259092064,
+   "address": "sha256:e1c1e01e20baffd365624d4c0e1a149411722e93d077b5ac09c077938481cada",
+   "weights": true,
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/model-1-of-3.safetensors"
+  },
+  {
+   "path": "model-2-of-3.safetensors",
+   "size": 4152466200,
+   "address": "sha256:9cf340af4c1e7d3b77b879f20a92580adeffde45ab88ac578ea28a4c06a7fbcf",
+   "weights": true,
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/model-2-of-3.safetensors"
+  },
+  {
+   "path": "model-3-of-3.safetensors",
+   "size": 2889322728,
+   "address": "sha256:639c96eb898b6080de663ddef35a63fc0dd5ae70b3c3ec56064f8b423243394d",
+   "weights": true,
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/model-3-of-3.safetensors"
+  },
+  {
+   "path": "model-video.safetensors",
+   "size": 3932304,
+   "address": "sha256:abaa00b36a5f264d35c634ce8e1ac9802cdabe35af259a3f35fdd908654fe1cb",
+   "weights": true,
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/model-video.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 76812,
+   "hub_etag": "gitsha1:b2cd3e9bdbedf7ce696424097ae6eb7bd69d617d",
+   "address": "sha256:eefbbe8836fe3726649b72735cdf6b0affbe7fc5e1e87ab7b3b3f4b7a0232ccd",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/model.safetensors.index.json"
+  },
+  {
+   "path": "modeling.py",
+   "size": 37973,
+   "hub_etag": "gitsha1:1fb57ea014597067996e06eb46879e3d0695323f",
+   "address": "sha256:b41951bcbb471b947385e8a6f416098962fe1bfc3d8b7f6ba2cf8a6a25cdafdf",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/modeling.py"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 539,
+   "hub_etag": "gitsha1:534041301ce0650c10c450dfef9c3beee922c080",
+   "address": "sha256:56aa6e4a0528749356a9de24d6ce1de91c20a6ec5c6809086a73f4e9ab4f44f2",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/preprocessor_config.json"
+  },
+  {
+   "path": "processing.py",
+   "size": 10793,
+   "hub_etag": "gitsha1:b8a7d8a247bca8e203dd00e875dc1fb3cbeb5bd1",
+   "address": "sha256:3e6a06fc8cd28ae698a8dee5208f9e1c2bdbc3f4651574f764740e48ca920b47",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/processing.py"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1418,
+   "hub_etag": "gitsha1:ecfbb67e43fa799366a128bc53f06b8f3bb8e9f1",
+   "address": "sha256:cf886afd685a25e93ba66dae3d6a6c9ba080906683454f075305ed283fb64ff8",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/processor_config.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19989343,
+   "address": "sha256:87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+   "weights": true,
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1474,
+   "hub_etag": "gitsha1:5436e6472fd425ced2c91530a0f3fb6bc9a1f1fe",
+   "address": "sha256:e3a48c53d4e77f19baddfab92bc2e5b6780632b2edcbbfa96acde863b4228eae",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/tokenizer_config.json"
+  },
+  {
+   "path": "video_preprocessor_config.json",
+   "size": 487,
+   "hub_etag": "gitsha1:bad7b7337e52c1b25aa7adb9327d0cf5d0b1eb28",
+   "address": "sha256:8b205dadc4d122188b01657d525123770be24a85cf53e6663ed02bed150abc1a",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/video_preprocessor_config.json"
+  },
+  {
+   "path": "video_processing.py",
+   "size": 12866,
+   "hub_etag": "gitsha1:2893c8ca97d30137a5a3d114cd90f0263a6f6908",
+   "address": "sha256:e6c4b772e4891aa84f63487b8f9dafc213884d7d91e2f26bc9b15feb6abfa967",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/video_processing.py"
+  },
+  {
+   "path": "vision_features.py",
+   "size": 4470,
+   "hub_etag": "gitsha1:8fdd9fd0cd456f30c78eab877a64c498262302b3",
+   "address": "sha256:b6e19d53d6a3c8425b69dd32b265fd905ac2456bd1ad2ddec07274edc70c58cd",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/vision_features.py"
+  },
+  {
+   "path": "vision_utils.py",
+   "size": 22068,
+   "hub_etag": "gitsha1:cea393dbd0820698ed57acf1964b85630edadf80",
+   "address": "sha256:f4eb3b4b28886f358691976d7910833c811c92f594a3c247985d1040f3bac6b6",
+   "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B/resolve/7fd22f5a033c94749d7f4124acffbc2a3c739211/vision_utils.py"
+  }
+ ]
+}

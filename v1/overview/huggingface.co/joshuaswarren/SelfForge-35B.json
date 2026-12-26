@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "joshuaswarren/SelfForge-35B",
-  "revision": "96259d20f8aeee94ae5694587c353a9c1cbf81fc",
-  "manifest": "blake3:1d047f4fa9d41b20845a8db7ecaa0dbb913c23dacf876b8d7e77a9ef78defab7",
+  "revision": "9eb9c32426bda6dd1ac9534d368f7e18b93a7149",
+  "manifest": "blake3:031777e1ba5e18e322a13b82cc199cf46511a0a1d7a09148bdd2d9d9b814adb4",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/joshuaswarren/SelfForge-35B",
-    "readme": "file:README.md@sha256:555ea9c71c5e13f8c9555e8620834a0a78c2a76ccc8650d47d603d6c1df8d3e0"
+    "readme": "file:README.md@sha256:85fd96b8a1832f24887c422181f87788397432cd14d0f789ad08e3cbd242917d"
   },
   "summary": {
     "value": "SelfForge-35B is an open-weights local coding model trained through an automated self-improvement loop: it writes real GPU kernel and systems-engineering patches, compiles and verifies them on real hardware, mines verified wins and failure traces into fresh training sets, and promotes new weights into this flagship…",
-    "source": "file:README.md@sha256:555ea9c71c5e13f8c9555e8620834a0a78c2a76ccc8650d47d603d6c1df8d3e0"
+    "source": "file:README.md@sha256:85fd96b8a1832f24887c422181f87788397432cd14d0f789ad08e3cbd242917d"
   },
   "glance": {
     "task": {
@@ -83,21 +83,22 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 58,
+      "value": 69,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 606873,
+      "value": 1933440,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Merged": 1,
         "Quantized": 2,
         "Fine tuned": 1
       },
@@ -105,10 +106,20 @@
     },
     "children_raw": {
       "value": {
+        "merge": 1,
         "quantized": 2,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

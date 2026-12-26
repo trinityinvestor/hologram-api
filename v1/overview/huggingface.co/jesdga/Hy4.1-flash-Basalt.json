@@ -1,0 +1,54 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "jesdga/Hy4.1-flash-Basalt",
+  "revision": "1386b3f246767544392aa8f3c6ee0312dfd8689a",
+  "manifest": "blake3:96955be1e43004494c787d571dce70260d41e60952c30a894b4fbeb0e79fafbf",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/jesdga/Hy4.1-flash-Basalt",
+    "readme": "file:README.md@sha256:36f4e070e55d5f2cd0a7c5f065cec2f1ad9defedbc526097e2bd7eb3ff13e9af"
+  },
+  "summary": {
+    "value": "Model file for Basalt, a local inference engine for NVIDIA Blackwell GPUs (sm120) with an OpenAI- and Anthropic-compatible API. Basalt runs Hy4.1-flash on one 32 GB Blackwell card, optionally with a second card, and keeps the experts that do not fit in system RAM.",
+    "source": "file:README.md@sha256:36f4e070e55d5f2cd0a7c5f065cec2f1ad9defedbc526097e2bd7eb3ff13e9af"
+  },
+  "glance": {
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "tencent/Hy4.1-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

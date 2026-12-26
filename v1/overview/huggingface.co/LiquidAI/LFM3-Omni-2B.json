@@ -4,7 +4,7 @@
   "revision": "481be81f08f3a8f6bec402b3f413a8f07fa9f660",
   "manifest": "blake3:874d1efe9a8a1844366f3461a7fe0b07e3dd6f0e41cbe887662c1ea149d8f1c2",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/LiquidAI/LFM3-Omni-2B",
     "readme": "file:README.md@sha256:8d9b198b0422af7f17fc2ab92eb850310e7193774bc995ec24d91a39e4fe5fd3",
@@ -107,11 +107,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 586,
+      "value": 604,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 51650,
+      "value": 59355,
       "source": "api:downloadsAllTime"
     }
   },
@@ -173,19 +173,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 2,
+        "Adapter": 1,
         "Merged": 3,
-        "Quantized": 63,
-        "Fine tuned": 31
+        "Quantized": 69,
+        "Fine tuned": 35
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 2,
+        "adapter": 1,
         "merge": 3,
-        "quantized": 63,
-        "finetune": 31
+        "quantized": 69,
+        "finetune": 35
       },
       "source": "api:childrenModelCount"
     }
@@ -212,9 +212,9 @@
     "value": {
       "count": 43,
       "top": [
-        "townbox/ava",
+        "Shanny1126/ava01",
         "LiquidAI/LFM3-Omni-2B-WebGPU",
-        "ginigen-ai/edge-ai-news"
+        "townbox/ava"
       ]
     },
     "source": "api:spaces"

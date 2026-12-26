@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "V3sr/Ling-3.3-flash-dspark-chonk-GGUF",
+  "revision": "1bc644c7ff3626e38b298602561016ce16656721",
+  "manifest": "blake3:38ef98edf207d7f1fce0181ccd3c119de49850c4b921fa0c4119be01dc2d7eb1",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/V3sr/Ling-3.3-flash-dspark-chonk-GGUF",
+    "readme": "file:README.md@sha256:5f2653178239977b3f2429103b2bd0bc3932fa0e76271354700136343a157260"
+  },
+  "summary": {
+    "value": "This 3-layer DSpark drafter is for inclusionAI/Ling-3.3-flash. Pair it with V3sr/Ling-3.3-flash-chonk-GGUF.",
+    "source": "file:README.md@sha256:5f2653178239977b3f2429103b2bd0bc3932fa0e76271354700136343a157260"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 6428600961,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dflash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dflash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Ling-3.3-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

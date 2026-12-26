@@ -1,0 +1,88 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "RinneCODER/Swift-Ora-Frontier-Qwen4-35B-A3B-v1",
+  "revision": "b704bf05758a47e721732a8e0820f85b376c1881",
+  "manifest": "blake3:766c3abd46ea9540c8db70f0221e8cabff64cf5e91bfd8a42c0bfa172df56018",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/RinneCODER/Swift-Ora-Frontier-Qwen4-35B-A3B-v1",
+    "readme": "file:README.md@sha256:a206a925f70b85c323fb67c240bdb33c02363304b525535359f7ca13f876ae2d"
+  },
+  "summary": {
+    "value": "A text generation bundle for Apple Silicon. It pairs a mixed-precision Swift Qwen4 target with a locally tuned DFlash2 draft, a Thinkingless adapter and a modified Splash inference engine.",
+    "source": "file:README.md@sha256:a206a925f70b85c323fb67c240bdb33c02363304b525535359f7ca13f876ae2d"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Ash-Eriga/Qwen4-35B-A3B-Thinkingless"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "saladday1/Qwen4-35B-A3B-MFlashKV",
+  "revision": "440f90085538b38930a887e8146c03d71d37760e",
+  "manifest": "blake3:ea21315160a5196a2a1b4d256ab367ba7f2fae85198f17ec84b152f2c8c9d9ef",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/saladday1/Qwen4-35B-A3B-MFlashKV",
+    "readme": "file:README.md@sha256:92d6cf58818bc79f32e8b2b33ccc7ddcf24658925fa27218d6aae734048a01d5"
+  },
+  "summary": {
+    "value": "MFlashKV prefetches KV pages from NVMe three layers ahead and makes the final selection in GPU memory. The 65 MiB checkpoint updates only Qwen4-35B-A3B’s ten sparse attention indexers.",
+    "source": "file:README.md@sha256:92d6cf58818bc79f32e8b2b33ccc7ddcf24658925fa27218d6aae734048a01d5"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "RadixArk/Qwen4-35B-A3B-NVFP4"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "saladday1/qwen4-mflashkv"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

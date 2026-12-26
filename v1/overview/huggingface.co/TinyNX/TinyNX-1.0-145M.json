@@ -1,0 +1,175 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "TinyNX/TinyNX-1.0-145M",
+  "revision": "9c8790343a5fd0cafbcdcd785e3e886512ce6067",
+  "manifest": "blake3:9beea290a2ce5676d9b6ec0e532ec3f8669c283a879440ba06eb8ca49e9ca4d3",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/TinyNX/TinyNX-1.0-145M",
+    "readme": "file:README.md@sha256:6b0fa4a95c7e611e1c541d16d852bc01131aab724f698609e15be4020677b462",
+    "config": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1"
+  },
+  "summary": {
+    "value": "Introducing TinyNX v1.0 145M (Base), our best (and first) SLM! TinyNX was trained on 59B tokens in 4 days on an RTX PRO 6000, and delivers strong performance for its training token count.",
+    "source": "file:README.md@sha256:6b0fa4a95c7e611e1c541d16d852bc01131aab724f698609e15be4020677b462"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 144983437,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Tinynx",
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#model_type"
+    },
+    "architecture_id": {
+      "value": "tinynx",
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#model_type"
+    },
+    "context": {
+      "value": 4096,
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 33,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 28,
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 576,
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 3,
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 36864,
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#vocab_size"
+    },
+    "context": {
+      "value": 4096,
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 100000.0,
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#rope_theta"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:e0c62155ba6017b695007c98a5dbf2050abef8c7274d765283c0094bed09c3c1#tie_word_embeddings"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "HellaSwag",
+        "task": "Normalized accuracy",
+        "value": 42.31,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "ARC-Challenge",
+        "task": "Normalized accuracy",
+        "value": 31.31,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "PIQA",
+        "task": "Normalized accuracy",
+        "value": 66.1,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "ARC-Easy",
+        "task": "Normalized accuracy",
+        "value": 56.27,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "ArithMark 3.0",
+        "task": "Normalized accuracy",
+        "value": 46.4,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  },
+  "datasets": {
+    "value": [
+      "nvidia/Nemotron-ClimbMix",
+      "HuggingFaceFW/finephrase",
+      "nvidia/Nemotron-CC-Math-v1",
+      "BertilBraun/TinyPython",
+      "IFM/TxT360-v2",
+      "HuggingFaceTB/finemath"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

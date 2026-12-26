@@ -1,0 +1,115 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "hululuzhu/chinese-couplet-t5-mengzi-finetune",
+  "revision": "8915db16eb811bd58184961b5628f885f2d6e8e0",
+  "manifest": "blake3:17f8dec9dcb808b2df07eeceeaf3065040e7e37b6c80b026fce1e481f44f8352",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/hululuzhu/chinese-couplet-t5-mengzi-finetune",
+    "readme": "file:README.md@sha256:35ce6db7aec2a7aeca8f96a6585a4bccd519dc7ed7dc526926a4faceb808ece2",
+    "config": "file:config.json@sha256:e8650e9c298cc304fa470599035e9a66e5d85980bc22eaff7ed871f8abfea284"
+  },
+  "summary": {
+    "value": "chinese-couplet-t5-mengzi-finetune is a 248M T5 model by hululuzhu, released Oct 2022, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "parameters": {
+      "value": 247577856,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "T5",
+      "source": "file:config.json@sha256:e8650e9c298cc304fa470599035e9a66e5d85980bc22eaff7ed871f8abfea284#model_type"
+    },
+    "architecture_id": {
+      "value": "t5",
+      "source": "file:config.json@sha256:e8650e9c298cc304fa470599035e9a66e5d85980bc22eaff7ed871f8abfea284#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2022-10-08",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2023-04-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 543823,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 12,
+      "source": "file:config.json@sha256:e8650e9c298cc304fa470599035e9a66e5d85980bc22eaff7ed871f8abfea284#num_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:e8650e9c298cc304fa470599035e9a66e5d85980bc22eaff7ed871f8abfea284#d_model"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:e8650e9c298cc304fa470599035e9a66e5d85980bc22eaff7ed871f8abfea284#num_heads"
+    },
+    "vocab": {
+      "value": 32128,
+      "source": "file:config.json@sha256:e8650e9c298cc304fa470599035e9a66e5d85980bc22eaff7ed871f8abfea284#vocab_size"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:e8650e9c298cc304fa470599035e9a66e5d85980bc22eaff7ed871f8abfea284#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSeq2SeqLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "ieuze/couplet"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

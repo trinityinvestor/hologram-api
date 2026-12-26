@@ -1,8 +1,8 @@
 {
   "name": "Xylolabs/MiniCPM-OCR-1.0-GGUF",
-  "manifest": "blake3:0ac1e6d1070f7f0625bd7473a971db840934e75982e4ef77cdcd5790f1510a91",
-  "revision": "eabd4b0f2eaaf33ff716482b296eae5e23b29cd1",
-  "checked": "2026-12-25",
+  "manifest": "blake3:c3b03b001e3be1c183616ae95027dc161813d681278188fbe9a7d4eea5e437dd",
+  "revision": "7a1cabcd70000763cf2f27bd7ea9329bb954db8d",
+  "checked": "2026-12-26",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,15 @@
       "page": "https://modelscope.cn/models/Xylolabs/MiniCPM-OCR-1.0-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/MiniCPM-OCR-1.0-GGUF/resolve/master/",
       "files": 18,
-      "identical": 17,
+      "identical": 13,
       "weights": 11,
-      "weights_identical": 11,
+      "weights_identical": 9,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "MANIFEST",
+        "README.md",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

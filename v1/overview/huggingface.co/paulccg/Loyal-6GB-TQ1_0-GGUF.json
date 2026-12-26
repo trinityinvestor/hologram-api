@@ -1,0 +1,101 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "paulccg/Loyal-6GB-TQ1_0-GGUF",
+  "revision": "308080e8ccc5fd73b5a3b66fd5a18c3f224a8080",
+  "manifest": "blake3:d7c86bb8e630cca92ca9292b3181b86c7617b73e97938f7b590226df976da78f",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/paulccg/Loyal-6GB-TQ1_0-GGUF",
+    "readme": "file:README.md@sha256:aa0c7928c11667f9d6ef8ab8c95e6477a82e3572172b76b87866a621b1f20106"
+  },
+  "summary": {
+    "value": "Run Loyal AI’s 27B model with a standard llama.cpp release. The conversion keeps the original 6.16 GB size, TQ10 packing, chat template and default thinking mode.",
+    "source": "file:README.md@sha256:aa0c7928c11667f9d6ef8ab8c95e6477a82e3572172b76b87866a621b1f20106"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26895998464,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LoyalAI/loyal-6gb"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 3,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2832,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "paulccg/which-gguf"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

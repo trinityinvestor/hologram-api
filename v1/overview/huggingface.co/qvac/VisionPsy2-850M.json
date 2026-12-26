@@ -4,7 +4,7 @@
   "revision": "f394118eec4441c9a3f3e282402778f550ca8241",
   "manifest": "blake3:10f0708640bbff86c23c5e4e6bae539191f393b1cd7e29ecf99f6af5a6673865",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/qvac/VisionPsy2-850M",
     "readme": "file:README.md@sha256:3550245e43568466fee66922bd85bf406739fc21bd876d9a944964e58ceef8a4",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 97,
+      "value": 101,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3195,
+      "value": 4032,
       "source": "api:downloadsAllTime"
     }
   },
@@ -132,6 +132,7 @@
   "family": {
     "children": {
       "value": {
+        "Merged": 3,
         "Quantized": 12,
         "Fine tuned": 2
       },
@@ -139,6 +140,7 @@
     },
     "children_raw": {
       "value": {
+        "merge": 3,
         "quantized": 12,
         "finetune": 2
       },
@@ -154,5 +156,14 @@
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "injectx99/VisionPsy2-850M"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

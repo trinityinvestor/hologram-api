@@ -4,7 +4,7 @@
   "revision": "13233a00063cfd5fd7b8252fcc9a489771fba70e",
   "manifest": "blake3:582a85c1c03708ed099cd57edfd31e77c8693a8c970b457f2d50cfc02847979f",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/dena-ai/Irodori-TTS-v5-Small-PDD-2step",
     "readme": "file:README.md@sha256:d53eeeb73c4757db1bc1c68848e482a2c67980c0b3cc50afeeee778e7831a360"
@@ -75,12 +75,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 12,
+      "value": 14,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

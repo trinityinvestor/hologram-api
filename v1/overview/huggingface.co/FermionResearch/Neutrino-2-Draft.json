@@ -1,0 +1,75 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "FermionResearch/Neutrino-2-Draft",
+  "revision": "3fe722ca90d186221731f2a438c72f28e44756d3",
+  "manifest": "blake3:19a9862ab698b766b67f182d545aab5817155d77fd8d95704780d8536c15a7a7",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/FermionResearch/Neutrino-2-Draft",
+    "readme": "file:README.md@sha256:54193086247ea09a70c0dd526f44e1b695a4d1647b60f19321cbe1546b3a01ac",
+    "config": "file:config.json@sha256:d9d58dd6a5faad1aed221847a3a116c5be50c3d99bcdcf01ca4a9ea032f40b1a"
+  },
+  "summary": {
+    "value": "A 131 MB speculative decoding head for Neutrino-2. It takes Neutrino-2 past 100 tok/s on a fanless 16 GB MacBook Air (M5): 102.1 tok/s sustained, bursts up to 150 tok/s, against 50.3 tok/s without it.",
+    "source": "file:README.md@sha256:54193086247ea09a70c0dd526f44e1b695a4d1647b60f19321cbe1546b3a01ac"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Neutrino2 Draft",
+      "source": "file:config.json@sha256:d9d58dd6a5faad1aed221847a3a116c5be50c3d99bcdcf01ca4a9ea032f40b1a#model_type"
+    },
+    "architecture_id": {
+      "value": "neutrino2-draft",
+      "source": "file:config.json@sha256:d9d58dd6a5faad1aed221847a3a116c5be50c3d99bcdcf01ca4a9ea032f40b1a#model_type"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "FermionResearch/Neutrino-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3306,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

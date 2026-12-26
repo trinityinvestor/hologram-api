@@ -3,7 +3,7 @@
   "name": "meta-llama/Llama-3.1-8B-Instruct",
   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
   "addressed": false,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/meta-llama/Llama-3.1-8B-Instruct",
     "readme": "file:README.md@sha256:ed0e2e86f7a40c38b793b0a04dfd993b2c1dfb34906804f96b999f0bbd8d70e6"
@@ -93,11 +93,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 8523,
+      "value": 8534,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 199049366,
+      "value": 199124983,
       "source": "api:downloadsAllTime"
     }
   },
@@ -195,21 +195,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 3175,
+        "Adapter": 3182,
         "Merged": 106,
-        "Quantized": 1026,
+        "Quantized": 1027,
         "drafter": 6,
-        "Fine tuned": 3335
+        "Fine tuned": 3336
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 3175,
+        "adapter": 3182,
         "merge": 106,
-        "quantized": 1026,
+        "quantized": 1027,
         "drafter": 6,
-        "finetune": 3335
+        "finetune": 3336
       },
       "source": "api:childrenModelCount"
     }
@@ -261,8 +261,8 @@
       "count": 100,
       "top": [
         "pliny-the-prompter/obliteratus",
-        "HuggingFaceSwarms/scaling-swarms",
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "trl-lib/how-we-built-asyncgrpotrainer"
       ]
     },
     "source": "api:spaces"

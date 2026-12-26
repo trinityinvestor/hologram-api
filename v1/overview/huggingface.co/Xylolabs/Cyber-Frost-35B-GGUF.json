@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Xylolabs/Cyber-Frost-35B-GGUF",
+  "revision": "421b07e4927590764fdf106a1616f17c9dc6e8df",
+  "manifest": "blake3:bfa679f8c4e6d5c0f6ae490e0c058b41936254ce53dfda1378575c07b953ba7a",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Xylolabs/Cyber-Frost-35B-GGUF",
+    "readme": "file:README.md@sha256:364e0ebafe813f01360d87da31a3de882e96bb59ef3e5f16659d5e9fe30b0414"
+  },
+  "summary": {
+    "value": "Blackfrost AI's Cyber-Frost-35B (b29059d794f1) is a cybersecurity model with 35B parameters, 3B of them active per token, trained from Qwen4-35B-A3B. This repo has it as GGUF files for llama.cpp, with the vision projector in BF16 and Q80.",
+    "source": "file:README.md@sha256:364e0ebafe813f01360d87da31a3de882e96bb59ef3e5f16659d5e9fe30b0414"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 55518065792,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Blackfrost-AI/Cyber-Frost-35B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 9297,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

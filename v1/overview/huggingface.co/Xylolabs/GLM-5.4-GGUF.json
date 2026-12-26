@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/GLM-5.4-GGUF",
-  "revision": "bd3c8148d84dee1e1aa178fc0c815763ac9bdb92",
-  "manifest": "blake3:c8682ed469c1e58c64ac375231a57300a16101802b5826c0206c665469b5bcfb",
+  "revision": "797cc87c3155e259fdf1c56188c394b6d7ffd937",
+  "manifest": "blake3:425f2e895eb12c5cf113680559b820897f32c55ef59a77500d4965553f7ded00",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/GLM-5.4-GGUF",
-    "readme": "file:README.md@sha256:9f9b93cd6aa4cfeaa8052d6c18bd2f2709bfb40eb01bba4c8c2a6f5b2ca52b53"
+    "readme": "file:README.md@sha256:bb922264e7ab1771de237a38471bec9bafca8241568ea0608f55476315d05bd3"
   },
   "summary": {
-    "value": "Z.ai's GLM-5.4 has 754 billion parameters and runs 28 of its 78 layers twice per token. These files for llama.cpp were quantized from its BF16 weights (revision a546af7b52).",
-    "source": "file:README.md@sha256:9f9b93cd6aa4cfeaa8052d6c18bd2f2709bfb40eb01bba4c8c2a6f5b2ca52b53"
+    "value": "Z.ai's GLM-5.4 for llama.cpp, text only, in five sizes from 183.8 to 427.6 GB. The Q4KM is 17.2 GB smaller than the other public one, and its KL divergence is 41 to 53% lower on the four texts below.",
+    "source": "file:README.md@sha256:bb922264e7ab1771de237a38471bec9bafca8241568ea0608f55476315d05bd3"
   },
   "glance": {
     "task": {
@@ -82,15 +82,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 0,
+      "value": 1,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1319,
+      "value": 21452,
       "source": "api:downloadsAllTime"
     }
   },

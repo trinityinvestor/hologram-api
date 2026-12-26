@@ -1,0 +1,190 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+  "revision": "6c0c31ddae55f740830950fbd1ec57f3d6f0252c",
+  "manifest": "blake3:a7aadd451d49a4ebcaa875cecd83ddac13af9bb23eb9169580cdc16d83ecd3ba",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+    "readme": "file:README.md@sha256:57ab801e912127bce3f1207e40d327d6d182f725a2a8b4300f4f2e453ea2132d",
+    "config": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05"
+  },
+  "summary": {
+    "value": "🌐 Project Page · 🧰 GitHub Toolkit · 📄 Paper (arXiv:2612.38977) · PDF · 🤗 Collection · Base: Qwen3.5-9B · 9B · 4B · 2B · 0.8B · General-10in1 · ✉️ Contact",
+    "source": "file:README.md@sha256:57ab801e912127bce3f1207e40d327d6d182f725a2a8b4300f4f2e453ea2132d"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9653104368,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Merged from",
+        "models": [
+          "Qwen/Qwen3.5-9B",
+          "Tesslate/OmniCoder-9B",
+          "inclusionAI/VISTA-9B",
+          "empero-ai/Qwythos-9B-v2",
+          "Alibaba-DAMO-Academy/RynnBrain1.1-9B",
+          "tencent/UI-Mate-9B",
+          "empero-ai/Qwen3.8-9B-Distill",
+          "ornith-ai/Ornith-1.5-9B",
+          "McGill-NLP/AfriqueQwen3.5-9B-50Langs-Instruct-v1",
+          "FreedomIntelligence/HuatuoGPT-3-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 253,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Merged": 1,
+        "Quantized": 5
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "merge": 1,
+        "quantized": 5
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.38977 - merge - model-merging - uni-merge - unimerge - calibflow - multimodal - qwen3_5 - 9b - domain-mix-16in1 - llm - mllm - vlm - ocr - gui - gui-agent - coding - math - reasoning - spatial-reasoning - medical - healthcare - embodied-ai - ecommerce - translation - multilingual"
+      },
+      {
+        "id": "2612.38977",
+        "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+        "first_author": "Yan Hong",
+        "authors": 8,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

@@ -1,18 +1,18 @@
 {
   "name": "Xylolabs/Unlimited-SVG-GGUF",
-  "manifest": "blake3:c55752a9e20db2cb26a26c0e05c95a5af81399013b8c07cf384d1178ab5e4c0b",
-  "revision": "b263be872dd2f559e8e94c54cda152723be98eff",
-  "checked": "2026-12-25",
+  "manifest": "blake3:af0a0325eb01cd279a51d605043691c95013d774681149ccf2e4083de4bd600c",
+  "revision": "b8abec3f27940c758b0aadef1be8c751be39ffdf",
+  "checked": "2026-12-26",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Xylolabs/Unlimited-SVG-GGUF",
       "page": "https://huggingface.co/Xylolabs/Unlimited-SVG-GGUF",
-      "files": 20,
-      "identical": 20,
-      "weights": 12,
-      "weights_identical": 12
+      "files": 18,
+      "identical": 18,
+      "weights": 10,
+      "weights_identical": 10
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,16 @@
       "repo": "Xylolabs/Unlimited-SVG-GGUF",
       "page": "https://modelscope.cn/models/Xylolabs/Unlimited-SVG-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/Unlimited-SVG-GGUF/resolve/master/",
-      "files": 20,
-      "identical": 19,
-      "weights": 12,
-      "weights_identical": 12,
+      "files": 18,
+      "identical": 13,
+      "weights": 10,
+      "weights_identical": 8,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "MANIFEST",
+        "README.md",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

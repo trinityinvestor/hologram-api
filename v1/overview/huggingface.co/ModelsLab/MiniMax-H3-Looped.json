@@ -1,0 +1,54 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ModelsLab/MiniMax-H3-Looped",
+  "revision": "ecce188ad9ad3c24bf31d79094a7b782ba6aa8c4",
+  "manifest": "blake3:e6fd3229e3d948fc7baf341c15805596fa2f36a4be5e38e6cd2bc4d226fad513",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ModelsLab/MiniMax-H3-Looped",
+    "readme": "file:README.md@sha256:7774a80617c079c71b632238b4893ae888e64b0718fc06f4362ac25978a9683b"
+  },
+  "summary": {
+    "value": "Clean-Audio Speech-Gated Recurrent-Depth (\"Looped DiT\") Video + 32 kHz Stereo Audio for MiniMax-H3 — unified single checkpoint by ModelsLab & MStudio.",
+    "source": "file:README.md@sha256:7774a80617c079c71b632238b4893ae888e64b0718fc06f4362ac25978a9683b"
+  },
+  "glance": {
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "DataifyResearch/Minimax-h3_Singularity_V3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 21,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

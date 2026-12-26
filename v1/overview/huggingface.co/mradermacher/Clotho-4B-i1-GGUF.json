@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/Clotho-4B-i1-GGUF",
+  "revision": "dbf7303dec7895f310792d0039c05ecd64dec6e2",
+  "manifest": "blake3:2eb987d66e310a776dc6e23d06d63b7a4d31e053230274f396fc6a5cbee947d5",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/Clotho-4B-i1-GGUF",
+    "readme": "file:README.md@sha256:77f578bbe1ea52a31aa33334e53c3676d9f6ab109392a49da19ca728323c244a"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:77f578bbe1ea52a31aa33334e53c3676d9f6ab109392a49da19ca728323c244a"
+  },
+  "glance": {
+    "parameters": {
+      "value": 4326350848,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en",
+        "ja",
+        "fr",
+        "de",
+        "es",
+        "ru"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ModaLeap/Clotho-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-19",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 11004,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

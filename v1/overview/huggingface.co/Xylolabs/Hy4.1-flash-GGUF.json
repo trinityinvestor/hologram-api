@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/Hy4.1-flash-GGUF",
-  "revision": "0ae931e3a7aa20fc261a473268574b54d087a0fb",
-  "manifest": "blake3:d9319ea915a2c5804e44a633e4f64f9b2c533f1b0e902bd6d5bba7318f0ed75b",
+  "revision": "4d4d6bb073038ccce8472c93974ab0f1d23e2349",
+  "manifest": "blake3:42dba0eccbe4b496e855ea4d11a29a0d3a9249d6d4510afc9242660ec922cf58",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/Hy4.1-flash-GGUF",
-    "readme": "file:README.md@sha256:1337d7bc85ec5476a0e825a775fa0aea3f1cacdb2287543a810c07b6f7beca53"
+    "readme": "file:README.md@sha256:c8475ef544e0101cfbfbdf8a86d3b7e217943315732d020192021d10aedcfda5"
   },
   "summary": {
-    "value": "Tencent's Hy4.1-flash has 220 billion parameters and uses 12 billion per token. These llama.cpp files were quantized from its BF16 weights and read text and images.",
-    "source": "file:README.md@sha256:1337d7bc85ec5476a0e825a775fa0aea3f1cacdb2287543a810c07b6f7beca53"
+    "value": "Tencent's Hy4.1-flash for llama.cpp, for text and images. The KL divergence of Q4KM (133.5 GB) is 22 to 46% lower than that of the next public file of its size, on all three test texts.",
+    "source": "file:README.md@sha256:c8475ef544e0101cfbfbdf8a86d3b7e217943315732d020192021d10aedcfda5"
   },
   "glance": {
     "task": {
@@ -83,16 +83,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 7,
+      "value": 10,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2,
+      "value": 80517,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

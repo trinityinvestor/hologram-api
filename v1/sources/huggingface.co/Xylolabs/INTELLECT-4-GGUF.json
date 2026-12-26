@@ -1,8 +1,8 @@
 {
   "name": "Xylolabs/INTELLECT-4-GGUF",
-  "manifest": "blake3:adcb7af490db2644e78b689fae844717eb49d134e90f0a9b1c52b47d5d064184",
-  "revision": "19cc8d8f40483817913f81ec922bd9d4d4bc295d",
-  "checked": "2026-12-25",
+  "manifest": "blake3:941624b3fea7dc6255120b2f70a4ca406b55e2b6ebd0a09c240ef7a5e8e722f4",
+  "revision": "6e72987b337dd99f5b7297c5fdad63384c191bb7",
+  "checked": "2026-12-26",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,15 @@
       "page": "https://modelscope.cn/models/Xylolabs/INTELLECT-4-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/INTELLECT-4-GGUF/resolve/master/",
       "files": 17,
-      "identical": 16,
+      "identical": 12,
       "weights": 8,
       "weights_identical": 8,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "MANIFEST",
+        "README.md",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

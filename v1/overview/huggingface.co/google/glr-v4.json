@@ -4,7 +4,7 @@
   "revision": "e7139c988ea7c1c6f0fc481fc0a5d7198f0f217a",
   "manifest": "blake3:be37684fbfb2ace875f5c8626b7056d58cfeb5fad6da5f3df7df0d4d6e5efd74",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/glr-v4",
     "readme": "file:README.md@sha256:b3a47bdcbba8041abc349727173b3aa628ef42a65b13bb84b11fcd3f4d58e850"
@@ -32,32 +32,34 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 26,
+      "value": 38,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 95312,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 1
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 1
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 7,
       "top": [
+        "hugging-apps/gnm-head-prediction",
+        "cpuai/GNM-Studio",
         "hugging-apps/gnm-landmark-regressor"
       ]
     },

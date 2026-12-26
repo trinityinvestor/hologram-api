@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "master-is-six/Jumping-Forge-Muse-Glimmer-1.5-30B-Uncensored-UltraLowVRAM-GGUF",
+  "revision": "c4cf6152509ede15eb6a5d056d2948d768b6d949",
+  "manifest": "blake3:387ce36b112d4f0955aada478b8688a4544bff5434c4b02711dd5cf082b1303a",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/master-is-six/Jumping-Forge-Muse-Glimmer-1.5-30B-Uncensored-UltraLowVRAM-GGUF",
+    "readme": "file:README.md@sha256:31b897f3c357721976eaeaec9dc8f7e0724fd420589c282b4e78680ab0532c9e"
+  },
+  "summary": {
+    "value": "Pareto-pruned, low-VRAM consumer GPU release of Muse-Glimmer-1.5-30B-Uncensored by master-is-six — engineered for 10 GB / 12 GB / 16 GB GPUs (RTX 3080 10GB, RTX 3060 / 4070 / 5070 12GB, RTX 4060 Ti / 5060 Ti 16GB) using Jumping-Forge AutoKL-DP (DOI: 10.5281/zenodo.25171690), paired with a lightweight mmproj-Q80…",
+    "source": "file:README.md@sha256:31b897f3c357721976eaeaec9dc8f7e0724fd420589c282b4e78680ab0532c9e"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

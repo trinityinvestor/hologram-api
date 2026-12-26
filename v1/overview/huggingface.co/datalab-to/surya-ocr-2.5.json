@@ -4,7 +4,7 @@
   "revision": "4b3f4752bd4d40680afdf756f8fced3b3b55e714",
   "manifest": "blake3:037ffc1907e114a3413aded2314714e998fa5b2473eb4bf4a026c3f5b9c63d07",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/datalab-to/surya-ocr-2.5",
     "readme": "file:README.md@sha256:6c38e1826fc21f842d42f2feced262cace57c56c52c00173976c539852d8aa6f",
@@ -98,7 +98,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 661995,
+      "value": 952424,
       "source": "api:downloadsAllTime"
     }
   },
@@ -175,6 +175,51 @@
         "notes": "omni-parse-bench 1.10.6; rows of results.parquet where system = 'Surya OCR 2.5'"
       },
       {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "headline_v1_1",
+        "value": 82.47,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2.5'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 83.39,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2.5'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 75.41,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2.5'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "layout_v1_1",
+        "value": 88.61,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2.5'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 62.48,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2.5'"
+      },
+      {
         "dataset": "allenai/olmOCR-bench",
         "task": "overall",
         "value": 83.7,
@@ -189,23 +234,24 @@
     "children": {
       "value": {
         "Quantized": 5,
-        "Fine tuned": 2
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 5,
-        "finetune": 2
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "hugging-apps/surya-ocr-2-5"
+        "hugging-apps/surya-ocr-2-5",
+        "gtm08/khmer-ocr-leaderboard"
       ]
     },
     "source": "api:spaces"

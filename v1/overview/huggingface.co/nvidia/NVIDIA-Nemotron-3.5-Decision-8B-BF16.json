@@ -4,7 +4,7 @@
   "revision": "cb83b363e8cbef0b2345a5f656eee0c5fc820146",
   "manifest": "blake3:a535127ee35a495c9cba81c694a5348800754120615a91012085c70c2e9fb04a",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
     "readme": "file:README.md@sha256:9bf32b4b45927e3d111fa40fbebdd48df5788e03a60cc76357984749b414a6a3",
@@ -93,11 +93,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 166,
+      "value": 383,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3409,
+      "value": 10422,
       "source": "api:downloadsAllTime"
     }
   },
@@ -131,18 +131,43 @@
       "source": "file:config.json@sha256:5a1132b6eaa1476b613a368d2a5e2f90c0026c287b5234d119434ecc36c8404c#tie_word_embeddings"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "artemsnegirev/razvilka",
+        "task": "short_text",
+        "value": 86.3946,
+        "date": "2026-12-21T21:57:50.000Z",
+        "verified": false,
+        "source": "https://github.com/ai-forever/FRIDA/blob/2ffa799f858f64edbc09508bf287a40e830864b8/benchmarks/razvilka/results/nemotron_35_decision_8b/default.jsonl",
+        "notes": "Top-1 accuracy (%). 635/735 correct, 735/735 answered. BF16, Transformers 5.24.1 with SDPA. Model revision cb83b363e8cbef0b2345a5f656eee0c5fc820146."
+      },
+      {
+        "dataset": "artemsnegirev/razvilka",
+        "task": "long_text",
+        "value": 68.4771,
+        "date": "2026-12-21T21:57:50.000Z",
+        "verified": false,
+        "source": "https://github.com/ai-forever/FRIDA/blob/2ffa799f858f64edbc09508bf287a40e830864b8/benchmarks/razvilka/results/nemotron_35_decision_8b/long_text.jsonl",
+        "notes": "Top-1 accuracy (%). 3152/4603 correct, 4603/4603 answered. BF16, Transformers 5.24.1 with SDPA. Model revision cb83b363e8cbef0b2345a5f656eee0c5fc820146."
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
-        "Quantized": 19,
-        "Fine tuned": 5
+        "Adapter": 1,
+        "Quantized": 31,
+        "Fine tuned": 11
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 19,
-        "finetune": 5
+        "adapter": 1,
+        "quantized": 31,
+        "finetune": 11
       },
       "source": "api:childrenModelCount"
     }
@@ -162,6 +187,11 @@
           "provider": "deepinfra",
           "status": "live",
           "task": "zero-shot-classification"
+        },
+        {
+          "provider": "primeintellect",
+          "status": "live",
+          "task": "zero-shot-classification"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -171,8 +201,8 @@
     "value": {
       "count": 2,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "edithatogo/pinned-native-nemotron-canary-20261216"
+        "edithatogo/pinned-native-nemotron-canary-20261216",
+        "Ghost4667/nemotron-decision-demo"
       ]
     },
     "source": "api:spaces"

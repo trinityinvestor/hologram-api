@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "V3sr/Ling-3.3-flash-chonk-GGUF",
+  "revision": "acf3cbb6e0309ade9d5050d0d5dd7567a41d22b4",
+  "manifest": "blake3:ead06868f4462e41a7bb0e17396e6049c86895bdbf312dc2ec609513d5c7dfe6",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/V3sr/Ling-3.3-flash-chonk-GGUF",
+    "readme": "file:README.md@sha256:146c1770d0b0ea1a212d258f5acc0fe77e0096780b6dbaa4eb00b3c745f95021"
+  },
+  "summary": {
+    "value": "Compact-trunk Q6p 2-bit GGUF packs for inclusionAI/Ling-3.3-flash (560B total / 25B active, bailingmoe3 hybrid KDA + MLA with CSA k-pool indexer), built for chonk.cpp and verified fail-closed via lintggufschema.py (0 missing expprobsb.bias, 0 non-F32 norms/routers/indexers/small gates, 0 incomplete CSA layers).",
+    "source": "file:README.md@sha256:146c1770d0b0ea1a212d258f5acc0fe77e0096780b6dbaa4eb00b3c745f95021"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 564013730368,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Bailingmoe3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "bailingmoe3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Ling-3.3-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

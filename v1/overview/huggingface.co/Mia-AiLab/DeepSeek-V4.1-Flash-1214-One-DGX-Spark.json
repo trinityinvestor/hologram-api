@@ -4,7 +4,7 @@
   "revision": "79cfc0c795b7a4035e0ea4f74bc79d8fd47cb7a0",
   "manifest": "blake3:5b50a0ecc1ad15b83a84aa6b6a2ccefdf0dda88e017f8beee5d2ffa8e08aff4b",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/Mia-AiLab/DeepSeek-V4.1-Flash-1214-One-DGX-Spark",
     "readme": "file:README.md@sha256:2f4127b6a43134172241faf6530bcec156ce6adb8953ee6f4dc3945a05a55d76",
@@ -102,11 +102,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 20,
+      "value": 42,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 1779,
       "source": "api:downloadsAllTime"
     }
   },
@@ -158,6 +158,22 @@
     "vision_encoder": {
       "value": "deepseek_v41_vision",
       "source": "file:config.json@sha256:b3e174ea97aea467ddd08b78d45babd3c4a7135ac3c51e0b2e7d35a4cad1b4c9#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "drafter": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "drafter": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

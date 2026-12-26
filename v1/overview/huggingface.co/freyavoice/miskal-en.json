@@ -4,7 +4,7 @@
   "revision": "498b3147c4750e775a09d7de59778cbc600a9b82",
   "manifest": "blake3:db5fb289a308f653bfba7038ac75247322b036eb3280af74d2fb96de4c4b44df",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/freyavoice/miskal-en",
     "readme": "file:README.md@sha256:28fb444f06af4fe4c52e5e498fdd5ce20155f5a90542ad3a6c50919b904e98ce",
@@ -67,12 +67,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 15,
+      "value": 22,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 206,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 3
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 3
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

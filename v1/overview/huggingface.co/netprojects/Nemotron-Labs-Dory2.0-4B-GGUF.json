@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "netprojects/Nemotron-Labs-Dory2.0-4B-GGUF",
+  "revision": "5f4c3ff3cbfacf3e965e1728b6901357b083245f",
+  "manifest": "blake3:4728e1a7ba52c673783500518ee6dd3ffa0ae8512a3ad2345d16838d3d0a224b",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/netprojects/Nemotron-Labs-Dory2.0-4B-GGUF",
+    "readme": "file:README.md@sha256:d720966c8b4023f2a628b10a2e64a311cc5f98abb219d5e7e9af878be6e331a4"
+  },
+  "summary": {
+    "value": "These are GGUF builds of NVIDIA's Nemotron-Labs Dory 2.0 4B for llama.cpp, from 1.83 GB to 4.39 GB. Tool calls work, and you choose the number of loops, from 1 to 4, when you start the server.",
+    "source": "file:README.md@sha256:d720966c8b4023f2a628b10a2e64a311cc5f98abb219d5e7e9af878be6e331a4"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 5998,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "paulccg/nemotron-dory2-gguf"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

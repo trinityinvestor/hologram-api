@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-Abliterated-GGUF",
+  "revision": "f6d28f636d99bdaee525b3d2db8a912429a8679d",
+  "manifest": "blake3:090514c793a28ef3b17668a0ae8bba80ead5083d142ff94baeed46edd8d9dc10",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-Abliterated-GGUF",
+    "readme": "file:README.md@sha256:18a852f8cf442ca8cca8ea7e2f24b5d9a734300a1ba8e977ce739e2c7238448f"
+  },
+  "summary": {
+    "value": "Abliteration weight edits transferred onto the five GSQ-RCO GGUF quantizations (IQ3S through IQ2XXS) of NemoChonk-Nano-95B-A7B-Preview while preserving original quantization scales, headers, and unedited tensors.",
+    "source": "file:README.md@sha256:18a852f8cf442ca8cca8ea7e2f24b5d9a734300a1ba8e977ce739e2c7238448f"
+  },
+  "glance": {
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 3,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

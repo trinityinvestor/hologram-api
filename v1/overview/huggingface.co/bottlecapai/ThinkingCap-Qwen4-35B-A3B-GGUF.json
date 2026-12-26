@@ -4,7 +4,7 @@
   "revision": "0b8f56d3bb7796c661cbe29604854466d40e9d9e",
   "manifest": "blake3:67f737b56e6d44d231b7b0f8711ab5903c9f6bb1273f63377a59fd9f1b50a981",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
     "readme": "file:README.md@sha256:67be6da7e4788598fbb2f93c8dbf16504b07b8d78e0d21f2221689b5330eef79"
@@ -82,24 +82,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 36,
+      "value": 41,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 36311,
+      "value": 81652,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 1,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 1,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

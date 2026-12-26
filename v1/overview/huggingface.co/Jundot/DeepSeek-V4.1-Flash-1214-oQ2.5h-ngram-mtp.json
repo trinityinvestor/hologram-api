@@ -4,7 +4,7 @@
   "revision": "2eefb47a1ce78053ea61bf96b482b80ee31381bc",
   "manifest": "blake3:97493e96e342eda8d29123cac3957a28ce8f5a4d9d5987c4f68a996103c025b4",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/Jundot/DeepSeek-V4.1-Flash-1214-oQ2.5h-ngram-mtp",
     "readme": "file:README.md@sha256:c460fbceb2867e3dde2245e8aa8c01905c55579b6756bf7d304e52199d608872",
@@ -95,11 +95,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 34,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1693,
+      "value": 5402,
       "source": "api:downloadsAllTime"
     }
   },
@@ -147,6 +147,20 @@
     "vision_encoder": {
       "value": "deepseek_v41_vision",
       "source": "file:config.json@sha256:8236ff7ed5cf55e06286a6e0c143d8e9c41454c74d8a3f9f1c3a691030f5e662#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

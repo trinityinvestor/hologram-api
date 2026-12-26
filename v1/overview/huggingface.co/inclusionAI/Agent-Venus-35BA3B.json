@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "inclusionAI/Agent-Venus-35BA3B",
-  "revision": "f24ab44072b4ab86b52c4c4ea2d2571aaf64b403",
-  "manifest": "blake3:303d574761df99dde74bee481dc7e8841013f56ea54b488b959ecbc7ee097f58",
+  "revision": "b462b7c093d38d35e2fb877cf90a160667fc4a34",
+  "manifest": "blake3:50a3ea13c75e98e0662f49cad686586d2025b1b8aebc1442204e6635dd11b6df",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Agent-Venus-35BA3B",
-    "readme": "file:README.md@sha256:e4e5ce603a2bb90bda5219c7be544185de00cb1a00513e8795d95b7cddb94ab8",
+    "readme": "file:README.md@sha256:694bc1cb5996c518ff930ae7d0a4ecbfdd1aed7c9de0e0a551b252a64b27c839",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
-    "value": "Agent-Venus is a family of multimodal mixture-of-experts (MoE) agents for working with tools, files, browsers and desktop applications. We train the models to complete tasks efficiently while respecting the scope of a user's request.",
-    "source": "file:README.md@sha256:e4e5ce603a2bb90bda5219c7be544185de00cb1a00513e8795d95b7cddb94ab8"
+    "value": "2026-12-25 · We released the Agent-Venus CUA Skill with desktop tool checks and a macOS click demo.",
+    "source": "file:README.md@sha256:694bc1cb5996c518ff930ae7d0a4ecbfdd1aed7c9de0e0a551b252a64b27c839"
   },
   "glance": {
     "task": {
@@ -98,15 +98,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 46,
+      "value": 88,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 2300,
       "source": "api:downloadsAllTime"
     }
   },
@@ -155,13 +155,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 5
+        "Quantized": 14,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 5
+        "quantized": 14,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -175,5 +177,26 @@
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
     }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.39625",
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "first_author": "Venus Team",
+        "authors": 55,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

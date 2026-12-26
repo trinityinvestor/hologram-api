@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dragosroua/Uni-Merge-Qwen3.5-0.8B-GGUF",
+  "revision": "1a4b5b9cfab35db77ed7cd1331586fbc5b269009",
+  "manifest": "blake3:4d8327a233e3915f6f3e69e9628fa6ac96c2e7bb9c53a54399d1aa1a40ea69c1",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dragosroua/Uni-Merge-Qwen3.5-0.8B-GGUF",
+    "readme": "file:README.md@sha256:6f9fab2da0c8595444e9dcd634bfdb8bc1c963a30b47959bb08bb3e232215818"
+  },
+  "summary": {
+    "value": "Converted with llama.cpp converthftogguf.py (--outtype f16) and llama-quantize (Q4KM). The original checkpoint is Apache 2.0.",
+    "source": "file:README.md@sha256:6f9fab2da0c8595444e9dcd634bfdb8bc1c963a30b47959bb08bb3e232215818"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 772845888,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

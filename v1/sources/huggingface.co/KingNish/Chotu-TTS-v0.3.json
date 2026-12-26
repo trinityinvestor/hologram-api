@@ -1,18 +1,18 @@
 {
   "name": "KingNish/Chotu-TTS-v0.3",
-  "manifest": "blake3:dadb43df8da7acdafa48d545e8476216340bcffe54181d959f7691c904eb326d",
-  "revision": "cb381cebf3b28d32156789dd3f43fe87f6c2c764",
-  "checked": "2026-12-25",
+  "manifest": "blake3:a31a04f54b7059c98644776283b61341e2c0426c42f946d10f2ca2c6847b863a",
+  "revision": "662392cb74844d8e829ca5a0a444a9cab77346ee",
+  "checked": "2026-12-26",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "KingNish/Chotu-TTS-v0.3",
       "page": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
-      "files": 30,
-      "identical": 30,
-      "weights": 22,
-      "weights_identical": 22
+      "files": 41,
+      "identical": 41,
+      "weights": 32,
+      "weights_identical": 32
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,23 @@
       "repo": "KingNish/Chotu-TTS-v0.3",
       "page": "https://modelscope.cn/models/KingNish/Chotu-TTS-v0.3",
       "resolve": "https://modelscope.cn/models/KingNish/Chotu-TTS-v0.3/resolve/master/",
-      "files": 30,
+      "files": 41,
       "identical": 29,
-      "weights": 22,
+      "weights": 32,
       "weights_identical": 22,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "chotu_v0_3_fp32.ctts",
+        "chotu_v0_3_int8.ctts",
+        "voices_ctts/af_bella.bin",
+        "voices_ctts/af_heart.bin",
+        "voices_ctts/af_nicole.bin",
+        "voices_ctts/am_adam.bin",
+        "voices_ctts/am_fenrir.bin",
+        "voices_ctts/am_michael.bin",
+        "voices_ctts/bf_emma.bin",
+        "voices_ctts/bm_lewis.bin",
+        "voices_ctts/index.json"
       ]
     }
   ]

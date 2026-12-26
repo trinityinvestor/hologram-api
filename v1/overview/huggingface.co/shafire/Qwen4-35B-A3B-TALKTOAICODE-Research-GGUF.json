@@ -1,0 +1,102 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF",
+  "revision": "0cc4a7a5cb7eb9d0b4f09e14e4fa78827efdc369",
+  "manifest": "blake3:58bf803707267bdf324d1bbd0f964c1d79ec4016b57c66cf47ef08187547a267",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF",
+    "readme": "file:README.md@sha256:1be4e2b8b0411092dd1c130decc51894f5212e4ee4dca6c1fec1241b8485df4d"
+  },
+  "summary": {
+    "value": "Research v2 is available in its own repository. The v2 model card includes the single-file download and fresh comparisons with this release and the base model.",
+    "source": "file:README.md@sha256:1be4e2b8b0411092dd1c130decc51894f5212e4ee4dca6c1fec1241b8485df4d"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-09",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 28177,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

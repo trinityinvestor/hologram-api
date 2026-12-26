@@ -4,7 +4,7 @@
   "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
   "manifest": "blake3:1fd37f444c3c8b6b938166227ad65951c64c45732e58ff5457209d3fb218e1eb",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/LiquidAI/LFM3-1.7B",
     "readme": "file:README.md@sha256:a8b81d3167d5bcdd7370e1c865e88c480b54175e4f039bfefda43cb10293c81f",
@@ -105,11 +105,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1484,
+      "value": 1539,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 268594,
+      "value": 352091,
       "source": "api:downloadsAllTime"
     }
   },
@@ -219,19 +219,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 99,
+        "Adapter": 103,
         "Merged": 3,
-        "Quantized": 241,
-        "Fine tuned": 158
+        "Quantized": 261,
+        "drafter": 4,
+        "Fine tuned": 178
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 99,
+        "adapter": 103,
         "merge": 3,
-        "quantized": 241,
-        "finetune": 158
+        "quantized": 261,
+        "drafter": 4,
+        "finetune": 178
       },
       "source": "api:childrenModelCount"
     }
@@ -270,11 +272,11 @@
   },
   "spaces": {
     "value": {
-      "count": 63,
+      "count": 68,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
         "trl-lib/trl-recipes",
-        "townbox/ava"
+        "SlayerLab/post-training-arena"
       ]
     },
     "source": "api:spaces"

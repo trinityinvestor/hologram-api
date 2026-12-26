@@ -4,7 +4,7 @@
   "revision": "28cd45fe7ea4330d153cb520c9ea0c1e8835ac09",
   "manifest": "blake3:a156fe6b7da60d2b5bf11d78808d3dc466810d414861a1a67038512854d86857",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
     "readme": "file:README.md@sha256:84ac814747552faac0e1355917779326f45ea779bb4d8c24fa575d93e57562f6"
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 623,
+      "value": 628,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2147965,
+      "value": 3564171,
       "source": "api:downloadsAllTime"
     }
   },
@@ -104,6 +104,7 @@
     "children": {
       "value": {
         "Merged": 1,
+        "Quantized": 2,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
@@ -111,6 +112,7 @@
     "children_raw": {
       "value": {
         "merge": 1,
+        "quantized": 2,
         "finetune": 1
       },
       "source": "api:childrenModelCount"

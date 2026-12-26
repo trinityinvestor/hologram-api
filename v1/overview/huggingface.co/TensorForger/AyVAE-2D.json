@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "TensorForger/AyVAE-2D",
+  "revision": "7e98b5c01cb1a531032fcfabab90b5a4e44740fd",
+  "manifest": "blake3:5d71dc14b34e1d94a9e7e865640dac331cfa3223ca953973af4d5a4b7f89a594",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/TensorForger/AyVAE-2D",
+    "readme": "file:README.md@sha256:ec007b3495aa765d13b9c8141399115e3caf657a30000558e050c5355a42a176",
+    "config": "file:config.json@sha256:05d717bdbb84d32860b1db1a9ce448e901ab103a643dee563eb6168e532e0cfa"
+  },
+  "summary": {
+    "value": "Interactive gallery · Upscale an image · Steppe 2 collection · ComfyUI",
+    "source": "file:README.md@sha256:ec007b3495aa765d13b9c8141399115e3caf657a30000558e050c5355a42a176"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1978,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "TensorForger/Steppe-2-Gallery",
+        "TensorForger/Steppe"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

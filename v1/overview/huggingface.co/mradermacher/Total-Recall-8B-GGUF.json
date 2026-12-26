@@ -1,0 +1,119 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/Total-Recall-8B-GGUF",
+  "revision": "890cfc6328f1fc2535720b6dd49aea8df2efde91",
+  "manifest": "blake3:3cb4c60ff258cd21d5df4b66aa67012ec302a824b05ba5fb9c0932d4df7bbc94",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/Total-Recall-8B-GGUF",
+    "readme": "file:README.md@sha256:da72cbf2cc58cc6c6ad82cca7fa82344a8cb1a023412aef545414146a32b7495"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:da72cbf2cc58cc6c6ad82cca7fa82344a8cb1a023412aef545414146a32b7495"
+  },
+  "glance": {
+    "parameters": {
+      "value": 7952683008,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Mistral 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "mistral3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "multilingual",
+        "en",
+        "ar",
+        "as",
+        "bn",
+        "bg",
+        "zh",
+        "da",
+        "nl",
+        "fi",
+        "fr",
+        "de",
+        "hi",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "mr",
+        "ne",
+        "no",
+        "fa",
+        "pt",
+        "ro",
+        "ru",
+        "es",
+        "sw",
+        "sv",
+        "ta",
+        "te",
+        "th",
+        "uk",
+        "ur",
+        "vi"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "minimodels-ai/Total-Recall-8B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 11,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1778,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF",
+  "revision": "8ff2b174370d47162e89810c875af9933022c1aa",
+  "manifest": "blake3:28fffed32224eb5ad84099882dd96c0519a7ce1e9b6f025d3740c9dd90975ec7",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF",
+    "readme": "file:README.md@sha256:3ac3d8e111fe86ddde054654fdeba532fca939031584db5d276841db43d608ef"
+  },
+  "summary": {
+    "value": "专为家用 32G/48G 电脑本地跑中文文学写作与酒馆（SillyTavern）角色扮演打造的去审查、零训练 REAP 专家剪枝四档 GGUF 集合：主动砍掉写代码能力与其他语种冗余专家（512 -> 256 / 192 路由专家，top-10 激活不变；基于 Qwen/Qwen3.8-Flash-Next 叠加 huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2 96 个非专家张量补丁），在不降到 1-bit/2-bit 的前提下把专家段压缩 50%–62.5%。",
+    "source": "file:README.md@sha256:3ac3d8e111fe86ddde054654fdeba532fca939031584db5d276841db43d608ef"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 101407105920,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Merged from",
+        "models": [
+          "Qwen/Qwen3.8-Flash-Next",
+          "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-13",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 24,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 393913,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

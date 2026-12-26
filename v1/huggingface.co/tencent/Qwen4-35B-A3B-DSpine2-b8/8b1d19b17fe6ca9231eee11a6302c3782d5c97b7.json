@@ -1,0 +1,99 @@
+{
+ "name": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+ "substrate": "huggingface.co",
+ "revision": "8b1d19b17fe6ca9231eee11a6302c3782d5c97b7",
+ "manifest": "blake3:d6f9a5146e37272d68165e08caba1b12927de8e3b33c23b1d59e426154e16548",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1875,
+   "hub_etag": "gitsha1:4bdd05aab032ad325d1972c28aed8763d64344ac",
+   "address": "sha256:600157a827ab082796c89176537dd3d49bdb2090da528c9e2a01c90685d34494",
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/.gitattributes"
+  },
+  {
+   "path": "LICENSE.txt",
+   "size": 9998,
+   "hub_etag": "gitsha1:64f8b3b88c9c075dcf93ffba45af716c047f8bb1",
+   "address": "sha256:c65417d7c6d3617f53a3a7e11a081a8c589b54652c9d267ecd752e32de5bbd7d",
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/LICENSE.txt"
+  },
+  {
+   "path": "README.md",
+   "size": 5315,
+   "hub_etag": "gitsha1:bb689493af00836741400589ccd02e711b043ab1",
+   "address": "sha256:51478b50a281e271f422af186fa90055c851f5e5af330b94d69661faa5e446e6",
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/README.md"
+  },
+  {
+   "path": "assets/architecture.png",
+   "size": 208603,
+   "address": "sha256:a9570c5a77a21cc6a37f2fe5eff62163ad523096c67fd345ecf15de2ea80a5dc",
+   "weights": true,
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/assets/architecture.png"
+  },
+  {
+   "path": "assets/logo.svg",
+   "size": 6974,
+   "hub_etag": "gitsha1:0ead5016e844a0a6ac963fb56a889bd7cb485089",
+   "address": "sha256:2cebfae88306cbac652ac2b4ed1df0b72b7a2cef32cbbbd1192c17cbc33cb2e5",
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/assets/logo.svg"
+  },
+  {
+   "path": "assets/scaling.png",
+   "size": 145397,
+   "address": "sha256:b6466ee583744b501a4b316e42c8ae5029ba57f718a8d2fb91e6b8e3f68e3c3c",
+   "weights": true,
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/assets/scaling.png"
+  },
+  {
+   "path": "assets/specdiag.png",
+   "size": 192611,
+   "address": "sha256:797b373146a0238efcaf72efa1087dfc6604f1836c7c9f6f8a1b21127a2d9fcf",
+   "weights": true,
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/assets/specdiag.png"
+  },
+  {
+   "path": "assets/speedup_overview.png",
+   "size": 137365,
+   "address": "sha256:a888692c6191aff51c3e5b6de3208e8c01bf0e4ea8aace135e199d3f22600ca7",
+   "weights": true,
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/assets/speedup_overview.png"
+  },
+  {
+   "path": "comparison_by_context.png",
+   "size": 120555,
+   "address": "sha256:456826779f33c1d654d131eba7123f148c7584ee1bcac817d134c0bb42cba3bc",
+   "weights": true,
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/comparison_by_context.png"
+  },
+  {
+   "path": "config.json",
+   "size": 2692,
+   "hub_etag": "gitsha1:f954182e461a14df56ccacfc076707d14a191ad9",
+   "address": "sha256:a14008d3d3c814c53f125e384449ea89c6912ad2a9fe8ec0c444734769bac7ad",
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/generation_config.json"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 1122088024,
+   "address": "sha256:a2fce3be9c800aac4d8e429abcf5898e362614666bbd4d1337a045e5ee6b1af2",
+   "weights": true,
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/model.safetensors"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 7334,
+   "hub_etag": "gitsha1:2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+   "address": "sha256:905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/resolve/8b1d19b17fe6ca9231eee11a6302c3782d5c97b7/tokenizer_config.json"
+  }
+ ]
+}

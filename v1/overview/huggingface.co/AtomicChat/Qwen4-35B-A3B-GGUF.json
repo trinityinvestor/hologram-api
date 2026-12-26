@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Qwen4-35B-A3B-GGUF",
-  "revision": "a359e56acbb271e76242c9b88b5163a1bd132b31",
-  "manifest": "blake3:cd81ec77fa6c03f12a11d45a24a6d5d4c940e5ede8152ddced75476a0fd3da2d",
+  "revision": "d6be179a3b6b9611b4a9e220afe36ac774a41db3",
+  "manifest": "blake3:2ee21d384a0e5131b6d31166f8961234c19f3d5e8dc2699ff04ed075e1fc2cd1",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen4-35B-A3B-GGUF",
-    "readme": "file:README.md@sha256:002a86efa32f69d83331a44026763677ae9880c1aae7127a20431ef726f7075c"
+    "readme": "file:README.md@sha256:2b22c4e35945f3436b6f753c12f99e47363db812e8dbd814b0e8bb84a9c41a1f"
   },
   "summary": {
     "value": "Each December 15 build includes PLE and omits the speculative MTP head. Download just one file for text generation.",
-    "source": "file:README.md@sha256:002a86efa32f69d83331a44026763677ae9880c1aae7127a20431ef726f7075c"
+    "source": "file:README.md@sha256:2b22c4e35945f3436b6f753c12f99e47363db812e8dbd814b0e8bb84a9c41a1f"
   },
   "glance": {
     "task": {
@@ -78,15 +78,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 189,
+      "value": 192,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1129594,
+      "value": 1268395,
       "source": "api:downloadsAllTime"
     }
   },
@@ -105,5 +105,14 @@
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "paulccg/which-gguf"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

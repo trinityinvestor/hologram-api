@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "aliuider/Loyal-Puli-30B-GGUF",
-  "revision": "3a69abe1a9637b3827f0b7008467406e21deedf0",
-  "manifest": "blake3:d161086a95b87f52014c69717fc71a2708fa71c5453255dca27a290ba0603cd2",
+  "revision": "a4887f845d8939778359cb8f7a521ae1278909fa",
+  "manifest": "blake3:b8345e8ac98e81ab7f9d9d0ad915c7895958bf067d0008cd3db78d98e28031c3",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/aliuider/Loyal-Puli-30B-GGUF",
-    "readme": "file:README.md@sha256:e31237bd54207574d0ee90d7061c1f612313d85d3e5fc465a011e504ac16dada"
+    "readme": "file:README.md@sha256:a0984629da981b9c11b34b94a5de05d128f3fa218e27f267fcd5b348ad61c031"
   },
   "summary": {
-    "value": "Notice Loyal-Puli-30B 1.5 was just released (at 21:37 on December 24, 2026). It is reported to have improved performance with no changes to the file size or structure.",
-    "source": "file:README.md@sha256:e31237bd54207574d0ee90d7061c1f612313d85d3e5fc465a011e504ac16dada"
+    "value": "This GGUF and the llama.cpp changes that read it were made to run Puli locally on Windows, on GPUs with 8 GB of VRAM.",
+    "source": "file:README.md@sha256:a0984629da981b9c11b34b94a5de05d128f3fa218e27f267fcd5b348ad61c031"
   },
   "glance": {
     "task": {
@@ -75,15 +75,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 4,
+      "value": 5,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 211,
+      "value": 4478,
       "source": "api:downloadsAllTime"
     }
   }

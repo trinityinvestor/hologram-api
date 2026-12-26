@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "KamilPyc/gemma-4-E2B-skyfall-coreai",
-  "revision": "3b011f7cc4efee7ea2b7d17cc629ec04f8060104",
-  "manifest": "blake3:e99a119d69753ded160794a529e5745ddd2594287fb344cb471fe54af686a5ad",
+  "revision": "d9c57cd7dd6d25de8211c2bbda9d109dbd7aa6ef",
+  "manifest": "blake3:868263e5e1455a87060f16459ae40b5e4e031c31a7bb9eb17bd93ecd12efb8f4",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/KamilPyc/gemma-4-E2B-skyfall-coreai",
-    "readme": "file:README.md@sha256:eccc89ee970ac4a3b6c4f6f2a1ad61d597dc7f115180034f76c526b0caf29631"
+    "readme": "file:README.md@sha256:bf7153a980e9e981c9915ef7eae5b0cb4353b55b8c5b3f6c670e51ac637de1c8"
   },
   "summary": {
     "value": "Gemma 4 E2B fine-tuned for Skyfall, a local macOS assistant that acts on the accessibility tree. It ships as a LiteRT-LM Core AI bundle, and the text decoder runs on the Apple Neural Engine.",
-    "source": "file:README.md@sha256:eccc89ee970ac4a3b6c4f6f2a1ad61d597dc7f115180034f76c526b0caf29631"
+    "source": "file:README.md@sha256:bf7153a980e9e981c9915ef7eae5b0cb4353b55b8c5b3f6c670e51ac637de1c8"
   },
   "glance": {
     "library": {
@@ -47,24 +47,34 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 15,
+      "value": 186,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 24778,
       "source": "api:downloadsAllTime"
     }
   },
   "datasets": {
     "value": [
       "macpaw-research/Screen2AX-Tree",
+      "macpaw-research/Screen2AX-Task",
       "macpaw-research/UiPad",
       "OpenAssistant/oasst1"
     ],
     "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

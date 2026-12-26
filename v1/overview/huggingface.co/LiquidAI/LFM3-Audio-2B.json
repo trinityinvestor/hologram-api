@@ -4,7 +4,7 @@
   "revision": "58b8831d765fdb2e68e67595b0ff638616c7f8ce",
   "manifest": "blake3:1314d1326496af7ef2c9b992155e80338eb4d0d5f6797528325465cc925bcbc5",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/LiquidAI/LFM3-Audio-2B",
     "readme": "file:README.md@sha256:5f425354b6aaefdebc54c638d2d1cb33bdc941bbf04102763ca13bc5cb89c34b",
@@ -98,11 +98,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 283,
+      "value": 284,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 33538,
+      "value": 38211,
       "source": "api:downloadsAllTime"
     }
   },
@@ -138,17 +138,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 5,
-        "Quantized": 23,
-        "Fine tuned": 10
+        "Adapter": 6,
+        "Quantized": 28,
+        "Fine tuned": 12
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 5,
-        "quantized": 23,
-        "finetune": 10
+        "adapter": 6,
+        "quantized": 28,
+        "finetune": 12
       },
       "source": "api:childrenModelCount"
     }
@@ -173,7 +173,7 @@
   },
   "spaces": {
     "value": {
-      "count": 12,
+      "count": 13,
       "top": [
         "hf-audio/open_tts_leaderboard",
         "RyeAI/danish-asr-leaderboard",

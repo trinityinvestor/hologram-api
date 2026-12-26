@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "lucasgelfond/LFM3-1.7B-DFlash2-GGUF",
+  "revision": "6b849d39b60421e65118347c27a6bce9b04dbaea",
+  "manifest": "blake3:4ee5ac2be37856ba1c5685fdbc5e9b3f1e5ff8d6f7ecc39efc338d820a12c17f",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/lucasgelfond/LFM3-1.7B-DFlash2-GGUF",
+    "readme": "file:README.md@sha256:739c04151354e8d0330df81dbdd5d5ff7513f8656e8915f56138b9103230195d"
+  },
+  "summary": {
+    "value": "LiquidAI's DFlash2 drafter for LFM3-1.7B, as a GGUF that Magnitude's engine loads. This is an unofficial conversion, not made by LiquidAI.",
+    "source": "file:README.md@sha256:739c04151354e8d0330df81dbdd5d5ff7513f8656e8915f56138b9103230195d"
+  },
+  "glance": {
+    "parameters": {
+      "value": 338797824,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dflash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dflash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 128000,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LiquidAI/LFM3-1.7B-DFlash2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

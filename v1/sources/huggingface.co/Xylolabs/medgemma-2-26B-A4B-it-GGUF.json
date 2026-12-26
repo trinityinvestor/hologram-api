@@ -1,8 +1,8 @@
 {
   "name": "Xylolabs/medgemma-2-26B-A4B-it-GGUF",
-  "manifest": "blake3:bd619942e89604ff948b18399871d5174af683d25d140f6c63959c1092537a20",
-  "revision": "61e8ec2c7e7e9ede1fe6a4f449749dfc095d25f0",
-  "checked": "2026-12-25",
+  "manifest": "blake3:a179f3463e6124f6e43040151b605b0e1ca8f28e581b3b99b0e5ffda61455c82",
+  "revision": "90752de0a5a5ad16d88305649996f81b65e2e22a",
+  "checked": "2026-12-26",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,15 @@
       "page": "https://modelscope.cn/models/Xylolabs/medgemma-2-26B-A4B-it-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/medgemma-2-26B-A4B-it-GGUF/resolve/master/",
       "files": 23,
-      "identical": 22,
+      "identical": 18,
       "weights": 15,
-      "weights_identical": 15,
+      "weights_identical": 13,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "MANIFEST",
+        "README.md",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

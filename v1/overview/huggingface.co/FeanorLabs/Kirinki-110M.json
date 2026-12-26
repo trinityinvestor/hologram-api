@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "FeanorLabs/Kirinki-110M",
-  "revision": "618b9aa0b1c0123ad72aa2dd33251d2972869755",
-  "manifest": "blake3:6a4f1383247d45021e0d77a1090a993294d09929510362be34144c0ce3bd39ed",
+  "revision": "dcd25201ef80b9caccd4e972e567cf99866df619",
+  "manifest": "blake3:a3bc79c09c787736ec6ec98b9e5f814e1dc016680f950bb8e54e83228ce0d14b",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/FeanorLabs/Kirinki-110M",
-    "readme": "file:README.md@sha256:a661d5078b09cdd67e6d49027f971adc48bcac722544f6c13c1ed46f21cbbdc7",
-    "config": "file:config.json@sha256:61fcbf3d1e40815ea19f05d433c2cd6c9e31db5b365b089e328c144128d8bb09"
+    "readme": "file:README.md@sha256:ad94f10d6eb0593d42449b4ecedc094745f4207d9d7dbd7375d957671601cd68",
+    "config": "file:config.json@sha256:2d5b0ee47606ed7815dd074a48d4ce9b809e055e2978b5c355b857d6c5701ea3"
   },
   "summary": {
-    "value": "A 74.2 MB on-device English dictation stack for Apple Silicon, iOS keyboard extensions, and cross-platform ONNX.",
-    "source": "file:README.md@sha256:a661d5078b09cdd67e6d49027f971adc48bcac722544f6c13c1ed46f21cbbdc7"
+    "value": "A 74.2 MB on-device English dictation stack for Apple Silicon, iOS keyboard extensions, Android, and cross-platform ONNX.",
+    "source": "file:README.md@sha256:ad94f10d6eb0593d42449b4ecedc094745f4207d9d7dbd7375d957671601cd68"
   },
   "glance": {
     "task": {
@@ -33,11 +33,11 @@
     },
     "architecture": {
       "value": "Fastconformer Tdt Ctc",
-      "source": "file:config.json@sha256:61fcbf3d1e40815ea19f05d433c2cd6c9e31db5b365b089e328c144128d8bb09#model_type"
+      "source": "file:config.json@sha256:2d5b0ee47606ed7815dd074a48d4ce9b809e055e2978b5c355b857d6c5701ea3#model_type"
     },
     "architecture_id": {
       "value": "fastconformer_tdt_ctc",
-      "source": "file:config.json@sha256:61fcbf3d1e40815ea19f05d433c2cd6c9e31db5b365b089e328c144128d8bb09#model_type"
+      "source": "file:config.json@sha256:2d5b0ee47606ed7815dd074a48d4ce9b809e055e2978b5c355b857d6c5701ea3#model_type"
     },
     "library": {
       "value": "coreml",
@@ -72,7 +72,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
@@ -80,7 +80,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 264,
+      "value": 333,
       "source": "api:downloadsAllTime"
     }
   },

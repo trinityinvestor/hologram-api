@@ -1,0 +1,87 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "voyager-so/TRELLIS.2-Turbo",
+  "revision": "8e7a565b9d7f931e77b329bf21daf916c1763485",
+  "manifest": "blake3:655690639c0bc42fc2071641b65ee2d434c864731fb9dff3b1170801078da601",
+  "addressed": true,
+  "generated": "2026-12-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/voyager-so/TRELLIS.2-Turbo",
+    "readme": "file:README.md@sha256:e7fd18f5053411d66d803a78c6b0cb233fff927288e1a876d7e4361219ce3b6d"
+  },
+  "summary": {
+    "value": "Try it free on Voyager → Upload a picture, get a textured 3D model in seconds. No install.",
+    "source": "file:README.md@sha256:e7fd18f5053411d66d803a78c6b0cb233fff927288e1a876d7e4361219ce3b6d"
+  },
+  "glance": {
+    "task": {
+      "value": "image-to-3d",
+      "source": "api:pipeline_tag"
+    },
+    "library": {
+      "value": "trellis2",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "microsoft/TRELLIS.2-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 210,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2610.18472",
+        "title": "Simplifying and Improving On-Policy Distillation for Few-Step Diffusion",
+        "first_author": "Jiawei Zhang",
+        "authors": 8,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/trellis-2-turbo"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

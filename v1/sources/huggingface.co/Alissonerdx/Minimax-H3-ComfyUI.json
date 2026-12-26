@@ -1,18 +1,18 @@
 {
   "name": "Alissonerdx/Minimax-H3-ComfyUI",
-  "manifest": "blake3:4ddd8a6712cca1130c626dff72b93ddf46c566be810139a91054fdfcdde85f34",
-  "revision": "5da7d6851a8f333e045f11ef6664cac3a544a82d",
-  "checked": "2026-12-25",
+  "manifest": "blake3:2514354d0dfd3486b9605658a53ceaf9143091da88a036aec42223ed0c6a2a57",
+  "revision": "7cbd1c11566aa9631c60bde003910077fc312cb7",
+  "checked": "2026-12-26",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Alissonerdx/Minimax-H3-ComfyUI",
       "page": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI",
-      "files": 143,
-      "identical": 143,
-      "weights": 102,
-      "weights_identical": 102
+      "files": 169,
+      "identical": 169,
+      "weights": 124,
+      "weights_identical": 124
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,43 @@
       "repo": "Alissonerdx/Minimax-H3-ComfyUI",
       "page": "https://modelscope.cn/models/Alissonerdx/Minimax-H3-ComfyUI",
       "resolve": "https://modelscope.cn/models/Alissonerdx/Minimax-H3-ComfyUI/resolve/master/",
-      "files": 143,
-      "identical": 142,
-      "weights": 102,
+      "files": 169,
+      "identical": 137,
+      "weights": 124,
       "weights_identical": 102,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "LICENSES.md",
+        "LICENSE_MOTION_TRANSFER.md",
+        "README.md",
+        "docs/lms-repair.md",
+        "docs/lms.md",
+        "docs/motion-transfer-v2.md",
+        "examples/lms_v1.0_repair_anime3d.mp4",
+        "examples/lms_v1.0_repair_anime90s.mp4",
+        "examples/lms_v1.0_repair_face.mp4",
+        "examples/lms_v1.0_repair_film1905.mp4",
+        "examples/lms_v1.0_repair_film1940.mp4",
+        "examples/lms_v1.0_repair_flamenco.mp4",
+        "examples/lms_v1.0_repair_flamenco_zoom.mp4",
+        "examples/lms_v1.0_repair_monkey.mp4",
+        "examples/lms_v1.0_repair_motion_artifact.jpg",
+        "examples/lms_v1.0_repair_singer.mp4",
+        "examples/lms_v1.0_repair_singer_zoom.mp4",
+        "examples/motion_transfer_v2.0_car.mp4",
+        "examples/motion_transfer_v2.0_coxinha.mp4",
+        "examples/motion_transfer_v2.0_guarana.mp4",
+        "examples/motion_transfer_v2.0_itaipu.mp4",
+        "examples/motion_transfer_v2.0_old_man.mp4",
+        "examples/motion_transfer_v2.0_plush.mp4",
+        "examples/motion_transfer_v2.0_rabbit_tortoise.mp4",
+        "loras/minimax_h3_lms_v1.0_repair_alternative_fro99.safetensors",
+        "loras/minimax_h3_lms_v1.0_repair_fro99.safetensors",
+        "loras/minimax_h3_motion_transfer_v2.0_ref2va.safetensors",
+        "loras/minimax_h3_motion_transfer_v2.0_ref2va_fro99.safetensors",
+        "workflows/README.md",
+        "workflows/minimax_h3_lms_repair_workflow_v1.0.json",
+        "workflows/minimax_h3_motion_transfer_workflow_v2.0.json"
       ]
     }
   ]
