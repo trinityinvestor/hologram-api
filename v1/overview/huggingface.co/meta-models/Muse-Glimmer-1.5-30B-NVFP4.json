@@ -4,7 +4,7 @@
   "revision": "10be8b0abc62ea899ac715f7d9ad29517b203604",
   "manifest": "blake3:c8e33b7d39d0446353aa80e19038550b87a733ee119e5f270a8f4054c7e0c456",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-1.5-30B-NVFP4",
     "readme": "file:README.md@sha256:341fc6ee5b4c0e707aac3893b02a668926624e358d8ae3fb81488993ab64b6bf",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 54,
+      "value": 443,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1,
+      "value": 33927,
       "source": "api:downloadsAllTime"
     }
   },
@@ -132,15 +132,21 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 3,
-        "Fine tuned": 1
+        "Adapter": 1,
+        "Merged": 1,
+        "Quantized": 29,
+        "drafter": 1,
+        "Fine tuned": 10
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3,
-        "finetune": 1
+        "adapter": 1,
+        "merge": 1,
+        "quantized": 29,
+        "drafter": 1,
+        "finetune": 10
       },
       "source": "api:childrenModelCount"
     }
@@ -163,5 +169,16 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 3,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "runcrate/open-gpu-bench",
+        "CHATGPT369/Metaforge-Glimmer"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

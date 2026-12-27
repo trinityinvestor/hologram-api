@@ -3,7 +3,7 @@
   "name": "black-forest-labs/FLUX.1-Kontext-dev",
   "revision": "5b73edc910e96f4bf9588a4708e2b9a6d0755123",
   "addressed": false,
-  "generated": "2026-12-04",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-Kontext-dev",
     "readme": "file:README.md@sha256:d6732aaf3a3399d27fc654d99be2315b427beea05e15171fd7566bc1c60ee86f"
@@ -67,11 +67,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2963,
+      "value": 3023,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4203032,
+      "value": 4276365,
       "source": "api:downloadsAllTime"
     }
   },
@@ -101,7 +101,7 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 246,
+        "Adapter": 249,
         "Quantized": 26,
         "Fine tuned": 62
       },
@@ -109,7 +109,7 @@
     },
     "children_raw": {
       "value": {
-        "adapter": 246,
+        "adapter": 249,
         "quantized": 26,
         "finetune": 62
       },
@@ -121,6 +121,11 @@
       "value": [
         {
           "provider": "fal-ai",
+          "status": "live",
+          "task": "image-to-image"
+        },
+        {
+          "provider": "replicate",
           "status": "live",
           "task": "image-to-image"
         },
@@ -150,8 +155,8 @@
       "count": 100,
       "top": [
         "black-forest-labs/FLUX.1-Kontext-Dev",
-        "prithivMLmods/Photo-Mate-i2i",
-        "kontext-community/kontext-relight"
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "Velvessence/watermark-remover"
       ]
     },
     "source": "api:spaces"

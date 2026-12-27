@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AgentMaker/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-  "revision": "4af9831df13129a8baca9c61f8b52bc3f5cd13d3",
-  "manifest": "blake3:0e83832ac9d106093bc8b418eccc391bfc71fe77698882a1ea05d03afbfae6d5",
+  "revision": "43a6da24ddf299029a7c26c8d4e77cd0c5073ed1",
+  "manifest": "blake3:3df31f9ab0fe993193f6bf401061628198a55a0ce82ca1801d672e74ee4103db",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/AgentMaker/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-    "readme": "file:README.md@sha256:6e020c5344a843f57d03dbb33c7d0f6472a42a823a9a1cc86cb3af780331c516"
+    "readme": "file:README.md@sha256:e764580ac4ef8f2d18539561643fe0ba7d34af3ea9b82071de788d865516d18e"
   },
   "summary": {
-    "value": "Run Dory locally on a CPU, without a GPU or a hosted API. AgentMaker quantized NVIDIA's original BF16 GGUF directly, without fine-tuning, an importance matrix or third-party weights.",
-    "source": "file:README.md@sha256:6e020c5344a843f57d03dbb33c7d0f6472a42a823a9a1cc86cb3af780331c516"
+    "value": "Run Dory locally on a CPU or a compatible GPU. AgentMaker quantized NVIDIA's original BF16 GGUF directly, without fine-tuning, an importance matrix or third-party weights.",
+    "source": "file:README.md@sha256:e764580ac4ef8f2d18539561643fe0ba7d34af3ea9b82071de788d865516d18e"
   },
   "glance": {
     "task": {
@@ -77,7 +77,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
@@ -85,7 +85,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 2686,
       "source": "api:downloadsAllTime"
     }
   }

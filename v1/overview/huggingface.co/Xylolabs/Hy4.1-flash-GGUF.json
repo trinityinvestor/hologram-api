@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/Hy4.1-flash-GGUF",
-  "revision": "4d4d6bb073038ccce8472c93974ab0f1d23e2349",
-  "manifest": "blake3:42dba0eccbe4b496e855ea4d11a29a0d3a9249d6d4510afc9242660ec922cf58",
+  "revision": "54cb2723f028071e44abd87e27ff2472528355cd",
+  "manifest": "blake3:dcdfae145a3a39808a1322de4a41d206f3ba9c45c31596b4465b20542a0cfdca",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/Hy4.1-flash-GGUF",
-    "readme": "file:README.md@sha256:c8475ef544e0101cfbfbdf8a86d3b7e217943315732d020192021d10aedcfda5"
+    "readme": "file:README.md@sha256:6a6419e34e14ec063da85088ec03d6fc62d78c78542cb0499175c608d8088762"
   },
   "summary": {
-    "value": "Tencent's Hy4.1-flash for llama.cpp, for text and images. The KL divergence of Q4KM (133.5 GB) is 22 to 46% lower than that of the next public file of its size, on all three test texts.",
-    "source": "file:README.md@sha256:c8475ef544e0101cfbfbdf8a86d3b7e217943315732d020192021d10aedcfda5"
+    "value": "Tencent's Hy4.1-flash for llama.cpp, for text and images. Q4KM (133.5 GB) has 22 to 46% lower KL divergence than the next public file of its size, on all three test texts.",
+    "source": "file:README.md@sha256:6a6419e34e14ec063da85088ec03d6fc62d78c78542cb0499175c608d8088762"
   },
   "glance": {
     "task": {
@@ -83,15 +83,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-26",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 10,
+      "value": 11,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 80517,
+      "value": 137686,
       "source": "api:downloadsAllTime"
     }
   },

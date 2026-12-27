@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "inclusionAI/Ling-3.3-flash-dspark",
-  "revision": "209b980dcb8f20f130dabf04f279fdb4ecfe6f0c",
-  "manifest": "blake3:69fdf240f306f7b74fac56c300d303d1c2dd15a1e63c243f1a280d19195aa779",
+  "revision": "75169994ab632375fed7c84011b090390ab04abc",
+  "manifest": "blake3:33bfbf5ac75c7943f737a6f4a8a2e9d4033396b58393187901842ad765a81621",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Ling-3.3-flash-dspark",
     "readme": "file:README.md@sha256:298cafb3f49981f018a4559ee5e302e82348e8b5994171cec874a5d3a6881100",
@@ -90,11 +90,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 13,
+      "value": 14,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 20,
+      "value": 310,
       "source": "api:downloadsAllTime"
     }
   },
@@ -146,6 +146,20 @@
     "vision_encoder": {
       "value": "qwen3_moe_vit",
       "source": "file:config.json@sha256:56a2c7e004b3bec6666676877a5c4eec41e969b12eaddce1c5efe133be41008e#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

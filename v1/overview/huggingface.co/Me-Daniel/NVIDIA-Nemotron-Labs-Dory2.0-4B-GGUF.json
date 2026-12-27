@@ -1,0 +1,105 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Me-Daniel/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+  "revision": "c931e530e26458add014bfd6d4366c453556e297",
+  "manifest": "blake3:c6076af02851cd3a5ffbc9134fde72d4c43edb299f849d948160a11a9e33ea54",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Me-Daniel/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "readme": "file:README.md@sha256:d79bb80ba2547bda2f16caa639b288207f6bb9125d3f8a0a2c83daae3a2e3227"
+  },
+  "summary": {
+    "value": "The 2.7 GB file is 71% closer to the original than a standard Q4KM of the same size.",
+    "source": "file:README.md@sha256:d79bb80ba2547bda2f16caa639b288207f6bb9125d3f8a0a2c83daae3a2e3227"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 9,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 8064,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "paulccg/nemotron-dory2-gguf"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "820a65da1a4174c20f04a7dbbea1c6ccccd8451a",
   "manifest": "blake3:3423d6bcf5ea638f6b566472b6da2680e80955842bec1ada4e788b35f7e90d87",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/allenai/Molmo3-4B",
     "readme": "file:README.md@sha256:c46bfc8dd7a31c108efa8bcbf229523c01099aeb5310debb52db7d01056ef201",
@@ -93,11 +93,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 106,
+      "value": 113,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 17158,
+      "value": 26149,
       "source": "api:downloadsAllTime"
     }
   },
@@ -138,14 +138,16 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 10,
+        "Adapter": 1,
+        "Quantized": 11,
         "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 10,
+        "adapter": 1,
+        "quantized": 11,
         "finetune": 4
       },
       "source": "api:childrenModelCount"
@@ -163,9 +165,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "hugging-apps/molmo3-4b"
+        "hugging-apps/molmo3-4b",
+        "rabitrabi/molmo3-uav-pointing"
       ]
     },
     "source": "api:spaces"

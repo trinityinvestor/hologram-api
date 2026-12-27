@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
-  "revision": "78ee65098cb95e2d150def04d6f16ec98f467e79",
-  "manifest": "blake3:13709076e6356329ec646ca7acbaaae381f1e1b463196dd8b633beac5a7e2eb7",
+  "revision": "d6390936efae5ef8ee5be2971acafc7a07239ecb",
+  "manifest": "blake3:0e6f4c93836622cde59c971f3d50e43772a30836602153802a1c47b9668dc73a",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
-    "readme": "file:README.md@sha256:353468515e18dd84eccb4248d2d85872dbc178431d97c0141037b496f8dcbe12"
+    "readme": "file:README.md@sha256:9b4e4b33daf2f1874b4d7b73864a6c0370ef3abe9c20134781d89c02277eafc3"
   },
   "summary": {
     "value": "Mainline llama.cpp (b12986, qwen4exp) GGUF quantizations of spellbreak/Qwen4-35B-A3B-uncensored, calibrated with a 200-chunk imatrix (eaddario/imatrix-calibration, PPL 14.77), plus the BF16 vision projector (mmproj-BF16.gguf) and standalone MTP speculative drafters (mtp-.gguf).",
-    "source": "file:README.md@sha256:353468515e18dd84eccb4248d2d85872dbc178431d97c0141037b496f8dcbe12"
+    "source": "file:README.md@sha256:9b4e4b33daf2f1874b4d7b73864a6c0370ef3abe9c20134781d89c02277eafc3"
   },
   "glance": {
     "task": {
@@ -51,6 +51,10 @@
       "value": "GGUF",
       "source": "api:safetensors|gguf"
     },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
     "license": {
       "value": {
         "id": "apache-2.0",
@@ -59,6 +63,12 @@
         "note": "Permissive, with patent grant"
       },
       "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
     },
     "base": {
       "value": {
@@ -74,15 +84,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 49,
+      "value": 80,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1041847,
+      "value": 2080212,
       "source": "api:downloadsAllTime"
     }
   },
@@ -104,7 +114,7 @@
     "value": {
       "count": 1,
       "top": [
-        "Cxrlee/Qwen4-35B-A3B"
+        "VIDraft/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

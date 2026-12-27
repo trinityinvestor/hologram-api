@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "llm-jp/llm-jp-4.2-8b-thinking-GGUF",
+  "revision": "65a67ffcb6a89e8227fde913a473d7eeb86db184",
+  "manifest": "blake3:98a0df11553811c9a73032c2fd66320d3ebb782b04725fd8ff8d42d5ea678e9e",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/llm-jp/llm-jp-4.2-8b-thinking-GGUF",
+    "readme": "file:README.md@sha256:6d2f94b7660317be5a2fda10989ed7de6ca83293f23de44ebdda91f9fd2b4186"
+  },
+  "summary": {
+    "value": "LLM-jp-4.2 is a series of large language models developed by the Research and Development Center for Large Language Models at the National Institute of Informatics.",
+    "source": "file:README.md@sha256:6d2f94b7660317be5a2fda10989ed7de6ca83293f23de44ebdda91f9fd2b4186"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8590200832,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Llama",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "llama",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 65536,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "ja"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6700,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "CreeJee/NemoChonk-Nano-95B-A7B-Unified-GGUF",
+  "revision": "4ae467ddcb3663b620cfa5be4dbe889e71806ff0",
+  "manifest": "blake3:1b06da312226d865ce6eff68bf7e149405dbd13239c8a56bff94867d1c644277",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/CreeJee/NemoChonk-Nano-95B-A7B-Unified-GGUF",
+    "readme": "file:README.md@sha256:c7c6626bebfb71215f9ab7a6b933d0c8724e0b57de124d4ffdba7d0cbc6e8b8d"
+  },
+  "summary": {
+    "value": "Unified Xet repository consolidating both Derisked/ (Concise v2, β=1.00) and Heretic-Uncensored/ (Arm H4) tracks on a non-overlapping Pareto-optimal Hybrid 8-Tier GGUF lineup (ISTA-DASLab IQ2XXS–IQ2XS + new Xylolabs GSQ-RCO v3 IQ2S, IQ3XXS, IQ3S + Xylolabs Q3KXL & MXFP4MOE + Unsloth lossless UD-Q8KXL), plus…",
+    "source": "file:README.md@sha256:c7c6626bebfb71215f9ab7a6b933d0c8724e0b57de124d4ffdba7d0cbc6e8b8d"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

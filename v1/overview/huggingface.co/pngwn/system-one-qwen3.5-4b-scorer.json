@@ -4,7 +4,7 @@
   "revision": "e6464dce15f013c2ef641593a85cc6afcdaea928",
   "manifest": "blake3:f72b9a48c58d9067d68689c7eedf41814bdb6060bc9957c36a3c0e0a624f72d2",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/pngwn/system-one-qwen3.5-4b-scorer",
     "readme": "file:README.md@sha256:d2dc4df0e793048004e061aadfc5ec9c786ba2a458527f05a306b23c67b63785"
@@ -45,31 +45,31 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 22,
+      "value": 23,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1416,
+      "value": 1464,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 1
+        "Quantized": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 1
+        "quantized": 1
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 13,
+      "count": 12,
       "top": [
         "hotchpotch/S1MB-leaderboard",
         "pngwn/open-jev",

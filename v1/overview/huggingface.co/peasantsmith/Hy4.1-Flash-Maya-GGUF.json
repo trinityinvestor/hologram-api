@@ -1,19 +1,60 @@
 {
   "format": "hologram.overview/v1",
   "name": "peasantsmith/Hy4.1-Flash-Maya-GGUF",
-  "revision": "0c76cf2bd643eb5106d80df41575f5f74373b809",
-  "manifest": "blake3:fadc2a9ced1e65b53f775b1c08e7bb2e56d64ff94507bfe95154a3318dda56cd",
+  "revision": "df77c58b2862a40437eb44c5d172c92ec2051ce7",
+  "manifest": "blake3:f322f5d41997e224b058dc5ab4c5ba991e7d9b0993967b934b935c9d9ae8dca9",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/peasantsmith/Hy4.1-Flash-Maya-GGUF",
-    "readme": "file:README.md@sha256:51d01b8cd0d772e802ad7bd5590a2d38d71f0bd17a41add39ff9f7bb8daa872d"
+    "readme": "file:README.md@sha256:3effa51d604fdb8e391cc1d25031805f77f5b8bcd83c5a4a17a3249b39f10829"
   },
   "summary": {
     "value": "Each size shares the same n-gram lookup table (Engram/, stays on SSD during inference) and optional vision projector (vision/, loaded on demand when images are sent).",
-    "source": "file:README.md@sha256:51d01b8cd0d772e802ad7bd5590a2d38d71f0bd17a41add39ff9f7bb8daa872d"
+    "source": "file:README.md@sha256:3effa51d604fdb8e391cc1d25031805f77f5b8bcd83c5a4a17a3249b39f10829"
   },
   "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 218938353741,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Hy V4 Flash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "hy_v4_flash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
     "license": {
       "value": {
         "id": "other",
@@ -35,15 +76,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 28,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4297,
+      "value": 67906,
       "source": "api:downloadsAllTime"
     }
   }

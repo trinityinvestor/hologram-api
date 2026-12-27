@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "peasantsmith/DeepSeek-V4.1-Flash-1214-Maya-GGUF",
-  "revision": "a868d1ecdeaa7d88e41385741642980992134234",
-  "manifest": "blake3:6e7d3814221b6676771a5f3d6ffb5e17124283c8e4246fbe322a3a1fc80f4eb9",
+  "revision": "9c35df6fe2d02c946914c0c44be24a0548e72c04",
+  "manifest": "blake3:c9039cf858e5fdc1746e3233f77b99ef2e341d11564275161b98749096fc5d13",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/peasantsmith/DeepSeek-V4.1-Flash-1214-Maya-GGUF",
-    "readme": "file:README.md@sha256:56298071cfee6660c22c8258aa4966c82bc97952b8b7d04397beb605abe0719a"
+    "readme": "file:README.md@sha256:b46e85230d986fa6febeedab2b1eebdaa7738868b5b10ce4cf551acc9667b334"
   },
   "summary": {
     "value": "GGUF quantizations of deepseek-ai/DeepSeek-V4.1-Flash-1214, made for Project Maya from DeepSeek's own release. Every expert is kept.",
-    "source": "file:README.md@sha256:56298071cfee6660c22c8258aa4966c82bc97952b8b7d04397beb605abe0719a"
+    "source": "file:README.md@sha256:b46e85230d986fa6febeedab2b1eebdaa7738868b5b10ce4cf551acc9667b334"
   },
   "glance": {
     "task": {
@@ -73,23 +73,37 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 103,
+      "value": 165,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 228044,
+      "value": 455640,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
       "count": 1,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "dev72372672/which-gguf-quant-fits-my-gpu"
       ]
     },
     "source": "api:spaces"

@@ -1,0 +1,67 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Comfy-Org/Lumina-Image-2",
+  "revision": "5b072540ef86570fecb8249c505f23d5bdeb88cd",
+  "manifest": "blake3:4234afaf063b7adfbf74418a0a173364226c553b93b504ffd36214e67bdeff4c",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Comfy-Org/Lumina-Image-2",
+    "readme": "file:README.md@sha256:ba15a2f2624ab81a11d960abafba65d6c3b1296bf44c0a3a2ff178272bfd9a02"
+  },
+  "summary": {
+    "value": "Lumina-Image-2 is a model by Comfy-Org, released Feb 2025, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "library": {
+      "value": "diffusion-single-file",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Alpha-VLLM/Lumina-Image-2.0"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-02-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-08-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 108,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3319130,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 27,
+      "top": [
+        "RioShiina/ImageGen",
+        "Kanameishi/ImageGen",
+        "ItNero/ImageGen-32"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

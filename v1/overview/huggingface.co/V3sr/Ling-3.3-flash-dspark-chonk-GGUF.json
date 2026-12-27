@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "V3sr/Ling-3.3-flash-dspark-chonk-GGUF",
-  "revision": "1bc644c7ff3626e38b298602561016ce16656721",
-  "manifest": "blake3:38ef98edf207d7f1fce0181ccd3c119de49850c4b921fa0c4119be01dc2d7eb1",
+  "revision": "6c9c4f97d8e694b4e2470ede1541695f27a9a2b3",
+  "manifest": "blake3:5c7e1d27ba5d3eade29b2ca5babc59e9e01c7945ad9c85a5e79401ead53fa388",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/V3sr/Ling-3.3-flash-dspark-chonk-GGUF",
-    "readme": "file:README.md@sha256:5f2653178239977b3f2429103b2bd0bc3932fa0e76271354700136343a157260"
+    "readme": "file:README.md@sha256:151370b4e596d61824913159e462111dac1895428b8d432382d773d896b03b27"
   },
   "summary": {
-    "value": "This 3-layer DSpark drafter is for inclusionAI/Ling-3.3-flash. Pair it with V3sr/Ling-3.3-flash-chonk-GGUF.",
-    "source": "file:README.md@sha256:5f2653178239977b3f2429103b2bd0bc3932fa0e76271354700136343a157260"
+    "value": "Re-packed from the upstream fixed checkpoint 75169994ab63 (draftmodel.safetensors SHA-256 2381082eb6eac438..., replacing the corrupted Dec 25 initial upload) with dflash.expertgroupcount=8 and dflash.expertgroupusedcount=4 preserved and Gate-5 verified.",
+    "source": "file:README.md@sha256:151370b4e596d61824913159e462111dac1895428b8d432382d773d896b03b27"
   },
   "glance": {
     "task": {
@@ -67,7 +67,7 @@
       "value": {
         "relation": "Quantized from",
         "models": [
-          "inclusionAI/Ling-3.3-flash"
+          "inclusionAI/Ling-3.3-flash-dspark"
         ]
       },
       "source": "api:baseModels"
@@ -85,7 +85,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 515,
       "source": "api:downloadsAllTime"
     }
   }

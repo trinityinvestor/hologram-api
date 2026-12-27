@@ -4,7 +4,7 @@
   "revision": "ba32f8c19c8738e2c57c71798c601d477a7bf844",
   "manifest": "blake3:7d469563c5d8d8cdb70e6d807872cc39f559de1331e8d69cf385b5ab4f0f01db",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/zai-org/GLM-5.3",
     "readme": "file:README.md@sha256:ed1c0a4563c437a32f8953d637a1db9bd831de1b24bd3062a5ace9e04340b1cf",
@@ -90,11 +90,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2640,
+      "value": 2673,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5214189,
+      "value": 5414955,
       "source": "api:downloadsAllTime"
     }
   },
@@ -192,6 +192,33 @@
         "date": "2026-08-31",
         "verified": false,
         "source": "https://huggingface.co/zai-org/GLM-5.3"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall",
+        "value": 39.1,
+        "date": "2026-12-21T08:08:53.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_memory",
+        "value": 45.3,
+        "date": "2026-12-21T08:08:53.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_web",
+        "value": 9.3,
+        "date": "2026-12-21T08:08:53.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
       },
       {
         "dataset": "mercor/coworker-bench",
@@ -522,17 +549,17 @@
           "task": "conversational"
         },
         {
-          "provider": "nebius",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
           "provider": "parasail",
           "status": "live",
           "task": "conversational"
         },
         {
           "provider": "reka",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "together",
           "status": "live",
           "task": "conversational"
         }
@@ -554,11 +581,11 @@
   },
   "spaces": {
     "value": {
-      "count": 76,
+      "count": 79,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "embedl/hfviewer",
-        "FineEnvs/RL-Explorer"
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "quaedra/best-local-llm-for-your-gpu"
       ]
     },
     "source": "api:spaces"

@@ -4,12 +4,12 @@
   "revision": "3e9bdbea3a443b6d4166ce3b3dddf78ded15e034",
   "manifest": "blake3:a0c6697a616708beb015c1eebf0f4c93761a08117a33a2a167aa80ba81e87425",
   "addressed": true,
-  "generated": "2026-11-27",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF"
   },
   "summary": {
-    "value": "Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF is a 34.7B Qwen35moe model for vision language by LuffyTheFox, released Nov 2026, under Apache 2.0.",
+    "value": "Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF is a 35.5B Qwen35moe model for vision language by LuffyTheFox, released Dec 2026, under Apache 2.0.",
     "source": "derived:template"
   },
   "glance": {
@@ -31,7 +31,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 34660610688,
+      "value": 35505251456,
       "source": "api:gguf.total"
     },
     "architecture": {
@@ -49,6 +49,10 @@
     "format": {
       "value": "GGUF",
       "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "hermes",
+      "source": "api:library_name"
     },
     "license": {
       "value": {
@@ -69,27 +73,27 @@
     },
     "base": {
       "value": {
-        "relation": "Quantized from",
+        "relation": "Adapter for",
         "models": [
-          "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"
+          "Qwen/Qwen3.6-35B-A3B"
         ]
       },
       "source": "api:baseModels"
     },
     "released": {
-      "value": "2026-11-18",
+      "value": "2026-12-27",
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-27",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 11,
+      "value": 1,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 32986,
+      "value": 0,
       "source": "api:downloadsAllTime"
     }
   },
@@ -104,11 +108,5 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
-  },
-  "datasets": {
-    "value": [
-      "NousResearch/hermes-function-calling-v1"
-    ],
-    "source": "api:cardData.datasets"
   }
 }

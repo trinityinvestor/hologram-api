@@ -1,0 +1,107 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "burningfeet/backup-2026-09-12-ERRONEOUS-Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF",
+  "revision": "5e952a327c9d869c12d2b6a28ff4b2a1a5a76d7a",
+  "manifest": "blake3:5be5c2660d1509ef808b3ee073646fad6e45f13c1930bab36084e52fa93c17b0",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/burningfeet/backup-2026-09-12-ERRONEOUS-Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-GGUF",
+    "readme": "file:README.md@sha256:57c7b3c4ac34b17c505e09bf17494d15aae901856ce2c4e02d69aa0bfcc05a41"
+  },
+  "summary": {
+    "value": "I transferred data from finetune on Hermes dataset (around 2k blocks from two FFN expert tensors) to HauhauCS uncensored base.",
+    "source": "file:README.md@sha256:57c7b3c4ac34b17c505e09bf17494d15aae901856ce2c4e02d69aa0bfcc05a41"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 34660610688,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen35moe",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "hermes",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-09-12",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-09-13",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 9854,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "NousResearch/hermes-function-calling-v1"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

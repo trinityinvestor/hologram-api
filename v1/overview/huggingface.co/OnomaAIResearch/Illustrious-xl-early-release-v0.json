@@ -1,0 +1,131 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OnomaAIResearch/Illustrious-xl-early-release-v0",
+  "revision": "dca0dac303e6dc4b0c31d8001bc685b89b5d0204",
+  "manifest": "blake3:f9bdef4f20fd9faf208e758329619a8c00bdb860473b8aa8fd7458374fc87917",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OnomaAIResearch/Illustrious-xl-early-release-v0",
+    "readme": "file:README.md@sha256:0205e7c1d93c5c4fd6a2045ebf9ae3cd333684074385130d5b9e5aef3e051b45"
+  },
+  "summary": {
+    "value": "It’s been a while since we released Illustrious XL v0.1, and we know many of you have been eagerly waiting for updates. We also recognize that many are disappointed with the closed-source nature of Illustrious XL v1.0, and we want to address this directly.",
+    "source": "file:README.md@sha256:0205e7c1d93c5c4fd6a2045ebf9ae3cd333684074385130d5b9e5aef3e051b45"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2567463684,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "KBlueLeaf/kohaku-xl-beta5"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2024-09-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-02-13",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 452,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2634027,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 786,
+        "Merged": 271,
+        "Quantized": 4,
+        "Fine tuned": 2043
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 786,
+        "merge": 271,
+        "quantized": 4,
+        "finetune": 2043
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2409.19946",
+        "title": "Illustrious: an Open Advanced Illustration Model",
+        "first_author": "Sang Hyun Park",
+        "authors": 8,
+        "year": "2024"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 26,
+      "top": [
+        "openfree/Korean-Leaderboard-backup1",
+        "KBlueLeaf/TIPO-DEMO",
+        "AngelBottomless/Illustrious-XL-v0.1-demo"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

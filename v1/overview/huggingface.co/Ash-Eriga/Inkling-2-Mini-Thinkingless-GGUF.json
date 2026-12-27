@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF",
+  "revision": "aa4c6548d0b6da0ad8a0d250276aebd72308116c",
+  "manifest": "blake3:ccc369b5b5415c7d5eedd61889b1657587482644aa241d218e5981a0f68925aa",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF",
+    "readme": "file:README.md@sha256:91de16b10bf6f0fee12c36ad1de51a507730850512eaad6aae6ac9c43cce01f6"
+  },
+  "summary": {
+    "value": "Quantized GGUF exports of Ash-Eriga/Inkling-2-Mini-Thinkingless (the merged, zero-training Weight-Space Programming variant of thinkingmachines/Inkling-2-Mini).",
+    "source": "file:README.md@sha256:91de16b10bf6f0fee12c36ad1de51a507730850512eaad6aae6ac9c43cce01f6"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26070385152,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Ash-Eriga/Inkling-2-Mini-Thinkingless"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

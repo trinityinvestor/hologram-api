@@ -1,0 +1,68 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "jstarks/Qwen4-35B-A3B-Strata-Compact-WSP",
+  "revision": "96baae07a0da6d570462bcce15d0c2319f0a5386",
+  "manifest": "blake3:79c376c43c9a75bc10cd1c1e330654865471b07fb7dfd520620b16e4bb4400a2",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP",
+    "readme": "file:README.md@sha256:cff6323e4f539c28dd2fb8cc5f5311b393ecef81d84dce1c212b08191b007ac4"
+  },
+  "summary": {
+    "value": "Matched Baseline Slices (effort=high, mtp=on, temp=0.0): ifeval (30)=66.67%, ifbench (30)=63.33%, musrobj (20)=45.00%, bfclweak5 (20)=35.00%, gsm8k (20)=95.00%, aime25 (15)=46.67%.",
+    "source": "file:README.md@sha256:cff6323e4f539c28dd2fb8cc5f5311b393ecef81d84dce1c212b08191b007ac4"
+  },
+  "glance": {
+    "parameters": {
+      "value": 81920,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Controlvector",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "controlvector",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "strata-engine/Qwen4-35B-A3B-Strata"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

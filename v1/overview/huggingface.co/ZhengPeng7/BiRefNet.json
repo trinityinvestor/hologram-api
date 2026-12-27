@@ -4,7 +4,7 @@
   "revision": "ee8863f3d5a45cee9a24359528309b5b8b8ced06",
   "manifest": "blake3:4e2f8435c7503094abd0fc853293a68e99568c94dcb530b55848a01b9e6ee882",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/ZhengPeng7/BiRefNet",
     "readme": "file:README.md@sha256:ceac4a1bb69b807eac5510bff80ff5599f606ef7458bee3b54b68d866e868532",
@@ -65,25 +65,25 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 697,
+      "value": 702,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 22207355,
+      "value": 22415726,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 15,
+        "Quantized": 17,
         "Fine tuned": 10
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 15,
+        "quantized": 17,
         "finetune": 10
       },
       "source": "api:childrenModelCount"
@@ -111,9 +111,9 @@
     "value": {
       "count": 100,
       "top": [
-        "weikaih/BLIP-3D",
         "microsoft/TRELLIS.2",
-        "TencentARC/Pixal3D"
+        "linoyts/gnm-face-expression-editor",
+        "weikaih/BLIP-3D"
       ]
     },
     "source": "api:spaces"

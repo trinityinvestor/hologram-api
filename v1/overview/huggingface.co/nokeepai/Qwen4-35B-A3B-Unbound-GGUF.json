@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-  "revision": "79bb72667c8003422afb3da0b9c465a890a9ad2a",
-  "manifest": "blake3:34ea9b8eb43d4147ba4fd54ac38c3c856c530dbcba08723cdbb3fbabc2a1a5c7",
+  "revision": "3da7f9fd95397400b7971529408fd4bfa794a2a6",
+  "manifest": "blake3:6a14e8b1f78bd392e9fd4c18c582ea81b9da071b9f5271467e8df4b7bbf3de88",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-    "readme": "file:README.md@sha256:4da5de2d0cf387a0456f22d591431472e6973e6f387b636989175b10b6636d39"
+    "readme": "file:README.md@sha256:dfa6ea7e8115a49527429c588a8fad02c3985cf555777f627e6619034513f71e"
   },
   "summary": {
     "value": "20 verified GGUF quants (Q80 to IQ2M, 13 Base + 7 -Paired fused gate/up) calibrated with a fresh v2.0 importance matrix (2,528 tensors), plus MTP, vision mmproj, and 6 swappable PLE engrams.",
-    "source": "file:README.md@sha256:4da5de2d0cf387a0456f22d591431472e6973e6f387b636989175b10b6636d39"
+    "source": "file:README.md@sha256:dfa6ea7e8115a49527429c588a8fad02c3985cf555777f627e6619034513f71e"
   },
   "glance": {
     "task": {
@@ -82,15 +82,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-22",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 867,
+      "value": 893,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3065883,
+      "value": 3775066,
       "source": "api:downloadsAllTime"
     }
   },

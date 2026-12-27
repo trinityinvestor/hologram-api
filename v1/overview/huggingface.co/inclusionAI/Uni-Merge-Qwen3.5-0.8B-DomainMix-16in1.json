@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
-  "revision": "84cb468ffbc4b56b883f104847d26b6cfde0b67f",
-  "manifest": "blake3:01ca535e1732ecbba3aec15ad8ab6ce1e3c1d7764eca621af1b1fecc43117fdb",
+  "revision": "39ec1d56a5377609abde0db15f8dc1ab7292fd6a",
+  "manifest": "blake3:91fcf14a820338178244902d8c8751e073d84c4a444aea16e7040577dcd43ff8",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
-    "readme": "file:README.md@sha256:106fa77c08ae8e36b325a222a5fcc055ef5e863927ae1f61db511a6d40eed0b5",
+    "readme": "file:README.md@sha256:cef9e7a9c690a292d87c1c9a7537e858ec570aeb547d35b4a87945ca377cde74",
     "config": "file:config.json@sha256:b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204"
   },
   "summary": {
     "value": "🌐 Project Page · 🧰 GitHub Toolkit · 📄 Paper (arXiv:2612.38977) · PDF · 🤗 Collection · Base: Qwen3.5-0.8B · 9B · 4B · 2B · 0.8B · General-10in1 · ✉️ Contact",
-    "source": "file:README.md@sha256:106fa77c08ae8e36b325a222a5fcc055ef5e863927ae1f61db511a6d40eed0b5"
+    "source": "file:README.md@sha256:cef9e7a9c690a292d87c1c9a7537e858ec570aeb547d35b4a87945ca377cde74"
   },
   "glance": {
     "task": {
@@ -53,7 +53,7 @@
       "source": "api:safetensors.parameters"
     },
     "format": {
-      "value": "Safetensors",
+      "value": "GGUF",
       "source": "api:safetensors|gguf"
     },
     "library": {
@@ -102,15 +102,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 16,
+      "value": 54,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 439,
       "source": "api:downloadsAllTime"
     }
   },
@@ -151,13 +151,13 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 7
       },
       "source": "api:childrenModelCount"
     }

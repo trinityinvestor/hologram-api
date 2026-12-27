@@ -1,0 +1,156 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Baekpica/Ling-3.3-flash-VQ-GGUF",
+  "revision": "db7ec3b7248d325c1215797b4cf2e5198d63a070",
+  "manifest": "blake3:d4affcf8b5afbde6e56ebe6737c1166beb2e019e19b98531c69284396c59c14f",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Baekpica/Ling-3.3-flash-VQ-GGUF",
+    "readme": "file:README.md@sha256:8ffdab6bb71bb9a401cdddd092fcf13f5af3f782780c04d0b4db67299d062340",
+    "config": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11"
+  },
+  "summary": {
+    "value": "inclusionAI's 560B-A25B Ling-3.3-flash — text, image and video input, a native 1,048,576-token context, and its DSpark drafter — sized for one 128 GB DGX Spark.",
+    "source": "file:README.md@sha256:8ffdab6bb71bb9a401cdddd092fcf13f5af3f782780c04d0b4db67299d062340"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 15761574464,
+      "source": "api:gguf.total"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Bailing MoE V3 VL",
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#model_type"
+    },
+    "architecture_id": {
+      "value": "bailing_moe_v3_vl",
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#max_position_embeddings"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "ko"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Ling-3.3-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 72,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 157184,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#max_position_embeddings"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 20000000,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "fp8",
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "qwen3_moe_vit",
+      "source": "file:config.json@sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11#vision_config"
+    }
+  }
+}

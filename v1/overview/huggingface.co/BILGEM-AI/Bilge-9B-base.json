@@ -3,7 +3,7 @@
   "name": "BILGEM-AI/Bilge-9B-base",
   "revision": "e7579703dd60b6ad3b97630560cc4840f7ba755b",
   "addressed": false,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/BILGEM-AI/Bilge-9B-base",
     "readme": "file:README.md@sha256:8574634bfb2e00b8e6e914113da070af33615af97715b82f7441abaf682d7322"
@@ -76,28 +76,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 816,
+      "value": 826,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11609,
+      "value": 12111,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 32,
+        "Adapter": 33,
         "Quantized": 75,
-        "Fine tuned": 46
+        "Fine tuned": 48
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 32,
+        "adapter": 33,
         "quantized": 75,
-        "finetune": 46
+        "finetune": 48
       },
       "source": "api:childrenModelCount"
     }
@@ -116,9 +116,9 @@
     "value": {
       "count": 12,
       "top": [
+        "ipekbayrak/bilge-eval-explorer",
         "merterbak/Kivilcim-Bilge-9B-Instruct-TR",
-        "tamerkanak/sadece-tamamlar-sohbet-etmez",
-        "OzanMhrc/turkish-tokenizer-tax"
+        "tamerkanak/sadece-tamamlar-sohbet-etmez"
       ]
     },
     "source": "api:spaces"

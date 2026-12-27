@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Enderfga/PixRenderer",
+  "revision": "92099874e25272a07c62406d8531c301e4859f21",
+  "manifest": "blake3:823cf2346ceeebee7c12f20109d0d8b6e39f0397d61bc7dc02c25b8fa7c3a040",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Enderfga/PixRenderer",
+    "readme": "file:README.md@sha256:f4f81ee4d1bacbf88cbd1e6e899db068886c125fd8d1946e68d57e5188aabc0a",
+    "config": "file:config.json@sha256:cc96fbdac21cebbbff27236d74a41d290938379d080dc06c05ef9b3c4c0866eb"
+  },
+  "summary": {
+    "value": "One block figure leads eight characters, and each keeps its own build:",
+    "source": "file:README.md@sha256:f4f81ee4d1bacbf88cbd1e6e899db068886c125fd8d1946e68d57e5188aabc0a"
+  },
+  "glance": {
+    "task": {
+      "value": "video-to-video",
+      "source": "api:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Wan-AI/Wan2.2-TI2V-5B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 183,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.41443",
+        "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+        "first_author": "Guian Fang",
+        "authors": 10,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Enderfga/PixRenderer"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

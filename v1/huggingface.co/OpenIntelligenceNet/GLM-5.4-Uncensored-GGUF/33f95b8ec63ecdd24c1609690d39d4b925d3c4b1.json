@@ -1,0 +1,694 @@
+{
+ "name": "OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "33f95b8ec63ecdd24c1609690d39d4b925d3c4b1",
+ "manifest": "blake3:02ec6f1bbcf8d4a3534c73f62f4266258fb2bf9ab5163a67548fca99a68fc080",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 9670,
+   "hub_etag": "gitsha1:819ba1e4b6c4a1f729e3bdaf67be257876bba38a",
+   "address": "sha256:fb2029f2c452080edb3bd08351959c9321b633ed1a4082070bf524daa80b23ca",
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/.gitattributes"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00001-of-00038.gguf",
+   "size": 4387492544,
+   "address": "sha256:a0c8e290629314bb912efe065cdaf4b1ec975c44ef3fcf572abcf3ccb43ca682",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00001-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00002-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:c7fa582b0b0a8379db765fdbdd70e328a4c49d86b47db14a6c7645ee742a83d0",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00002-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00003-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:b98df27e4f2bb74b951c783e0e0aac7b18fbee11e3b953bbdd291bf3a76e5fcc",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00003-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00004-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:4272d8483c0ab07ae9aac489bd2bfb31627c8dc7acf6307c17f29ee04c63e41d",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00004-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00005-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:379e8d1e511e903a34212f3c758fb41a1196acdfc1e442994c8fe111e314e4f2",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00005-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00006-of-00038.gguf",
+   "size": 4619041280,
+   "address": "sha256:e1c566da65c98eab1916579c8cdfa666f2fba86380546aaa9caa6b966e55dedf",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00006-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00007-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:9298e44bc2383d204f24bcf81b00be50e5e36aabf59993cd4a5d6337ced8029a",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00007-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00008-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:edb748f29991cd9eb9a88aceb257c8a272c6b08e0af8f1a9328ee1032ca4c3fa",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00008-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00009-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:65935528fb2f561fdd964b904e4e23d8a206af80e9c8938dab76a8c25140e96a",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00009-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00010-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:fb2ed9a773b4629c895087454bad74c673a2ad746a819e58de1abb35bcddc199",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00010-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00011-of-00038.gguf",
+   "size": 4442837376,
+   "address": "sha256:b5e7436ea4c56e7c61eb741ce54fa68f1f413dc6a05f19783578b0c7ed15bb03",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00011-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00012-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:15ee790ab171139dfc78cf3c4c38a6dab0528a8be4accc92a91909ae666a95fb",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00012-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00013-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:2d14a6b7a12c21242cc3c6ca4e8eb685e6be988a8525a74aa8c74a7e8994ba18",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00013-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00014-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:413a0485182c11e57ff829b7e68eeaaa14b9bd707394c772d7511d5f30c798ea",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00014-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00015-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:9e9bb99e80bf5ca8ba3a707cd260e626a122c956303069bd1c02de213a973d5a",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00015-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00016-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:b92a288e75255233c8c16fd555d00e225187896e63a643f17e349783d08091ad",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00016-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00017-of-00038.gguf",
+   "size": 4442837376,
+   "address": "sha256:ed44f59ebd380dedd3f378b8f9669d504f2439253a439e05ee51ef05ddaca5cf",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00017-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00018-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:589af9a416343e1f6de1c87df30a8da5599a9de948429e97be013b80f74d77be",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00018-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00019-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:18f16e26d19bf17e826ce8fb2091200142e30e847f055243e9f9488b96948613",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00019-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00020-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:6c6abe57b32589704d60753d91c70922c75d06b09017b89e99cee5426298deaf",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00020-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00021-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:4800487519a63aac71afe6ed4d4a519e6195f62ec3d392c7b383814ad29f90bb",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00021-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00022-of-00038.gguf",
+   "size": 4442837376,
+   "address": "sha256:8490c1f2f4cd4c4db01e3a3f55815b0bcce7673974ae4a9bd7a53e8223c4f549",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00022-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00023-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:8d1b5c8826d931302b4d757e2da076862b109998ec8475958d07298219a378fb",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00023-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00024-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:7a82e2ae662792d73998dceccd829a244800fd5e0deb9a475e22c6194e7b29b4",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00024-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00025-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:29e4ddbd6294327d96520546750e10b67dda01a3b43799f0bbf92085c1a329fd",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00025-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00026-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:cd52583a9f46fd32fd34f0c3c5f941d4d57b686500621b85d43360f6960b5f7e",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00026-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00027-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:99d438919c08d6d3eccead503d9d96205c71db1b4cf03207fa8a1070a1917a2f",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00027-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00028-of-00038.gguf",
+   "size": 4449523392,
+   "address": "sha256:60b2bf9160c1df6272f03b132e87bcc20f724f3fafe97ae540736774471d0adb",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00028-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00029-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:02e0c39b4a3170e2617f1ff1c5367792e5211a3dfc3157126a72fd68727c3771",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00029-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00030-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:2f2c05732807f76685fdfe5760179553e2e7ffb11b756d125f19a89ca756c6f2",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00030-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00031-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:70cab0ea5f317b4a41edd536d24b309cffc26723374906915f3d87d5028abbc0",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00031-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00032-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:703ab482f2f1bcfa0c77dbd905d1251f76da6ee11b2689d8ad27f6c0702a92ef",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00032-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00033-of-00038.gguf",
+   "size": 4442837376,
+   "address": "sha256:772171daf70fe6df1e3ec1acbe63d50efd97740e64c5e3c51bdd15c84275aafa",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00033-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00034-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:3310fc1178c41c27ec48b53b44e06f962221259c1c950657f0361ccbc3acc6aa",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00034-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00035-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:31f5d8b9a8067e0d27105a19c67f7553073068343b5dcc7a8fc6806effe80069",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00035-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00036-of-00038.gguf",
+   "size": 4449523424,
+   "address": "sha256:05b24cb04cde59be232296bb3c67cbff52eb40499c53ab1924a268dbd8507c36",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00036-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00037-of-00038.gguf",
+   "size": 4442837408,
+   "address": "sha256:87ca42b99dc1731e47ebdc6fddd48b81b92dc05a00b952769ecc349d1d61c15a",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00037-of-00038.gguf"
+  },
+  {
+   "path": "IQ1_M/GLM-5.4-Uncensored-IQ1_M-00038-of-00038.gguf",
+   "size": 3738194208,
+   "address": "sha256:7a455de0f410eaefe0e4699558a666d153f849a356907e4c2957a1b5084be340",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/IQ1_M/GLM-5.4-Uncensored-IQ1_M-00038-of-00038.gguf"
+  },
+  {
+   "path": "LICENSE",
+   "size": 4263,
+   "hub_etag": "gitsha1:0954733401527159ce577f46722c74cc18f8cea3",
+   "address": "sha256:7895b3c3c40ec69d86154c5731af41bd8307d94f04f5c5414c68868c7ee9bf91",
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/LICENSE"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00001-of-00057.gguf",
+   "size": 5008544064,
+   "address": "sha256:517e05c7d37ef224ea55cb151eacefa3487cf787ecbcea8a58e4e1776e79e85b",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00001-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00002-of-00057.gguf",
+   "size": 3663964736,
+   "address": "sha256:1cfd745eba4021509ce75a4260b14774382a172a52a1e9a89240d3f87d6a9de1",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00002-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00003-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:b2e6ac38584e7b6b3d17826a27851142a207cfec3ed44c09eccbfc3a1f358db1",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00003-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00004-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:17975e0237f20bd5cc7360051fe0aa9a4737b72d186770b357519328323acb16",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00004-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00005-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:10af9c56bd4c90ef229ff58e26d360e1e64d907950c1d4a816bc3a5adf8f30f3",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00005-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00006-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:002dea3b41fd5ecce25f79f3bc9b4da62b4c8c36f17cc2988677672724b18f02",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00006-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00007-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:e6763ce310afd93bca9bf6c65c9c81e14c78a3078c72a7ceae2e251bd44e1ef2",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00007-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00008-of-00057.gguf",
+   "size": 4952882848,
+   "address": "sha256:231eda63bc0dc3ce17bf1c4c19950642490213e2d67658c6a360a218cc540d89",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00008-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00009-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:b6070d91d85e575b8e33bc1b65a2883bc6acd250ed9623adeac3ea2a3b6ceb61",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00009-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00010-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:cea9b25d190242fac982fbaf4ec179172a848d2b7d00f2b6df8fc7b48a72ad57",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00010-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00011-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:1dcd902fb9cfa034a4872c5ae6b79d8b67f22e7dec289762c72a52d1b6324bc1",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00011-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00012-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:f09191e6efeefdef3a53ce7701f92176a9b0bb83e5c8671e61494062bf943ec3",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00012-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00013-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:148a8c0a13e0d12cc8a70c34d50672925499d05ba51d8401a36ffb10e8ceba1b",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00013-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00014-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:eef394604364a4730ba745bd32e900012e763a6fdbc4ce18f0bf1aef59ff919f",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00014-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00015-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:29fc4373e1e0ea27d9d1a6bae835a40d5af7899a51f58eba86bbaff05cbd5bf4",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00015-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00016-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:8787523569dccabcff75760a7e4d370a5348be55ebb4618bd7064bf977684551",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00016-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00017-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:df39ec3c0b0bf6abfcaba4266e2d896c11ba5adcc20f7ec8ca347327c71b6929",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00017-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00018-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:9311c4247145134f224eecb68b1216b0b9a14ebbdebcd918fd4d92f14e2468eb",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00018-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00019-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:910e7b1af95522976662f97c2fa68ac914fb27d670a2aef051024dc0920cbaf7",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00019-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00020-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:8456bc5b2073a705c814679c34b540ce7767bc09d0d9b538942bbcd3ddbf06f8",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00020-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00021-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:2cfd7b575f3ff582bf0ffa609cce2ecdf0a515f7fc11a2cdc174a540c5c03918",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00021-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00022-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:f7aabe7e6d1e291e7247d87e6e6a7df8b115e8f0fb3a9019f706af6abb17be8f",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00022-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00023-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:74f6dc181aacf17e4598a0b69be14d50425ef0051fee3d0d53c3b91caa622117",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00023-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00024-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:8aa84f4e6b60e8b9cd566eeee1e22cb3ebd4b80768e5e771a43116b9f2765ac2",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00024-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00025-of-00057.gguf",
+   "size": 4662503744,
+   "address": "sha256:9ea8ecd16671fe18903fc124723e676395896c8bc4234d27b405ebd5e868f6c7",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00025-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00026-of-00057.gguf",
+   "size": 4769992960,
+   "address": "sha256:cf88f485b31510ceb2cfa3fb0af3a85d8fe1d2aa017def5dba6018a33dbae16a",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00026-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00027-of-00057.gguf",
+   "size": 4996345504,
+   "address": "sha256:991473c67621ef1c54c7bd23ba33d4126fd0386343e365df54e37757564f8689",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00027-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00028-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:5779136688eafdfa396b9a59be2c149a70f58f510c57a71c809908995bd7ca9a",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00028-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00029-of-00057.gguf",
+   "size": 4769992960,
+   "address": "sha256:aaa6b732b907a94336e776e0be1e6f22b5bd115102a822edea1f7d0079906d3d",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00029-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00030-of-00057.gguf",
+   "size": 4996345504,
+   "address": "sha256:5b4d4400c297b5d36d71b50bf0e66ec7c5188d878f7ebd6411766908f0d19c9a",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00030-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00031-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:2534b6ebed2a7754d8087ed3ff40ba30500556b70541df9a572fb17776c95d3f",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00031-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00032-of-00057.gguf",
+   "size": 4769992960,
+   "address": "sha256:08a87454f02b661f848d0543f6893ce4fdc1fa3bacfa5c0afdc325f40e9fc3af",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00032-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00033-of-00057.gguf",
+   "size": 4989659456,
+   "address": "sha256:114ca9c0043a06ab28750f4f1e9dc143a3f0234ed6d2eac047329dffa0f3853b",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00033-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00034-of-00057.gguf",
+   "size": 4669189792,
+   "address": "sha256:8f6a86032bbacb5f591b4cac330415f5148577145d0e75f99f6a2feb40f5b9ff",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00034-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00035-of-00057.gguf",
+   "size": 4769992960,
+   "address": "sha256:15a6945070378e566abb40976439cfdd10e5c64de190edce978b1b94825be910",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00035-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00036-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:22bbdd7c1dcf6af53700f5783f8a1b99eec729d8bd6fdd12e5c8b41abfaf056f",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00036-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00037-of-00057.gguf",
+   "size": 4669189792,
+   "address": "sha256:6152e92f657af0fcb973ef5d6adeac1092f3f26491a04a2daef3a838f76f7fba",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00037-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00038-of-00057.gguf",
+   "size": 4769992960,
+   "address": "sha256:7659d46c987e0c825e1be45081dde148acde9b808523e18f9b032ebd03b745a6",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00038-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00039-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:0a1a0b2748e438b1609c967a4bf3a08aed5b926959d185e29684afc12525b458",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00039-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00040-of-00057.gguf",
+   "size": 4669189792,
+   "address": "sha256:6fb20dd7ce69d0f111a2394e4f3cf5d632675898e6566f75dac566a0d6423775",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00040-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00041-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:c675db91c2825ac5d6d84e6719d01552bff83597121449eeab54a2d336d03eba",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00041-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00042-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:aa0a6d97a412c1eb47496bbd327177f28b7b6a18ec63312f0c3b2d58f669d0d9",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00042-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00043-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:264ed3cbae9f241c841a7c01996a19b5f0d16fa8fe1b1b789dced0fc49838d51",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00043-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00044-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:b6059fe1338f7ae41c968a4ea09671a734dcae4e061e0b63042879fad8c916d4",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00044-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00045-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:0de0dcadf79d11fe071d11f91144491407adde538789aa02d463325612749c22",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00045-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00046-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:6b49ead035a6d2b4fac2e8b137fce0f223eddc4738658517ef7941a14ddc34ef",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00046-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00047-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:e1d37a731265316c227d8e061673921c566f39737ab896469b48ab7ce7ac631d",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00047-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00048-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:95952bf4a3fb9f3201b51781a6770bc3c9c8da2031b0e9db21fd2dfde1dc8352",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00048-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00049-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:04abbc8e3e396ccb7b71accc63d614768777aabd0ec1662d326e84c3e5d50ca1",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00049-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00050-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:88c93a396f62015ec51ae993d0b4fe38a2af73e0a29b13ce588ec0e81f26aeb3",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00050-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00051-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:1bd99850f81bdc0d139151948ffc9e9080400efa4333549e60af317e94c6388e",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00051-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00052-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:fba4b473c5137930a622670ca56c9da6f0d107bce09b0be02f10299557ffa135",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00052-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00053-of-00057.gguf",
+   "size": 4776678976,
+   "address": "sha256:af4e31d3244f7538c4ba0a91e12099f79e78382fcef680353648f6372a78f31d",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00053-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00054-of-00057.gguf",
+   "size": 4989659488,
+   "address": "sha256:6323d10b4e5ea07432250d7639a928c9b2395f304b4d576555829ee51c792906",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00054-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00055-of-00057.gguf",
+   "size": 4662503776,
+   "address": "sha256:40b9fcca9ac90b8bb9b48066d0b91000fce1a6696d619db86cbc059cdf0870b9",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00055-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00056-of-00057.gguf",
+   "size": 4769992960,
+   "address": "sha256:1ccd5844a5d2956e99345c525ae9157f454d708999cdede413cf5411924e6c83",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00056-of-00057.gguf"
+  },
+  {
+   "path": "Q2_K/GLM-5.4-Uncensored-Q2_K-00057-of-00057.gguf",
+   "size": 3605539072,
+   "address": "sha256:54ae178605688c1af93a0d1ba1780f7d97e6a35df210b0937eeab2a8ea88f05a",
+   "weights": true,
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/Q2_K/GLM-5.4-Uncensored-Q2_K-00057-of-00057.gguf"
+  },
+  {
+   "path": "README.md",
+   "size": 818,
+   "hub_etag": "gitsha1:5a23c0c0c7fc0277b0d9e29cea13ced7f95a5e90",
+   "address": "sha256:4caf576dc87e4d29fb826f415f1cb5b96c3a78982582510fc541db7787eccb7e",
+   "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF/resolve/33f95b8ec63ecdd24c1609690d39d4b925d3c4b1/README.md"
+  }
+ ]
+}

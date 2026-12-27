@@ -4,7 +4,7 @@
   "revision": "2d97c7fa3125be8cd9be881d815518bfcdbe8d71",
   "manifest": "blake3:ce24f1537650a127b6845c678fa43945a6a8a14c8a824e80ad5caaa82cff2565",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
     "readme": "file:README.md@sha256:35909f4304f53e1260cc0655d893b875c805e3e586de85d32243c23a33bfdbb7"
@@ -76,12 +76,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 100,
+      "value": 291,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 965194,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

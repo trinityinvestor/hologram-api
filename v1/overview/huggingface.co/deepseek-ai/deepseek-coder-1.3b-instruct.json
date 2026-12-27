@@ -4,7 +4,7 @@
   "revision": "e063262dac8366fc1f28a4da0ff3c50ea66259ca",
   "manifest": "blake3:20cee2df4cd00e950a539f51f5ea38fce1b6b2d1aa36ce4dbe0a4e9c9be22cb7",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/deepseek-ai/deepseek-coder-1.3b-instruct",
     "readme": "file:README.md@sha256:b1739d38e8fe147611ccacb8f8b27ebedcde1acbe25002fbd67ee79c5dac1a17",
@@ -75,11 +75,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 198,
+      "value": 200,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3812047,
+      "value": 3819972,
       "source": "api:downloadsAllTime"
     }
   },
@@ -120,19 +120,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 62,
+        "Adapter": 63,
         "Merged": 1,
-        "Quantized": 23,
-        "Fine tuned": 89
+        "Quantized": 24,
+        "Fine tuned": 90
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 62,
+        "adapter": 63,
         "merge": 1,
-        "quantized": 23,
-        "finetune": 89
+        "quantized": 24,
+        "finetune": 90
       },
       "source": "api:childrenModelCount"
     }
@@ -151,9 +151,9 @@
     "value": {
       "count": 100,
       "top": [
-        "KBaba7/Quant",
         "FallnAI/Quantize-HF-Models",
-        "openfree/LLM_Quantization"
+        "Speedofmastery/orynxml-backend",
+        "KBaba7/Quant"
       ]
     },
     "source": "api:spaces"

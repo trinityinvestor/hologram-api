@@ -4,7 +4,7 @@
   "revision": "0f8d064e60c59f5667f71f74227ac145b0d3e4b9",
   "manifest": "blake3:6c4d8d7b8e53eb306562c78724bdd2162d56a54162985fa7b229f7bd83049cdf",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/kareemgameel/Swooplet-Omni-2B",
     "readme": "file:README.md@sha256:454833e8bf34fa73d63d1ffe87781a107b159f8e7e171018f487007e77b2ddc3"
@@ -85,12 +85,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 17,
+      "value": 27,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1752,
+      "value": 13588,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "datasets": {

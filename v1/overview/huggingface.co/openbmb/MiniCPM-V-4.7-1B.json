@@ -4,7 +4,7 @@
   "revision": "ad9bf379feb71204c888b22923d63322452407f9",
   "manifest": "blake3:7bfbc419795c388a181ef5763736876c557123f80695c272e27670c1521dbf22",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/openbmb/MiniCPM-V-4.7-1B",
     "readme": "file:README.md@sha256:5a425bddeb4e8d6bb1a226b2f603077872e7fdad8e16fd28babc86a66f9dc437",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 237,
+      "value": 233,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1057700,
+      "value": 1205452,
       "source": "api:downloadsAllTime"
     }
   },
@@ -124,7 +124,7 @@
     "children": {
       "value": {
         "Adapter": 7,
-        "Quantized": 65,
+        "Quantized": 69,
         "Fine tuned": 27
       },
       "source": "api:childrenModelCount"
@@ -132,7 +132,7 @@
     "children_raw": {
       "value": {
         "adapter": 7,
-        "quantized": 65,
+        "quantized": 69,
         "finetune": 27
       },
       "source": "api:childrenModelCount"
@@ -150,11 +150,11 @@
   },
   "spaces": {
     "value": {
-      "count": 6,
+      "count": 7,
       "top": [
         "openbmb/MiniCPM-V-4.7-Demo",
-        "ewin-reg/weekly-analyst",
-        "MUDrFKr/MiniCPM-V-4.7-Demo"
+        "ginigen-ai/edge-ai-news",
+        "ewin-reg/weekly-analyst"
       ]
     },
     "source": "api:spaces"

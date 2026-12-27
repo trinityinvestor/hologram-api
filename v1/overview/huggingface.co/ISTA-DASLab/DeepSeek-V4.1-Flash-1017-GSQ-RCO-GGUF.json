@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
-  "revision": "5c1f0ffd567c6c02d73f3165fb8402ff4bf2829a",
-  "manifest": "blake3:09b13b1cd5dfbcef0826b7441adf0e4704878b5146d8439b7de9aaa765f200bd",
+  "revision": "5e042f7dedce05f1e0acc940ada7a72e4d100ea9",
+  "manifest": "blake3:118179f8ea44803e0982d6dd22eba0d9e9adb55df6693a230e24b695e89c1871",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "readme": "file:README.md@sha256:57e5b56f1519b27ee6d307b4e256eee496f7e90364d74a9481902e6e562e6130"
@@ -65,7 +65,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-22",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
@@ -73,7 +73,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6173261,
+      "value": 6215967,
       "source": "api:downloadsAllTime"
     }
   },
@@ -81,14 +81,14 @@
     "children": {
       "value": {
         "Quantized": 34,
-        "Fine tuned": 4
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 34,
-        "finetune": 4
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
@@ -114,11 +114,11 @@
   },
   "spaces": {
     "value": {
-      "count": 7,
+      "count": 6,
       "top": [
-        "VIDraft/AI-Model-Market",
         "ginigen-ai/edge-ai-news",
-        "naklitechie/diskformer-chat"
+        "naklitechie/diskformer-chat",
+        "Jhoni08/vram-and-gpu-cost-calculator"
       ]
     },
     "source": "api:spaces"

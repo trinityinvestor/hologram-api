@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "FermionResearch/Neutrino-2",
-  "revision": "0a587556e5ed6d59e482aa1f9718447ff9deb47f",
-  "manifest": "blake3:e04fccd24f747e11043757f1159020cbfc28f0b03703b36c5564835aad5c986b",
+  "revision": "1c3d929300a9c4629a469b33ca6c247f81939990",
+  "manifest": "blake3:6aaa09a4c60170845b484614a59b8a65d30a2a7724e6be6c5f2f7abf0d11c89e",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/FermionResearch/Neutrino-2",
-    "readme": "file:README.md@sha256:830a98e968626f07698ed3505a1803f8061dad871782de5ace7438070dfefc60",
+    "readme": "file:README.md@sha256:f9ebe8ed20f262c84e15966c633ab5ae8741ffb982e2b268e2753575a4cb71e3",
     "config": "file:config.json@sha256:8bc6694442fbda6f4e33da961aee5f016512979fdf49b50b85d3cec38770ec49"
   },
   "summary": {
     "value": "Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed 10.87× by Fermion Research to 4.80 GB. It keeps 98.8% of the official release's accuracy across nine benchmarks (86.97% vs 88.01%) and matches or beats it on 4 of 9.",
-    "source": "file:README.md@sha256:830a98e968626f07698ed3505a1803f8061dad871782de5ace7438070dfefc60"
+    "source": "file:README.md@sha256:f9ebe8ed20f262c84e15966c633ab5ae8741ffb982e2b268e2753575a4cb71e3"
   },
   "glance": {
     "task": {
@@ -80,15 +80,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-26",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 462,
+      "value": 571,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5666,
+      "value": 8989,
       "source": "api:downloadsAllTime"
     }
   },
@@ -105,17 +105,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
-        "Quantized": 5,
-        "Fine tuned": 2
+        "Adapter": 2,
+        "Quantized": 7,
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
-        "quantized": 5,
-        "finetune": 2
+        "adapter": 2,
+        "quantized": 7,
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }

@@ -4,7 +4,7 @@
   "revision": "b0984c72285cf9a959cf34a08df753d8e1546b87",
   "manifest": "blake3:30c9506888f4656cca125ec56442f09a972952bac7bfb8370c6d6e96b1071eb5",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/Mia-AiLab/DeepSeek-V4.1-Flash-1214-DERISKED-EXL3-v3-2.9bpw",
     "readme": "file:README.md@sha256:855b3511e50493c0c8211f3597614fcd90b0c23ced33c2cdad1ccfb1a7369743",
@@ -84,15 +84,6 @@
       ],
       "source": "api:cardData.language"
     },
-    "base": {
-      "value": {
-        "relation": "Quantized from",
-        "models": [
-          "Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8"
-        ]
-      },
-      "source": "api:baseModels"
-    },
     "released": {
       "value": "2026-12-14",
       "source": "api:createdAt"
@@ -102,11 +93,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 34,
+      "value": 40,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2695,
+      "value": 4646,
       "source": "api:downloadsAllTime"
     }
   },
@@ -163,14 +154,12 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
         "Merged": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
         "merge": 1
       },
       "source": "api:childrenModelCount"

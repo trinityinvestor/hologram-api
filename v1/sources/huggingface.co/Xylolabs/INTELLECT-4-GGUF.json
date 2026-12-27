@@ -1,16 +1,16 @@
 {
   "name": "Xylolabs/INTELLECT-4-GGUF",
-  "manifest": "blake3:941624b3fea7dc6255120b2f70a4ca406b55e2b6ebd0a09c240ef7a5e8e722f4",
-  "revision": "6e72987b337dd99f5b7297c5fdad63384c191bb7",
-  "checked": "2026-12-26",
+  "manifest": "blake3:b5e48f5460d7b54c24297fd2d75353cc068831d068e92a72793c08bb6d722e71",
+  "revision": "22daae6a492ae772d69626cfd54c6f2dc3810349",
+  "checked": "2026-12-27",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Xylolabs/INTELLECT-4-GGUF",
       "page": "https://huggingface.co/Xylolabs/INTELLECT-4-GGUF",
-      "files": 17,
-      "identical": 17,
+      "files": 18,
+      "identical": 18,
       "weights": 8,
       "weights_identical": 8
     },
@@ -20,16 +20,17 @@
       "repo": "Xylolabs/INTELLECT-4-GGUF",
       "page": "https://modelscope.cn/models/Xylolabs/INTELLECT-4-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/INTELLECT-4-GGUF/resolve/master/",
-      "files": 17,
+      "files": 18,
       "identical": 12,
       "weights": 8,
-      "weights_identical": 8,
+      "weights_identical": 7,
       "missing": [
         ".gitattributes",
+        "INTELLECT-4-Q8_0-00001-of-00008.gguf",
         "MANIFEST",
+        "NOTICE",
         "README.md",
-        "accuracy-mean-kl-dark.png",
-        "accuracy-top1-dark.png"
+        "chat_template.jinja"
       ]
     }
   ]

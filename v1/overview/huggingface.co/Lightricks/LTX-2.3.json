@@ -4,7 +4,7 @@
   "revision": "c1521179de480464f366a98a9d9b2acc4cc097b9",
   "manifest": "blake3:e2b461718b389308c87f267fe6f8fcce90a3d4399ffee3840c6b74af8451b3f2",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/Lightricks/LTX-2.3",
     "readme": "file:README.md@sha256:f3ba4889c297d45806276d8cb12756878ce19f2b1dbbd6423397b2deb9636ff6"
@@ -64,11 +64,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2064,
+      "value": 2071,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 15194905,
+      "value": 15917570,
       "source": "api:downloadsAllTime"
     }
   },
@@ -96,18 +96,18 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 133,
+        "Adapter": 135,
         "Merged": 4,
-        "Quantized": 82,
+        "Quantized": 83,
         "Fine tuned": 132
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 133,
+        "adapter": 135,
         "merge": 4,
-        "quantized": 82,
+        "quantized": 83,
         "finetune": 132
       },
       "source": "api:childrenModelCount"
@@ -142,8 +142,8 @@
       "count": 100,
       "top": [
         "Lightricks/LTX-2-3",
-        "fastgpu/vram-and-gpu-cost-calculator",
-        "Lightricks/ltx-2-3-spatial-upscaler"
+        "linoyts/LTX-2-3-First-Last-Frame",
+        "fastgpu/vram-and-gpu-cost-calculator"
       ]
     },
     "source": "api:spaces"

@@ -4,7 +4,7 @@
   "revision": "82b43fd2958797efbbfe613d428de396493a36dc",
   "manifest": "blake3:7e044d9f9133dbe170307f303d65aa85277316106a938783aa6e28744aa745ad",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/Rumiii/Qwen4-35B-A3B-Fable-5-Coder",
     "readme": "file:README.md@sha256:539f8040dd5a85e9a0b56856e82aa095958125860c64f8ff0a74f35b63c81c71",
@@ -101,11 +101,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 20,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 121,
+      "value": 391,
       "source": "api:downloadsAllTime"
     }
   },
@@ -154,12 +154,14 @@
   "family": {
     "children": {
       "value": {
+        "Merged": 2,
         "Quantized": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "merge": 2,
         "quantized": 1
       },
       "source": "api:childrenModelCount"

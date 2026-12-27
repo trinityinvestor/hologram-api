@@ -1,0 +1,73 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "IsValorum/Agent-Venus-35BA3B-VAL-APEX-MiniPlus-V3-GGUF",
+  "revision": "ed447bac2eea5830f5fd16c6211b7a233dbdc94a",
+  "manifest": "blake3:f21230e9d864bab5b847599a60566c2ca88a914df73c00e6076d38e06b7c7d68",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/IsValorum/Agent-Venus-35BA3B-VAL-APEX-MiniPlus-V3-GGUF",
+    "readme": "file:README.md@sha256:2686acbf0054978cff5b7791a36a586d621b318b124d54aa9fe76255efa62c39"
+  },
+  "summary": {
+    "value": "Your model. Your PC.",
+    "source": "file:README.md@sha256:2686acbf0054978cff5b7791a36a586d621b318b124d54aa9fe76255efa62c39"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Agent-Venus-35BA3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2159,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

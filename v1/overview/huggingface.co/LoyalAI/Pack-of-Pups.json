@@ -4,7 +4,7 @@
   "revision": "0fd0bfd5114e9bb85a1423a2908c6eac22ccdc66",
   "manifest": "blake3:6e655cc60e2cd94a59057c139b25203752b2cad42fffab9702076366e3559eef",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/LoyalAI/Pack-of-Pups",
     "readme": "file:README.md@sha256:24db3dbd26961ce0dc502ee59eaf938700f4a09ef03c5034dadefff114a89c90",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 42,
+      "value": 385,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 9,
+      "value": 3596,
       "source": "api:downloadsAllTime"
     }
   },
@@ -131,15 +131,27 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 7,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 7,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "paulccg/which-gguf"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "DevQuasar/PrimeIntellect.INTELLECT-4-GGUF",
-  "revision": "49911480cd8bafb8c148e342293d41fbddaff731",
-  "manifest": "blake3:bb487f7d666647fdaed94e1f62f540b605980b44d11b47e5b3c72f72ab7b5594",
+  "revision": "a6ee8c84059fe55e4d76e8b0f5b609d57e6ece7b",
+  "manifest": "blake3:0c40654d411adf7438a051fa1c1f85dd58c1a7e036a83e80a4f0f52c729f047d",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/DevQuasar/PrimeIntellect.INTELLECT-4-GGUF",
-    "readme": "file:README.md@sha256:d65cf5b1156e675bdb77598ce06b8602a3d2672256b4470e61c79189175fb9c6"
+    "readme": "file:README.md@sha256:19caf7b2c5f4f9593b31efe7bb93b39af4ac4bb124ae95705fb04e40e1d583f4"
   },
   "summary": {
-    "value": "PrimeIntellect.INTELLECT-4-GGUF is a 284B DeepSeek 4 model for text generation by DevQuasar, released Dec 2026.",
-    "source": "derived:template"
+    "value": "The files include INTELLECT-4's chat format, so llama-server works with /v1/chat/completions and separates the thinking from the answer. Set how much the model thinks with \"reasoningeffort\": low, high or max (default).",
+    "source": "file:README.md@sha256:19caf7b2c5f4f9593b31efe7bb93b39af4ac4bb124ae95705fb04e40e1d583f4"
   },
   "glance": {
     "task": {
@@ -64,7 +64,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-26",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {

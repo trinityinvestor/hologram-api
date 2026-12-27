@@ -2,7 +2,7 @@
   "name": "Xylolabs/Tess-4.5-26B-A3B-GGUF",
   "manifest": "blake3:21360a077ef7ba94ca685f36ca26dd7207d232cb0beaa7054e2848de5ebeb01e",
   "revision": "1ed883412a5a79bc5a437c89168f4bfe5714da35",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,13 +21,16 @@
       "page": "https://modelscope.cn/models/Xylolabs/Tess-4.5-26B-A3B-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/Tess-4.5-26B-A3B-GGUF/resolve/master/",
       "files": 13,
-      "identical": 10,
+      "identical": 7,
       "weights": 6,
       "weights_identical": 6,
       "missing": [
         ".gitattributes",
         "BENCHMARKS.md",
-        "README.md"
+        "README.md",
+        "accuracy-by-size.csv",
+        "mean-kl-by-size-dark.png",
+        "top1-by-size-dark.png"
       ]
     }
   ]

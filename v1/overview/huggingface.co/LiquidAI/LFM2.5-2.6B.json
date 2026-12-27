@@ -4,7 +4,7 @@
   "revision": "b212e75975bbda9676a94d3cb7b2ca25b65fed48",
   "manifest": "blake3:2146e4aaf134bf1f0193d7de2c418e98a79c8597fb638c1f9635c00660188195",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/LiquidAI/LFM2.5-2.6B",
     "readme": "file:README.md@sha256:7f389df3550f80396dd6333a7193a6338dd5c51bf9d8eaf75430e53f351cc4d6",
@@ -105,11 +105,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 813,
+      "value": 815,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 419793,
+      "value": 423904,
       "source": "api:downloadsAllTime"
     }
   },
@@ -159,21 +159,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 31,
+        "Adapter": 33,
         "Merged": 1,
-        "Quantized": 124,
+        "Quantized": 127,
         "drafter": 1,
-        "Fine tuned": 82
+        "Fine tuned": 84
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 31,
+        "adapter": 33,
         "merge": 1,
-        "quantized": 124,
+        "quantized": 127,
         "drafter": 1,
-        "finetune": 82
+        "finetune": 84
       },
       "source": "api:childrenModelCount"
     }
@@ -202,11 +202,11 @@
   },
   "spaces": {
     "value": {
-      "count": 16,
+      "count": 17,
       "top": [
-        "trl-lib/trl-recipes",
         "quaedra/best-local-llm-for-your-gpu",
-        "ginigen-ai/open-router-leaderboard"
+        "trl-lib/trl-recipes",
+        "geocine/MiniMax-H3-Prompt-Enhancer-2.6B"
       ]
     },
     "source": "api:spaces"

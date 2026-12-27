@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "lodestones/Kromoss",
-  "revision": "6aa0ae3503a073dc1b23d506a188972cc3cb8972",
-  "manifest": "blake3:bd20a4ae14215e37f233e6beb5fa3776b67d7dba79c22c12aba93042b1d24cf6",
+  "revision": "af18c55dfbe40471e141ec2558f703c7156a7d4a",
+  "manifest": "blake3:b3bea22be2ecdfd383a705a4d9dcfc690ef2efda2afb083563b29d6c89caaf13",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/lodestones/Kromoss",
-    "readme": "file:README.md@sha256:d66e41e146fc2e140a815368cce648685761bb9edc6d36c611175d60fbccc603"
+    "readme": "file:README.md@sha256:9e6c5900d4f7994094aee9a35f8314e931b950cceb5761a1e8301b78d0fb2125"
   },
   "summary": {
-    "value": "Kromoss is a full fine-tune of MOSS-Image-Base at 1024 px. It uses the same architecture, inference pipeline, text encoder (Qwen3.5-9B) and VAE (FLUX.2 small decoder) as MOSS-Image-SFT, and this repo has the same layout, so it is a drop-in replacement.",
-    "source": "file:README.md@sha256:d66e41e146fc2e140a815368cce648685761bb9edc6d36c611175d60fbccc603"
+    "value": "Kromoss is a full fine-tune of MOSS-Image-Base at 1024 px (v3, update 69800 EMA, trained with GLM captions and MOSS bounding-box layout prompts).",
+    "source": "file:README.md@sha256:9e6c5900d4f7994094aee9a35f8314e931b950cceb5761a1e8301b78d0fb2125"
   },
   "glance": {
     "task": {
@@ -75,15 +75,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-12",
+      "value": "2026-12-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 475,
+      "value": 481,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 126463,
+      "value": 136740,
       "source": "api:downloadsAllTime"
     }
   },
@@ -109,7 +109,7 @@
   },
   "spaces": {
     "value": {
-      "count": 9,
+      "count": 10,
       "top": [
         "Tas112/moss-sft-kromoss",
         "hugging-apps/kromoss",

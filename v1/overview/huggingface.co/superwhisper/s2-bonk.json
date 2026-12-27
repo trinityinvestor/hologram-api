@@ -4,7 +4,7 @@
   "revision": "62d0c326f5dd066f254aadefa56f25a161235da5",
   "manifest": "blake3:88c9a5acb96d8aee4d253b3d141a19ad4491e86ac2a881532c1ea2c2de2a6202",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/superwhisper/s2-bonk",
     "readme": "file:README.md@sha256:0457cfe928525ff920b4096e0ff9632af676aa262ceab1f759eb8efaaeeb741e"
@@ -48,19 +48,33 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 12,
+      "value": 17,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6,
+      "value": 27,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
       "count": 1,
       "top": [
-        "hugging-apps/s2-bonk"
+        "superwhisper/s2-bonk"
       ]
     },
     "source": "api:spaces"

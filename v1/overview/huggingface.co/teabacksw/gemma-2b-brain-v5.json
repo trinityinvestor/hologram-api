@@ -1,0 +1,143 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "teabacksw/gemma-2b-brain-v5",
+  "revision": "2652a059818bec82df6a66aed128fa413fca67fd",
+  "manifest": "blake3:50a38c5d5554e240a84b57552a544ccf1cc3d74c535b3492ac38d9d4dbf16657",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/teabacksw/gemma-2b-brain-v5",
+    "readme": "file:README.md@sha256:e4e7750eab4acc29b012393924384d1c70675376f248797b8a0673958c13175a",
+    "config": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a"
+  },
+  "summary": {
+    "value": "This llama model was trained 2x faster with Unsloth and Huggingface's TRL library.",
+    "source": "file:README.md@sha256:e4e7750eab4acc29b012393924384d1c70675376f248797b8a0673958c13175a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4112466,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Llama",
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#model_type"
+    },
+    "architecture_id": {
+      "value": "llama",
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#max_position_embeddings"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "llamafactory/tiny-random-Llama-3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 2,
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 16,
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#hidden_size"
+    },
+    "heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 128256,
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#vocab_size"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 500000.0,
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:0af153540a29c62b02658923fb934ab6f9109b823433ae1cd6d51ca25952961a#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

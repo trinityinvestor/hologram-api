@@ -4,7 +4,7 @@
   "revision": "b65dbfd2bd25406babf520e5da5a13a5e94beca2",
   "manifest": "blake3:a007029474a9a149690ffbd94d00543685ac40b7b6b857d4dbc7751c2817b984",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/amazon/chronos-3-base",
     "readme": "file:README.md@sha256:de8df7c7f67eded9e36817a0bffb3a4146f8d29125851f348705c3a7174ff444",
@@ -73,11 +73,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 104,
+      "value": 118,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 18236,
+      "value": 31735,
       "source": "api:downloadsAllTime"
     }
   },
@@ -102,13 +102,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Adapter": 1,
+        "Quantized": 1,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "adapter": 1,
+        "quantized": 1,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
@@ -125,9 +129,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "hugging-apps/chronos-3-forecasting"
+        "hugging-apps/chronos-3-forecasting",
+        "seabbs/chronos-3-nowcast"
       ]
     },
     "source": "api:spaces"

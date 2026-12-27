@@ -1,0 +1,110 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
+  "revision": "d889a8ef40bc02a08db0719920607c095de81541",
+  "manifest": "blake3:8011bc03e59edd843c393311242a3f93ecceaa7d5cac1db5c2ae1886ca1124e8",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
+    "readme": "file:README.md@sha256:6215951ceb56b6d060e7777c4e14bd27dbe0b304b884a72eb57134183876adc7"
+  },
+  "summary": {
+    "value": "Non-uniform GGUF quantizations of a 220B-parameter mixture-of-experts model with image input, produced with GSQ and RCO.",
+    "source": "file:README.md@sha256:6215951ceb56b6d060e7777c4e14bd27dbe0b304b884a72eb57134183876adc7"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 852115240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Hy V4 Next Dfly",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "hy_v4_next_dfly",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "tencent/Hy4.1-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 22,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2604.18556",
+        "title": "GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling",
+        "first_author": "Alireza Dadgarnia",
+        "authors": 6,
+        "year": "2026"
+      },
+      {
+        "id": "2605.00649",
+        "title": "Model Compression with Exact Budget Constraints via Riemannian Manifolds",
+        "first_author": "Michael Helcig",
+        "authors": 2,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

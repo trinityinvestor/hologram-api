@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf",
+  "revision": "686b21ebb639d12a62e9c41587fa8077b1489f82",
+  "manifest": "blake3:0213a383a8198cce802b082c3ecdcfcd8f835bbfe0e3f24bca621b9a8ff49d0d",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf",
+    "readme": "file:README.md@sha256:19e6209963602aac034e57fb8c3f4131889dc13a4bc88647e538431e7242263f"
+  },
+  "summary": {
+    "value": "edama-petit-0.1-31b-a3b 日本語小説特化モデルの Uncensored v2（Bucket-Matched Two-Pass Full-MoE） GGUF バンドルです。層 8..50 の Dense 出力と全 128 ルーテッド MoE Expert の downproj（18 MoE 層 10..49、計 59 GGUF テンソル）に穏健な 2 パス直交化を適用した重みから Q80 と MXFP4MOE をエクスポートしています。",
+    "source": "file:README.md@sha256:19e6209963602aac034e57fb8c3f4131889dc13a4bc88647e538431e7242263f"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 31224242496,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemotron H MoE",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemotron_h_moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "third-intelligence/edama-petit-0.1-31b-a3b"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 3,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3333,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

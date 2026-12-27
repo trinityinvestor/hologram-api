@@ -1,0 +1,72 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Gavin-chen/Qwen3.5-9B-Q3_8-Q2_8-GGUF",
+  "revision": "bf19d857e0f04a791734d004f00eb395b98f1c31",
+  "manifest": "blake3:31aeef010b8998687c6787ae48b5a76df8b484d586e340398c69fe2f50227f57",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Gavin-chen/Qwen3.5-9B-Q3_8-Q2_8-GGUF",
+    "readme": "file:README.md@sha256:6fbbd0cacfa338982d8e5da95bfaa8dfcda68649ed27a6eca8afa947a6e9dfcf"
+  },
+  "summary": {
+    "value": "Pre-quantized showcase GGUF checkpoints of Qwen3.5-9B (requantized from Qwen3.5-9B-Q4KS.gguf with Unsloth's imatrixunsloth.gguffile) using our four-tier zero-bias asymmetric mirror-codebook micro-block quantization family (QK = 256, 2× SoA, 2-byte aligned, default static mixed-precision with zero IQ kernel…",
+    "source": "file:README.md@sha256:6fbbd0cacfa338982d8e5da95bfaa8dfcda68649ed27a6eca8afa947a6e9dfcf"
+  },
+  "glance": {
+    "parameters": {
+      "value": 8953803264,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/Qwen3.5-9B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 678,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

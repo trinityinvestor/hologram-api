@@ -1,18 +1,18 @@
 {
   "name": "Xylolabs/Hy4.1-flash-GGUF",
-  "manifest": "blake3:42dba0eccbe4b496e855ea4d11a29a0d3a9249d6d4510afc9242660ec922cf58",
-  "revision": "4d4d6bb073038ccce8472c93974ab0f1d23e2349",
-  "checked": "2026-12-26",
+  "manifest": "blake3:dcdfae145a3a39808a1322de4a41d206f3ba9c45c31596b4465b20542a0cfdca",
+  "revision": "54cb2723f028071e44abd87e27ff2472528355cd",
+  "checked": "2026-12-27",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Xylolabs/Hy4.1-flash-GGUF",
       "page": "https://huggingface.co/Xylolabs/Hy4.1-flash-GGUF",
-      "files": 31,
-      "identical": 31,
-      "weights": 24,
-      "weights_identical": 24
+      "files": 34,
+      "identical": 34,
+      "weights": 26,
+      "weights_identical": 26
     },
     {
       "kind": "modelscope.cn",
@@ -20,17 +20,17 @@
       "repo": "Xylolabs/Hy4.1-flash-GGUF",
       "page": "https://modelscope.cn/models/Xylolabs/Hy4.1-flash-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/Hy4.1-flash-GGUF/resolve/master/",
-      "files": 31,
-      "identical": 25,
-      "weights": 24,
-      "weights_identical": 22,
+      "files": 34,
+      "identical": 28,
+      "weights": 26,
+      "weights_identical": 25,
       "missing": [
         ".gitattributes",
+        "BENCHMARKS.md",
         "MANIFEST",
         "README.md",
         "accuracy-by-size.csv",
-        "accuracy-mean-kl-dark.png",
-        "accuracy-top1-dark.png"
+        "engram/Hy4.1-flash-engram-Q5_1.gguf_file"
       ]
     }
   ]

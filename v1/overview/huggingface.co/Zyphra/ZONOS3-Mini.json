@@ -4,7 +4,7 @@
   "revision": "8843977b1f3340c2bd8d7082692809ad5189e33c",
   "manifest": "blake3:093ae2b11e50261147d7611252dffc70ec3dfbbee71f978d8b4ff895261ad788",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/Zyphra/ZONOS3-Mini",
     "readme": "file:README.md@sha256:a079fe7c365765ed8f9a7bc15cee7ed77e974db1f0a567e607141360a0710a5f",
@@ -133,11 +133,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 502,
+      "value": 526,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 498477,
+      "value": 641748,
       "source": "api:downloadsAllTime"
     }
   },
@@ -182,15 +182,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 13,
-        "Fine tuned": 9
+        "Quantized": 15,
+        "Fine tuned": 11
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 13,
-        "finetune": 9
+        "quantized": 15,
+        "finetune": 11
       },
       "source": "api:childrenModelCount"
     }
@@ -223,7 +223,7 @@
       "top": [
         "hf-audio/open_tts_leaderboard",
         "Zyphra/ZONOS3-Mini",
-        "EmreAkgul/turkish-tts-arena"
+        "mrfakename/zonos3-mini"
       ]
     },
     "source": "api:spaces"

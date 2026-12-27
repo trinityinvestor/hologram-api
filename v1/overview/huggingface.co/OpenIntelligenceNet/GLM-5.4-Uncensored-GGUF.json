@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF",
+  "revision": "33f95b8ec63ecdd24c1609690d39d4b925d3c4b1",
+  "manifest": "blake3:02ec6f1bbcf8d4a3534c73f62f4266258fb2bf9ab5163a67548fca99a68fc080",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:4caf576dc87e4d29fb826f415f1cb5b96c3a78982582510fc541db7787eccb7e"
+  },
+  "summary": {
+    "value": "GLM-5.4-Uncensored-GGUF is a 743B GLM Loop model by OpenIntelligenceNet, released Dec 2026.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "parameters": {
+      "value": 743377032194,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "GLM Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "glm-loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OpenUncensored/GLM-5.4-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

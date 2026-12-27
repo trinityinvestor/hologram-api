@@ -4,7 +4,7 @@
   "revision": "d51d4c66ed6602a87bb6db31e61f0517e04cac22",
   "manifest": "blake3:3537a1a01fd203d2a93c646c4eb5236733acde7ff43c008f150af551c65e75a6",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/openbmb/MiniCPM5-2B",
     "readme": "file:README.md@sha256:206ece9c7fe7e72a49e6140e39926b29f1811e32930d6980207c01a3e1525df0",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1405,
+      "value": 1377,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3994917,
+      "value": 4422233,
       "source": "api:downloadsAllTime"
     }
   },
@@ -202,21 +202,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 51,
+        "Adapter": 55,
         "Merged": 3,
-        "Quantized": 160,
-        "drafter": 4,
-        "Fine tuned": 95
+        "Quantized": 172,
+        "drafter": 6,
+        "Fine tuned": 104
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 51,
+        "adapter": 55,
         "merge": 3,
-        "quantized": 160,
-        "drafter": 4,
-        "finetune": 95
+        "quantized": 172,
+        "drafter": 6,
+        "finetune": 104
       },
       "source": "api:childrenModelCount"
     }
@@ -267,8 +267,8 @@
     "value": {
       "count": 31,
       "top": [
-        "openbmb/MiniCPM5-2B-Demo",
         "victor/MiniCPM5-2B-WebGPU-Pi",
+        "openbmb/MiniCPM5-2B-Demo",
         "ProCreations/minicpm5-2b-webgpu"
       ]
     },

@@ -1,0 +1,126 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "valendra/sherryomni-1.0",
+  "revision": "80c5e4e53d184d7efbc189d5569d27d502a37d23",
+  "manifest": "blake3:40cda504875848af7531aa470bc72add07abb89f1aaa35c1170965ae7c0c84ed",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/valendra/sherryomni-1.0",
+    "readme": "file:README.md@sha256:14a820735585ad4591ebe17570a2c88e94f192d95c17ef1b92ec11f9d018e15f",
+    "config": "file:config.json@sha256:b446099cba20aeec6b20d0201b0d8573916700943a01068e12ec5ea9090d4c9c"
+  },
+  "summary": {
+    "value": "SherryOmni 1.0 is a multilingual voice assistant built on Qwen4-35B-A3B. It takes speech or text, keeps track of the conversation and can start speaking while it writes the rest of its answer.",
+    "source": "file:README.md@sha256:14a820735585ad4591ebe17570a2c88e94f192d95c17ef1b92ec11f9d018e15f"
+  },
+  "glance": {
+    "task": {
+      "value": "Any to any",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 61354814052,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Sherry Omni",
+      "source": "file:config.json@sha256:b446099cba20aeec6b20d0201b0d8573916700943a01068e12ec5ea9090d4c9c#model_type"
+    },
+    "architecture_id": {
+      "value": "sherry_omni",
+      "source": "file:config.json@sha256:b446099cba20aeec6b20d0201b0d8573916700943a01068e12ec5ea9090d4c9c#model_type"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "es",
+        "en",
+        "pt",
+        "fr",
+        "it",
+        "de"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 86,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2509.17765",
+        "title": "Qwen3-Omni Technical Report",
+        "first_author": "Jin Xu",
+        "authors": 38,
+        "year": "2025"
+      },
+      {
+        "id": "2612.40932",
+        "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
+        "first_author": "José Carlos García Ortega",
+        "authors": 2,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "1871c11f1f0132a62c12be506f7b08cff56868df",
   "manifest": "blake3:f923b4b2f2c2472c23f04d2dc127651534bcc67114097e20f8f15c60e0dc76ee",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/Blackfrost-Research/NemoChonk-Nano-95B-A7B-Preview-Derisked",
     "readme": "file:README.md@sha256:801ad28eaf2819e9e26b1e99ff06117aa25e2d2634d2d7dc15d32405ede5a96b"
@@ -75,24 +75,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 41,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 32,
+      "value": 587,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 8,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 8,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

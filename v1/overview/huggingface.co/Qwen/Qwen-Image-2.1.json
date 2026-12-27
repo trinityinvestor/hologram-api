@@ -4,7 +4,7 @@
   "revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
   "manifest": "blake3:5b05726da53f8842730a8ca0a86362862ddeb9d09e75a3da33d4e753b384ae52",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen-Image-2.1",
     "readme": "file:README.md@sha256:d4aee8d372df2a890b6283e7d1885e3f68b57190c7d3f4b9466a61beffc16016"
@@ -62,11 +62,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 3834,
+      "value": 3913,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 825510,
+      "value": 936701,
       "source": "api:downloadsAllTime"
     }
   },
@@ -96,19 +96,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 216,
-        "Merged": 20,
-        "Quantized": 219,
-        "Fine tuned": 109
+        "Adapter": 219,
+        "Merged": 22,
+        "Quantized": 228,
+        "Fine tuned": 111
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 216,
-        "merge": 20,
-        "quantized": 219,
-        "finetune": 109
+        "adapter": 219,
+        "merge": 22,
+        "quantized": 228,
+        "finetune": 111
       },
       "source": "api:childrenModelCount"
     }
@@ -117,9 +117,9 @@
     "value": {
       "count": 100,
       "top": [
+        "Poij3012/Myspace",
         "hugging-apps/bfs-best-face-swap",
-        "Daankular/qwen-image-2.1-uncensored-aio-loras",
-        "Poij3012/Myspace"
+        "webgpu-kernels/diffusers.js"
       ]
     },
     "source": "api:spaces"

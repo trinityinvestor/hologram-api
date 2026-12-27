@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "qtum/Kimi-K3-GGUF",
+  "revision": "7b51b05f7d9513cd81759d3dbf6af6cabecf451d",
+  "manifest": "blake3:7f34b6ea3405077a5671555126d8bd1c20ceee83fd29775f25b3af975429814e",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/qtum/Kimi-K3-GGUF",
+    "readme": "file:README.md@sha256:1cb884563c85358daa9fbb3acd05bb8cb3e480244ef48fc0f76f14325700aa26"
+  },
+  "summary": {
+    "value": "GGUF quantizations of Kimi K3 (2.8T params / 104B active / 896 experts, top-16), both verified running on a single 8×H100 + 2TB RAM node, with a full same-methodology perplexity comparison.",
+    "source": "file:README.md@sha256:1cb884563c85358daa9fbb3acd05bb8cb3e480244ef48fc0f76f14325700aa26"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2779483135584,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Kimi K3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "kimi-k3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "moonshotai/Kimi-K3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-08-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-08-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 10979,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

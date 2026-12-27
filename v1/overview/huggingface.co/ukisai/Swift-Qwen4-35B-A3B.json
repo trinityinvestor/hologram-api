@@ -4,7 +4,7 @@
   "revision": "1b5a2e9eaf9d57d36a89038e9dfcf17cf603e10f",
   "manifest": "blake3:712250aaa1716a51cd574d5cf5f3d9be5131c8f182660837791e9155b1ca388c",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/ukisai/Swift-Qwen4-35B-A3B",
     "readme": "file:README.md@sha256:bcc5bf8002fdcd6d5867dad8a531a4c4649d0f90907be25cf6463f3f2063ddae",
@@ -95,11 +95,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 727,
+      "value": 960,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6181,
+      "value": 11076,
       "source": "api:downloadsAllTime"
     }
   },
@@ -148,19 +148,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
-        "Merged": 27,
-        "Quantized": 103,
-        "Fine tuned": 10
+        "Adapter": 2,
+        "Merged": 32,
+        "Quantized": 120,
+        "Fine tuned": 14
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
-        "merge": 27,
-        "quantized": 103,
-        "finetune": 10
+        "adapter": 2,
+        "merge": 32,
+        "quantized": 120,
+        "finetune": 14
       },
       "source": "api:childrenModelCount"
     }
@@ -196,10 +196,9 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 1,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "ukisai/swift-qwen4-35b-countdown"
+        "dev72372672/qwen4-which-quant-fits"
       ]
     },
     "source": "api:spaces"

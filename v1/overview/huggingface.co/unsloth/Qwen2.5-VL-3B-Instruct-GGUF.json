@@ -4,7 +4,7 @@
   "revision": "20ce64893974f3faa729fe3dbdd70f8cabc2523c",
   "manifest": "blake3:3d1c8dc8cc889b4b61e9426d940451cd7c6957e2ac752d2675852570a0d4c7da",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/Qwen2.5-VL-3B-Instruct-GGUF",
     "readme": "file:README.md@sha256:06440cb56d02a4a7db6f298752f635e6d4550ce970fb22e21a0ffe668f15ad71",
@@ -84,7 +84,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 351349,
+      "value": 591839,
       "source": "api:downloadsAllTime"
     }
   },
@@ -124,6 +124,20 @@
     "vision_encoder": {
       "value": "qwen2_5_vl",
       "source": "file:config.json@sha256:4cdfab36f6bcc9b2005de2fa547b0429984930ac246b1f425409dc4ec75c7c97#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {

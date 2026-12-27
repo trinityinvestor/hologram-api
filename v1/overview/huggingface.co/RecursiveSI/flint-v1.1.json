@@ -4,7 +4,7 @@
   "revision": "db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
   "manifest": "blake3:68140cb4bb905446e31827f3ceac654c102409c9f94797ba46b6bfd26742d8ce",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/RecursiveSI/flint-v1.1",
     "readme": "file:README.md@sha256:b7d57986a3a166296931dfe2951fb3ba39d2712bbab3ace0840ecc94baea680e",
@@ -85,11 +85,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 449,
+      "value": 422,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8385,
+      "value": 10924,
       "source": "api:downloadsAllTime"
     }
   },
@@ -170,15 +170,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 46,
-        "Fine tuned": 6
+        "Quantized": 47,
+        "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 46,
-        "finetune": 6
+        "quantized": 47,
+        "finetune": 7
       },
       "source": "api:childrenModelCount"
     }
@@ -195,10 +195,9 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 1,
       "top": [
-        "quantid/huggingface-official-benchmark-leaderboards",
-        "Beer-Gut-Boomer/Pascal-sm61-Architecture-Guide"
+        "quantid/huggingface-official-benchmark-leaderboards"
       ]
     },
     "source": "api:spaces"

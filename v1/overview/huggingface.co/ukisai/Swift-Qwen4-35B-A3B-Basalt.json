@@ -4,7 +4,7 @@
   "revision": "58c4de83f56cf19a454239ab82dc116b0153cccf",
   "manifest": "blake3:6440628a89c421036d43e65b944fe6e94419b3137cb494dd9cf08510821faa90",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/ukisai/Swift-Qwen4-35B-A3B-Basalt",
     "readme": "file:README.md@sha256:0c7ceecfaaa6e143be86291f88a34333a0f98ceeec3fce1d758afcd6c2140d4e"
@@ -62,24 +62,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 246,
+      "value": 258,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 260455,
+      "value": 393106,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Merged": 3
+        "Merged": 3,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "merge": 3
+        "merge": 3,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -102,14 +104,5 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
-  },
-  "spaces": {
-    "value": {
-      "count": 1,
-      "top": [
-        "VIDraft/AI-Model-Market"
-      ]
-    },
-    "source": "api:spaces"
   }
 }

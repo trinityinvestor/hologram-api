@@ -1,0 +1,85 @@
+{
+ "name": "jstarks/Qwen4-35B-A3B-Strata-Compact-WSP",
+ "substrate": "huggingface.co",
+ "revision": "96baae07a0da6d570462bcce15d0c2319f0a5386",
+ "manifest": "blake3:79c376c43c9a75bc10cd1c1e330654865471b07fb7dfd520620b16e4bb4400a2",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1595,
+   "hub_etag": "gitsha1:82ce6f3355d3855ae0fbc4aa3f219f51e151d8af",
+   "address": "sha256:32ad1348e44f600ccec78152c27e1d8197e15215d0e315abf91cea8d5265ee33",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 11960,
+   "hub_etag": "gitsha1:78bf81586164430d469017520f22d6aff5df2234",
+   "address": "sha256:cff6323e4f539c28dd2fb8cc5f5311b393ecef81d84dce1c212b08191b007ac4",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/README.md"
+  },
+  {
+   "path": "adapters/qwen4_compact_wsp_v2_cvec.gguf",
+   "size": 329632,
+   "address": "sha256:ac8a448d7a0deba791345a68da0ae9d4689876f2aaeac4636a8a81781fa3b00e",
+   "weights": true,
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/adapters/qwen4_compact_wsp_v2_cvec.gguf"
+  },
+  {
+   "path": "results/baseline_slices.json",
+   "size": 1475,
+   "hub_etag": "gitsha1:22ed1491d9d7023a2aa548332318fe6a49b289b1",
+   "address": "sha256:57e37b3689616225c88439edc797e9a6f6d813b1b0ec0b06a185117b3ff532bc",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/results/baseline_slices.json"
+  },
+  {
+   "path": "results/qwen4_strata_compact_report.md",
+   "size": 11741,
+   "hub_etag": "gitsha1:ec3826cccaae8e86f19b642b2be2bcb1c685decf",
+   "address": "sha256:43ed68af1bee7573a2ae8da2169991f7d9ded3268449c4a8521c1474ed9503ae",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/results/qwen4_strata_compact_report.md"
+  },
+  {
+   "path": "results/qwen4_strata_compact_summary.json",
+   "size": 51243,
+   "hub_etag": "gitsha1:162248d33b908dd03c81e9a8d09dc601e276a9bb",
+   "address": "sha256:8f0addd804683237846356f8869c2c06f5b59160e2affea8be58dd1b8de59806",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/results/qwen4_strata_compact_summary.json"
+  },
+  {
+   "path": "results/wsp_v2_cvec_diagnostics.json",
+   "size": 8770,
+   "hub_etag": "gitsha1:a52ecc89e3e97ae147cf8ecf6b51336e71e0c4ae",
+   "address": "sha256:659f7e15b2cb88c8ad849f71d567a7b1d4459c41db1bb1ae4ddc4016e5f65b3c",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/results/wsp_v2_cvec_diagnostics.json"
+  },
+  {
+   "path": "scripts/build_strata_report.py",
+   "size": 29545,
+   "hub_etag": "gitsha1:b0ef9dd3b9ca47c293211b0dddd5205805dc057e",
+   "address": "sha256:1478c2b08921c94a5e1063a0c395fb54902168925f4d2727d420d380d85a050a",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/scripts/build_strata_report.py"
+  },
+  {
+   "path": "scripts/parse_ab.py",
+   "size": 2308,
+   "hub_etag": "gitsha1:404cbd38c12db87c1255737360547fb53049865b",
+   "address": "sha256:451ff2d537a0c899d7d78871acc7382eb8dd0c9abf4d4759d3253077d8681f4e",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/scripts/parse_ab.py"
+  },
+  {
+   "path": "scripts/run_strata_phase.py",
+   "size": 4304,
+   "hub_etag": "gitsha1:ca077aa3ca7f7ee00efa0b603a9ced8bc1e80b81",
+   "address": "sha256:3c1a7f0e5b0c18c0e463662a496108c7f6091ece2276e52cbca440b5e0ad6125",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/scripts/run_strata_phase.py"
+  },
+  {
+   "path": "scripts/synthesize_strata_cvec.py",
+   "size": 22080,
+   "hub_etag": "gitsha1:d7e3c08aa4237ca811581408287379e98623ffe5",
+   "address": "sha256:820386231312f1a7c1e44268c30bcf03e301c701be229b6d72d5ac8e2b6fd97f",
+   "url": "https://huggingface.co/jstarks/Qwen4-35B-A3B-Strata-Compact-WSP/resolve/96baae07a0da6d570462bcce15d0c2319f0a5386/scripts/synthesize_strata_cvec.py"
+  }
+ ]
+}

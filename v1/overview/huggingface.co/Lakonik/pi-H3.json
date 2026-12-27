@@ -4,7 +4,7 @@
   "revision": "dc5e89e06d898f014f705e6b1108fa5b25f3b396",
   "manifest": "blake3:9d080c3cf0cc5e500d0f187d13d8eb332793492de4fc5af22f55fa5b81478b03",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/Lakonik/pi-H3",
     "readme": "file:README.md@sha256:407e666d6ef7d9ffa12cb8652887b446fe8dd69e3f971811494c9feddde8a36a"
@@ -51,21 +51,23 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 343756,
+      "value": 434808,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1,
+        "Merged": 1,
+        "Quantized": 2,
         "Fine tuned": 11
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1,
+        "merge": 1,
+        "quantized": 2,
         "finetune": 11
       },
       "source": "api:childrenModelCount"
@@ -85,11 +87,11 @@
   },
   "spaces": {
     "value": {
-      "count": 39,
+      "count": 58,
       "top": [
-        "Lakonik/pi-H3",
         "gabrielpor/pi-H3ROS",
-        "amisima1/MiniMax-H3-Turbo-P-H3-Image-Studio"
+        "Lakonik/pi-H3",
+        "Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3"
       ]
     },
     "source": "api:spaces"

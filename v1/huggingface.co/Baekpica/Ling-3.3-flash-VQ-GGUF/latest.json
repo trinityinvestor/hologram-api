@@ -1,0 +1,1527 @@
+{
+ "name": "Baekpica/Ling-3.3-flash-VQ-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "db7ec3b7248d325c1215797b4cf2e5198d63a070",
+ "manifest": "blake3:d4affcf8b5afbde6e56ebe6737c1166beb2e019e19b98531c69284396c59c14f",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 6101,
+   "hub_etag": "gitsha1:84ca43dcb131e4b2a8275a31f305c0062298f2a0",
+   "address": "sha256:a2072ceebe4c1164718e1d1b19ff50d4146a5d9d87cf0ef1c9cd46934a7dad7c",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/.gitattributes"
+  },
+  {
+   "path": "FORMAT.md",
+   "size": 8059,
+   "hub_etag": "gitsha1:1605fdbd46a6b6c6daaee85c26d621474aa2ea3a",
+   "address": "sha256:6106f153fe9036839ca442f5cca8ef4edada055e161e692922d479a98e2c61e7",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/FORMAT.md"
+  },
+  {
+   "path": "README.md",
+   "size": 30700,
+   "hub_etag": "gitsha1:311517da923f581697a80e36127e1b2ed9e89170",
+   "address": "sha256:8ffdab6bb71bb9a401cdddd092fcf13f5af3f782780c04d0b4db67299d062340",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 19825,
+   "hub_etag": "gitsha1:6f01baf76fc69e7b6a4c92b156902bb78300167e",
+   "address": "sha256:975f21dff61c02dde57b1d85e2d76b1b2ab68326c79df22f036f87d8f26927df",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/SHA256SUMS"
+  },
+  {
+   "path": "SOURCE.md",
+   "size": 11490,
+   "hub_etag": "gitsha1:1c4f6e929016f61c4220a646dea08dabe27b70bb",
+   "address": "sha256:dc24d78f250692c31e7e4f8071bfcfe752b3bcb786408c530a46fab1a8b18a78",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/SOURCE.md"
+  },
+  {
+   "path": "alt-r12/layer-27-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:2d0fd84fc39dac17cad61489abc615f9cfb48ab821fdf720a51885d089cff38f",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/alt-r12/layer-27-experts.gguf"
+  },
+  {
+   "path": "alt-r12/layer-32-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:e20160f390eb96e7d25b969adec148a16b2b39e9c617d7d25396c619301fde76",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/alt-r12/layer-32-experts.gguf"
+  },
+  {
+   "path": "alt-r12/layer-33-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:3046dc9390c5fdeb12ecf312ee6cfbda7a5ad98d6133b25a1428e1dbcc2ffb41",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/alt-r12/layer-33-experts.gguf"
+  },
+  {
+   "path": "alt-r12/layer-34-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:0a5e654da00492df0ed9160199e2f695fefb084e25f2490b5487d2aba3ad963c",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/alt-r12/layer-34-experts.gguf"
+  },
+  {
+   "path": "alt-r12/layer-35-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:31c08eb50793ff721583683766f1206ecaa7e17f01d61c017705ae7b436678c5",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/alt-r12/layer-35-experts.gguf"
+  },
+  {
+   "path": "alt-r12/layer-36-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:702e17184a42e617ae3abf3a1fc9a7afe84ddefdc95e09ad630ca2de9acb94a1",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/alt-r12/layer-36-experts.gguf"
+  },
+  {
+   "path": "alt-r12/layer-37-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:7411f7c1c02b0992368a1a11eab5881a9b21b5ea6c805766054830a60a7a3552",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/alt-r12/layer-37-experts.gguf"
+  },
+  {
+   "path": "alt-r12/layer-40-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:98ef946e094e7245ad0c6fcde3bb30ff927612b71436502f2506a81253b8f4b8",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/alt-r12/layer-40-experts.gguf"
+  },
+  {
+   "path": "assets/ling33-flash-vq-ds4-dfm-rs-2k-64k-throughput.png",
+   "size": 279571,
+   "address": "sha256:a29f5294aecbd2e383abd813db2c8a59d9919903d9fc6400bbbbe1b3936f63e7",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/assets/ling33-flash-vq-ds4-dfm-rs-2k-64k-throughput.png"
+  },
+  {
+   "path": "bailingmm_utils.py",
+   "size": 19139,
+   "hub_etag": "gitsha1:6ce80b10d82c029b59dd094c2114485bd2f61ed0",
+   "address": "sha256:6b2ad6f64ec44fe2703f381ce01c12495aefc51d49a0d5061f8db5cd7d735792",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/bailingmm_utils.py"
+  },
+  {
+   "path": "bailingmm_utils_video.py",
+   "size": 27324,
+   "hub_etag": "gitsha1:4221e8bdbf20764f4333f59b3886cda248803a30",
+   "address": "sha256:5ceae8a2701cfe575839bb813a098d4d18fe8d35efe4bd62535038f4a0ef7635",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/bailingmm_utils_video.py"
+  },
+  {
+   "path": "body-nonexpert.gguf",
+   "size": 9315027328,
+   "address": "sha256:6a33a1eaaac4642d2f466f291cd8cdeb8ae03adbd4f2f4ebdb6ed4e6606ccadf",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/body-nonexpert.gguf"
+  },
+  {
+   "path": "calibration/CALIBRATION.md",
+   "size": 10251,
+   "hub_etag": "gitsha1:f8a24378c69ca8fdcf1a094d223509ee633ff715",
+   "address": "sha256:34514f4709005c25ca31fb884192913755e88b75606410dd6dea41ff80e0380e",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/CALIBRATION.md"
+  },
+  {
+   "path": "calibration/MEDIA.md",
+   "size": 6823,
+   "hub_etag": "gitsha1:2a5c6824cd5b5246c034ee0ba8e112767c26797e",
+   "address": "sha256:e48824312197cc667471407333a42b28b18426839a29ef80d1bca7e8047c87a5",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/MEDIA.md"
+  },
+  {
+   "path": "calibration/PREPROCESS.md",
+   "size": 22154,
+   "hub_etag": "gitsha1:8828af9d86ed50a740204c74faee5c902789e640",
+   "address": "sha256:6eefa334453915e1d4dfa9f7cdd8c255512f8829242954c2762ae186e4c42f54",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/PREPROCESS.md"
+  },
+  {
+   "path": "calibration/calib_manifest.json",
+   "size": 2775744,
+   "hub_etag": "gitsha1:575e1ad27593cc7a98b841b080c173b4f23c04f6",
+   "address": "sha256:71e7ace7153896333c8bfbc98ebe6e566af48031be6bfb100178bfd6147e9a7c",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/calib_manifest.json"
+  },
+  {
+   "path": "calibration/calib_mm_manifest.json",
+   "size": 3697679,
+   "hub_etag": "gitsha1:71e9c763220fc148d7d814cf11bcf6879658a84e",
+   "address": "sha256:967677f59addda55c68abb2e37cf439a4a29348ffbe936d803725dec5d529850",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/calib_mm_manifest.json"
+  },
+  {
+   "path": "calibration/calibration-plan.json",
+   "size": 1142,
+   "hub_etag": "gitsha1:c6e6486423680d74d4b0b1349732a99090eb64d1",
+   "address": "sha256:a5d6788902b4f4d3e4893c256eb92fa3b8e282ec5f5e16e9e665dfa54ee5c67b",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/calibration-plan.json"
+  },
+  {
+   "path": "calibration/checks/features-reencode.json",
+   "size": 1695,
+   "hub_etag": "gitsha1:d3744c43738419bcfd26c9bff24a933c1e017664",
+   "address": "sha256:a16f4ef188fa05c3181024ea0242b108c77b6a500d596c471783d4affc9dc84b",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/features-reencode.json"
+  },
+  {
+   "path": "calibration/checks/mm-check-before-features.json",
+   "size": 2473,
+   "hub_etag": "gitsha1:0f6bcf91ae64a29ff187ccc0537ffb15eab6d9cb",
+   "address": "sha256:727eec4727ae3fe45f42b94748734beed14f9757b255244dee066cdeca653738",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/mm-check-before-features.json"
+  },
+  {
+   "path": "calibration/checks/mm-check-report.json",
+   "size": 2710,
+   "hub_etag": "gitsha1:d43e9d93befc8cd1f33028dfa7ae0998c4c10b8a",
+   "address": "sha256:3aca841d4e1418b93805dc6109381549ce0373d837d7f6bc2d06b3c14bc5585f",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/mm-check-report.json"
+  },
+  {
+   "path": "calibration/checks/mm-vs-ling32.json",
+   "size": 1737,
+   "hub_etag": "gitsha1:d65938e2280994c830a4054c504bffea1d01ee05",
+   "address": "sha256:6c39d120fa32b160dfaaf13427d3dadbaaf4468f81fbd6836fc3342a1876e5f0",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/mm-vs-ling32.json"
+  },
+  {
+   "path": "calibration/checks/processor-parity.json",
+   "size": 6525,
+   "hub_etag": "gitsha1:2882d3393e73dbd5de398f6dd828b9a67955a68b",
+   "address": "sha256:1efea682fdeb19b273d1545ddb35ef2591ffafe00e9895d9358ebe404b7ef5f8",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/processor-parity.json"
+  },
+  {
+   "path": "calibration/checks/ready-verify.json",
+   "size": 2176,
+   "hub_etag": "gitsha1:c4b8fe91b9abddb004617cb4fbde1e0375dc384a",
+   "address": "sha256:b3bdc856a2294f06a853ef977d0aecc67aa75a348c85e90074fbefb2c5876f9a",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/ready-verify.json"
+  },
+  {
+   "path": "calibration/checks/text-check-report.json",
+   "size": 14726,
+   "hub_etag": "gitsha1:fa63ee19c8a5d14d90b245a913925a69b5cb9810",
+   "address": "sha256:35a3b0ddde34c90a5fecfaf82c8a190afe6dc47efaadd5dea357f77097cb78e0",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/text-check-report.json"
+  },
+  {
+   "path": "calibration/checks/text-check.json",
+   "size": 14726,
+   "hub_etag": "gitsha1:fa63ee19c8a5d14d90b245a913925a69b5cb9810",
+   "address": "sha256:35a3b0ddde34c90a5fecfaf82c8a190afe6dc47efaadd5dea357f77097cb78e0",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/text-check.json"
+  },
+  {
+   "path": "calibration/checks/vision-parity.json",
+   "size": 86820,
+   "hub_etag": "gitsha1:f30cd7be1774836d9c54c5dfc3210fa7e63a7d54",
+   "address": "sha256:1db81dea6140b39457c95fd7d041849110a9c9af93b584a0841f892bc1c393e4",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/vision-parity.json"
+  },
+  {
+   "path": "calibration/checks/vision-ready.json",
+   "size": 3314,
+   "hub_etag": "gitsha1:c73f7560e3ed23b418dbcea8757f49b4d2723529",
+   "address": "sha256:e16ad696e32ec19de5df76764b6920bbba9a8d0515e2bfcb0b81802d5427c551",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/checks/vision-ready.json"
+  },
+  {
+   "path": "calibration/eval-plan.json",
+   "size": 1490,
+   "hub_etag": "gitsha1:3284073e8c94d57f71bfb1a21da47e7d91860f40",
+   "address": "sha256:21c57f4366b92921bf0dee1a635789db9f055753dade3da9a2a2615679fabec2",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/eval-plan.json"
+  },
+  {
+   "path": "calibration/heldout_long_manifest.json",
+   "size": 17530,
+   "hub_etag": "gitsha1:e011fca8c08ab28a5c6ae2dacb2d2ebb50dc2ca6",
+   "address": "sha256:8d33fb1ef0427fd35714a610e2199ba7e2de8f93112dc0ad1e72f7fe31cc6486",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/heldout_long_manifest.json"
+  },
+  {
+   "path": "calibration/heldout_manifest.json",
+   "size": 55787,
+   "hub_etag": "gitsha1:b386dffc4109ab0eabcf973b047d636d1ccef07d",
+   "address": "sha256:9f6e209ecd7d33fe729c2d6a7da4083dfc62212ee59b2c83b29a4dc7ff3c0408",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/heldout_manifest.json"
+  },
+  {
+   "path": "calibration/heldout_mm_manifest.json",
+   "size": 97672,
+   "hub_etag": "gitsha1:6111aa2f5c20132010b9a6bf8689b785d1b4163b",
+   "address": "sha256:8e01973e1de01d6fa96f7f4b1ce1058b23973e96ffe55e18b5139a58ca9e0b37",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/heldout_mm_manifest.json"
+  },
+  {
+   "path": "calibration/media-summary.json",
+   "size": 17636,
+   "hub_etag": "gitsha1:a94b8939f172e7f7c9afd621ac1a29b74ba1d793",
+   "address": "sha256:ebccecd366f65c119ef2d4d04751f6667301eee87a5e51d9cb50a99f1ff0a013",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/media-summary.json"
+  },
+  {
+   "path": "calibration/sources.json",
+   "size": 17322,
+   "hub_etag": "gitsha1:efae0ce5086c3d4e56212ea3e8c8b671eabede4b",
+   "address": "sha256:207ef15b3901a728628920eae49ce05ffd365fbe221adad3cd9a801de95542f7",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/sources.json"
+  },
+  {
+   "path": "calibration/summary.json",
+   "size": 39168,
+   "hub_etag": "gitsha1:d63908a20f3b3a4a96c7bb931cea3bad251db01c",
+   "address": "sha256:c95d15c8af078ebe1d1a71c01d4f806fcf9dbf90ef955db38bcc6df4510baeb0",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/calibration/summary.json"
+  },
+  {
+   "path": "chat_format.py",
+   "size": 33018,
+   "hub_etag": "gitsha1:5b6906cea73c1ad701bbee41a483c3251a3c4173",
+   "address": "sha256:aa5bbe184a197d24f5c0c76b6ec0bfdfab62e82f962cc969454fc75efd0f673f",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/chat_format.py"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 11107,
+   "hub_etag": "gitsha1:166f35fb2ed5b0acf98705e5390ffaceeb6cb6f0",
+   "address": "sha256:5c9fb177a887e8010f294cfd04dfa31978ce7681fde5482e35a9eda6881bb09c",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 14708,
+   "hub_etag": "gitsha1:df530c988ac62ba38d63205de9a4dbdad3541d80",
+   "address": "sha256:07e5ab0eed549ee4bb9187ab0abb7e16e205b9ceb536d321abd2f97995095d11",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/config.json"
+  },
+  {
+   "path": "configuration_bailing_moe_v3_3.py",
+   "size": 15059,
+   "hub_etag": "gitsha1:0f83e95aef2319d2b9fc525d1620379521fa6e44",
+   "address": "sha256:c43eee81b3fdb5c1591acbde90bcf75aa247d2adb94eec7cdf518f085dde639c",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/configuration_bailing_moe_v3_3.py"
+  },
+  {
+   "path": "dspark-q8_0.gguf",
+   "size": 476679168,
+   "address": "sha256:f8b564590a3776e8d3fb2e05815c68be206b85bf885e155c2af21a8110c16e67",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/dspark-q8_0.gguf"
+  },
+  {
+   "path": "dspark/config.json",
+   "size": 15618,
+   "hub_etag": "gitsha1:83d53664538ee080ce378075a0f056cff474ed80",
+   "address": "sha256:56a2c7e004b3bec6666676877a5c4eec41e969b12eaddce1c5efe133be41008e",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/dspark/config.json"
+  },
+  {
+   "path": "dspark/dspark_config.json",
+   "size": 913,
+   "hub_etag": "gitsha1:502cc6cc25c14037fb38e38f084e5ec153acceff",
+   "address": "sha256:e2ade7dfd2397da237918a978e78815a6603761aef074ffc5580f282ae822e20",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/dspark/dspark_config.json"
+  },
+  {
+   "path": "files.json",
+   "size": 32133,
+   "hub_etag": "gitsha1:c06ac3306b952f157b64502e2d15b56a615094eb",
+   "address": "sha256:7a1692f47ef1352e094e34d5c88d949790fe10198c7a56de9a56277e9361bbd0",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/files.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:8e616a78f10183c2815794327fcf2dec95cb8da1",
+   "address": "sha256:cb4256a3513dc362a0c36a454fe20f716873cf462adcd5ac394f43aec165c395",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/generation_config.json"
+  },
+  {
+   "path": "image_processing_bailingmm2.py",
+   "size": 33161,
+   "hub_etag": "gitsha1:d4f4bed1143853e2411109756c09b96947186cba",
+   "address": "sha256:8a9d98a542b8173cb5cf35922e0724cb9cc40a4094b3cae170e3c48508bdc051",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/image_processing_bailingmm2.py"
+  },
+  {
+   "path": "layer-04-experts.gguf",
+   "size": 1517128320,
+   "address": "sha256:17c36e715fc16acdd361824b6a638637aa7d0673753aac194fc6b47f1ce82f57",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-04-experts.gguf"
+  },
+  {
+   "path": "layer-05-experts.gguf",
+   "size": 1517128320,
+   "address": "sha256:3f3c1d7c2d641b2f1eeaad5b92e2b144f433b2cf0771e27a36764c58409359d2",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-05-experts.gguf"
+  },
+  {
+   "path": "layer-06-experts.gguf",
+   "size": 1517128320,
+   "address": "sha256:615483bbe4710b92c838d514e4394238ae4881b963f676414815ad72d8f6ee9d",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-06-experts.gguf"
+  },
+  {
+   "path": "layer-07-experts.gguf",
+   "size": 1517128320,
+   "address": "sha256:8118b8ba945c2a1abb97146c2d35773684b70a6f6bbffbd769ed37ac4deb98a0",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-07-experts.gguf"
+  },
+  {
+   "path": "layer-08-experts.gguf",
+   "size": 1517128320,
+   "address": "sha256:ebb9261213913678d4d7cffd43f61c807ac39bba36d1e895fed59dca0fc808fc",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-08-experts.gguf"
+  },
+  {
+   "path": "layer-09-experts.gguf",
+   "size": 1517128320,
+   "address": "sha256:a57dc5e669ad80ec4649c65f420240ec4ac495e0ccf25f3f0aff34da6025441b",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-09-experts.gguf"
+  },
+  {
+   "path": "layer-10-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:fd009975e4c3f4e1fe448a9be58815657df857dae903f1fe411c723b9f301311",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-10-experts.gguf"
+  },
+  {
+   "path": "layer-11-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:594a7f04704cf5af2edbb503c73f9d27feee48f88ca50abff71a4f43c26b4e2d",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-11-experts.gguf"
+  },
+  {
+   "path": "layer-12-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:040752406da8e0fd29cddf1e3bd87a820c25f0ead5e424bcf93e00d6ec91c05a",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-12-experts.gguf"
+  },
+  {
+   "path": "layer-13-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:f44dc097ef2eba51b9f19e4276fd545a6f22f6e30eb210dcbd41ba77146edd1a",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-13-experts.gguf"
+  },
+  {
+   "path": "layer-14-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:007b665a5774f2ac7affceee53ee1cc36b51549d804623e8f9336da2f871fca4",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-14-experts.gguf"
+  },
+  {
+   "path": "layer-15-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:77f670ab5ef81af53b0d31ed43635a5563acd56c77a3fe62adbfe3d16d7d3f17",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-15-experts.gguf"
+  },
+  {
+   "path": "layer-16-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:be40d3042ea8644abad193361ab5cc09642e135a0fd90737c85373438ad51332",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-16-experts.gguf"
+  },
+  {
+   "path": "layer-17-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:cbabd6ce782dc9856383be17b16c3d32e27e36ec98781cb0a601ee9766526ed4",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-17-experts.gguf"
+  },
+  {
+   "path": "layer-18-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:119e12d352c6b17664956972c11aecf5af4da9eef2630e0de9a2113b2711a03b",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-18-experts.gguf"
+  },
+  {
+   "path": "layer-19-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:d36134cb0aa6b0559166cf5bbbb79de79fabf16dac2e50dc95ee0bac4de6f20e",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-19-experts.gguf"
+  },
+  {
+   "path": "layer-20-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:3ba89ee1f2436dd219f375256aa8747a47ff99be5bd0fc8170685c6579c027f5",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-20-experts.gguf"
+  },
+  {
+   "path": "layer-21-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:30c3b17c35d9ec1ed02a9d88d43416526e6bae35ce90d253c51178f6bd7dbdf1",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-21-experts.gguf"
+  },
+  {
+   "path": "layer-22-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:219650afd84477f3371c4ede4b138ca057055e2f62ce3bf5a8c9ad71765949d2",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-22-experts.gguf"
+  },
+  {
+   "path": "layer-23-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:29ff8f6830540bc7cef3ee13c9b1494c94da8db9dc55a19385c7d434d7597c6f",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-23-experts.gguf"
+  },
+  {
+   "path": "layer-24-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:d55e88ed26c90e315342e821560dfd6cde03963962a794e7d0fb51299857d254",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-24-experts.gguf"
+  },
+  {
+   "path": "layer-25-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:0f7815220687ce40d81f5e810a46eccb83c5452c8cb85221b393991b9bb5c377",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-25-experts.gguf"
+  },
+  {
+   "path": "layer-26-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:d8bd330491c16d2d675b062cc81489d7a84c3ac72dddf3290d502775af8cbef8",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-26-experts.gguf"
+  },
+  {
+   "path": "layer-27-experts.gguf",
+   "size": 1642991744,
+   "address": "sha256:8cd8c2fce576c8c757817c2e21ca3269498f5629fb7ae05d100932d6e9f3fb52",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-27-experts.gguf"
+  },
+  {
+   "path": "layer-28-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:e2e7b583e301dab72faf3ef6955fa84425587988e91ba6a0d5ea2a75aae73e28",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-28-experts.gguf"
+  },
+  {
+   "path": "layer-29-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:472ad9c42ee4966aa47b6464f91f7c29bf5c0a69619bf21c3e09f0481ff5fb93",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-29-experts.gguf"
+  },
+  {
+   "path": "layer-30-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:24966d54275aa5b6b10638839d8c99e662629f8a1e1b13b759f0089dc77919a9",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-30-experts.gguf"
+  },
+  {
+   "path": "layer-31-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:5c5a016125c48426071ed7ea60ebde3984d08b384b1856b77cbd298f1a1d0b03",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-31-experts.gguf"
+  },
+  {
+   "path": "layer-32-experts.gguf",
+   "size": 1642991744,
+   "address": "sha256:ec746635eaf0d44ec189020637e101460152cbee3fb803b55a25138cebee1671",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-32-experts.gguf"
+  },
+  {
+   "path": "layer-33-experts.gguf",
+   "size": 1642991744,
+   "address": "sha256:43f3f753fdcb953c0bcb42724464f12cd57c90b0b5b09d1b770226237489b093",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-33-experts.gguf"
+  },
+  {
+   "path": "layer-34-experts.gguf",
+   "size": 1642991744,
+   "address": "sha256:28823eee782563c38e0784173beabe2e64361c9e591e14543f320d450b5bdab4",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-34-experts.gguf"
+  },
+  {
+   "path": "layer-35-experts.gguf",
+   "size": 1642991744,
+   "address": "sha256:b2af90e9b6634f9658320b9c86daa5329bf0215001b4a4a593effc5fc06c0044",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-35-experts.gguf"
+  },
+  {
+   "path": "layer-36-experts.gguf",
+   "size": 1642991744,
+   "address": "sha256:0e33987e6a258e479a4cb00f3b0587fe957175b9aa5121835f717c0f8018a0b4",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-36-experts.gguf"
+  },
+  {
+   "path": "layer-37-experts.gguf",
+   "size": 1642991744,
+   "address": "sha256:591062e69b69a503a90392a92acbad0785b234347215d7b21a09d2c5bc7111eb",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-37-experts.gguf"
+  },
+  {
+   "path": "layer-38-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:bfd4bc1d9445980d82f60086a2d191bcb5e9b93a21001c81b3825d65d6f9dcea",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-38-experts.gguf"
+  },
+  {
+   "path": "layer-39-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:59784adb4257654c5e4a8e29c4f0a0ab9bc44c53a8ea2d0c7ac5db922937923c",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-39-experts.gguf"
+  },
+  {
+   "path": "layer-40-experts.gguf",
+   "size": 1642991744,
+   "address": "sha256:56472bb6c4328f2c9b15c5674b0bad4076c70d5b1216ebf09522398b283040f6",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-40-experts.gguf"
+  },
+  {
+   "path": "layer-41-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:29002f49d98d5c904c2d9f2d49031de3d601c7b87c399996626fc1e39ea814d7",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-41-experts.gguf"
+  },
+  {
+   "path": "layer-42-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:ad19078cd817f66f608e97dfe9b8749e17084046c55e04eb612bded5bb996bf9",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-42-experts.gguf"
+  },
+  {
+   "path": "layer-43-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:b2fe830fee815f6d1cec7a40ddd9868a2b045322de3b1e13cf583050461e25ba",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-43-experts.gguf"
+  },
+  {
+   "path": "layer-44-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:0f473f8a04edba17e43074e50eabc0d614678b4c7e2136ad2f440f39ccd4336d",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-44-experts.gguf"
+  },
+  {
+   "path": "layer-45-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:b9a8d70de9df611d5af94fed950fb4265087ecf9cc85c69ba73055e38dde71f1",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-45-experts.gguf"
+  },
+  {
+   "path": "layer-46-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:0166a992959d46b8453910a56cb156f5c4bc681fd36e9071ab99493af947d4f9",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-46-experts.gguf"
+  },
+  {
+   "path": "layer-47-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:2fcb12770d81d0d52a4c870b025521e105a52786c2119170bb47ffcf69c07ac3",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-47-experts.gguf"
+  },
+  {
+   "path": "layer-48-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:e76c99fa431a60c543a1493c5c792fe0579e6be9cb3f387851c798f4d396bed1",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-48-experts.gguf"
+  },
+  {
+   "path": "layer-49-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:97ce22049a7916a03d1a55fb16f321e5cab77cfc03196602234122aba1bab835",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-49-experts.gguf"
+  },
+  {
+   "path": "layer-50-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:ef3202643fa2e9abef466a2a3b124691e6b547571291fdf4b40e2eacaff81f33",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-50-experts.gguf"
+  },
+  {
+   "path": "layer-51-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:6c13d449067bef0afab32886444c59b399171d58dff1f7e5a914c1460095a864",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-51-experts.gguf"
+  },
+  {
+   "path": "layer-52-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:a5cc29cb868bb7bdb632bb72af26219ed451fba685226037c38c027e98e650b1",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-52-experts.gguf"
+  },
+  {
+   "path": "layer-53-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:2ff0614c7b2d819f6b4a81fe3e1a707d477f6a52649247be3fb5d43fc08efb8d",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-53-experts.gguf"
+  },
+  {
+   "path": "layer-54-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:abb91cce7b862d194129f28ae67e00c9c4288738a4505c4492fd32606903e339",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-54-experts.gguf"
+  },
+  {
+   "path": "layer-55-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:cdddb7db2f23947e364928151935984a7fc2fee00d1df20093c0f0f559d10228",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-55-experts.gguf"
+  },
+  {
+   "path": "layer-56-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:93ee55b5b513f7152bc3c91a9dbe834ad43cb2ced1d4b26c3b8b753760cb411c",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-56-experts.gguf"
+  },
+  {
+   "path": "layer-57-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:3eae1650864d1177d1bc87dae3d366a20758a53c8ebf85163cc4ed3213995854",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-57-experts.gguf"
+  },
+  {
+   "path": "layer-58-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:4bb4048f88c9e65e433bdc664fa9e57a3b2f78eb895d6729dd26cc567226d76c",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-58-experts.gguf"
+  },
+  {
+   "path": "layer-59-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:17e6015a0f747dcff6dd4bc114705ee8e854d9e62f9e7ce5be679a22b72ad05e",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-59-experts.gguf"
+  },
+  {
+   "path": "layer-60-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:cce748becca0f0bab3fb0b4b78542ec80964295bc5ef79b3f189135a1e63d4b1",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-60-experts.gguf"
+  },
+  {
+   "path": "layer-61-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:d7292e6d285c88224118127d08ad75bf2acddbd1059810f8c5073a5ceee984a2",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-61-experts.gguf"
+  },
+  {
+   "path": "layer-62-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:c7f9bbde63c91d908155f1f6f814bf3c02d36b6511c4ffe3eb12b4c3be67f946",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-62-experts.gguf"
+  },
+  {
+   "path": "layer-63-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:8f512bb20d5d289a194652af22a0a8d424fcae9ff9ba9c66b14cbc5f88c225bd",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-63-experts.gguf"
+  },
+  {
+   "path": "layer-64-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:73b2c50afbe8cecc65dba33663e7b4fc9e7730ca9c5b0808429b8e53e8c6ddf8",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-64-experts.gguf"
+  },
+  {
+   "path": "layer-65-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:22954b2e1652212c4c7853f25867b59ad7679956cb35861e224edba5109ffab1",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-65-experts.gguf"
+  },
+  {
+   "path": "layer-66-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:06e957987cf6e119c9f01ba80b2b912e26062c7d0aca4077b9ab48449b0c88a8",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-66-experts.gguf"
+  },
+  {
+   "path": "layer-67-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:8ed33c8cb6feef82902df72fb531269482c6712d809291d0a238ae6b660d2b01",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-67-experts.gguf"
+  },
+  {
+   "path": "layer-68-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:5064ec0dfda542b0599ac0c5eab4954305e98f7fa1c0a04c9adb227bac7eea1e",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-68-experts.gguf"
+  },
+  {
+   "path": "layer-69-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:7183d18cb2621ca6ef7e5852e4a1e0ccfd132bfdaded55b50fa8416fd4aa30bb",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-69-experts.gguf"
+  },
+  {
+   "path": "layer-70-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:6172474648ba5f4d3ca04982c6f7cf4e554e26a029b194db421db47f2f260884",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-70-experts.gguf"
+  },
+  {
+   "path": "layer-71-experts.gguf",
+   "size": 1517129856,
+   "address": "sha256:92699246b3d6e6175a3cb7cf77961a461b7b1596436a7b18a5b6009459f7234f",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-71-experts.gguf"
+  },
+  {
+   "path": "layer-72-experts.gguf",
+   "size": 379307904,
+   "address": "sha256:360bb2d86ae779c6482764a0ddbdd22f3904b2c47a958edefe6dc9b2c090777c",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-72-experts.gguf"
+  },
+  {
+   "path": "layer-73-experts.gguf",
+   "size": 379307904,
+   "address": "sha256:fab280de56321982cd7fd3ee153b11905063a61a3d2babf47047e1f5e188e0ee",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-73-experts.gguf"
+  },
+  {
+   "path": "layer-74-experts.gguf",
+   "size": 379307904,
+   "address": "sha256:44dbbac00bc06a2ec440f7c2c8f05b586de69951cbcb59fd2c0901f998f575da",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/layer-74-experts.gguf"
+  },
+  {
+   "path": "licenses/Apache-2.0.txt",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/licenses/Apache-2.0.txt"
+  },
+  {
+   "path": "licenses/ds4-dfm-rs-MIT.txt",
+   "size": 1197,
+   "hub_etag": "gitsha1:ff4f03578baca9a810edf7e309891d727e7bbd76",
+   "address": "sha256:c4c2d4cef8d91b06bf07911b49edd662c3fbcad027acb135c816ec0281d17247",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/licenses/ds4-dfm-rs-MIT.txt"
+  },
+  {
+   "path": "memory-budget.json",
+   "size": 162609,
+   "hub_etag": "gitsha1:9e3e4746c1793aca54a81f6477edb76fb1cc9d30",
+   "address": "sha256:0ed3eee574cc133d30b86a5f109ae1789491fa84bc62303931f04238389bc819",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/memory-budget.json"
+  },
+  {
+   "path": "mmproj-Ling-3.3-flash-BF16.gguf",
+   "size": 912789536,
+   "address": "sha256:d451df712df800ee9dce8cac51556a3b44ad3327aeb03197bca79396bc5945ea",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/mmproj-Ling-3.3-flash-BF16.gguf"
+  },
+  {
+   "path": "modeling_bailing_moe_v3_3.py",
+   "size": 122329,
+   "hub_etag": "gitsha1:60fc178e61eebad27a88399bb9369309790376f8",
+   "address": "sha256:48b95205f01ce0e95516b6abfc31b387f2d5b99b2d506c8fc0a3f1a4fa10ffa2",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/modeling_bailing_moe_v3_3.py"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 696,
+   "hub_etag": "gitsha1:58cb254cf5ad9bc3396a9bd34ae1f6208b2d11da",
+   "address": "sha256:0fdc784342f69c14842adfe84db08347ee2d195232dca6ae54286fcce52fd59f",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/preprocessor_config.json"
+  },
+  {
+   "path": "processing_bailingmm2.py",
+   "size": 29445,
+   "hub_etag": "gitsha1:97e4a946c25f6d34c6843b41f5ace81a9e45f79f",
+   "address": "sha256:202cce80b18538f02f43d4bc6561bdef89f76efbf2c7938635e91cd13e8bcfe7",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/processing_bailingmm2.py"
+  },
+  {
+   "path": "provenance/assembly.json",
+   "size": 813,
+   "hub_etag": "gitsha1:272273b49a14d51e29a5c8e7126228bccc596c36",
+   "address": "sha256:13f65e704469a0bf8750781f8e7dfba884cafc018b48dae87e3ac0b347c64d24",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/provenance/assembly.json"
+  },
+  {
+   "path": "provenance/body-q4k.json",
+   "size": 216415,
+   "hub_etag": "gitsha1:9b748d494d043b6c28d54ff84abf4ad85ff4b280",
+   "address": "sha256:b6bec947cabf87da92d91e902b40ef57bf22b4b44de64642002852aa1614808e",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/provenance/body-q4k.json"
+  },
+  {
+   "path": "provenance/dspark-q8.json",
+   "size": 7238,
+   "hub_etag": "gitsha1:4d408491c9ea55480d2bcc6b5d1d9093ebd03151",
+   "address": "sha256:28d80affb52308b8f40c846fab6755c34a7f511b66e30cfd624dfa979da9e809",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/provenance/dspark-q8.json"
+  },
+  {
+   "path": "provenance/dspark-source.json",
+   "size": 238765,
+   "hub_etag": "gitsha1:624c6f0bb54b4ddd8abf84db33de264432f9adc6",
+   "address": "sha256:80ec874e380adad7c446249009d2a3718b2b2fd6377f784d09284e3a5abccdf6",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/provenance/dspark-source.json"
+  },
+  {
+   "path": "provenance/expert-fits.json",
+   "size": 482086,
+   "hub_etag": "gitsha1:396e3b43ee86aac290c0f124ab285622238dfb38",
+   "address": "sha256:929dab1f35f7cd057a39508c546ffdd27971d742b8b323adec62f74d23c0162a",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/provenance/expert-fits.json"
+  },
+  {
+   "path": "provenance/model.safetensors.index.json",
+   "size": 20271648,
+   "address": "sha256:5b10da79a7bea529433bccc164672f62c4e92c66900ded3cbcba74ceb140a7ca",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/provenance/model.safetensors.index.json"
+  },
+  {
+   "path": "provenance/source-shards.json",
+   "size": 8701,
+   "hub_etag": "gitsha1:fe75a7a0a20d9c5d2345f01dd1fb98005ce75a1c",
+   "address": "sha256:7a1fda86e958f6d7746546c2e96c7e2bfc2ca4d77705a6b302d388d3ec97fa2a",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/provenance/source-shards.json"
+  },
+  {
+   "path": "provenance/upstream-dspark-model-card.md",
+   "size": 2170,
+   "hub_etag": "gitsha1:8b9a63ea24dd06a7eea4126d42ae31e36dd2ac00",
+   "address": "sha256:298cafb3f49981f018a4559ee5e302e82348e8b5994171cec874a5d3a6881100",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/provenance/upstream-dspark-model-card.md"
+  },
+  {
+   "path": "provenance/upstream-model-card.md",
+   "size": 10536,
+   "hub_etag": "gitsha1:76684ada6dd4c5ff1f967b7a8d90c7b32e2a3b49",
+   "address": "sha256:758e42738d79b04a0bb34579a9cadede267d546e24459888ff0964d1dd688975",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/provenance/upstream-model-card.md"
+  },
+  {
+   "path": "quality/cache-codec-check.json",
+   "size": 390,
+   "hub_etag": "gitsha1:6c0eedb455cc3797cc8873cd2d4521b764a34bab",
+   "address": "sha256:709af456a75387c503633582a78e9cb764c5dc8a619cb202ea75f2b49e8cea2a",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/cache-codec-check.json"
+  },
+  {
+   "path": "quality/deep-hvq-fp8.json",
+   "size": 623,
+   "hub_etag": "gitsha1:d3d3392cd72e86638638a983d5bbc51bcf063fa4",
+   "address": "sha256:b019797f6491b838cc803128f5b68ab6e883df99adc35f39e47e255f6e0fa1aa",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/deep-hvq-fp8.json"
+  },
+  {
+   "path": "quality/dspark-golden.json",
+   "size": 14469,
+   "hub_etag": "gitsha1:d0e4487bb50064c66e9e3b09b176dd31eb236083",
+   "address": "sha256:12b3a67263fa65dc91d223e4c9ef88f2d88eb607de632805f56533294b50f5ba",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/dspark-golden.json"
+  },
+  {
+   "path": "quality/dspark-heldout-serving.json",
+   "size": 1435,
+   "hub_etag": "gitsha1:fb4a85aa08b939f613f6093fcf9ccdcf37d3233e",
+   "address": "sha256:d2051f690ed36cecbef8b240120f78934ed70ea164ebda222da15f9fd6bdfdc9",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/dspark-heldout-serving.json"
+  },
+  {
+   "path": "quality/dspark-heldout-source-drafter.json",
+   "size": 1436,
+   "hub_etag": "gitsha1:4b30e22a3d0f019a5925d4dd6f2cff6d1459931b",
+   "address": "sha256:a4913552c6b4c742e3811dc3c15d045898f6c0af4d43013abfc6108995e18232",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/dspark-heldout-source-drafter.json"
+  },
+  {
+   "path": "quality/hvq-bf16-metrics.safetensors",
+   "size": 4396552,
+   "address": "sha256:602718edb1940902357eb27547b9e257d5ad17979d1fd298159f82c278b95300",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/hvq-bf16-metrics.safetensors"
+  },
+  {
+   "path": "quality/hvq-bf16.json",
+   "size": 73629,
+   "hub_etag": "gitsha1:178487a00fc9b524b4159110c3611f026feeae6e",
+   "address": "sha256:c6c08a6866927178a9bf9d293f7585cecb3e449c307baee384db18ce383ad836",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/hvq-bf16.json"
+  },
+  {
+   "path": "quality/hvq-fp8-metrics.safetensors",
+   "size": 6155200,
+   "address": "sha256:c04a4c10f14aa595fec16fef4a2eb3bc77cc02a31510f99511c9197f242ff8c6",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/hvq-fp8-metrics.safetensors"
+  },
+  {
+   "path": "quality/hvq-fp8.json",
+   "size": 118484,
+   "hub_etag": "gitsha1:5d043d164ab091f0ee72805caa0e2b5e81c40685",
+   "address": "sha256:34ec0343e250cde400efefddc838ff9c037eef73c5942a8f2c41c5d93ef654fb",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/hvq-fp8.json"
+  },
+  {
+   "path": "quality/hvq12-bf16-metrics.safetensors",
+   "size": 4396552,
+   "address": "sha256:ee793bac273ffa488687f273c320feea2152e3d7bd01671b57921e237e45f2cf",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/hvq12-bf16-metrics.safetensors"
+  },
+  {
+   "path": "quality/hvq12-bf16.json",
+   "size": 73673,
+   "hub_etag": "gitsha1:14380a43aa7da965d658f695d2b9bd29ef1b761e",
+   "address": "sha256:9093d2021abfbeb8022bfb76878c12f9047cb6b1cb9f2bdf38b3cf95be913fac",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/hvq12-bf16.json"
+  },
+  {
+   "path": "quality/long/hvq-bf16-metrics.safetensors",
+   "size": 1423326,
+   "address": "sha256:5f503ef6e9b0c2b1a439276216fc79b6a40592a2fc8ee45df19f4e7acafc7b63",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/long/hvq-bf16-metrics.safetensors"
+  },
+  {
+   "path": "quality/long/hvq-bf16.json",
+   "size": 23544,
+   "hub_etag": "gitsha1:e3a95847237019e3292ffb2ba96d6d9ed476e591",
+   "address": "sha256:acc3686e0da66326e60c982e641b296dcb0e6fdc5f90466f2858f5314dfa7e9a",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/long/hvq-bf16.json"
+  },
+  {
+   "path": "quality/long/hvq-fp8-metrics.safetensors",
+   "size": 1992682,
+   "address": "sha256:5dba4b4e058f75451a2ce9e18f14cc8a77086a6422198fccb3e8489d929b7080",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/long/hvq-fp8-metrics.safetensors"
+  },
+  {
+   "path": "quality/long/hvq-fp8.json",
+   "size": 34054,
+   "hub_etag": "gitsha1:6b7766e924d3e0f486848d1a639fd4ba09225aa3",
+   "address": "sha256:d690e553ef373b954454e877286c663e11d0456e0dc839e50391a724f0a0c903",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/long/hvq-fp8.json"
+  },
+  {
+   "path": "quality/long/source-bf16-metrics.safetensors",
+   "size": 854018,
+   "address": "sha256:ab1bfe42c685f94f26d48adf1b593c96b03e6fa9fb22a442baff28843b3c7431",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/long/source-bf16-metrics.safetensors"
+  },
+  {
+   "path": "quality/long/source-bf16.json",
+   "size": 7216,
+   "hub_etag": "gitsha1:3225a2f1f4d6eb6d462911efcfd71ebffd7f3836",
+   "address": "sha256:c5b3a05e5d8df2f0c30cbfdbf282653d4c18a42f8b682ca9737c86892db38055",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/long/source-bf16.json"
+  },
+  {
+   "path": "quality/reference-noise.json",
+   "size": 3520,
+   "hub_etag": "gitsha1:89b085eb80da813277a2c6a3cdd1ebb6784870f4",
+   "address": "sha256:ea85880bc773aa8ba15fee99c24ec1f9e99b377100e6f479dd67455ab8c63daa",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/reference-noise.json"
+  },
+  {
+   "path": "quality/source-bf16-metrics.safetensors",
+   "size": 2637960,
+   "address": "sha256:e2b45d60cf328c185c9c5da83e8ee29365d2f0ee68d62969a1e2086c260c6d19",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/source-bf16-metrics.safetensors"
+  },
+  {
+   "path": "quality/source-bf16.json",
+   "size": 31839,
+   "hub_etag": "gitsha1:f4dcd5e9a73b927fe5738e9a5715227bd2b5e21c",
+   "address": "sha256:592f14e3e613c0fb457103a480353c852626d36f266e73e5e499b649aab45adb",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/source-bf16.json"
+  },
+  {
+   "path": "quality/summary.json",
+   "size": 37593,
+   "hub_etag": "gitsha1:888e3f80f0f229b6a711fe2cf8542960e9058a12",
+   "address": "sha256:0b1d9cb5554b1448575159c4fd8207ae22d2b871608a660f690dc6b9a00fe943",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/quality/summary.json"
+  },
+  {
+   "path": "recipe.json",
+   "size": 7560,
+   "hub_etag": "gitsha1:95572148d08e7d11838a29dc98dcbd00a85702d0",
+   "address": "sha256:2ab5d7473f616d45eab9b71d71e4ecab8d1f8f59c8c6c8a34b914e07a6be9b06",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/recipe.json"
+  },
+  {
+   "path": "release.json",
+   "size": 20675,
+   "hub_etag": "gitsha1:e47248578659d235826f508815e7e288ef5c742b",
+   "address": "sha256:6f398101559354d8dbdf6a96c1496b435ed301398f326ea97a54575fc56d1e10",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/release.json"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 456,
+   "hub_etag": "gitsha1:beee8e0e514cd71872d9860b93347587e5ad9f9f",
+   "address": "sha256:2c91e1d7a5d6bed30d67a5beb0300f329e527290f75e26ac7a4141ef93b08d36",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/special_tokens_map.json"
+  },
+  {
+   "path": "tensor-manifest.json",
+   "size": 92508980,
+   "address": "sha256:64ddd16582d6bee56446dd1b33be9435c093867eb73a2ca8ab30b06b15a6eb5c",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tensor-manifest.json"
+  },
+  {
+   "path": "tokenization_bailing.py",
+   "size": 43938,
+   "hub_etag": "gitsha1:16c5d23d991fdb36cc1011b2a7d9358f7bee51a6",
+   "address": "sha256:9475171491f0c6ebfd65c3097f9aa6dc57f377cba4fdb502c1ddd36248c8d439",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tokenization_bailing.py"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 7668416,
+   "hub_etag": "gitsha1:22f1a611e80b48a604e489775be6dbedd7cfde60",
+   "address": "sha256:e4089d45b9ad65634649f4d15733bd7c50cff78b8e2b42dbc150f2d60bebe050",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 12128,
+   "hub_etag": "gitsha1:d88b8d67a73eb1ad880348d40774592f3cba3671",
+   "address": "sha256:bdf2eecd1f4175dd38f23c0f434cf050f10587bd6d56525c8add0b0805326b23",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tokenizer_config.json"
+  },
+  {
+   "path": "tools/assemble_release_ling33.py",
+   "size": 26005,
+   "hub_etag": "gitsha1:eed66000abf0796b2e9a8c4fd104961d612cc8df",
+   "address": "sha256:2d3215417cb067c26b687760508bd9dc1d5797f7b8dc1d9ab8195ac60891a12d",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/assemble_release_ling33.py"
+  },
+  {
+   "path": "tools/axk2_convert_layer.py",
+   "size": 26879,
+   "hub_etag": "gitsha1:5b6c0f5a31b1db64dfb5a72dcc990b6de7782c07",
+   "address": "sha256:7bc7cb9b57c62427d806b5d3caaf10205948a9c7b6be1f87e291d2f8a494e9fb",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/axk2_convert_layer.py"
+  },
+  {
+   "path": "tools/axk2_vq_gpu.py",
+   "size": 9543,
+   "hub_etag": "gitsha1:0383eae9b39f91901fb386fec24f6d81654df9cf",
+   "address": "sha256:61954493488d9f2a2ef53b890382dd5272415365209880ffaa869ae119a6a5d5",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/axk2_vq_gpu.py"
+  },
+  {
+   "path": "tools/axk2_weighting.py",
+   "size": 8242,
+   "hub_etag": "gitsha1:8d03ad56a10a5abecd8cccbe7de77c11aed99882",
+   "address": "sha256:98917ea31af9141ccae923d248f5c61a3467efb8daa8b91eb65673d7e7637c8b",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/axk2_weighting.py"
+  },
+  {
+   "path": "tools/beam_vq_gpu.py",
+   "size": 5765,
+   "hub_etag": "gitsha1:b6fb2f3a4006fba863b6e23a7414697e7c07cf01",
+   "address": "sha256:b867c6576a58842a77c995e530ba94bb9c3c81e067c1fb5c2743cb89817b6dbc",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/beam_vq_gpu.py"
+  },
+  {
+   "path": "tools/build_calib_ling33.py",
+   "size": 48379,
+   "hub_etag": "gitsha1:21187ae25d8c1c17e37e0c75a7c40fc927a80518",
+   "address": "sha256:dd4e4cde82f8e55ee9536c55363d5cdbdf7ff360e450d2aed384df5db5d8b94e",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/build_calib_ling33.py"
+  },
+  {
+   "path": "tools/build_calib_mm_ling33.py",
+   "size": 91566,
+   "hub_etag": "gitsha1:105b20a903ddddd345963dcf03b5c24e731cceb5",
+   "address": "sha256:c41dd819d127ce9ef9f876a7fabea8f9072bb544985a7041a5bf14efc535ba08",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/build_calib_mm_ling33.py"
+  },
+  {
+   "path": "tools/calib_sources_ling33.py",
+   "size": 18171,
+   "hub_etag": "gitsha1:aaf3e2789473a9187d3a9e0e92f4582fa638d3ae",
+   "address": "sha256:08d0508e173a7afd26d272eb3804736a08aa04e1311d3876a6e9a390bfbdfd3e",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/calib_sources_ling33.py"
+  },
+  {
+   "path": "tools/check_cache_codec_ling33.py",
+   "size": 3076,
+   "hub_etag": "gitsha1:73b9881c1e0b8d1668e128aad2bd8222fae15cc1",
+   "address": "sha256:83a47ce20c1f2a5c28fff73668e87305141e3ffbc4801dc84295eec1feb299db",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/check_cache_codec_ling33.py"
+  },
+  {
+   "path": "tools/check_calib_ling33.py",
+   "size": 30763,
+   "hub_etag": "gitsha1:f6cbfed431c6b4358fcb9d75998d889bc2294eb4",
+   "address": "sha256:9673cb089ee4c6f649babda3a680913f571719850ff1a14665dfc47450c6b176",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/check_calib_ling33.py"
+  },
+  {
+   "path": "tools/convert_dspark_ling33.py",
+   "size": 7014,
+   "hub_etag": "gitsha1:b83e757e9310e04e2d19fe121a18fb330399d9ce",
+   "address": "sha256:93ea7ad41d25f17616a401415a731f1d9aa6e506d6d6aa1682f7372def232e5e",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/convert_dspark_ling33.py"
+  },
+  {
+   "path": "tools/convert_nonexpert_ling33.py",
+   "size": 18264,
+   "hub_etag": "gitsha1:0484dc8364f355e21c12982e93eaf2ded1440c2d",
+   "address": "sha256:c066fae393fe38295a061022c3d8c347f5e86e188d6bc4210acd77879a20f92c",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/convert_nonexpert_ling33.py"
+  },
+  {
+   "path": "tools/cuda/axk2_vq_convert.cu",
+   "size": 16059,
+   "hub_etag": "gitsha1:28d98ed6e45876c773400c3f47a5d0e1e909af05",
+   "address": "sha256:da129d1065057a0af363c8881572b85a09113c2a013b5467486740cc91d3e80f",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/cuda/axk2_vq_convert.cu"
+  },
+  {
+   "path": "tools/cuda/beam_vq_convert.cu",
+   "size": 7460,
+   "hub_etag": "gitsha1:9285a57af019dcabfd88b39c118d8e7221d4eefd",
+   "address": "sha256:9ca31a77c6fd675520b1f8d41a925779df5cd48014f1e768958e15232f5e93b2",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/cuda/beam_vq_convert.cu"
+  },
+  {
+   "path": "tools/cuda/ds41_hvq.cu",
+   "size": 11450,
+   "hub_etag": "gitsha1:95f85dbfc7ab0551662bf512dcb1a25a9908250b",
+   "address": "sha256:2deae5e6cc3c3e36b3fff58ee65f5ee967e08e1881001f13bda9dd8286a00b2b",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/cuda/ds41_hvq.cu"
+  },
+  {
+   "path": "tools/ds41_hvq.py",
+   "size": 11573,
+   "hub_etag": "gitsha1:7db5a6cde9746d5b4c6f7e91101a37b34dfe800c",
+   "address": "sha256:04c774c7da0831ce61b7d21b232dc6601fb7dfd820035a3514f28ac548e131d0",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ds41_hvq.py"
+  },
+  {
+   "path": "tools/dspark_ling33.py",
+   "size": 30364,
+   "hub_etag": "gitsha1:5f82c8908963094657808d782ae781bddef76023",
+   "address": "sha256:202a43527f84e177eb6edf8ad70888e898c8329c046c0647d4b6b4d28ff72fbf",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/dspark_ling33.py"
+  },
+  {
+   "path": "tools/encode_media_ling33.py",
+   "size": 5383,
+   "hub_etag": "gitsha1:5bf3ddd82d5558c86c15e140e14cbfe35d262d1a",
+   "address": "sha256:bb26b469ff6c7a040fbf2b2c71f9ad7dd6773a2a507250d982361095b5eac6b8",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/encode_media_ling33.py"
+  },
+  {
+   "path": "tools/eval_ling33.py",
+   "size": 35835,
+   "hub_etag": "gitsha1:1ac5f8c0a251153cb6ec176ae779cbebfdd480e6",
+   "address": "sha256:0d0a239c9e38c927fdb0d26e228b9197ccea049ac040956408a1865b58a8ecc7",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/eval_ling33.py"
+  },
+  {
+   "path": "tools/goldens_ling33.py",
+   "size": 4627,
+   "hub_etag": "gitsha1:f1b32e630e4675bdb00b7aaf7e32ede9aa1f675c",
+   "address": "sha256:c3bc2a338c4b3b25cbf222af2457016af1106100d8f1fe4a78ebd1f53dcb26a8",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/goldens_ling33.py"
+  },
+  {
+   "path": "tools/hash_ling33_source.py",
+   "size": 3012,
+   "hub_etag": "gitsha1:0969a56837704324a4dfb52c630d952197ea9238",
+   "address": "sha256:a9c347f88758e09eb3962eca8904354a85ecbd40cc01f97ba326846d95d93fb1",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/hash_ling33_source.py"
+  },
+  {
+   "path": "tools/inventory_ling33.py",
+   "size": 2076,
+   "hub_etag": "gitsha1:0ede53f07515d294ee85e57b04fd5e99e493a92e",
+   "address": "sha256:b0ee455ed67d870d2ee5c733b2a8d877bff6167ede5a942fad2fef66aa9bba18",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/inventory_ling33.py"
+  },
+  {
+   "path": "tools/ling33_corpus.py",
+   "size": 3317,
+   "hub_etag": "gitsha1:e1bf35791c5bbe262011724fcb7266deb40e1a1c",
+   "address": "sha256:929e6398f9b074bf7405e89794ae46c88bb1187887092af391ff60224d1b5fa0",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling33_corpus.py"
+  },
+  {
+   "path": "tools/ling33_mmproj.py",
+   "size": 5553,
+   "hub_etag": "gitsha1:cbf0b192a407a5a98f8cd8c41730aef8d6fe32ce",
+   "address": "sha256:e191ce8308512965986e90314da82d09f02054fe92833e9e3298b72b597bf288",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling33_mmproj.py"
+  },
+  {
+   "path": "tools/ling33_ref.py",
+   "size": 26911,
+   "hub_etag": "gitsha1:9907592528b9946f8afeea96502830d376a4888f",
+   "address": "sha256:ba32635aac84fd28e4878af16a2e5e19cddff963d0804bc85b03b9abff97fcc1",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling33_ref.py"
+  },
+  {
+   "path": "tools/ling33_release.py",
+   "size": 22708,
+   "hub_etag": "gitsha1:e269645d190749ff141869f3c3c48eb94c17fad6",
+   "address": "sha256:66f833316dc79a23e4102e25146e26bd99c687644a97d7162387c877258c4a7e",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling33_release.py"
+  },
+  {
+   "path": "tools/ling33_vision.py",
+   "size": 39217,
+   "hub_etag": "gitsha1:20c06750c11d7d517f43dc9b3d0701d727556722",
+   "address": "sha256:b80a6e6acaac82df76a809867707247fe6d66693e2f620c1423873016c888767",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling33_vision.py"
+  },
+  {
+   "path": "tools/ling_reference/__init__.py",
+   "size": 177,
+   "hub_etag": "gitsha1:ef8624f7cffc830701ec4a5611864bc3d28b69a4",
+   "address": "sha256:18c77b3f43a09d29df8eb7907090ab68b99942ea062d81a42395fb27e29acda0",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling_reference/__init__.py"
+  },
+  {
+   "path": "tools/ling_reference/arithmetic.py",
+   "size": 3691,
+   "hub_etag": "gitsha1:23d34cdbc5a41dc135280bb9ebefd848cfd2c25b",
+   "address": "sha256:6012d61b9f1f2dc35ec9b4d3727cad8e07f09dd05112a2bee409b242c02439e5",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling_reference/arithmetic.py"
+  },
+  {
+   "path": "tools/ling_reference/forward.py",
+   "size": 13224,
+   "hub_etag": "gitsha1:210b84c643588df80134b37fe0b279c7530dd22f",
+   "address": "sha256:31c608bfd056dc377aaec67ac365930e4f05e2e3c42d13dcebb5a5d6df0abdc7",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling_reference/forward.py"
+  },
+  {
+   "path": "tools/ling_source.py",
+   "size": 2193,
+   "hub_etag": "gitsha1:7bea9ce0799381db8b58d8b8676ccf7d8ffd780b",
+   "address": "sha256:7ff69a9503824400a52bed8cd8ff14f517d88d115935a67d557c38c7b3d77d5b",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling_source.py"
+  },
+  {
+   "path": "tools/ling_vq_format.py",
+   "size": 39137,
+   "hub_etag": "gitsha1:b97eeb51d0175f3ec4046e7f2f8219a2ca6b134a",
+   "address": "sha256:9cf61f476b204c3c6fd5278c7b8700ddf53fa234d8e1849da11e80fb82325e10",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/ling_vq_format.py"
+  },
+  {
+   "path": "tools/make_plan_ling33.py",
+   "size": 6482,
+   "hub_etag": "gitsha1:bed2a5f721e0e3d6bbef391d9736a811c50f68db",
+   "address": "sha256:cf16629adaa91a67880eebf290b30f2b50271f1fc1504cd953afa3234fd3bbf8",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/make_plan_ling33.py"
+  },
+  {
+   "path": "tools/memory_budget_ling33.py",
+   "size": 16589,
+   "hub_etag": "gitsha1:ceceb5402d0e18f6d3201d315532f6a8dd14c4d8",
+   "address": "sha256:7d8b8bbb02febd64e41705000c0b16e7efd5ad20a048b0a5625df927ea23f4c9",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/memory_budget_ling33.py"
+  },
+  {
+   "path": "tools/mm_preproc_ling33.py",
+   "size": 23545,
+   "hub_etag": "gitsha1:06c9205666bf5d781ac8fcd988104576260095ca",
+   "address": "sha256:7539eab5b85299d116d6e48675df01c7a2b92acebffcc5b45877857837d7779d",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/mm_preproc_ling33.py"
+  },
+  {
+   "path": "tools/mm_sources_ling33.py",
+   "size": 12425,
+   "hub_etag": "gitsha1:d7c9084e88742107633f983a1e898a54abe32dcf",
+   "address": "sha256:53130f04148254f4970b072314a1c98f4d8a515accea2935846cd243bd05158a",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/mm_sources_ling33.py"
+  },
+  {
+   "path": "tools/mm_synth_ling33.py",
+   "size": 62993,
+   "hub_etag": "gitsha1:a822df812b9a381d5ce30c4c5a685a373faffcd6",
+   "address": "sha256:8d866510008b9ce799c2eb7587785885e7d47ce16a053b48ee308a5fb8ae2966",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/mm_synth_ling33.py"
+  },
+  {
+   "path": "tools/native/axk2_quant_decode.c",
+   "size": 1014,
+   "hub_etag": "gitsha1:128a240672ee0fb908d80a04967fe162292afa13",
+   "address": "sha256:60f88e8c1fb248e04216e372eacd3a482c5dd715da191792744f38bb71c7e531",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/native/axk2_quant_decode.c"
+  },
+  {
+   "path": "tools/native/quants.c",
+   "size": 50985,
+   "hub_etag": "gitsha1:efd153453456226b8e97bb68b8c337235eb1bdfa",
+   "address": "sha256:b044c42cdc4b4f319912f5479a10684f446b2c7df2e7abf34f97636cbcf3abc9",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/native/quants.c"
+  },
+  {
+   "path": "tools/native/quants.h",
+   "size": 2184,
+   "hub_etag": "gitsha1:554b77541ee489c812464142d733cb7a0f0e8e00",
+   "address": "sha256:4dfcb9889c95ba3c8f4946d92a7d75a91620a6905e30a66f65bad2c5b3c1d2e6",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/native/quants.h"
+  },
+  {
+   "path": "tools/native_quant.py",
+   "size": 5967,
+   "hub_etag": "gitsha1:ccced1762460f6e7e4ca6191c35be3de1020a0d9",
+   "address": "sha256:687f6c7a9a020917a900499ee6ca7928e38d289d68d40b6db6e419dc5eb73dec",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/native_quant.py"
+  },
+  {
+   "path": "tools/quality_cache_ling33.py",
+   "size": 2503,
+   "hub_etag": "gitsha1:0be3e9b45160c336e4c6bd238df514ca65ce8503",
+   "address": "sha256:402c44f8c4875cf7a4a6af7f5a66709eea9ec07439a07eff0c718e2ae880bc09",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/quality_cache_ling33.py"
+  },
+  {
+   "path": "tools/quality_weights_ling33.py",
+   "size": 5530,
+   "hub_etag": "gitsha1:8c14e7d397ef5c9969c9bd596260614153aa0e15",
+   "address": "sha256:da01121f1be75844d03503e2f590a542d45cd308fde74b4abc9d45ed4bbb9b0b",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/quality_weights_ling33.py"
+  },
+  {
+   "path": "tools/recheck_features_ling33.py",
+   "size": 4610,
+   "hub_etag": "gitsha1:1bfa1928fea4a61cffa2e12de11b0fd9fdb646e0",
+   "address": "sha256:81069ac715e7a8cbd7120688f4a477704d6f1ff38dfaab485e7511b4977afa64",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/recheck_features_ling33.py"
+  },
+  {
+   "path": "tools/run_hvq_distributed_ling33.py",
+   "size": 23496,
+   "hub_etag": "gitsha1:0ad3f9b742412b01c67ac3f62413564904767c7b",
+   "address": "sha256:72286645edd03c63c738ab5a23e2f9383ae84e7b68bf537ee89e69e8d0a6976f",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/run_hvq_distributed_ling33.py"
+  },
+  {
+   "path": "tools/run_hvq_ling33.py",
+   "size": 26367,
+   "hub_etag": "gitsha1:e533c7949c49b86637d03aacc57d533db8dbfe1c",
+   "address": "sha256:2ce4deee22559a9520a2d82440e4b04967720d9e9b2da10d45ab7251f976d8fb",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/run_hvq_ling33.py"
+  },
+  {
+   "path": "tools/selftest_ling33.py",
+   "size": 13047,
+   "hub_etag": "gitsha1:5691cec835b6fa303f490a8b29fce456df89080f",
+   "address": "sha256:e5c9747c487fef5d8894fcd1f5e4ebaac6d3c1d12dc7bae37aa627eca0f1beac",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/selftest_ling33.py"
+  },
+  {
+   "path": "tools/selftest_preproc_ling33.py",
+   "size": 8040,
+   "hub_etag": "gitsha1:fc311a69ab60db3faabf0879712315d5fb0d747c",
+   "address": "sha256:58b9a015f5f36880abfd1dfcdd4bf73f39895878f83e63afcbf4d18600251799",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/selftest_preproc_ling33.py"
+  },
+  {
+   "path": "tools/selftest_vision_ling33.py",
+   "size": 70357,
+   "hub_etag": "gitsha1:4b82e8225409a9f3db2cd8f14d450983a0012319",
+   "address": "sha256:5b5a3b812d120e702377380bf0fdd3df97f12728c3d62ed515c8c8438ca17584",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/selftest_vision_ling33.py"
+  },
+  {
+   "path": "tools/summarize_calib_ling33.py",
+   "size": 13324,
+   "hub_etag": "gitsha1:ec788f39c227325f2324b575dcd13baea28b5d0f",
+   "address": "sha256:84d033fa9d1b2f31e393595e5cca0cd220cfa837be2004cf437b8fa550e2741d",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/summarize_calib_ling33.py"
+  },
+  {
+   "path": "tools/summarize_quality_ling33.py",
+   "size": 6690,
+   "hub_etag": "gitsha1:14ae0534f38fc59bc2709f9a0292ad3a253aacd8",
+   "address": "sha256:966bec5d58829c7a5db04c0001efbd3b59514029308fe755b241e0d6fd4e9b79",
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/tools/summarize_quality_ling33.py"
+  },
+  {
+   "path": "word-embeddings-bf16.gguf",
+   "size": 1287652096,
+   "address": "sha256:69af91eb423613cfbbca0ad79aefee9c2776d9f65af9e148f591ef0bab3d6c1a",
+   "weights": true,
+   "url": "https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF/resolve/db7ec3b7248d325c1215797b4cf2e5198d63a070/word-embeddings-bf16.gguf"
+  }
+ ]
+}

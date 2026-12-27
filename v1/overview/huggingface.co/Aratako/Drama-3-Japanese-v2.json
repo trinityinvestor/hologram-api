@@ -1,0 +1,157 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Aratako/Drama-3-Japanese-v2",
+  "revision": "32612a380cceede02ef940b89c48e32336ac5d40",
+  "manifest": "blake3:aff52748e5a3adc711918947f890c4d4d4e6f42b32e3a1e7e062006a2fafc7b6",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Aratako/Drama-3-Japanese-v2",
+    "readme": "file:README.md@sha256:88d20aff0708183cc2f28ec58218a0886aa7f54314810f29a8350debfb785437",
+    "config": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111"
+  },
+  "summary": {
+    "value": "Drama-3-Japanese v2 is a Japanese fine-tune of Fish Audio Drama 3. It generates single-speaker Japanese speech from text, optionally conditioned on reference speech, a Voice caption, a Style caption, and inline tags.",
+    "source": "file:README.md@sha256:88d20aff0708183cc2f28ec58218a0886aa7f54314810f29a8350debfb785437"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 35899643008,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Fish Omni",
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#model_type"
+    },
+    "architecture_id": {
+      "value": "fish_omni",
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP8 90%, BF16 10%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "fishaudio/drama-3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 252288,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "bsgemm-moe",
+      "source": "file:config.json@sha256:aea53f0f2b9a15023fc0f8eb0f42360663671c99814037bada6867d508010111#quantization_config"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "xhlin2/Easy_SLM_Space",
+        "Aratako/Drama-3-Japanese-v2-Demo"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

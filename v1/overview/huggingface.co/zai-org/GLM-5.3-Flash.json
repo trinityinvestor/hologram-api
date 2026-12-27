@@ -4,7 +4,7 @@
   "revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
   "manifest": "blake3:376534e24bdde13595135bf9e0e84594cd0590052d379f70d310caec8eb0aa98",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/zai-org/GLM-5.3-Flash",
     "readme": "file:README.md@sha256:e6c5d41400e28f5a89418a0d15b09b9c113314a7553d40d7d4a8a72fcdb87d02",
@@ -93,11 +93,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 3333,
+      "value": 3349,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 20057160,
+      "value": 20183540,
       "source": "api:downloadsAllTime"
     }
   },
@@ -686,21 +686,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 21,
+        "Adapter": 24,
         "Merged": 7,
-        "Quantized": 311,
+        "Quantized": 318,
         "drafter": 13,
-        "Fine tuned": 46
+        "Fine tuned": 48
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 21,
+        "adapter": 24,
         "merge": 7,
-        "quantized": 311,
+        "quantized": 318,
         "drafter": 13,
-        "finetune": 46
+        "finetune": 48
       },
       "source": "api:childrenModelCount"
     }
@@ -752,17 +752,17 @@
           "task": "conversational"
         },
         {
-          "provider": "nebius",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
           "provider": "parasail",
           "status": "live",
           "task": "conversational"
         },
         {
           "provider": "reka",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "together",
           "status": "live",
           "task": "conversational"
         }
@@ -787,8 +787,8 @@
       "count": 100,
       "top": [
         "harness-hub/harness-leaderboard",
-        "harness-hub/traj-analyser",
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "harness-hub/traj-analyser"
       ]
     },
     "source": "api:spaces"

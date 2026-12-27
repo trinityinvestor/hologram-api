@@ -4,7 +4,7 @@
   "revision": "a7042144125ce5ae64f89610e8289647fc000b9a",
   "manifest": "blake3:db3d479b707c6d83de23ee321d5da1fe988027debd3577d8875083ccb3273384",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/ibm-granite/granite-4.2-8b",
     "readme": "file:README.md@sha256:01396b1a8596586986fea22cfaa86d0255d19113d71fe09e0b69cc2bfa4307da",
@@ -103,11 +103,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 141,
+      "value": 144,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 322401,
+      "value": 332468,
       "source": "api:downloadsAllTime"
     }
   },
@@ -193,19 +193,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 20,
-        "Quantized": 82,
+        "Adapter": 21,
+        "Quantized": 91,
         "drafter": 1,
-        "Fine tuned": 28
+        "Fine tuned": 33
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 20,
-        "quantized": 82,
+        "adapter": 21,
+        "quantized": 91,
         "drafter": 1,
-        "finetune": 28
+        "finetune": 33
       },
       "source": "api:childrenModelCount"
     }
@@ -232,11 +232,11 @@
   },
   "spaces": {
     "value": {
-      "count": 12,
+      "count": 13,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
         "ginigen-ai/open-router-leaderboard",
-        "donaldJJ/llm-vram-calculator"
+        "ibm-granite/Granite-Vision-Document-Chat"
       ]
     },
     "source": "api:spaces"

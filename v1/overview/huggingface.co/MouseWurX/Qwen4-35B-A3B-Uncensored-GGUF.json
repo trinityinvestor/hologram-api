@@ -1,19 +1,35 @@
 {
   "format": "hologram.overview/v1",
   "name": "MouseWurX/Qwen4-35B-A3B-Uncensored-GGUF",
-  "revision": "8eaa594ff6538db7738a98acd2baf7ee53df2835",
-  "manifest": "blake3:f100b7285cca894cf61784db145551bf855c775dbfd384f55b941946c672d3e0",
+  "revision": "79fd60f16e23faef7352a0189d1d7c1786f8582c",
+  "manifest": "blake3:a070ea64ef3faea0046910466bc71295ebf2003c2cda946d0134e67103e5f4c2",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/MouseWurX/Qwen4-35B-A3B-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:6c5711829d3bee004d60d94a08f3375beba5bc6d23b9f9a259c27ed70d29bee8"
+    "readme": "file:README.md@sha256:816586c16db945ad182f54422e4da1b2cf0080df775735d2de50847a73daca31"
   },
   "summary": {
     "value": "GGUF builds of OpenUncensored/Qwen4-35B-A3B-Uncensored (revision 5b438b3), the refusal-ablated Qwen/Qwen4-35B-A3B. All credit for the model goes to OpenUncensored and the Qwen team; see their card for how it was made and how it scores.",
-    "source": "file:README.md@sha256:6c5711829d3bee004d60d94a08f3375beba5bc6d23b9f9a259c27ed70d29bee8"
+    "source": "file:README.md@sha256:816586c16db945ad182f54422e4da1b2cf0080df775735d2de50847a73daca31"
   },
   "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "parameters": {
       "value": 56376690560,
       "source": "api:gguf.total"
@@ -57,7 +73,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-26",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
@@ -65,7 +81,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 168377,
+      "value": 171097,
       "source": "api:downloadsAllTime"
     }
   },

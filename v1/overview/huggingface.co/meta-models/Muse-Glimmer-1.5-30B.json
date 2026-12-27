@@ -4,7 +4,7 @@
   "revision": "4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
   "manifest": "blake3:a8eb529659278891c2388147a8f00dbad9a33d590112b266bd4bcbe61a78497e",
   "addressed": true,
-  "generated": "2026-12-19",
+  "generated": "2026-12-27",
   "provenance": {
     "api": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-1.5-30B",
     "readme": "file:README.md@sha256:3b95f2f4f54dddb7096d71d6218dcf711b7c1f815610d5baa50c3ec329ca42d6",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 481,
+      "value": 2087,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3,
+      "value": 74938,
       "source": "api:downloadsAllTime"
     }
   },
@@ -120,22 +120,54 @@
       "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#vision_config"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "datacurve/deep-swe",
+        "task": "deep_swe",
+        "value": 74.1,
+        "date": "2026-12-22T11:53:38.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "notes": "DeepSWE v1.1, all 113 tasks, mini_swe_agent_v2, pass@1 averaged over 4 attempts per task. Reasoning effort xhigh."
+      },
+      {
+        "dataset": "likaixin/ScreenSpot-Pro",
+        "task": "overall",
+        "value": 72.6,
+        "date": "2026-12-22T11:53:38.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "notes": "Original setting: no tools, single turn, all 1,581 examples, pass@1 averaged over 4 attempts; screenshots capped at 4,096 px."
+      },
+      {
+        "dataset": "likaixin/ScreenSpot-Pro",
+        "task": "overall",
+        "value": 83.9,
+        "date": "2026-12-22T11:53:38.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "notes": "With Python tool (VCoT Python/bash tool-use harness), all 1,581 examples, pass@1 averaged over 4 attempts; screenshots capped at 4,096 px."
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
-        "Adapter": 3,
-        "Quantized": 90,
-        "drafter": 5,
-        "Fine tuned": 17
+        "Adapter": 32,
+        "Quantized": 456,
+        "drafter": 13,
+        "Fine tuned": 141
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 3,
-        "quantized": 90,
-        "drafter": 5,
-        "finetune": 17
+        "adapter": 32,
+        "quantized": 456,
+        "drafter": 13,
+        "finetune": 141
       },
       "source": "api:childrenModelCount"
     }
@@ -148,6 +180,21 @@
     "processor": {
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "deepinfra",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "primeintellect",
+          "status": "live",
+          "task": "conversational"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
     }
   },
   "papers": {
@@ -171,10 +218,10 @@
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 30,
       "top": [
         "VIDraft/AI-Model-Market",
-        "townbox/glimmer-free",
+        "fastgpu/vram-and-gpu-cost-calculator",
         "akhaliq/Muse-Glimmer-1.5-30B"
       ]
     },

@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "V3sr/GLM-5.4-chonk-GGUF",
+  "revision": "b82b0ba0527af10ee9c159785abf645695dfe3d2",
+  "manifest": "blake3:6f085e221b477543ee794f865c3a897e7689c50988f4adae26b899ec0c533435",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/V3sr/GLM-5.4-chonk-GGUF",
+    "readme": "file:README.md@sha256:113078285caef0c4226cc5300ddbdd82105a5816a15d958b9ee0db82a3a73e35"
+  },
+  "summary": {
+    "value": "Pick IQ1S, IQ2XS or IQ3XS. Put all the splits for that quant in one directory and load 00001.",
+    "source": "file:README.md@sha256:113078285caef0c4226cc5300ddbdd82105a5816a15d958b9ee0db82a3a73e35"
+  },
+  "glance": {
+    "parameters": {
+      "value": 753329952770,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "GLM Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "glm-loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "zai-org/GLM-5.4"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 7885,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

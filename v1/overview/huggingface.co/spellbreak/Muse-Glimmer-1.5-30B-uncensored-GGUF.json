@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "spellbreak/Muse-Glimmer-1.5-30B-uncensored-GGUF",
+  "revision": "fbbb8a4b0cd2005d70217ddd6082f5241fb4a7c3",
+  "manifest": "blake3:7f2e4915ea2cac3577bc2cb5291f9a96f0b42fba4525ce554533060d2888da3d",
+  "addressed": true,
+  "generated": "2026-12-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/spellbreak/Muse-Glimmer-1.5-30B-uncensored-GGUF",
+    "readme": "file:README.md@sha256:a94ef8913921db76cc89f04a456b96fb3ac9a7eb614bc9bc5fb76e9cee1ce470"
+  },
+  "summary": {
+    "value": "Imatrix-calibrated GGUF quants (plus mmproj-BF16.gguf for vision and standalone lora-F16.gguf) of spellbreak/Muse-Glimmer-1.5-30B-uncensored, an uncensored attention-only LoRA merge of meta-models/Muse-Glimmer-1.5-30B trained with spellbreaker using Zero-SFT Dual-Window Bounded-IPO.",
+    "source": "file:README.md@sha256:a94ef8913921db76cc89f04a456b96fb3ac9a7eb614bc9bc5fb76e9cee1ce470"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 23052,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}
