@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Hob-forge/Loyal-Puli-30B-GGUF",
+  "revision": "7e4bdfe601c0b03cb864459ad540b25a07d9301d",
+  "manifest": "blake3:b099df42dcd23da5c5fcd7ea6efad5a384ad8b3f2ff9459674ce52290d412361",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Hob-forge/Loyal-Puli-30B-GGUF",
+    "readme": "file:README.md@sha256:87ca44bb0bf1c3759255e76b393549a3a55d6f2e893e4b77e0c919cf24ed15ad"
+  },
+  "summary": {
+    "value": "Protected-precision Q80, Q6K, Q5KM, Q4KM, and IQ4XS GGUF quantizations of LoyalAI/Loyal-Puli-30B (28B–30B dense Muse-Glimmer architecture, 52 layers, hybrid sliding-window + full attention, 131K native context, native reasoning & tool calling).",
+    "source": "file:README.md@sha256:87ca44bb0bf1c3759255e76b393549a3a55d6f2e893e4b77e0c919cf24ed15ad"
+  },
+  "glance": {
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LoyalAI/Loyal-Puli-30B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

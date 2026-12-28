@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
-  "revision": "58f7004c2a7fec4c466aa8ea4522209f01e1b626",
-  "manifest": "blake3:452b52dea636ea696f29225e527a0c1e983098367e204aa931f60cb96366ef36",
+  "revision": "a3a81973fb4231246bbf498d35529167044295cf",
+  "manifest": "blake3:c164b0a5e6b6b654011f6f5e84d29d3c12285382916cd29947d51ad72dc34acc",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
-    "readme": "file:README.md@sha256:2c3bc18a580c67d2e3375321d65a2c9f7fb9cdfb24ca3da78db7a657cbb8d653"
+    "readme": "file:README.md@sha256:0c811defcb7b0bdabd4b06accf38b9f129bd2b306e275edc9b80c89704839dd8"
   },
   "summary": {
     "value": "Size is the language model (27.9B parameters). For the original model it is the same weights in BF16.",
-    "source": "file:README.md@sha256:2c3bc18a580c67d2e3375321d65a2c9f7fb9cdfb24ca3da78db7a657cbb8d653"
+    "source": "file:README.md@sha256:0c811defcb7b0bdabd4b06accf38b9f129bd2b306e275edc9b80c89704839dd8"
   },
   "glance": {
     "task": {
@@ -78,16 +78,26 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-22",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 34,
+      "value": 173,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 54481,
       "source": "api:downloadsAllTime"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "dev72372672/muse-glimmer-which-quant-fits"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

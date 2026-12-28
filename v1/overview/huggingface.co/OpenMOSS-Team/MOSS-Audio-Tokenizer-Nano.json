@@ -1,0 +1,136 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano",
+  "revision": "6aa02b01e445cc585582cf0ba480bc3ea6c8dd68",
+  "manifest": "blake3:437cb33d8a907c79cf75f2f07e5c5f8fb23843f5d66dc1e551a0a238d8f222b0",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano",
+    "readme": "file:README.md@sha256:83cae343211c7c482433c9758f16fc9d17046a0cd450d185b473542e87e35ef8",
+    "config": "file:config.json@sha256:b38892f8ba00efc18af2ad9eca999c7603f871548c2e7f99258cb1cefc70ee06"
+  },
+  "summary": {
+    "value": "This repository contains the Hugging Face remote-code implementation and weights for MOSS-Audio-Tokenizer-Nano, the lightweight audio tokenizer used by MOSS-TTS-Nano.",
+    "source": "file:README.md@sha256:83cae343211c7c482433c9758f16fc9d17046a0cd450d185b473542e87e35ef8"
+  },
+  "glance": {
+    "task": {
+      "value": "Embeddings",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 21969664,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Moss Audio Tokenizer",
+      "source": "file:config.json@sha256:b38892f8ba00efc18af2ad9eca999c7603f871548c2e7f99258cb1cefc70ee06#model_type"
+    },
+    "architecture_id": {
+      "value": "moss-audio-tokenizer",
+      "source": "file:config.json@sha256:b38892f8ba00efc18af2ad9eca999c7603f871548c2e7f99258cb1cefc70ee06#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-04-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-04-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 31,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1397743,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 7,
+        "Fine tuned": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 7,
+        "finetune": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2602.10934",
+        "title": "MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models",
+        "first_author": "Yitian Gong",
+        "authors": 12,
+        "year": "2026"
+      },
+      {
+        "id": "2603.18090",
+        "title": "MOSS-TTS Technical Report",
+        "first_author": "Yitian Gong",
+        "authors": 26,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 51,
+      "top": [
+        "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+        "OpenMOSS-Team/MOSS-TTS-Nano",
+        "victor/MOSS-TTS-Nano"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

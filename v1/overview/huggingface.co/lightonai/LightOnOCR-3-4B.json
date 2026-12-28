@@ -4,7 +4,7 @@
   "revision": "b71010f095dc3735de7ee6b9969bff8f8f50b39a",
   "manifest": "blake3:8723d96c7b37e48aa25c48432fe4122186373743399849e9b5dfa952450884bb",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/lightonai/LightOnOCR-3-4B",
     "readme": "file:README.md@sha256:4c56af1be12a620d0cadbb09976c0cd02fac5557f0f780be747d35bd6689fc54",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 162,
+      "value": 165,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 53899,
+      "value": 69353,
       "source": "api:downloadsAllTime"
     }
   },
@@ -244,6 +244,51 @@
       },
       {
         "dataset": "datalab-to/omni_parse_bench",
+        "task": "headline_v1_1",
+        "value": 76.14,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'LightOnOCR-3-4B'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 81.01,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'LightOnOCR-3-4B'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 68.36,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'LightOnOCR-3-4B'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "layout_v1_1",
+        "value": 79.06,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'LightOnOCR-3-4B'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 39.53,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'LightOnOCR-3-4B'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
         "task": "headline_v1",
         "value": 82.79,
         "date": "2026-12-07",
@@ -357,6 +402,7 @@
     "children": {
       "value": {
         "Adapter": 2,
+        "Merged": 3,
         "Quantized": 20,
         "Fine tuned": 10
       },
@@ -365,6 +411,7 @@
     "children_raw": {
       "value": {
         "adapter": 2,
+        "merge": 3,
         "quantized": 20,
         "finetune": 10
       },
@@ -402,7 +449,7 @@
   },
   "spaces": {
     "value": {
-      "count": 8,
+      "count": 10,
       "top": [
         "lightonai/LightOnOCR-3-Demo",
         "uv-scripts/run-on-jobs",

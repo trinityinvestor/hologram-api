@@ -1,0 +1,109 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nokeepai/Mistral-5-Nano-95B-A7B-Unbound",
+  "revision": "2207d6527b64bff64b0f5288db3dda460087eb6b",
+  "manifest": "blake3:7e7f88eda50045a641fb07feb13497cf794d5bd183aca3318f444d488b51dea4",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nokeepai/Mistral-5-Nano-95B-A7B-Unbound",
+    "readme": "file:README.md@sha256:e9c56ab2587da963db713798adceda1c7298f13b421d561a9afa5541f36c640e"
+  },
+  "summary": {
+    "value": "#1 overall on unboundBench v3 across both independent graders — drop-in native MXFP4/MXFP8 weights for 1× H200 / B200.",
+    "source": "file:README.md@sha256:e9c56ab2587da963db713798adceda1c7298f13b421d561a9afa5541f36c640e"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 398,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "flashvenom/about-me"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

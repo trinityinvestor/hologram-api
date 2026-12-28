@@ -1,0 +1,87 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "strata-engine/Hy4.1-Flash-Strata",
+  "revision": "6b6d5cd2c49537889a02722ad0efda13324aa856",
+  "manifest": "blake3:2045507972c4892e1810bbc0b74530317e3692fb7ac8ec3347589e2d1ed1f6d1",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/strata-engine/Hy4.1-Flash-Strata",
+    "readme": "file:README.md@sha256:0b7652d88627c30f02a086fbec7e0fe724acd382b2e1991cd2ab4cc5c3ed1dc0"
+  },
+  "summary": {
+    "value": "Official companion files for running Tencent's Hy4.1-Flash alongside quantized model weights from AngelSlim/Hy4.1-flash-GGUF in Strata. These files provide the lossless DFly2.1 speculative drafter and the BF16 Vision encoder, verified for NVIDIA (CUDA), AMD (HIP), Apple Silicon (Metal), and Intel Arc (SYCL).",
+    "source": "file:README.md@sha256:0b7652d88627c30f02a086fbec7e0fe724acd382b2e1991cd2ab4cc5c3ed1dc0"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 852115240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Hy V4 Next Dfly",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "hy_v4_next_dfly",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "tencent/Hy4.1-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6641,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

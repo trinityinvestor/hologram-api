@@ -1,0 +1,134 @@
+{
+ "name": "mlis88/Qwen4-35B-A3B-abliterated-Strata",
+ "substrate": "huggingface.co",
+ "revision": "82a0c72d2380288702f71d643db72292d5b82246",
+ "manifest": "blake3:469eb5ba6880e87cf3807463a9d6dab0582d69b61d993d4eb445e3cb5e1213d8",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1642,
+   "hub_etag": "gitsha1:946c2243d40bd7b0f44ccd0089ad0240379808aa",
+   "address": "sha256:2458d27f800d6a0a3ed160b48a447b5abd61a7af763d62626a78b3b24fe59a60",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 6822,
+   "hub_etag": "gitsha1:9a0938311402ecedf6930445ea6ae42e25cf3098",
+   "address": "sha256:2b6966c81bf2c5b097cd06a956fefff391f910a2352ab0c94661f9f159464fda",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/README.md"
+  },
+  {
+   "path": "checksums.txt",
+   "size": 1436,
+   "hub_etag": "gitsha1:f013cf477f47b4726adae0cf9f8de218c7faaaa0",
+   "address": "sha256:207d833797256ef6e9eb3dd4de0b655ff94703d5c2211ab93331e75d5b4d8207",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/checksums.txt"
+  },
+  {
+   "path": "config.example.json",
+   "size": 1200,
+   "hub_etag": "gitsha1:56e2ea3a6e5d00f002a3d7f64442ce491fab14e3",
+   "address": "sha256:f1ce0a5a3d1c7a24ea02f5ff6133322ad1db89263879dc9bdc6056d72e01f19d",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/config.example.json"
+  },
+  {
+   "path": "expert-profile-40x256.bin",
+   "size": 81944,
+   "address": "sha256:0e0001755c0483faeab341816dbc47e98e0cfc465b4e1d64530f6e43b8b5a628",
+   "weights": true,
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/expert-profile-40x256.bin"
+  },
+  {
+   "path": "pack/.strata-prepared.json",
+   "size": 173,
+   "hub_etag": "gitsha1:610c5a542fc49ed67951dfef7c4006b8283600f5",
+   "address": "sha256:3c82391eb8dc0c3537dd78c8f7818ab8361f491891a766cf640b83a256cb6aa3",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/.strata-prepared.json"
+  },
+  {
+   "path": "pack/compat-bf16.json",
+   "size": 32469,
+   "hub_etag": "gitsha1:2cf92065c79537f41b2c5b001bbb55a171a353db",
+   "address": "sha256:89dcaf421e9fd1b40320d69dc0d70b23b166fefa53175dc009d8a3cae4fdc5da",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/compat-bf16.json"
+  },
+  {
+   "path": "pack/conversions.json",
+   "size": 131870,
+   "hub_etag": "gitsha1:265accffbf25bd729b72ebda1e9a4d702e90a025",
+   "address": "sha256:2fd3e3714085a3032b382dc7887cc2f4a29b35fa5e0af65651f656d73528c2b7",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/conversions.json"
+  },
+  {
+   "path": "pack/dense.bin",
+   "size": 809652736,
+   "address": "sha256:4b32dbcec8515ed55475e3e7c52069bb9df5174d4ed33e601bf1dba164ab893f",
+   "weights": true,
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/dense.bin"
+  },
+  {
+   "path": "pack/index.txt",
+   "size": 77113,
+   "hub_etag": "gitsha1:49d439c2fcc50a60489c6e0cef00c073e5dfa404",
+   "address": "sha256:1ae2b1b0199847fb00557ca5604f1e28ba0801a1b2283fa8eace3c82cada2fe2",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/index.txt"
+  },
+  {
+   "path": "pack/native_experts.txt",
+   "size": 2699,
+   "hub_etag": "gitsha1:6d241c776b574970c6360a7e928c6b47e40c23d0",
+   "address": "sha256:3f34b8896b290fe7601b4d0015c62ee9b37a3360b3fa48caa470ddf98b22934e",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/native_experts.txt"
+  },
+  {
+   "path": "pack/tokenizer/chat_template.jinja",
+   "size": 11373,
+   "hub_etag": "gitsha1:88f39cd165a94be57def01c19148034e52f628f5",
+   "address": "sha256:50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/tokenizer/chat_template.jinja"
+  },
+  {
+   "path": "pack/tokenizer/merges.txt",
+   "size": 3353258,
+   "hub_etag": "gitsha1:8a3e6bda772e39bf37ee230954da5fd472ad2e01",
+   "address": "sha256:4ba698529766c7a2f5052083ea10cdf2485577f5237a332ee291054eb11e3332",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/tokenizer/merges.txt"
+  },
+  {
+   "path": "pack/tokenizer/token_type.json",
+   "size": 744960,
+   "hub_etag": "gitsha1:70046acd33ff6950d598fa35f463b92547f80c15",
+   "address": "sha256:4b6efcb1612066847b5ad7522d44908d311484f022bd521f470daa621c29db36",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/tokenizer/token_type.json"
+  },
+  {
+   "path": "pack/tokenizer/tokenizer.json",
+   "size": 523,
+   "hub_etag": "gitsha1:ea062a0d329f557759533890ee01879a8d5f502e",
+   "address": "sha256:c931255288f4b36a41a5dab6e5d764c139fd9b69e29711c6cef1839369b986d2",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/tokenizer/tokenizer.json"
+  },
+  {
+   "path": "pack/tokenizer/vocab.json",
+   "size": 5737005,
+   "hub_etag": "gitsha1:5104e655af5680f9c7b56da25c71eccb4e860a6a",
+   "address": "sha256:4ba64f0332abcfb0b600b7df1537d1e836e68009d5fb7cdb77339738dc6365c4",
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/pack/tokenizer/vocab.json"
+  },
+  {
+   "path": "ple-abliterated-iq4_nl.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/ple-abliterated-iq4_nl.gguf"
+  },
+  {
+   "path": "trunk40-UD-Q4_K_M.gguf",
+   "size": 23070448768,
+   "address": "sha256:4afcb13b63dd1b92a365334f876ec2b87bea96464f5dbaf3980874159c8f7a40",
+   "weights": true,
+   "url": "https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata/resolve/82a0c72d2380288702f71d643db72292d5b82246/trunk40-UD-Q4_K_M.gguf"
+  }
+ ]
+}

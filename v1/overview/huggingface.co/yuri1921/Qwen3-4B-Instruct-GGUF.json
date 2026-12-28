@@ -1,0 +1,72 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "yuri1921/Qwen3-4B-Instruct-GGUF",
+  "revision": "a68f843ad359a834960686e8326906dd72d68df7",
+  "manifest": "blake3:91c9308bb8a6da596c0a7ee73a8f01a0927d8e9cc42484891c47978922b8a928",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/yuri1921/Qwen3-4B-Instruct-GGUF",
+    "readme": "file:README.md@sha256:ff61d74c64daf8434acb21abde575ef41ff20402c73e6168103131fd7dbcc89e"
+  },
+  "summary": {
+    "value": "Unmodified copy of Qwen3-4B-Q4KM.gguf from Qwen/Qwen3-4B-GGUF, mirrored here as a single full file for the Nexus Architect on-device catalog.",
+    "source": "file:README.md@sha256:ff61d74c64daf8434acb21abde575ef41ff20402c73e6168103131fd7dbcc89e"
+  },
+  "glance": {
+    "parameters": {
+      "value": 4022468096,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen3-4B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

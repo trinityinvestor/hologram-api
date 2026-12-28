@@ -1,0 +1,169 @@
+{
+ "name": "MatatabiAI/ideogram-4.6-schematic-lora",
+ "substrate": "huggingface.co",
+ "revision": "2431033df37a7e2e84f1f2003d55aab5304dc676",
+ "manifest": "blake3:cc7b012aa777d01238fccef79a835e4f139a6ae2061928c2f3f66232ae812e03",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 2049,
+   "hub_etag": "gitsha1:823300e5e26db55f4de8db737d9ff941caec54b0",
+   "address": "sha256:760fffb00241e63ee8661cbab9ac299b7ba998a858154e905a22a63c73e2b628",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/.gitattributes"
+  },
+  {
+   "path": "LICENSE-IDEOGRAM-4-6-NON-COMMERCIAL",
+   "size": 20598,
+   "hub_etag": "gitsha1:c9b569d80fbf9184add8a65e1cb0d837a892042b",
+   "address": "sha256:e964eeed3f8830082eb447afb4353a17969d3463da6c6cb8fad8737551957597",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/LICENSE-IDEOGRAM-4-6-NON-COMMERCIAL"
+  },
+  {
+   "path": "Notice.txt",
+   "size": 481,
+   "hub_etag": "gitsha1:9e515d580bf5430b9472e6c36348b387bc3a7b49",
+   "address": "sha256:8f8570a36c0ff777cbc0f58ff341ab834c381ce34a86f9378f0f5a3d82c8ab31",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/Notice.txt"
+  },
+  {
+   "path": "README.md",
+   "size": 13630,
+   "hub_etag": "gitsha1:432ee31e338031459bdd2ee45a849b4a7642a61e",
+   "address": "sha256:bd1300f5cfe38c78037776e7b84d21fd10319efb27e8362900f5f7113aba059f",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/README.md"
+  },
+  {
+   "path": "loras/ideogram-4.6-schematic-albedo-lora.safetensors",
+   "size": 846778136,
+   "address": "sha256:a0267d942c42d0883a7fae96c64ecca7c694d3497b095ea5d6b0e8ea60ddbe28",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/loras/ideogram-4.6-schematic-albedo-lora.safetensors"
+  },
+  {
+   "path": "loras/ideogram-4.6-schematic-full-pose-lora.safetensors",
+   "size": 846778144,
+   "address": "sha256:d12562e3e9d9db342155ad83085e4ea7a20b9f1b78b946dd735774fa74946602",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/loras/ideogram-4.6-schematic-full-pose-lora.safetensors"
+  },
+  {
+   "path": "loras/ideogram-4.6-schematic-relative-depth-lora.safetensors",
+   "size": 846778136,
+   "address": "sha256:3b1ec047f5733db1f49c4b30a96710c53b80cff93f768742a64bc0896a384fbc",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/loras/ideogram-4.6-schematic-relative-depth-lora.safetensors"
+  },
+  {
+   "path": "loras/ideogram-4.6-schematic-segmentation-lora.safetensors",
+   "size": 846778160,
+   "address": "sha256:91a27e5e3175f73c4b90ebd4548159f1a68604788d61bb0a2a8dd3d5a9c17107",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/loras/ideogram-4.6-schematic-segmentation-lora.safetensors"
+  },
+  {
+   "path": "loras/ideogram-4.6-schematic-surface-normal-lora.safetensors",
+   "size": 846778136,
+   "address": "sha256:ed3528a013a24d8d75195fa253caaf89f9354266ee23ec83b1172717c371010a",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/loras/ideogram-4.6-schematic-surface-normal-lora.safetensors"
+  },
+  {
+   "path": "samples/amodal_data.jpg",
+   "size": 497277,
+   "address": "sha256:7a4d4ff98a1a54bcf7c6d5f14bbb97cf9abd87e593f85f7b1ed9cc4fe0eb33eb",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/samples/amodal_data.jpg"
+  },
+  {
+   "path": "samples/comparison/albedo.jpg",
+   "size": 537482,
+   "address": "sha256:904cea3c9aa8ecde2fc6d58c19331d4cc7a485fa71a5e77d9518e1664c31e619",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/samples/comparison/albedo.jpg"
+  },
+  {
+   "path": "samples/comparison/amodal_segmentation.jpg",
+   "size": 259685,
+   "address": "sha256:7f4647a533b0dffae4343203beeea9cbed4bd30994fa4a4a790658a4d5d93836",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/samples/comparison/amodal_segmentation.jpg"
+  },
+  {
+   "path": "samples/comparison/depth.jpg",
+   "size": 507763,
+   "address": "sha256:6897dac15f0f902a5686c5eefedd4f7ea5e9fdf1b623783e8a1df324d62dd708",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/samples/comparison/depth.jpg"
+  },
+  {
+   "path": "samples/comparison/normal.jpg",
+   "size": 560202,
+   "address": "sha256:2054d5bc889a82f2c0e5a0366720f1772cb9e819772b3b06145f771a9fd48a17",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/samples/comparison/normal.jpg"
+  },
+  {
+   "path": "samples/comparison/pose.jpg",
+   "size": 449045,
+   "address": "sha256:aa27d689ca4af527d3f8cf1b99d9c7936ee0a2f3a47833dedd1b242e29ebe13f",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/samples/comparison/pose.jpg"
+  },
+  {
+   "path": "samples/comparison/segmentation.jpg",
+   "size": 221682,
+   "address": "sha256:4a875e46a135fb4de43b9ad68dec336b7b75ec273d99c48cc9d1513e7d6124e6",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/samples/comparison/segmentation.jpg"
+  },
+  {
+   "path": "samples/thumbnail.jpg",
+   "size": 502801,
+   "address": "sha256:b4d58a8dcc729448d77c5d89749f7ad3e28a4176ad0bd1543916ba6b5c7786cf",
+   "weights": true,
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/samples/thumbnail.jpg"
+  },
+  {
+   "path": "workflows/ideogram_4_6_schematic_albedo.json",
+   "size": 23381,
+   "hub_etag": "gitsha1:203e3315a57bd3cd562412e05b8f56b0d09eedab",
+   "address": "sha256:59242713b9df4c6e081b96d40facab98647d6032361d9113cacd35cccccefeb0",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/workflows/ideogram_4_6_schematic_albedo.json"
+  },
+  {
+   "path": "workflows/ideogram_4_6_schematic_amodal_segmentation.json",
+   "size": 24356,
+   "hub_etag": "gitsha1:395c6a06f6d4b3f25e389abd7a637d6aab962d7c",
+   "address": "sha256:63a2a41a26bd44d4b81723cc7f0c8e40fcd597d6cf04650cc0e709d7fbaf30c7",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/workflows/ideogram_4_6_schematic_amodal_segmentation.json"
+  },
+  {
+   "path": "workflows/ideogram_4_6_schematic_full_pose.json",
+   "size": 24640,
+   "hub_etag": "gitsha1:495c2fd6ff75def545db42f4269c832929e4e036",
+   "address": "sha256:f258a412b89bdbf74de1a9be6e6eeffd644934f97dfbc1191803cda92f3b4598",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/workflows/ideogram_4_6_schematic_full_pose.json"
+  },
+  {
+   "path": "workflows/ideogram_4_6_schematic_relative_depth.json",
+   "size": 23593,
+   "hub_etag": "gitsha1:860386c1df5c912bd524fcb69e3fce62eb3a0647",
+   "address": "sha256:199c83f6b8c82e13dabc4274d23da19f8c191cda8500bc90a5c4472adba41797",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/workflows/ideogram_4_6_schematic_relative_depth.json"
+  },
+  {
+   "path": "workflows/ideogram_4_6_schematic_segmentation.json",
+   "size": 24251,
+   "hub_etag": "gitsha1:567cf444104647bc03ef4c755feb6698bdd1b337",
+   "address": "sha256:bbc3162b7b576ecc7a043b2234b067fb0c65e52aa967e27259a60dc20e088814",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/workflows/ideogram_4_6_schematic_segmentation.json"
+  },
+  {
+   "path": "workflows/ideogram_4_6_schematic_surface_normal.json",
+   "size": 23709,
+   "hub_etag": "gitsha1:a6b2f3f9eb1bc9aea9539a2a82f31c78790a6809",
+   "address": "sha256:bfcde5d4bbb3ef423e2c814cdcce732baa52e866ba4deee0e4eba0e988b3ab7e",
+   "url": "https://huggingface.co/MatatabiAI/ideogram-4.6-schematic-lora/resolve/2431033df37a7e2e84f1f2003d55aab5304dc676/workflows/ideogram_4_6_schematic_surface_normal.json"
+  }
+ ]
+}

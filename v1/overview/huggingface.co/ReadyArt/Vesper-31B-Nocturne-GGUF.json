@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ReadyArt/Vesper-31B-Nocturne-GGUF",
+  "revision": "a3c00482fd1b6b45002a307bcf50649b988cc84b",
+  "manifest": "blake3:dfbec738fd7afd9a9c15405043a15626b608dbac533fc98c6c85f7a32b88a1d1",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ReadyArt/Vesper-31B-Nocturne-GGUF",
+    "readme": "file:README.md@sha256:5e482c817439b589701f72f9cedbc27e7304b3863c40783f3a0d62dbc39a1292"
+  },
+  "summary": {
+    "value": "/ ---------- hero ---------- / .vs-hero { position: relative; margin: 0 calc(-1 var(--pad)); padding: 92px var(--pad) 78px; text-align: center; overflow: hidden; background: radial-gradient(760px 380px at 50% -14%, rgba(200, 67, 47, 0.30), transparent 68%), radial-gradient(620px 340px at 12% 112%, rgba(109, 26, 38,…",
+    "source": "file:README.md@sha256:5e482c817439b589701f72f9cedbc27e7304b3863c40783f3a0d62dbc39a1292"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 30697345596,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ReadyArt/Vesper-31B-Nocturne"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-09",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-09",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 8,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 638819,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

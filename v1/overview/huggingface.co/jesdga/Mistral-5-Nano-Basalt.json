@@ -4,7 +4,7 @@
   "revision": "3a5683425369909fd2b9cb48fb8793567c6e156b",
   "manifest": "blake3:bf0ed4e9bde6e61ef6f0c1cf9f5fd149af044f04d58e6e09a59c0a042d0351a0",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/jesdga/Mistral-5-Nano-Basalt",
     "readme": "file:README.md@sha256:9169f2f05b0c7d831096d3458534f0c5db937bb8a8306be3a93260b1627e90ce"
@@ -43,12 +43,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 232,
+      "value": 529,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 142572,
+      "value": 1154993,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

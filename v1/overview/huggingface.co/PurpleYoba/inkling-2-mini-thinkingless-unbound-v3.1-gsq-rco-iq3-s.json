@@ -1,0 +1,76 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "PurpleYoba/inkling-2-mini-thinkingless-unbound-v3.1-gsq-rco-iq3-s",
+  "revision": "fd4148c3f3ac1ad1aaa22b3966b408c906833148",
+  "manifest": "blake3:2826801c2293bdf954a66031c2f7a0ac3953728b97ac9124ce6d650081400b87",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/PurpleYoba/inkling-2-mini-thinkingless-unbound-v3.1-gsq-rco-iq3-s",
+    "readme": "file:README.md@sha256:9b53588d67033efcc04b99e1a3e8684c8910d67b7158733b3cff77a2d47ba632"
+  },
+  "summary": {
+    "value": "Private experimental 3.5 bpw GGUF. Use the single model with a recent llama.cpp supporting inkling2loop and Q20.",
+    "source": "file:README.md@sha256:9b53588d67033efcc04b99e1a3e8684c8910d67b7158733b3cff77a2d47ba632"
+  },
+  "glance": {
+    "parameters": {
+      "value": 26070385152,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Ash-Eriga/Inkling-2-Mini-Thinkingless"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

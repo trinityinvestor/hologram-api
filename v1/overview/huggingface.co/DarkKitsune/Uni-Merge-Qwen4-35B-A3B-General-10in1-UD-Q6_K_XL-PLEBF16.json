@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "DarkKitsune/Uni-Merge-Qwen4-35B-A3B-General-10in1-UD-Q6_K_XL-PLEBF16",
+  "revision": "c3a18d865da230b1180638b37ec579f5a757c69d",
+  "manifest": "blake3:a6cf81c6bb581af7a56f6eafdf1d516de90ab600ba6939563aa14cea882887af",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/DarkKitsune/Uni-Merge-Qwen4-35B-A3B-General-10in1-UD-Q6_K_XL-PLEBF16",
+    "readme": "file:README.md@sha256:83bcb6e4d466f08585f52e327008903afa5da03d9f42181ff760769eb8a6686f"
+  },
+  "summary": {
+    "value": "This is a single-file .GGUF quant of inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1, a 10-model capability \"soup\" merge tuned based on each donor model's individual strengths, quantized from the original BF16 safetensors to Unsloth's exact UD-Q6KXL tensor configuration but with the original BF16 PLE/n-gram table…",
+    "source": "file:README.md@sha256:83bcb6e4d466f08585f52e327008903afa5da03d9f42181ff760769eb8a6686f"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

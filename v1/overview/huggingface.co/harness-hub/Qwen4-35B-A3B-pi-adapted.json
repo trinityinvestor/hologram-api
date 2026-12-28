@@ -4,7 +4,7 @@
   "revision": "a611deb0aa902252cea5898bdbef556713887fed",
   "manifest": "blake3:60649b235e47c29d05dfd70bc8be4ce2cabb504e8fd4e436881d5c93a498fd17",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/harness-hub/Qwen4-35B-A3B-pi-adapted",
     "readme": "file:README.md@sha256:1cbbd617a2d647735b831e990d9513ff26dd725816bab60e2130973af7c09b46"
@@ -62,34 +62,39 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 29,
+      "value": 57,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1235,
+      "value": 2456,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 1
+        "Adapter": 1,
+        "Merged": 2,
+        "Quantized": 8
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1
+        "adapter": 1,
+        "merge": 2,
+        "quantized": 8
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "trl-lib/trl-recipes",
-        "pculafic/halo-harness-adapter"
+        "pculafic/halo-harness-adapter",
+        "unabridgedsavage/trl-recipes"
       ]
     },
     "source": "api:spaces"

@@ -1,9 +1,9 @@
 {
   "format": "hologram.overview/v1",
   "name": "rhasspy/piper-voices",
-  "revision": "58a8b9408e89ae616f72cdef2df05ebce43aa58d",
+  "revision": "6992629d6fdfcf57cbf19cae34e747a532a390f6",
   "addressed": false,
-  "generated": "2026-12-16",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/rhasspy/piper-voices",
     "readme": "file:README.md@sha256:33e93643fce5180886300f9f0070eeeab8af148efb8e84361f8904def80fd9fb"
@@ -67,11 +67,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-14",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 971,
+      "value": 1008,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -82,14 +82,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 106,
+        "Quantized": 104,
         "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 106,
+        "quantized": 104,
         "finetune": 6
       },
       "source": "api:childrenModelCount"
@@ -100,8 +100,8 @@
       "count": 100,
       "top": [
         "KoelLabs/TTS-pronunciation-control-EN",
-        "r3gm/SoniTranslate_translate_audio_of_a_video_content",
-        "Daniel9046/SoniTranslate"
+        "MinijBro/gpt-oss-120b-zerogpu",
+        "r3gm/SoniTranslate_translate_audio_of_a_video_content"
       ]
     },
     "source": "api:spaces"

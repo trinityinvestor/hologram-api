@@ -1,0 +1,169 @@
+{
+ "name": "MentX-MedAI/MentX-MedGround-9B",
+ "substrate": "huggingface.co",
+ "revision": "ff529e39058cfe5691e17f1d995eeb3b029bd95b",
+ "manifest": "blake3:b6f85e5919ad327f6ea50ec7bc2360622e5d93b7622330d2edc3c1047179c19e",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1699,
+   "hub_etag": "gitsha1:95a42aa082eea32412b4e63c863b8de2b70c5c94",
+   "address": "sha256:187b9c2f7ceefa3b6630fdf99e188a6c9c1b379773080c26590753c15be59c78",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 10155,
+   "hub_etag": "gitsha1:9fc7dc12c2fbae5d62b253076f55c9fbc94d684f",
+   "address": "sha256:b72fc7d7c9729e3e118644f73af18560148926698eaccc395f6d2c62fd2eaceb",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 720,
+   "hub_etag": "gitsha1:c91d27d15e7edca88da426fb134a1727c6f0e2fd",
+   "address": "sha256:f667b91d4f55a5464e9fb14305b4ae890c224815709a9b9de8e73b6ae2c7029f",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 14175,
+   "hub_etag": "gitsha1:a35f955d2f21717efaab9203722e46488d669a30",
+   "address": "sha256:f03da2febd6a2703a3ea0c7c51312e13d7fa43fbdf17b1d1172077739a94c21f",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/README.md"
+  },
+  {
+   "path": "assets/eval_overview.png",
+   "size": 768889,
+   "address": "sha256:43145e7294ab898c0659d938b691373f3264a14e6f5a69524b9dedd813e41b5b",
+   "weights": true,
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/assets/eval_overview.png"
+  },
+  {
+   "path": "assets/mentx_logo.png",
+   "size": 31473,
+   "hub_etag": "gitsha1:9b8bd3f71030c7b2fb7d8c518cab525c97da242a",
+   "address": "sha256:cf935123e1e24287ed92063c594c42998978e47350568927daad3fa994f732e9",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/assets/mentx_logo.png"
+  },
+  {
+   "path": "assets/qualitative_showcase.png",
+   "size": 3473020,
+   "address": "sha256:02e7be6a2f7c2911045cd1a7fb4601a9e3f97dd368130deb7d2b42c0316e825a",
+   "weights": true,
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/assets/qualitative_showcase.png"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7756,
+   "hub_etag": "gitsha1:a585dec894e63da457d9440ec6aa7caa16d20860",
+   "address": "sha256:a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 3126,
+   "hub_etag": "gitsha1:273ce437e01baf96a07cd9eb3d5f48bac8d7c657",
+   "address": "sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 147,
+   "hub_etag": "gitsha1:61542ff87f36eef983369c6c0012b54397967d3b",
+   "address": "sha256:222f729ace6a1267f21ea924cc31c080d9e1524cc78ac4bb96084cb83121e22b",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/generation_config.json"
+  },
+  {
+   "path": "merges.txt",
+   "size": 3353259,
+   "hub_etag": "gitsha1:a494e019ca1502219fd0128658b979e5f05ae8e8",
+   "address": "sha256:a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/merges.txt"
+  },
+  {
+   "path": "model-00001-of-00005.safetensors",
+   "size": 3954737504,
+   "address": "sha256:18571c7c2bcc9f8f26c0f51c01dc4a35c3277f56b66944dadb9e45a5bfaa9a98",
+   "weights": true,
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/model-00001-of-00005.safetensors"
+  },
+  {
+   "path": "model-00002-of-00005.safetensors",
+   "size": 3979907320,
+   "address": "sha256:59690e4cd1f0895e6c4044d343eea978e5dfd902330a701d30fcb94ddd6b2f79",
+   "weights": true,
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/model-00002-of-00005.safetensors"
+  },
+  {
+   "path": "model-00003-of-00005.safetensors",
+   "size": 3997274248,
+   "address": "sha256:0b601b2a10e64e88e84921da69732e5adb6d0ccdeed428091fc94d4a6796d6bd",
+   "weights": true,
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/model-00003-of-00005.safetensors"
+  },
+  {
+   "path": "model-00004-of-00005.safetensors",
+   "size": 3997357320,
+   "address": "sha256:dfdf2bf629914ec84b4d602091e764675438376c04be927803a871ba5f178e32",
+   "weights": true,
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/model-00004-of-00005.safetensors"
+  },
+  {
+   "path": "model-00005-of-00005.safetensors",
+   "size": 3377027624,
+   "address": "sha256:86e2be26293b43d194331c7d21444c872e4229a714fdd67aa4d54a40d0beec3c",
+   "weights": true,
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/model-00005-of-00005.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 70357,
+   "hub_etag": "gitsha1:bf0f10d0bfcb3d8d20a029f3f647f3f481136e71",
+   "address": "sha256:17fce18d315580898f54fe6bc2d860c8d58e0fdaf373fb2275ac9fee22896135",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/model.safetensors.index.json"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 335,
+   "hub_etag": "gitsha1:7b100ccd4658b5061e4205c18378d58091373607",
+   "address": "sha256:67ed28070a6f91286a41e1bf1fba5c1d7e4553168b4701b5158c0b935739f6fe",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/preprocessor_config.json"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1190,
+   "hub_etag": "gitsha1:ceeeb4195e7d2d2f57bd20cd76cab3cb152bf277",
+   "address": "sha256:8491710b5ac732c74396e8d52976833e2658753515421a9fd468cd7c32f7ccc7",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/processor_config.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19989325,
+   "address": "sha256:06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+   "weights": true,
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1164,
+   "hub_etag": "gitsha1:29858c8f7cf85550cf135c9f609f2bdb6f2436b6",
+   "address": "sha256:c76d0d6d4f192dff2e7d5a446a1571881a3e349f4aa865506eb5dad7e4f78747",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/tokenizer_config.json"
+  },
+  {
+   "path": "video_preprocessor_config.json",
+   "size": 385,
+   "hub_etag": "gitsha1:3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+   "address": "sha256:7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/video_preprocessor_config.json"
+  },
+  {
+   "path": "vocab.json",
+   "size": 6722759,
+   "hub_etag": "gitsha1:0aa0ce0658d60ac4a5d609f4eadb0e8e43514176",
+   "address": "sha256:ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+   "url": "https://huggingface.co/MentX-MedAI/MentX-MedGround-9B/resolve/ff529e39058cfe5691e17f1d995eeb3b029bd95b/vocab.json"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+  "revision": "67684961d2ed3e977af9ec9b3ff0a914e90ccb3d",
+  "manifest": "blake3:216c3f3bc632133a6eb3a0463f44dbe551ac2f66e2d69f2522c0c36f6ee19b5d",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+    "readme": "file:README.md@sha256:dd97435c3dbbeb136799024920afd3cf2f1683859af75595326a6162647f5950",
+    "config": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670"
+  },
+  "summary": {
+    "value": "🌐 Project Page · 🧰 GitHub Toolkit · 📄 Paper (arXiv:2612.38977) · PDF · 🤗 Collection · Base: Qwen3.5-4B · 9B · 4B · 2B · 0.8B · General-10in1 · ✉️ Contact",
+    "source": "file:README.md@sha256:dd97435c3dbbeb136799024920afd3cf2f1683859af75595326a6162647f5950"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4659865088,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Merged from",
+        "models": [
+          "Qwen/Qwen3.5-4B",
+          "numind/NuExtract3",
+          "empero-ai/Qwen3.8-4B-Distill",
+          "McGill-NLP/AfriqueQwen3.5-4B-50Langs-Instruct-v1",
+          "TokenRhythm/NeoHorse-1-4B",
+          "h2oai/h2o-lightning-4b",
+          "lightonai/LightOnOCR-3-4B",
+          "ccore/Qwen3.5-4B-3D-Coder",
+          "YijiaFan/CaPtain-4B",
+          "charcot-ai/crs-4b"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 497,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Merged": 1,
+        "Quantized": 7
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "merge": 1,
+        "quantized": 7
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.38977 - merge - model-merging - uni-merge - unimerge - cads-flow - multimodal - qwen3_5 - 4b - domain-mix-16in1 - llm - mllm - vlm - ocr - document-parsing - gui - coding - math - reasoning - spatial-reasoning - medical - healthcare - ecommerce - multilingual"
+      },
+      {
+        "id": "2612.38977",
+        "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+        "first_author": "Yan Hong",
+        "authors": 8,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

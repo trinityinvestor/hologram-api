@@ -1,19 +1,36 @@
 {
   "format": "hologram.overview/v1",
   "name": "Beer-Gut-Boomer/Muse-Glimmer-1.5-30B-Pascal-sm61-GGUF",
-  "revision": "70c483c56903cd4fd44df58e9156389292c0483b",
-  "manifest": "blake3:701f40d980963454adbef4412e636c07653ed3b3171d0accfb8ad1de6dc63f77",
+  "revision": "55db3e4e07c98e4c845aa0b2bfb25152afe64365",
+  "manifest": "blake3:c745663d195141034733b8a92f9f10d3368a907bd04a18c5ed994fb405032144",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/Beer-Gut-Boomer/Muse-Glimmer-1.5-30B-Pascal-sm61-GGUF",
-    "readme": "file:README.md@sha256:72021e5e6ae4d20420e3ea7afc1341ffd161cae7a0b7ec4b78498fa388c2bd8c"
+    "readme": "file:README.md@sha256:9871c71241fc44f83df9dce2f6a5cf2daa5489f17f75d0a49d2166dfa3363fc1"
   },
   "summary": {
-    "value": "Built and audited by Pascal Factory by BeerGutBoomer for NVIDIA Pascal (sm61: GT 1030 / GTX 1050 Ti / 1060 / 1070 / 1080 / Single & Dual GTX 1080 Ti / Tesla P40 / Quadro P6000) and legacy x86 hosts (AVX1/F16C).",
-    "source": "file:README.md@sha256:72021e5e6ae4d20420e3ea7afc1341ffd161cae7a0b7ec4b78498fa388c2bd8c"
+    "value": "Highest Optimization Tier in This Repository: Tier-2 · FP64 I-Matrix -> Pascal Requant",
+    "source": "file:README.md@sha256:9871c71241fc44f83df9dce2f6a5cf2daa5489f17f75d0a49d2166dfa3363fc1"
   },
   "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "parameters": {
       "value": 27854794240,
       "source": "api:gguf.total"
@@ -33,6 +50,10 @@
     "format": {
       "value": "GGUF",
       "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
     },
     "license": {
       "value": {
@@ -57,15 +78,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1,
+      "value": 2,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 2203,
       "source": "api:downloadsAllTime"
     }
   }

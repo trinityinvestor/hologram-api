@@ -4,14 +4,13 @@
   "revision": "6f2fe695bd807a00a1459a2858bb93d19f4b13ce",
   "manifest": "blake3:293e8635502e763651e27593f551746452010223cfd0b48ad44a95e237d77cf1",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
-    "api": "https://huggingface.co/api/models/Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF",
-    "readme": "file:README.md@sha256:5d4d30c3d98b0fd9924f650586bbc6b1cd7cace13b2fbb5fc9d0db96a97428cf"
+    "api": "https://huggingface.co/api/models/Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF"
   },
   "summary": {
-    "value": "Calibrated GGUF quantizations of mistralai/NemoChonk-Flash-422B-A24B-Preview (9f04c09b04). Routed MoE experts span native MXFP4MOE down to imatrix-calibrated IQ1S, while attention, SSM, latent projections, and embeddings stay at Q80 to Q5K.",
-    "source": "file:README.md@sha256:5d4d30c3d98b0fd9924f650586bbc6b1cd7cace13b2fbb5fc9d0db96a97428cf"
+    "value": "NemoChonk-Flash-422B-A24B-Preview-GGUF is a 422B Nemochonk model for text generation by Xylolabs, released Dec 2026.",
+    "source": "derived:template"
   },
   "glance": {
     "task": {
@@ -75,7 +74,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-19",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
@@ -83,7 +82,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13968,
+      "value": 76112,
       "source": "api:downloadsAllTime"
     }
   }

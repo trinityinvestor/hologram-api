@@ -4,7 +4,7 @@
   "revision": "7aa8b663942e660f6b672b4584799778d4dac50c",
   "manifest": "blake3:3860b775d7f493a570c9229631ffeef1999016496b7e321840119481979e4663",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
     "readme": "file:README.md@sha256:86263c3bce5940053aa7d1510157a6c6e18e71d5b3d31031e48c24d3c43c7be1"
@@ -142,11 +142,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 719,
+      "value": 735,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 84562,
+      "value": 113446,
       "source": "api:downloadsAllTime"
     }
   },
@@ -154,30 +154,20 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Merged": 36,
+        "Merged": 35,
         "Quantized": 6,
-        "Fine tuned": 6
+        "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "merge": 36,
+        "merge": 35,
         "quantized": 6,
-        "finetune": 6
+        "finetune": 7
       },
       "source": "api:childrenModelCount"
     }
-  },
-  "spaces": {
-    "value": {
-      "count": 2,
-      "top": [
-        "VIDraft/AI-Model-Market",
-        "Cxrlee/Qwen4-35B-A3B"
-      ]
-    },
-    "source": "api:spaces"
   }
 }

@@ -4,7 +4,7 @@
   "revision": "1e3e4005da28b6ef7f53c1298b09c8e00bfc659e",
   "manifest": "blake3:e143798c5942ba6789e7da0da84098a5c803a85e51a1adbc771fcb7f8fcf28fa",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Hy4-flash",
     "readme": "file:README.md@sha256:0f10bfef5fad95cde1bb6e1fab42c7a39ae95455c038aa98511ac569453bd90b",
@@ -80,15 +80,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-26",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 621,
+      "value": 627,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 34761,
+      "value": 42604,
       "source": "api:downloadsAllTime"
     }
   },
@@ -136,6 +136,30 @@
   },
   "benchmarks": {
     "value": [
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall",
+        "value": 29.7,
+        "date": "2026-12-21T08:09:03.000Z",
+        "verified": false,
+        "notes": "Default setting, Claude Code harness. Self-reported by the Tencent Hunyuan team"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_memory",
+        "value": 33.7,
+        "date": "2026-12-21T08:09:03.000Z",
+        "verified": false,
+        "notes": "Default setting, Claude Code harness. Self-reported by the Tencent Hunyuan team"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_web",
+        "value": 10.5,
+        "date": "2026-12-21T08:09:03.000Z",
+        "verified": false,
+        "notes": "Default setting, Claude Code harness. Self-reported by the Tencent Hunyuan team"
+      },
       {
         "dataset": "vals-ai/vals_index",
         "task": "overall",
@@ -241,14 +265,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 103,
+        "Quantized": 102,
         "Fine tuned": 21
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 103,
+        "quantized": 102,
         "finetune": 21
       },
       "source": "api:childrenModelCount"
@@ -267,6 +291,11 @@
           "task": "conversational"
         },
         {
+          "provider": "featherless-ai",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
           "provider": "fireworks-ai",
           "status": "live",
           "task": "conversational"
@@ -277,7 +306,7 @@
   },
   "spaces": {
     "value": {
-      "count": 5,
+      "count": 6,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
         "zoom-ai/hle-leaderboard",

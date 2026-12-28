@@ -1,0 +1,105 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ggufvault/Uni-Merge-Qwen3.5-4B-DomainMix-16in1-GGUF",
+  "revision": "d6e67b4424d5f8fee536847362090d5bbc77b77f",
+  "manifest": "blake3:47dcb412c3180283730e3d460b29f0004078f32cee9875bf48c63d213c959ba7",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ggufvault/Uni-Merge-Qwen3.5-4B-DomainMix-16in1-GGUF",
+    "readme": "file:README.md@sha256:4a6401d6a44a4135882bd8bccd9fd35b7397435c7090eba45f4e2d0398e905ce"
+  },
+  "summary": {
+    "value": "This repository provides quantized GGUF model files (Q6K, Q5KM, Q4KM) for inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1 built with llama.cpp — ready for local deployment on Ollama, llama.cpp, LM Studio, Jan, and Open WebUI.",
+    "source": "file:README.md@sha256:4a6401d6a44a4135882bd8bccd9fd35b7397435c7090eba45f4e2d0398e905ce"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4326350848,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

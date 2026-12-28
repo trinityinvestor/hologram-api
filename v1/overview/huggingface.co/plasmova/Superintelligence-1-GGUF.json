@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "plasmova/Superintelligence-1-GGUF",
+  "revision": "4d083ae48965e014b7b140615ef62cb32f1201ad",
+  "manifest": "blake3:527a9330bf6c12e549d02f01aeeddd8fcd2b26dfde14f8a8c3882c440423616b",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/plasmova/Superintelligence-1-GGUF",
+    "readme": "file:README.md@sha256:b50ce20e96c352ecd2957ce1fcf9b86c2364312122144810682c7e520611f7fc"
+  },
+  "summary": {
+    "value": "Native superintelligence architecture support is available on the superintelligence branch of llama.cpp:",
+    "source": "file:README.md@sha256:b50ce20e96c352ecd2957ce1fcf9b86c2364312122144810682c7e520611f7fc"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 72903699,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Superintelligence",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "superintelligence",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 2048,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "plasmova/Superintelligence-1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1162,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

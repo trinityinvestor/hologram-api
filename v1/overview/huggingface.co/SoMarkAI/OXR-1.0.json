@@ -4,7 +4,7 @@
   "revision": "c708407f9d2b4df658f2543d9132b62bb7221df4",
   "manifest": "blake3:41c5e1614c2582d4e9136df2463560ac44becfe0fa4d92794497205545da60ec",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/SoMarkAI/OXR-1.0",
     "readme": "file:README.md@sha256:a3241e175099ea57a4491be25cce8e965945889e41ed25c3c01911fd17a2236f",
@@ -48,11 +48,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 189,
+      "value": 193,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8478,
+      "value": 8999,
       "source": "api:downloadsAllTime"
     }
   },
@@ -156,6 +156,51 @@
         "verified": false
       },
       {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "headline_v1_1",
+        "value": 75.55,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'OXR-1.0'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 71.1,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'OXR-1.0'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 73.49,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'OXR-1.0'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "layout_v1_1",
+        "value": 82.06,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'OXR-1.0'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 31.32,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'OXR-1.0'"
+      },
+      {
         "dataset": "PaddlePaddle/Real5-OmniDocBench",
         "task": "overall",
         "value": 86.59,
@@ -245,15 +290,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 4,
-        "Fine tuned": 5
+        "Quantized": 5,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 4,
-        "finetune": 5
+        "quantized": 5,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }
@@ -262,8 +307,8 @@
     "value": {
       "count": 6,
       "top": [
-        "quantid/measurement-lab",
         "quantid/huggingface-official-benchmark-leaderboards",
+        "quantid/measurement-lab",
         "hsinjululu/huggingface-official-benchmark-leaderboards"
       ]
     },

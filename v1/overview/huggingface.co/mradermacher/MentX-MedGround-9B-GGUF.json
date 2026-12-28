@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/MentX-MedGround-9B-GGUF",
+  "revision": "dce97ba432e11cf36ba28f8628be6f4ec12ea488",
+  "manifest": "blake3:7fc6c963111c37538090a6572e2c7c22983d14b4e2e09756bf249c41d5003fe7",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/MentX-MedGround-9B-GGUF",
+    "readme": "file:README.md@sha256:38922106bf1dae1a171c4483692be7ccba3211a5fc7528849d600485a37919af"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:38922106bf1dae1a171c4483692be7ccba3211a5fc7528849d600485a37919af"
+  },
+  "glance": {
+    "parameters": {
+      "value": 9197093888,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "MentX-MedAI/MentX-MedGround-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1645,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

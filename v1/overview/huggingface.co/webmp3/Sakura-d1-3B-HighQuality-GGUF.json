@@ -4,14 +4,13 @@
   "revision": "83e9a32c2c204bbb22309829f915a815739c693f",
   "manifest": "blake3:c12f9df0507688a73ef194c19be8cbbbca1bec2e6687dae524d609c27a2c2e04",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
-    "api": "https://huggingface.co/api/models/webmp3/Sakura-d1-3B-HighQuality-GGUF",
-    "readme": "file:README.md@sha256:000229b0d5bd8aa20d251625f36dee2eb2fc1ce4d11011e7bc7938b95a9ac2f2"
+    "api": "https://huggingface.co/api/models/webmp3/Sakura-d1-3B-HighQuality-GGUF"
   },
   "summary": {
-    "value": "Four GGUF files of Liquid AI's decision model d1-3B from 1.56 to 2.35 GB. Each tensor group gets its own precision, chosen from a measurement of how much each group costs in decision quality.",
-    "source": "file:README.md@sha256:000229b0d5bd8aa20d251625f36dee2eb2fc1ce4d11011e7bc7938b95a9ac2f2"
+    "value": "Sakura-d1-3B-HighQuality-GGUF is a 2.7B Lfm2 model for vision language by webmp3, released Oct 2026.",
+    "source": "derived:template"
   },
   "glance": {
     "task": {
@@ -105,7 +104,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2883,
+      "value": 2934,
       "source": "api:downloadsAllTime"
     }
   }

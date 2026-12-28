@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Coder-Strata-GGUF",
-  "revision": "b8186202470558c2a7901327b135dd3482d2186b",
-  "manifest": "blake3:8e9f63ba4ff657ea8252d62071efe26005046e803722ee26a2a637809941f57f",
+  "revision": "52e02ffd16e396bfbf24e761db92668369cf0533",
+  "manifest": "blake3:2fd9cad495c4cd5d166665ab55a53af0736039d1d55d7013f997a01031586171",
   "addressed": true,
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Coder-Strata-GGUF",
-    "readme": "file:README.md@sha256:78fa65a04f72759410e531b7b4d28e4e335eed54d23399ecd1db3dc12c932e8c"
+    "readme": "file:README.md@sha256:18179e65ad7a896ae08bbfc6dd0c9ed731ee680fdee06c2056efc097ac92a449"
   },
   "summary": {
-    "value": "The model weights in this repo are not mine. They are the GSQ-RCO Coder release of Qwen3.8-Flash-Next made by the Deep Algorithms and Systems Lab at ISTA: 256 of the 512 experts in each layer are kept, the rest are removed, and the kept weights are stored at 3.5 bits.",
-    "source": "file:README.md@sha256:78fa65a04f72759410e531b7b4d28e4e335eed54d23399ecd1db3dc12c932e8c"
+    "value": "The pruned Coder build of Qwen3.8-Flash-Next on one consumer GPU, with refusals switched off by one launch flag. ISTA-DASLab kept 256 of the 512 experts in each layer and report 98.7% of the full model's LiveCodeBench v6 score and 91.3% of its SWE-bench Verified score.",
+    "source": "file:README.md@sha256:18179e65ad7a896ae08bbfc6dd0c9ed731ee680fdee06c2056efc097ac92a449"
   },
   "glance": {
     "task": {
@@ -72,7 +72,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-10-07",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
@@ -80,7 +80,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 64985,
+      "value": 68424,
       "source": "api:downloadsAllTime"
     }
   },

@@ -1,0 +1,88 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "wzy2786/Qwen4-35B-A3B-General-10in1-NVFP4-Strata",
+  "revision": "2111a960d53c7ef325eeda0038b1b18092a59e66",
+  "manifest": "blake3:465e5cd14977906f5ee32c95b493d941a2b4b14880ca4431863fda6312fbc857",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/wzy2786/Qwen4-35B-A3B-General-10in1-NVFP4-Strata",
+    "readme": "file:README.md@sha256:d54d59c8ac6a7919c4a6d170f7c55d2d3d91c822acb492eee0c5154e0c025b97"
+  },
+  "summary": {
+    "value": "Ready-to-run Strata (Niko1221/Strata) engine pack converted bit-for-bit losslessly from wzy2786/Qwen4-35B-A3B-General-10in1-NVFP4 (calibrated NVIDIA ModelOpt NVFP4 of inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1).",
+    "source": "file:README.md@sha256:d54d59c8ac6a7919c4a6d170f7c55d2d3d91c822acb492eee0c5154e0c025b97"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 35037668480,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

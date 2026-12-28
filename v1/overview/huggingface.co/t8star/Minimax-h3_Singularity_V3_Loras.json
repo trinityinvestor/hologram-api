@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "t8star/Minimax-h3_Singularity_V3_Loras",
+  "revision": "86ccd08a2a69d32bcc56546a4439c0e2df136e97",
+  "manifest": "blake3:e4509dba8e3fdefe31df42b71dc04f5d0d7cf87d23aee71e94a7bdcf05cd2509",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/t8star/Minimax-h3_Singularity_V3_Loras",
+    "readme": "file:README.md@sha256:82451ed87d7f8e97235def61b1f0b819da5c8b9281908dcf34b82c9d4e2be4b1"
+  },
+  "summary": {
+    "value": "在已有的 H3 工作流里，用一个 LoRA 节点切换 Singularity V3 的效果。保留你的 H3 底模，无需再下载或加载 34 GB 的 Singularity V3 整模。",
+    "source": "file:README.md@sha256:82451ed87d7f8e97235def61b1f0b819da5c8b9281908dcf34b82c9d4e2be4b1"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Comfy-Org/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3124,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "providers": {
+      "value": [
+        {
+          "provider": "wavespeed",
+          "status": "live",
+          "task": "image-to-video"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  }
+}

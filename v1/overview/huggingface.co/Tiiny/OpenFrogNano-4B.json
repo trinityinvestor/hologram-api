@@ -1,0 +1,161 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Tiiny/OpenFrogNano-4B",
+  "revision": "6d2660ad59487fbbef8dcf4d04ddcfb427e0f2af",
+  "manifest": "blake3:95fe195f51989f1c22fdb1513c6e97f6f1bd29419950f8bb899f9a8f88d25bf4",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Tiiny/OpenFrogNano-4B",
+    "readme": "file:README.md@sha256:209481fbf605a117399f7e0f824325a46e9419dcc4a8a97c4201fede3a82cb6b",
+    "config": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086"
+  },
+  "summary": {
+    "value": "An Open-Source 4B Coding Agent Trained with Pure Multi-Round RL on 794 Synthesized SWE Tasks",
+    "source": "file:README.md@sha256:209481fbf605a117399f7e0f824325a46e9419dcc4a8a97c4201fede3a82cb6b"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4539265536,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-03",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-07",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 24,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1972,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:a5ec4699be0e18297df855ffc6c087f7f27fab8b756e0ed96ee20fe961ba6086#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 6
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 6
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

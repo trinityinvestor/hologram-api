@@ -4,7 +4,7 @@
   "revision": "6161a64cebc788f653c3f2f06a8d487b6c1af7b7",
   "manifest": "blake3:67b0b41374686f81a9ebe7c72bb160255642da4b745d57cacbd7bd551685f5ef",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/Blackfrost-Research/Muse-Glimmer-1.5-30B-DERISKED",
     "readme": "file:README.md@sha256:c6d829d86cad975dac335d8217e7d453893fb00a1650da3205eae591bb6a9cc4",
@@ -102,11 +102,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 15,
+      "value": 27,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 678,
       "source": "api:downloadsAllTime"
     }
   },
@@ -147,13 +147,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 3
+        "Quantized": 4,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3
+        "quantized": 4,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }

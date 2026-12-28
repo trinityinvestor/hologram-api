@@ -1,0 +1,78 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "zqkra/stet",
+  "revision": "0b70c051fcb58fdc145761e69f73faf88da46a15",
+  "manifest": "blake3:2cee2f4b2784c643c930e90b8299f373ed661006988fa1da63acfb3944c8d5d4",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/zqkra/stet",
+    "readme": "file:README.md@sha256:b03261a8a0e44e45b4f2f65742c90f56b18d1f30091f2881de9fb84f8e72bee1"
+  },
+  "summary": {
+    "value": "Stet is a LoRA adapter for Qwen/Qwen3.8-27B trained to write and rewrite English cleanly without AI filler, em dashes, or flat assistant cadence.",
+    "source": "file:README.md@sha256:b03261a8a0e44e45b4f2f65742c90f56b18d1f30091f2881de9fb84f8e72bee1"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "peft",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Qwen/Qwen3.8-27B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 197,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

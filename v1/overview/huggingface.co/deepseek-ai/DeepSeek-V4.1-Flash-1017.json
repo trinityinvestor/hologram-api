@@ -4,7 +4,7 @@
   "revision": "08c8657f02291e11b6f6b63e0e16014f8e748518",
   "manifest": "blake3:9103abccd40b96473ac9b89c8174b6dab00ab04010d88d9f41d16af665af5ed7",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "readme": "file:README.md@sha256:b72b796e4f4c739eca5d0ad360a7679b39118ca7eb64891f7151a527b292c42a",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 6103,
+      "value": 6110,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1025858,
+      "value": 1099655,
       "source": "api:downloadsAllTime"
     }
   },
@@ -146,6 +146,33 @@
   },
   "benchmarks": {
     "value": [
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall",
+        "value": 45.5,
+        "date": "2026-12-21T08:08:29.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_memory",
+        "value": 49.9,
+        "date": "2026-12-21T08:08:29.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_web",
+        "value": 24.4,
+        "date": "2026-12-21T08:08:29.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
       {
         "dataset": "mercor/coworker-bench",
         "task": "coworker-bench",
@@ -474,21 +501,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 27,
+        "Adapter": 37,
         "Merged": 8,
-        "Quantized": 298,
-        "drafter": 4,
-        "Fine tuned": 126
+        "Quantized": 288,
+        "drafter": 1,
+        "Fine tuned": 116
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 27,
+        "adapter": 37,
         "merge": 8,
-        "quantized": 298,
-        "drafter": 4,
-        "finetune": 126
+        "quantized": 288,
+        "drafter": 1,
+        "finetune": 116
       },
       "source": "api:childrenModelCount"
     }
@@ -541,11 +568,6 @@
           "task": "conversational"
         },
         {
-          "provider": "nebius",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
           "provider": "parasail",
           "status": "live",
           "task": "conversational"
@@ -559,6 +581,11 @@
           "provider": "reka",
           "status": "live",
           "task": "conversational"
+        },
+        {
+          "provider": "together",
+          "status": "live",
+          "task": "conversational"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -568,9 +595,9 @@
     "value": {
       "count": 100,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "lion-ai/MedClipstral",
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "3htbe/deepseek-v41-uncensored-demo"
       ]
     },
     "source": "api:spaces"

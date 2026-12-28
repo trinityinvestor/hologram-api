@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
-  "revision": "d889a8ef40bc02a08db0719920607c095de81541",
-  "manifest": "blake3:8011bc03e59edd843c393311242a3f93ecceaa7d5cac1db5c2ae1886ca1124e8",
+  "revision": "e19a28a9bebfb9e64c188b22f7bb35fc303815a8",
+  "manifest": "blake3:66d9a785b80a100cb3505fafc899c58f1b6601183dd80a12701b6de8f8d1fa3b",
   "addressed": true,
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
-    "readme": "file:README.md@sha256:6215951ceb56b6d060e7777c4e14bd27dbe0b304b884a72eb57134183876adc7"
+    "readme": "file:README.md@sha256:a195b6d7ef2f4de95f3c78d4a59c5a002c6fb6b5998c4e199a9b4f3f8d2920a6"
   },
   "summary": {
     "value": "Non-uniform GGUF quantizations of a 220B-parameter mixture-of-experts model with image input, produced with GSQ and RCO.",
-    "source": "file:README.md@sha256:6215951ceb56b6d060e7777c4e14bd27dbe0b304b884a72eb57134183876adc7"
+    "source": "file:README.md@sha256:a195b6d7ef2f4de95f3c78d4a59c5a002c6fb6b5998c4e199a9b4f3f8d2920a6"
   },
   "glance": {
     "task": {
@@ -80,12 +80,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 22,
+      "value": 68,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

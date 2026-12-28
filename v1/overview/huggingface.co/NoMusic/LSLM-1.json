@@ -4,7 +4,7 @@
   "revision": "652a65d9f09a12840b434272427f446bbe95cf85",
   "manifest": "blake3:e2e06c60ab368a67a82ec013c8dc4fe8ec8b9c9daac5510b4da36430c577556a",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/NoMusic/LSLM-1",
     "readme": "file:README.md@sha256:078021e39b36ef9c9c3d9a6a319458a2a84ae2dd9ff749acae797c8eaf684733"
@@ -32,7 +32,7 @@
     },
     "parameters": {
       "value": 253010944,
-      "source": "api:safetensors.total"
+      "source": "api:gguf.total"
     },
     "architecture": {
       "value": "Llama",
@@ -46,16 +46,12 @@
       "value": 2048,
       "source": "api:gguf.context_length"
     },
-    "precision": {
-      "value": "BF16",
-      "source": "api:safetensors.parameters"
-    },
     "format": {
       "value": "GGUF",
       "source": "api:safetensors|gguf"
     },
     "library": {
-      "value": "transformers",
+      "value": "gguf",
       "source": "api:library_name"
     },
     "license": {
@@ -78,22 +74,16 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-12",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 46,
+      "value": 47,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5561,
+      "value": 6108,
       "source": "api:downloadsAllTime"
-    }
-  },
-  "run": {
-    "auto_model": {
-      "value": "AutoModel",
-      "source": "api:transformersInfo.auto_model"
     }
   },
   "papers": {

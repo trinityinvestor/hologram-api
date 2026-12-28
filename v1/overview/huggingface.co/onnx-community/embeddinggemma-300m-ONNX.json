@@ -4,7 +4,7 @@
   "revision": "5090578d9565bb06545b4552f76e6bc2c93e4a66",
   "manifest": "blake3:77805f9dc98954a33782de50cbd4a223f94a91a7d17b839f17f5e80a9656dd68",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/onnx-community/embeddinggemma-300m-ONNX",
     "readme": "file:README.md@sha256:fa2c412692dbd5b7ccba2cf6d316b3b58c2642c64e50fa4eee1fc75d95629f0e",
@@ -74,11 +74,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 75,
+      "value": 74,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3317008,
+      "value": 3788845,
       "source": "api:downloadsAllTime"
     }
   },
@@ -115,13 +115,13 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -138,7 +138,7 @@
   },
   "spaces": {
     "value": {
-      "count": 20,
+      "count": 21,
       "top": [
         "webml-community/semantic-galaxy",
         "lamhieu/lightweight-embeddings",

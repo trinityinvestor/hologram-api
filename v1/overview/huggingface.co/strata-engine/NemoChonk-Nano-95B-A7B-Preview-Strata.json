@@ -4,7 +4,7 @@
   "revision": "d0bfcb0caf0f74feb6537c84bc82a1efff98fb36",
   "manifest": "blake3:2ca1bcc7fc2e67d259c1813205510597f737c1c926d0d24c47d83d9534199e06",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
     "readme": "file:README.md@sha256:654678e984de78e8a28a2237045f922c2113826d2336484a99ba21acdd609acc"
@@ -56,12 +56,35 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 36,
+      "value": 265,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
     }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

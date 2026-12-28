@@ -1,0 +1,111 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "sefunnybot/Uni-Merge-Qwen3.5-4B-DomainMix-16in1-GGUF",
+  "revision": "492f61a570b2e9c08c9e84c372dd17b5b283a64d",
+  "manifest": "blake3:bc4f9f323d08dad84f52e0a9f4868f0aba34ff2c8ff5c767a015b03a909f48d9",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/sefunnybot/Uni-Merge-Qwen3.5-4B-DomainMix-16in1-GGUF",
+    "readme": "file:README.md@sha256:234ddb6225806755ff3e321bb2f903dc9a392be2356f9c463a66f2686f3abcb9"
+  },
+  "summary": {
+    "value": "This repository is a community quantization of that checkpoint and is not affiliated with inclusionAI. The base model fuses 16 open-source specialists built on Qwen/Qwen3.5-4B; see the base card for architecture, capabilities, and the full license terms.",
+    "source": "file:README.md@sha256:234ddb6225806755ff3e321bb2f903dc9a392be2356f9c463a66f2686f3abcb9"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4326350848,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1137,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.38977",
+        "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+        "first_author": "Yan Hong",
+        "authors": 8,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

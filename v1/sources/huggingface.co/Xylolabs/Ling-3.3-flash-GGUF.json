@@ -1,18 +1,18 @@
 {
   "name": "Xylolabs/Ling-3.3-flash-GGUF",
-  "manifest": "blake3:763458298d6c9c368080d92338b44045be211343b68e3e7ac8f6503979ea33ba",
-  "revision": "e0f9bf6df81e43a932717a448ce36bd8ad866344",
-  "checked": "2026-12-27",
+  "manifest": "blake3:6be62ecacaa554236679cc73d13d8cfb17dfc4cead55c550124fba01b2d1e5e0",
+  "revision": "df129130bb03492f7af63398d4041e3b3310019b",
+  "checked": "2026-12-28",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Xylolabs/Ling-3.3-flash-GGUF",
       "page": "https://huggingface.co/Xylolabs/Ling-3.3-flash-GGUF",
-      "files": 55,
-      "identical": 55,
-      "weights": 47,
-      "weights_identical": 47
+      "files": 57,
+      "identical": 57,
+      "weights": 49,
+      "weights_identical": 49
     },
     {
       "kind": "modelscope.cn",
@@ -20,20 +20,17 @@
       "repo": "Xylolabs/Ling-3.3-flash-GGUF",
       "page": "https://modelscope.cn/models/Xylolabs/Ling-3.3-flash-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/Ling-3.3-flash-GGUF/resolve/master/",
-      "files": 55,
-      "identical": 46,
-      "weights": 47,
-      "weights_identical": 45,
+      "files": 57,
+      "identical": 51,
+      "weights": 49,
+      "weights_identical": 47,
       "missing": [
         ".gitattributes",
         "BENCHMARKS.md",
+        "Ling-3.3-flash-chat.imatrix.gguf",
+        "Ling-3.3-flash-general.imatrix.gguf",
         "MANIFEST",
-        "NOTICE",
-        "README.md",
-        "accuracy-by-size.csv",
-        "accuracy-mean-kl-dark.png",
-        "accuracy-top1-dark.png",
-        "dspark-Ling-3.3-flash-Q4_K_M.gguf"
+        "README.md"
       ]
     }
   ]

@@ -4,7 +4,7 @@
   "revision": "386e433200066ecb1f3633a0dd2f10da2242ad19",
   "manifest": "blake3:3b024b10ff16ce4ef10d3155ee716d959303025752a6754ae542ff360ccd37d9",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/headroomlabs/LeanQwen-35B-A3B-GGUF",
     "readme": "file:README.md@sha256:ca97f7811c22818f243c6f3bedf72c5657f83fbfa989baecbc35ca2d1049b54a"
@@ -81,12 +81,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 18,
+      "value": 20,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 21798,
+      "value": 27729,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Merged": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "merge": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

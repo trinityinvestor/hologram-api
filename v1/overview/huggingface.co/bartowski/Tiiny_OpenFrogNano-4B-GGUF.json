@@ -1,0 +1,95 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "bartowski/Tiiny_OpenFrogNano-4B-GGUF",
+  "revision": "fda227e0ccd4001a834356b3fa1503e922532ed0",
+  "manifest": "blake3:b6b330a5b2559f255a0d28d88c0b54333b514ec9763619b2d646a4dcc01d6425",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/bartowski/Tiiny_OpenFrogNano-4B-GGUF",
+    "readme": "file:README.md@sha256:b31ba352ed20e6d11551f340f7141a484eb0c11c65e5fb68dd96351332dbbd14"
+  },
+  "summary": {
+    "value": "Model details: - Parameter count: 5B (source checkpoint) - Input support: text, image (with mmproj file) - details - Speculative decoding: no - imatrix: yes - details",
+    "source": "file:README.md@sha256:b31ba352ed20e6d11551f340f7141a484eb0c11c65e5fb68dd96351332dbbd14"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4205751296,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Tiiny/OpenFrogNano-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-05",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-05",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 9411,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

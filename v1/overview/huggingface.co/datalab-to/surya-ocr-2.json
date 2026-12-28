@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "datalab-to/surya-ocr-2",
-  "revision": "3b3d4cdf88d6928b0acdc75181b13206ea67c4a3",
-  "manifest": "blake3:3f8cd2958b983c94f8b0482f295ba6574130a2e02788b53920e22f34ba2e8427",
+  "revision": "a4f629809eec889a2c4fa23e197e85b6027e4d96",
+  "manifest": "blake3:7660be10616b823a0dd9fc4fdd5df0aa2497d2a632fd161822a7735a1f02c2be",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/datalab-to/surya-ocr-2",
-    "readme": "file:README.md@sha256:7b43065e8610d9d80c8f4ae222a775b4e945ba93b10c57cb2dd165f36dc0b775",
+    "readme": "file:README.md@sha256:48231225d1c1c6547dcc549847062a44d92997a37d4d2b52506a4475440e2f68",
     "config": "file:config.json@sha256:d83e969a656380a048fc53818d391771a852d488d132d7b49f87661805de84ec"
   },
   "summary": {
     "value": "Our managed platform runs both Surya, and variants of our highest accuracy model, Chandra.",
-    "source": "file:README.md@sha256:7b43065e8610d9d80c8f4ae222a775b4e945ba93b10c57cb2dd165f36dc0b775"
+    "source": "file:README.md@sha256:48231225d1c1c6547dcc549847062a44d92997a37d4d2b52506a4475440e2f68"
   },
   "glance": {
     "task": {
@@ -82,7 +82,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6118381,
+      "value": 6389435,
       "source": "api:downloadsAllTime"
     }
   },
@@ -229,6 +229,51 @@
         "verified": false,
         "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
         "notes": "omni-parse-bench 1.10.6; rows of results.parquet where system = 'Surya OCR 2'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "headline_v1_1",
+        "value": 79.81,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 81.51,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 72.11,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "layout_v1_1",
+        "value": 85.8,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 51.93,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Surya OCR 2'"
       },
       {
         "dataset": "llamaindex/ParseBench-2",

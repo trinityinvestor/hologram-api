@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "GrinDeValt/Qwen4-35B-A3B-Uncensored-Heretic-v3-Guillotine-IQ3_S",
+  "revision": "ac0efa532e41cd74d8fbc559761b13975b19d9e6",
+  "manifest": "blake3:32b441597baa89b717c7d8358a3ea982874b98841b722e0b49519b98c343cd11",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/GrinDeValt/Qwen4-35B-A3B-Uncensored-Heretic-v3-Guillotine-IQ3_S",
+    "readme": "file:README.md@sha256:7d01a95d4dd63fb534a138f21306c9c894b94f74389670ccbd8e92eaf6523b4f"
+  },
+  "summary": {
+    "value": "Languages: Best in English (en, ru kept) — both cuts were calibrated for English, Russian, code, and math, though IQ3S + expert pruning hits Russian factual recall and casual chat harder than English/code. Non-target natural languages (CJK, Arabic, Thai, and other non-EN/RU scripts) are pruned and will degrade.",
+    "source": "file:README.md@sha256:7d01a95d4dd63fb534a138f21306c9c894b94f74389670ccbd8e92eaf6523b4f"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 43987044224,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "ru"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 684,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

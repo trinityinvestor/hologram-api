@@ -4,7 +4,7 @@
   "revision": "67e03e1bc157961c582ee7c6a35d9b15fada3dec",
   "manifest": "blake3:f51c4bc9a80a12023051ebe7eaa63b7ed547f86460d4bdea45e3b2aa2b3f6cf9",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/vllm-sr/d3-flash",
     "readme": "file:README.md@sha256:9297d4c74e21bbebf1d87aa0264dcd696cc874bd2d915f3b977bbcb36ca8ed0e",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 131,
+      "value": 132,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 115385,
+      "value": 117128,
       "source": "api:downloadsAllTime"
     }
   },
@@ -193,6 +193,24 @@
         "date": "2026-10-16",
         "verified": false,
         "source": "https://huggingface.co/buckets/SaylorTwift/typed-decisions-evals"
+      },
+      {
+        "dataset": "naturalinc/instinctbench",
+        "task": "accuracy",
+        "value": 0.8064,
+        "date": "2026-12-27",
+        "verified": false,
+        "source": "https://github.com/naturalintell/instinctbench/blob/a48c4c94793d0a04eba17b9028ceffa60a081ed5/results/open/d3-flash.jsonl",
+        "notes": "BF16 GGUF in llama.cpp, one pass, no reasoning. 3,663 items, 0 failed and counted as wrong."
+      },
+      {
+        "dataset": "naturalinc/instinctbench",
+        "task": "calibration_error",
+        "value": 0.0312,
+        "date": "2026-12-27",
+        "verified": false,
+        "source": "https://github.com/naturalintell/instinctbench/blob/a48c4c94793d0a04eba17b9028ceffa60a081ed5/results/open/d3-flash.jsonl",
+        "notes": "BF16 GGUF in llama.cpp, one pass, no reasoning. 3,663 items, 0 failed and counted as wrong."
       }
     ],
     "source": "api:evalResults"
@@ -200,19 +218,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 2,
+        "Adapter": 3,
         "Merged": 1,
-        "Quantized": 19,
-        "Fine tuned": 18
+        "Quantized": 20,
+        "Fine tuned": 19
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 2,
+        "adapter": 3,
         "merge": 1,
-        "quantized": 19,
-        "finetune": 18
+        "quantized": 20,
+        "finetune": 19
       },
       "source": "api:childrenModelCount"
     }

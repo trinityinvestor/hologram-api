@@ -4,7 +4,7 @@
   "revision": "230bd63684ec5070de38c6feecec8ce2767de429",
   "manifest": "blake3:431a953ead416323d7497a4db1ad58e89e5ed9ff39406e3c46fcd85aa7c44ae1",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
     "readme": "file:README.md@sha256:a40351d5d332178c615e02d19de08f0203945e2766550616a433c417a32125b6"
@@ -113,11 +113,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 293,
+      "value": 680,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 480233,
+      "value": 3483190,
       "source": "api:downloadsAllTime"
     }
   },
@@ -125,23 +125,27 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Fine tuned": 2
+        "Quantized": 1,
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "finetune": 2
+        "quantized": 1,
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 5,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "m904/can-i-run-this-llm",
+        "paulccg/mistral-5-nano-gguf-check"
       ]
     },
     "source": "api:spaces"

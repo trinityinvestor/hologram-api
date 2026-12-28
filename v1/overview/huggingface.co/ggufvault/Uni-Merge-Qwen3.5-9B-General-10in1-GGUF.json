@@ -1,0 +1,106 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ggufvault/Uni-Merge-Qwen3.5-9B-General-10in1-GGUF",
+  "revision": "3456a5fa270e3b5ce3bb40e01ef8f6b1f3ac2a42",
+  "manifest": "blake3:c0b20214b1f8df3dd45fb5bdaf654c5ee71b89995b431aa513fa0bb1cfcdc3aa",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ggufvault/Uni-Merge-Qwen3.5-9B-General-10in1-GGUF",
+    "readme": "file:README.md@sha256:6457e5d57118b78d663ac6ecd594c804fbc45aa9ee9fe2a6e488753dc34f8777"
+  },
+  "summary": {
+    "value": "This repository provides quantized GGUF model files (Q6K, Q5KM, Q4KM) for inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1 built with llama.cpp — ready for local deployment on Ollama, llama.cpp, LM Studio, Jan, and Open WebUI.",
+    "source": "file:README.md@sha256:6457e5d57118b78d663ac6ecd594c804fbc45aa9ee9fe2a6e488753dc34f8777"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9197093888,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

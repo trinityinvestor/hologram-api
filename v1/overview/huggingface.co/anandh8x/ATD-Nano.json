@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "anandh8x/ATD-Nano",
+  "revision": "d2c81f0379fc9291188e27490f246b6d140f62c4",
+  "manifest": "blake3:1512bf5e731432d99ceceddac7f7ea9b9f4970f6cc5d53abde67b1c85f227663",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/anandh8x/ATD-Nano",
+    "readme": "file:README.md@sha256:de4527fa4cfafa23ffc358d1c29de550bd253e706fd9196080d479b7bcf16ee2"
+  },
+  "summary": {
+    "value": "ATD-Nano (anandh8x/ATD-Nano) is a streaming barge-in and turn detection model for voice agents. It has 8.59 million parameters and runs in real time on one CPU core.",
+    "source": "file:README.md@sha256:de4527fa4cfafa23ffc358d1c29de550bd253e706fd9196080d479b7bcf16ee2"
+  },
+  "glance": {
+    "task": {
+      "value": "voice-activity-detection",
+      "source": "api:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "pt",
+        "tr",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2507.23159",
+        "title": "Full-Duplex-Bench v1.5: Evaluating Overlap Handling for Full-Duplex Speech Models",
+        "first_author": "Guan-Ting Lin",
+        "authors": 7,
+        "year": "2026"
+      },
+      {
+        "id": "2612.21921",
+        "title": "Fish Audio Automatic Turn Detection Technical Report",
+        "first_author": "Yifan Cheng",
+        "authors": 15,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "eustlb/vad-models-on-the-hub"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

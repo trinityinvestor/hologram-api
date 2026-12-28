@@ -4,7 +4,7 @@
   "revision": "e74a73f399dfdd0e0c3d4223dfedf2ba6eb0043d",
   "manifest": "blake3:4a35a12e59b71643003f3477235e1ec24a0b2794c479dfa95f82c23925a2f98b",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF",
     "readme": "file:README.md@sha256:53ad44759e9aa2ae3b3e71300163803eb83d73e976d36c6b8c865a7406346cb5"
@@ -87,12 +87,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 0,
+      "value": 3,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 21814,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

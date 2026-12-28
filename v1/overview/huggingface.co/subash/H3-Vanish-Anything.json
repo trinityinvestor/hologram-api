@@ -1,0 +1,74 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "subash/H3-Vanish-Anything",
+  "revision": "9194e61a0784a65aa6c4577be4f64279b234dcfc",
+  "manifest": "blake3:ab70f2916e23e686b24bcfaa1529abc684b579bf57c33a9c943aa0db59554482",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/subash/H3-Vanish-Anything",
+    "readme": "file:README.md@sha256:557f1aa5d25c93ca002491ac9b9d3b25220c1db8768d1ff81f39d4915a292218"
+  },
+  "summary": {
+    "value": "One sentence. No mask.",
+    "source": "file:README.md@sha256:557f1aa5d25c93ca002491ac9b9d3b25220c1db8768d1ff81f39d4915a292218"
+  },
+  "glance": {
+    "task": {
+      "value": "video-to-video",
+      "source": "api:pipeline_tag"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "MiniMaxAI/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 60,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "hugging-apps/h3-vanish-anything",
+        "suchyue/AI-Video-Object-Remover"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

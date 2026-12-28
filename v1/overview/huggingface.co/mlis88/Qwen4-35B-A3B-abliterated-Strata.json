@@ -1,0 +1,80 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mlis88/Qwen4-35B-A3B-abliterated-Strata",
+  "revision": "82a0c72d2380288702f71d643db72292d5b82246",
+  "manifest": "blake3:469eb5ba6880e87cf3807463a9d6dab0582d69b61d993d4eb445e3cb5e1213d8",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mlis88/Qwen4-35B-A3B-abliterated-Strata",
+    "readme": "file:README.md@sha256:2b6966c81bf2c5b097cd06a956fefff391f910a2352ab0c94661f9f159464fda"
+  },
+  "summary": {
+    "value": "Strata-ready conversion of an abliterated Qwen4-35B-A3B GGUF. This is not a Transformers model: the files below are a prepared model set for the Strata inference engine (Terminal 0.2.42 / engine components 0.1.94, q4lite shape).",
+    "source": "file:README.md@sha256:2b6966c81bf2c5b097cd06a956fefff391f910a2352ab0c94661f9f159464fda"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 20480458752,
+      "source": "api:gguf.total"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "strata",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

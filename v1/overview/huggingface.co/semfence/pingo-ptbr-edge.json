@@ -1,17 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "semfence/pingo-ptbr-edge",
-  "revision": "c0b18af34c0344c426f173be2995e0a83363af09",
-  "manifest": "blake3:b5d7f4b96f44fa223cf83ebe86ef2e0fc2677f174633a0c147ec0b39714b568d",
+  "revision": "c32635d5e798d5705e426533d30ca53f14cace09",
+  "manifest": "blake3:833ce3b5f8ad1a83ba032af3a4b2ece050d58ebc0da400e100fd8737069f2c35",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/semfence/pingo-ptbr-edge",
-    "readme": "file:README.md@sha256:eea26768b46d9f3b750aa319296361f01999d43f49a77e3f7d9d18ee0964df59"
+    "readme": "file:README.md@sha256:0e2ce49ee01d7200c22e58a8b747a216f85d5c0ca5152d717ba3898532c57924",
+    "config": "file:config.json@sha256:b561e6dd02983eedd1a2c2766af480270dc7040dc79b6dbc37d6b9861e88e35a"
   },
   "summary": {
-    "value": "A edição do pingo-ptbr feita para microcontrolador (ESP32-S3): 379.814 parâmetros no total, em C puro (só libm), sem PyTorch e sem rede. O modelo acústico (270.081 parâmetros) guarda os pesos em 4 bits; o vocoder é um FARGAN reduzido, o xxs, com 109.733 parâmetros (int8, 107 KiB), treinado do zero.",
-    "source": "file:README.md@sha256:eea26768b46d9f3b750aa319296361f01999d43f49a77e3f7d9d18ee0964df59"
+    "value": "Voz em português do Brasil com 199.318 parâmetros (148 KiB de pesos). Entra texto comum, sai fala em 24 kHz, em C puro, sem bibliotecas e sem dicionário: o modelo lê as letras.",
+    "source": "file:README.md@sha256:0e2ce49ee01d7200c22e58a8b747a216f85d5c0ca5152d717ba3898532c57924"
   },
   "glance": {
     "task": {
@@ -30,16 +31,32 @@
       ],
       "source": "derived:pipeline_tag"
     },
-    "library": {
-      "value": "mlx",
-      "source": "api:library_name"
+    "parameters": {
+      "value": 199510,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Pingo",
+      "source": "file:config.json@sha256:b561e6dd02983eedd1a2c2766af480270dc7040dc79b6dbc37d6b9861e88e35a#model_type"
+    },
+    "architecture_id": {
+      "value": "pingo",
+      "source": "file:config.json@sha256:b561e6dd02983eedd1a2c2766af480270dc7040dc79b6dbc37d6b9861e88e35a#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
     },
     "license": {
       "value": {
-        "id": "cc-by-4.0",
-        "name": "CC BY 4.0",
-        "commercial": "yes",
-        "note": "Attribution required"
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
       },
       "source": "api:cardData.license"
     },
@@ -54,11 +71,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 16,
+      "value": 17,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -72,5 +89,14 @@
       "semfence/ptbr-sentences"
     ],
     "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "semfence/pingo-ptbr-demo"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

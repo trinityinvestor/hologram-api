@@ -4,7 +4,7 @@
   "revision": "58774b4a72a121a0ed1dfdb33de1504649b11a3f",
   "manifest": "blake3:5015b7da3e0a1bb4243eb48bd1f74466a99065460198445e4f8f7bb5a89971ad",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/TensorFold/NemoChonk-Nano-95B-A7B-DFlash2",
     "readme": "file:README.md@sha256:424b3a0177b855122d9063e39157c54b255e9d565fc46786dd97554da77a6728",
@@ -80,11 +80,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 15,
+      "value": 25,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 3059,
       "source": "api:downloadsAllTime"
     }
   },
@@ -125,13 +125,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 3,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 3,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }

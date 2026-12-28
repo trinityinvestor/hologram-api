@@ -4,7 +4,7 @@
   "revision": "314113f8a7dadb388215396ba5fbee2c610a04d6",
   "manifest": "blake3:5c611d27b9b6a3aa23c09486d2eb64170440379cae5b39f5535a9def49fce735",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash",
     "readme": "file:README.md@sha256:347c9db4e5506acb531cbc3b724407ab88e9af8781679152f0823d7bac16d251",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 5157,
+      "value": 5250,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3936554,
+      "value": 4436171,
       "source": "api:downloadsAllTime"
     }
   },
@@ -536,19 +536,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 4,
-        "Quantized": 144,
+        "Adapter": 3,
+        "Quantized": 147,
         "drafter": 5,
-        "Fine tuned": 28
+        "Fine tuned": 29
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 4,
-        "quantized": 144,
+        "adapter": 3,
+        "quantized": 147,
         "drafter": 5,
-        "finetune": 28
+        "finetune": 29
       },
       "source": "api:childrenModelCount"
     }
@@ -599,6 +599,11 @@
           "provider": "reka",
           "status": "live",
           "task": "conversational"
+        },
+        {
+          "provider": "together",
+          "status": "live",
+          "task": "conversational"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -609,7 +614,7 @@
       "count": 100,
       "top": [
         "harness-hub/harness-leaderboard",
-        "VIDraft/AI-Model-Market",
+        "quantid/huggingface-official-benchmark-leaderboards",
         "fastgpu/vram-and-gpu-cost-calculator"
       ]
     },

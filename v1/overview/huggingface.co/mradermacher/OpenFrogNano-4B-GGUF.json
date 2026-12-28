@@ -1,0 +1,104 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/OpenFrogNano-4B-GGUF",
+  "revision": "63c4c28017385fb43f91cd63508d0522784f7765",
+  "manifest": "blake3:7b2bda7871d3062d1005991fa78ca0ba3d24b6e748f18c677dc2b110daa0fb3e",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/OpenFrogNano-4B-GGUF",
+    "readme": "file:README.md@sha256:2b9eb87ce3ffcf996cca0eb3dd67da3220287feb56662de6b89d188f0855855c"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:2b9eb87ce3ffcf996cca0eb3dd67da3220287feb56662de6b89d188f0855855c"
+  },
+  "glance": {
+    "task": {
+      "value": "Reinforcement learning",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "state"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "action"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4205751296,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Tiiny/OpenFrogNano-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-04",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3230,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

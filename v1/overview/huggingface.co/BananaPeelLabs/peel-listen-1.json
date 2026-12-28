@@ -1,0 +1,154 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "BananaPeelLabs/peel-listen-1",
+  "revision": "53107e98fa259856a11193e615781767f2d0a968",
+  "manifest": "blake3:ba0464adf598bc382d26c31c9257326720042dd0fe296b20742ab678a5aeed1d",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/BananaPeelLabs/peel-listen-1",
+    "readme": "file:README.md@sha256:a816587bdf4d5dc274cf1018ddf7ac2028ee41fd36dda0953d5436370bc33aab",
+    "config": "file:config.json@sha256:c3ba0c7bf83e0e450b2eab39fe08d5cd7dea5394bec322fb7d75d758b317bd56"
+  },
+  "summary": {
+    "value": "Press a button, talk, and see your words. The demo downloads 61 MB the first time, then runs on your own computer.",
+    "source": "file:README.md@sha256:a816587bdf4d5dc274cf1018ddf7ac2028ee41fd36dda0953d5436370bc33aab"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Zipformer Transducer",
+      "source": "file:config.json@sha256:c3ba0c7bf83e0e450b2eab39fe08d5cd7dea5394bec322fb7d75d758b317bd56#model_type"
+    },
+    "architecture_id": {
+      "value": "zipformer-transducer",
+      "source": "file:config.json@sha256:c3ba0c7bf83e0e450b2eab39fe08d5cd7dea5394bec322fb7d75d758b317bd56#model_type"
+    },
+    "library": {
+      "value": "sherpa-onnx",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "SpeedAudio261119/SpeedASR-v1-65M"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "mean_wer",
+        "value": 6.49,
+        "date": "2026-12-27",
+        "verified": false,
+        "source": "https://huggingface.co/BananaPeelLabs/peel-listen-1",
+        "notes": "Our own run of the 71 MB version (8-bit) in sherpa-onnx 2.0.4 with a beam of 4. Mean of the seven public English sets the leaderboard used by default on 27 December 2026: VoxPopuli-AA-Cleaned, SPGISpeech, Voice Arena Monsoon, Earnings22-Cleaned-AA, GigaSpeech-Cleaned, AMI-Cleaned and URGENT 2024."
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "voxpopuli_cleaned_aa_wer",
+        "value": 3.52,
+        "date": "2026-12-27",
+        "verified": false,
+        "source": "https://huggingface.co/BananaPeelLabs/peel-listen-1",
+        "notes": "Our own run of the 71 MB version (8-bit) in sherpa-onnx 2.0.4 with a beam of 4."
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "spgispeech_wer",
+        "value": 3.56,
+        "date": "2026-12-27",
+        "verified": false,
+        "source": "https://huggingface.co/BananaPeelLabs/peel-listen-1",
+        "notes": "Our own run of the 71 MB version (8-bit) in sherpa-onnx 2.0.4 with a beam of 4."
+      }
+    ],
+    "source": "api:evalResults"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "datasets": {
+    "value": [
+      "speechbrain/LoquaciousSet",
+      "openslr/librispeech_asr",
+      "edinburghcstr/ami",
+      "microsoft/NOTSOFAR",
+      "keithito/lj_speech",
+      "AmazonScience/massive",
+      "OpenAssistant/oasst1"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "BananaPeelLabs/peel-listen-1"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -1,0 +1,456 @@
+{
+ "name": "bartowski/Tiiny_OpenFrogNano-4B-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "fda227e0ccd4001a834356b3fa1503e922532ed0",
+ "manifest": "blake3:b6b330a5b2559f255a0d28d88c0b54333b514ec9763619b2d646a4dcc01d6425",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 3266,
+   "hub_etag": "gitsha1:88ce57f07f6dd5ecf37f8ff373fc093b2378c98a",
+   "address": "sha256:cee05b670e5cc175cbeae9432c6d5a2f54f18d1e49a9abbdfc1f60a16080360a",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 19346,
+   "hub_etag": "gitsha1:9a17dc5140d69a8801eee0176e3280e400439d4a",
+   "address": "sha256:b31ba352ed20e6d11551f340f7141a484eb0c11c65e5fb68dd96351332dbbd14",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/README.md"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-IQ2_M.gguf",
+   "size": 1585945248,
+   "address": "sha256:afe62f60d9c5a9a435464e6b4c221d37e45b18be6ba49262f24275e5a1fa5d6e",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-IQ2_M.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-IQ3_M.gguf",
+   "size": 2266833568,
+   "address": "sha256:1e63fe38b44e29c6e8829b5c11896b5ebf3a3c71c23d9990485177847dd09f6a",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-IQ3_M.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-IQ3_XS.gguf",
+   "size": 1982325408,
+   "address": "sha256:4f8fc41526d0af774f82abae531d44b095f79f9cd93c43fc559c7d9ec64ec230",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-IQ3_XS.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-IQ3_XXS.gguf",
+   "size": 1907696288,
+   "address": "sha256:e0092cf489c31de932b0ea8bbe833ee0c64013d63e4158d6a606684d17c67ff9",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-IQ3_XXS.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-IQ4_NL.gguf",
+   "size": 2718581408,
+   "address": "sha256:7fabe4ddf72c69f39b50a523ad92fc2f9aa981208c576d259c792970ac617e26",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-IQ4_NL.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-IQ4_XS.gguf",
+   "size": 2433766048,
+   "address": "sha256:cbf74e56ec832059fe65cf4027c3bc984f47ef80c60233ec6bc73852e89eaaca",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-IQ4_XS.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q2_K.gguf",
+   "size": 1734886048,
+   "address": "sha256:b92b267a3b3895ce02797499f7f9e5e8e34f1d20be92061fd758b6c2f09cd989",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q2_K.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q3_K_L.gguf",
+   "size": 2176680608,
+   "address": "sha256:52137961353408a675a38fdf156d220c687bac64caa2f81ca8d0fe22886d6f4a",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q3_K_L.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q3_K_M.gguf",
+   "size": 2079072928,
+   "address": "sha256:49f1911bb7aaddd226a9cc979a7e1273604d12a085cce0f3cef854dfb2a1b8c5",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q3_K_M.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q3_K_S.gguf",
+   "size": 1967579808,
+   "address": "sha256:d2355272c71da0b646b82f92fb0bb86f3ead610d2ec2733857f749712d8158b7",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q3_K_S.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q4_0.gguf",
+   "size": 2634336928,
+   "address": "sha256:ff5e4b0828bbbdeea046bced32dc729212e8d4d645e65e472875e0c4bfb44e27",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q4_0.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q4_1.gguf",
+   "size": 2838399648,
+   "address": "sha256:85c4c3602c58b17d40a3484a81091abec0d1defde01fd675531cf384e52d2872",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q4_1.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q4_K_L.gguf",
+   "size": 2914349728,
+   "address": "sha256:011957d792f85cd053d7bc42c5fd8303e61bf12884ef819342367156e809cef2",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q4_K_L.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q4_K_M.gguf",
+   "size": 2736583328,
+   "address": "sha256:f7768dcff3b1ae2db82f111a6d3495a63f0b06811c902ddd1e3f2d3f52717745",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q4_K_M.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q4_K_S.gguf",
+   "size": 2549396128,
+   "address": "sha256:c23219001ce98fb700587d479d5e902910523af7cc25a6b0db1931952eeba6ea",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q4_K_S.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q5_K_M.gguf",
+   "size": 3289123488,
+   "address": "sha256:0459cf028ad2ece10bf44071cda8522b31a189af6f79955c004fdda502637672",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q5_K_M.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q5_K_S.gguf",
+   "size": 3086863008,
+   "address": "sha256:c6447fbe983bc4a22847632f7251f0e04b50ad0a85a1453f7708b81c11aaaefe",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q5_K_S.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q6_K.gguf",
+   "size": 3689876128,
+   "address": "sha256:9d0543f5480ce44e60754cde56153a0c473e8876f97916de6ec0dc96995a7158",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q6_K.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q6_K_L.gguf",
+   "size": 3852405408,
+   "address": "sha256:abda7452e7d51af7018400dfbacf481033a94820e0a4f0a017c33df5d8a877a1",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q6_K_L.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q6_K_S.gguf",
+   "size": 3543853728,
+   "address": "sha256:f9007c6fcd29e7a0f33f6e7a36678df2452fe804ac0108a8031c922f5cbee244",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q6_K_S.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-Q8_0.gguf",
+   "size": 4482400928,
+   "address": "sha256:81f762bd536d920b1ea910d37ea803296bd07cefe04a6f74435bf67548cf592b",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-Q8_0.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-bf16.gguf",
+   "size": 8424391072,
+   "address": "sha256:37463acb7703d5c13e4d9df9310b25b90aa69627f5cdf85e85735f2b05e24bd9",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-bf16.gguf"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-calibration-v6.txt",
+   "size": 1177575,
+   "hub_etag": "gitsha1:248bb10933ddc1ee19ea917b134d9ecdaefb4bf9",
+   "address": "sha256:f0527d8ca7922eee194d81a02b4071d88bdd35eb17c82d8feebc0ceceaa46ef9",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-calibration-v6.txt"
+  },
+  {
+   "path": "Tiiny_OpenFrogNano-4B-imatrix.gguf",
+   "size": 6262016,
+   "address": "sha256:bdcde4a2102954cf09ed3b691ee71edded911ac19fd1dfacfba77a4f5fa556d7",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/Tiiny_OpenFrogNano-4B-imatrix.gguf"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ2_M.layout.json",
+   "size": 4942,
+   "hub_etag": "gitsha1:c0218e66a619c3dbd9e2ab51ff3a24d22707a21d",
+   "address": "sha256:74b1aeb80ecca752dc140a962b87e1b1bac216b4fca17d2f74658c82b9913b19",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ2_M.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ2_M.tensor-types.txt",
+   "size": 6897,
+   "hub_etag": "gitsha1:88134a5494a504a623d77fe51bf66f2e1b158b97",
+   "address": "sha256:2b347611d6f31aeddefb7c051e1e22cb1f2189d2dc15c772124d955ef5c13b81",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ2_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ3_M.layout.json",
+   "size": 4950,
+   "hub_etag": "gitsha1:6bf138706df800d8acd4e41747b24c94ae629acf",
+   "address": "sha256:0169f30b7a86826f125d1e96c50b1adc2e3abc35c2dc0ec73c781c7e5a2a8f52",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ3_M.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ3_M.tensor-types.txt",
+   "size": 6789,
+   "hub_etag": "gitsha1:40dcdbb5344a716c3fba3e36b6a8ff715953f4d3",
+   "address": "sha256:fccf578f8d7efefdbb1ee38fb3ecf907aab3799e484f475cedb5b4834a4b5b36",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ3_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ3_XS.layout.json",
+   "size": 4879,
+   "hub_etag": "gitsha1:ffa365103810ceacda9cbb86c3097c058b54cd72",
+   "address": "sha256:32132978c05ce98a2dae1434eba13687035a73b28a48ed86ecd79e5ceb5c7181",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ3_XS.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ3_XS.tensor-types.txt",
+   "size": 6839,
+   "hub_etag": "gitsha1:0c46d03f0edab49078313734db0561688599b4e6",
+   "address": "sha256:9ea62c5e4006aa2aa9790882c59360967ec1daa66a9505625e0ffe39e42c95a7",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ3_XS.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ3_XXS.layout.json",
+   "size": 4949,
+   "hub_etag": "gitsha1:8fa2b50d5c36531c290bb7283b16243f670a9cae",
+   "address": "sha256:1da22c815fd13f63faf0cbee23e581d6dd805d2d15219ee5b9fb281c4b17fb1d",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ3_XXS.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ3_XXS.tensor-types.txt",
+   "size": 7085,
+   "hub_etag": "gitsha1:79ca7b1c1dca04c1fac30b931ec578eda308dddd",
+   "address": "sha256:b357f0c4f8c7943bc787be58549b9b167042627722feff162bba777267851bf5",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ3_XXS.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ4_NL.layout.json",
+   "size": 4901,
+   "hub_etag": "gitsha1:d32f5dc12305cb3f12ad3d8f2e501ea46aca0a98",
+   "address": "sha256:14b43bf66c466c4a02d18fe7e60ea8ff7191b5fa7f6ad1111eb5258d72a4695f",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ4_NL.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ4_NL.tensor-types.txt",
+   "size": 6916,
+   "hub_etag": "gitsha1:760ebe56d902eebc4a415c9550b7221756fb0bf2",
+   "address": "sha256:d8f49f458da83602d703824f0576258a85e8af3fad6e87b893f6b2930bfd934c",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ4_NL.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ4_XS.layout.json",
+   "size": 4889,
+   "hub_etag": "gitsha1:153cc6e29d2cad120f3522b9d0b2f950f10d96c4",
+   "address": "sha256:ed88f9823d2c14382467f1df3a0c1fe3ade2ec5d8efdfb884c8e6a68cb43f978",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ4_XS.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-IQ4_XS.tensor-types.txt",
+   "size": 6986,
+   "hub_etag": "gitsha1:b6e946b476a358bf965bb18b18d0595c1d9f06f6",
+   "address": "sha256:2a1970ce132c484656937593a75f41c71904f656ee4d4c65cf58e82b345291e1",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-IQ4_XS.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q2_K.layout.json",
+   "size": 4883,
+   "hub_etag": "gitsha1:2bf57fab178c875ae228059f4fd775fc5bb52200",
+   "address": "sha256:8d627cf7ee9a161db78bb69897ce0dae644eb2b1258dfeb6a3d968b635c61789",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q2_K.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q2_K.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:3120594d1714c064c8cf504e318da7c996d331c2",
+   "address": "sha256:2f87aa968c23c1421a46b478a66c4b27172717e79a49a3231953b95a4afedb51",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q2_K.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q3_K_L.layout.json",
+   "size": 4973,
+   "hub_etag": "gitsha1:079d8e4d43ee488e198d211b8e6e5c8b8cf04afc",
+   "address": "sha256:ff62e85e2192d7bf23060779446a35d1e1770d4ba4cb6c602bfab2c25d0adf81",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q3_K_L.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q3_K_L.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:f2422817a7189bb8f91d76617255d7e8ac90305c",
+   "address": "sha256:4bb2a5142b82f5b31049f15ba01461bae05233b9e4b67920a876d5cced7039de",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q3_K_L.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q3_K_M.layout.json",
+   "size": 4924,
+   "hub_etag": "gitsha1:35eac1f851eda408197bb0f6ed520687926da715",
+   "address": "sha256:e20b78414d3f28a2fdab0c70a7da4137ca941083880453c7ad4e85e184495466",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q3_K_M.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q3_K_M.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:7f34027142e8965e4d09f7b2b6868bf99014c1c6",
+   "address": "sha256:bcaf6a7c22a54195a8b623a001c888522f4ade8afcfc396602d3487d9f53d2d3",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q3_K_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q3_K_S.layout.json",
+   "size": 4872,
+   "hub_etag": "gitsha1:fcba9843a667a2861c79269b39c6125a99d19d89",
+   "address": "sha256:7fbefb9f310bfae8f89df30be40ee8cb3398f55b45fbc0c59c60aa9e1d0e1db0",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q3_K_S.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q3_K_S.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:7731824fc3a8f73d7b3b67fb71cfe906240f1cfa",
+   "address": "sha256:d38a0691783e56b283660826a8ab1f2dffae6e0abb4bc8b6117cc1d638e60bd5",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q3_K_S.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q4_K_L.layout.json",
+   "size": 4924,
+   "hub_etag": "gitsha1:310beaa9908c12b19643852ae879d079ec7608d1",
+   "address": "sha256:fe672de7a78d58482aafca5dd6439179025cb2cb90f9c524e0f274e224c713f3",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q4_K_L.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q4_K_L.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:a0214c93d6c06a0cda141ee5a9eebf30cc5696ce",
+   "address": "sha256:5b3cfe59d06d161e4ef30950263570e8fdf9c2dca4eda039b217854faed1db2c",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q4_K_L.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q4_K_M.layout.json",
+   "size": 4872,
+   "hub_etag": "gitsha1:f084f22c92ff52c114b8fdfc9fffda3cc530f036",
+   "address": "sha256:792736f4cf2be3497e427e72e64049d1d18131e35501102eb1568961048bc2fc",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q4_K_M.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q4_K_M.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:f80eb23b354a4ee4213e451f03c40d034b9e33c0",
+   "address": "sha256:1051a1887622fc544eb8909136311723b2b2bc22036bdf362e15fd5f1fd70473",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q4_K_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q4_K_S.layout.json",
+   "size": 4889,
+   "hub_etag": "gitsha1:d2081c01e3f0f69395a8db913c686583740246a5",
+   "address": "sha256:f734bf8c0da268f444e2147d26394b1c0c9db66e6caf7c2e97560f1f53fbd586",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q4_K_S.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q4_K_S.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:41f74f2b9ad4a1ec16fdda41cf253ecc9388bf60",
+   "address": "sha256:64df396c3bf98a7323cb84f720e065b5aacc8942fc68a15f11c401de4d589faf",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q4_K_S.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q5_K_M.layout.json",
+   "size": 4822,
+   "hub_etag": "gitsha1:94b1eb07d44bab3efdac2f084d64f0d000551fd7",
+   "address": "sha256:9a8f08fc2d6fc07bb963ca9c020c144c36618f37382e87d21c72e22748d6f2fe",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q5_K_M.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q5_K_M.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:b3623ea3d0978c6842ef774758b838f57e3e8780",
+   "address": "sha256:053d87b97b34a437c645d4ff251fe73cbc9397e49b02f4be801f3b07746817bd",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q5_K_M.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q5_K_S.layout.json",
+   "size": 4857,
+   "hub_etag": "gitsha1:d93b8ccbf74a8402e6fb3622ff240e979460c706",
+   "address": "sha256:16b1ccf0244499badd2b7996d5c69bd589baec4010d2ab7b592470be6bc57f77",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q5_K_S.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q5_K_S.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:7ba4217029baca0b5fd7dcd19fe11ad4c1a08856",
+   "address": "sha256:8bb80224f1a67bb4b5f66ba5550a95a41a98f5193085f1eff27bcb32843e8992",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q5_K_S.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q6_K.layout.json",
+   "size": 4817,
+   "hub_etag": "gitsha1:5b92ca1072b9c14c52b9bb35632cb7693caade15",
+   "address": "sha256:0632abae00117fe81a899212fe3a9175708d99a583623995dbea50a7bcae9390",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q6_K.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q6_K.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:bd10e63e9d876d26626ea78cde530fb20facbea0",
+   "address": "sha256:609b05757079a35ff5ef765242c033d22b8473a2b01994357f90acbb5f31134f",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q6_K.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q6_K_L.layout.json",
+   "size": 4838,
+   "hub_etag": "gitsha1:dc676da83c0c7edefaf83222a1c4197b79419bd1",
+   "address": "sha256:4d0e2263e6f81f780e133d6bed9dd13281b47a39a546560d523194711be9c971",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q6_K_L.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q6_K_L.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:7cc14b1b2da86dd5ca490fc19033d93aeacc9fb5",
+   "address": "sha256:4c1f784331206bb7f3c8d7b8bd6cd9878db829fa7242fd8a2a4b07788a17f27e",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q6_K_L.tensor-types.txt"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q6_K_S.layout.json",
+   "size": 4820,
+   "hub_etag": "gitsha1:73c507d5cb52aea681653e0964b137abdb933b02",
+   "address": "sha256:7e5c93145e7e6cdb8aa1a9e0712364d3e212728f511f9f7a7423013377fc0580",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q6_K_S.layout.json"
+  },
+  {
+   "path": "layouts/Tiiny_OpenFrogNano-4B-Q6_K_S.tensor-types.txt",
+   "size": 6692,
+   "hub_etag": "gitsha1:c908f6564b53157b22130e4da8e6b9e7b477b603",
+   "address": "sha256:df4db63ce6d0398a6d1395bb8c9a5e04ddc73a9aa50ae1b53f5bac27d68e68ae",
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/layouts/Tiiny_OpenFrogNano-4B-Q6_K_S.tensor-types.txt"
+  },
+  {
+   "path": "mmproj-Tiiny_OpenFrogNano-4B-bf16.gguf",
+   "size": 675569312,
+   "address": "sha256:129674c39910c99ee01acacfe1219e00992cf67ad81841e5436b29d481ceb04c",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/mmproj-Tiiny_OpenFrogNano-4B-bf16.gguf"
+  },
+  {
+   "path": "mmproj-Tiiny_OpenFrogNano-4B-f16.gguf",
+   "size": 672423584,
+   "address": "sha256:31817ef910a75334ee2ad35c7a65d23329d159caf64b9141e4823acb5c2ec620",
+   "weights": true,
+   "url": "https://huggingface.co/bartowski/Tiiny_OpenFrogNano-4B-GGUF/resolve/fda227e0ccd4001a834356b3fa1503e922532ed0/mmproj-Tiiny_OpenFrogNano-4B-f16.gguf"
+  }
+ ]
+}

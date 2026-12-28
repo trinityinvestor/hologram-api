@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "adityaogresto/Muse-Glimmer-1.5-30B-Hybrid",
+  "revision": "707c24d7ab5c8f5e4374e7acb48e8e5df52f69a3",
+  "manifest": "blake3:732fd719d9161d25850b4892280bc8baa4fa5787c94181c961b1f06a78f92c45",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/adityaogresto/Muse-Glimmer-1.5-30B-Hybrid",
+    "readme": "file:README.md@sha256:4f11b5bda84afef6d014fd1929ce70c22ffadf413bd56479f4d8e9b95a10af84"
+  },
+  "summary": {
+    "value": "Hybrid imatrix-calibrated quantization of Muse Glimmer 1.5 30B (52 layers, dense 3:1 SWA-2048/RoPE + NoPE global, up to 1M native context), 21% smaller than Meta's official 15.69 GB INT4-Q4K GGUF while keeping embeddings, lmhead, and sensitive attention layers in Q4K / Q5K.",
+    "source": "file:README.md@sha256:4f11b5bda84afef6d014fd1929ce70c22ffadf413bd56479f4d8e9b95a10af84"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1885,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

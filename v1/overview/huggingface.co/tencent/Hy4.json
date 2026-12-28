@@ -4,7 +4,7 @@
   "revision": "d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d",
   "manifest": "blake3:a141e819ae182a30d156f00854b7820e89596be4de9b3872c0a116138fbe8879",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Hy4",
     "readme": "file:README.md@sha256:e9a9ecee3a12b3b0d52f91a2438f116857e2f9bc646d6cfc436f89eed791383d",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 203,
+      "value": 206,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 15436,
+      "value": 20450,
       "source": "api:downloadsAllTime"
     }
   },
@@ -136,6 +136,51 @@
   },
   "benchmarks": {
     "value": [
+      {
+        "dataset": "llamaindex/BackOfficeBench",
+        "task": "days_passed",
+        "value": 2.82,
+        "date": "2026-12-16",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/llamaindex/BackOfficeBench-results/tree/5a5d726c76c2882a5ad09ccabf3c7f120993f738/sessions/hy4",
+        "notes": "claude-code, tencent/hy4 (2/71 days)"
+      },
+      {
+        "dataset": "llamaindex/BackOfficeBench",
+        "task": "companies_passed",
+        "value": 0,
+        "date": "2026-12-16",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/llamaindex/BackOfficeBench-results/tree/5a5d726c76c2882a5ad09ccabf3c7f120993f738/sessions/hy4",
+        "notes": "claude-code, tencent/hy4 (0/20 companies)"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall",
+        "value": 39.3,
+        "date": "2026-12-21T08:08:47.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_memory",
+        "value": 45.5,
+        "date": "2026-12-21T08:08:47.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
+      {
+        "dataset": "cyberplayground-bench/cyberplayground",
+        "task": "verified_recall_web",
+        "value": 9.3,
+        "date": "2026-12-21T08:08:47.000Z",
+        "verified": false,
+        "source": "https://arxiv.org/abs/2612.18102",
+        "notes": "Default setting, Claude Code harness"
+      },
       {
         "dataset": "SeerRay-Lab/TAE-Bench",
         "task": "teb191",
@@ -384,14 +429,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 16,
+        "Quantized": 17,
         "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 16,
+        "quantized": 17,
         "finetune": 9
       },
       "source": "api:childrenModelCount"
@@ -410,6 +455,11 @@
       "value": [
         {
           "provider": "deepinfra",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "together",
           "status": "live",
           "task": "conversational"
         }
@@ -440,9 +490,9 @@
     "value": {
       "count": 4,
       "top": [
+        "quantid/huggingface-official-benchmark-leaderboards",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "quantid/measurement-lab",
-        "quantid/huggingface-official-benchmark-leaderboards"
+        "zoom-ai/hle-leaderboard"
       ]
     },
     "source": "api:spaces"

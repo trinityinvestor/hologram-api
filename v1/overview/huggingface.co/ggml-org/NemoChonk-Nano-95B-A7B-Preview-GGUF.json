@@ -4,7 +4,7 @@
   "revision": "f3fb9c7ea5b4f026692ac12c81666e7692a6ed2b",
   "manifest": "blake3:d1a847f0747c98735e3fa401ab99175b6582f8a6e87794641c98a922554b371c",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF",
     "readme": "file:README.md@sha256:b5d37c7fd372d92805443ac6c87e9118627f3a063e1f24fae9786d04a0368747"
@@ -76,26 +76,39 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 22,
+      "value": 35,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 281267,
+      "value": 1105741,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 1
+        "Adapter": 1,
+        "Quantized": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1
+        "adapter": 1,
+        "quantized": 1
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 3,
+      "top": [
+        "paulccg/mistral-5-nano-gguf-check",
+        "dev72372672/which-gguf-quant-fits-my-gpu",
+        "dev72372672/Mistral-5-Nano-NemoChonk-95B-GGUF-quant-fit-vram-speed"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

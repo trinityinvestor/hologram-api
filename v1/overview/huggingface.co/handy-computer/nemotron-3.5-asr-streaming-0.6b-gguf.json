@@ -4,7 +4,7 @@
   "revision": "53ce288f69326b415aeef030cfcb02a08a8096dd",
   "manifest": "blake3:9cf308df137e70e02d063c922b1ccbf2cdef9445a285a6b3eed26adedb19c97a",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/handy-computer/nemotron-3.5-asr-streaming-0.6b-gguf",
     "readme": "file:README.md@sha256:63912eb14dcb1e87a85ae256664134dee97a5503675953034d21c1fd0dc48344"
@@ -112,8 +112,22 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 9470654,
+      "value": 9611915,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

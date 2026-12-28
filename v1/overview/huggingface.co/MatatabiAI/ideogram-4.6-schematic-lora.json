@@ -1,0 +1,132 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "MatatabiAI/ideogram-4.6-schematic-lora",
+  "revision": "2431033df37a7e2e84f1f2003d55aab5304dc676",
+  "manifest": "blake3:cc7b012aa777d01238fccef79a835e4f139a6ae2061928c2f3f66232ae812e03",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/MatatabiAI/ideogram-4.6-schematic-lora",
+    "readme": "file:README.md@sha256:bd1300f5cfe38c78037776e7b84d21fd10319efb27e8362900f5f7113aba059f"
+  },
+  "summary": {
+    "value": "Five LoRAs for Ideogram 4.6 that do six computer vision tasks (segmentation and amodal segmentation share one). Give Ideogram 4.6 a picture and the instruction for the task, and it draws the result as a picture.",
+    "source": "file:README.md@sha256:bd1300f5cfe38c78037776e7b84d21fd10319efb27e8362900f5f7113aba059f"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "diffusion-single-file",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "ideogram-ai/Ideogram-4.6-dev"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 55,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2312.02145",
+        "title": "Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation",
+        "first_author": "Bingxin Ke",
+        "authors": 6,
+        "year": "2023"
+      },
+      {
+        "id": "2609.08084",
+        "title": "Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation",
+        "first_author": "Igor Pavlovic",
+        "authors": 9,
+        "year": "2026"
+      },
+      {
+        "id": "2505.09358",
+        "title": "Marigold: Affordable Adaptation of Diffusion-Based Image Generators for Image Analysis",
+        "first_author": "Bingxin Ke",
+        "authors": 8,
+        "year": "2025"
+      },
+      {
+        "id": "2403.00712",
+        "title": "Rethinking Inductive Biases for Surface Normal Estimation",
+        "first_author": "Gwangbin Bae",
+        "authors": 2,
+        "year": "2024"
+      },
+      {
+        "id": "2512.04222",
+        "title": "ReasonX: MLLM-Guided Intrinsic Image Decomposition",
+        "first_author": "Alara Dirik",
+        "authors": 5,
+        "year": "2025"
+      },
+      {
+        "id": "2409.13690",
+        "title": "Colorful Diffuse Intrinsic Image Decomposition in the Wild",
+        "first_author": "Chris Careaga",
+        "authors": 2,
+        "year": "2024"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/ideogram-4-6-schematic-lora"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

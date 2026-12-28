@@ -1,0 +1,76 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ghost-actual/Uni-Merge-Qwen4-35B-A3B-General-10in1-OBLITERATED",
+  "revision": "08bbe6bc203e150685bdff0363679c6ef6ec0aec",
+  "manifest": "blake3:d53c3f7a938e6b0dfc285470652f73c79927e0d3d66d7cc7859f0d687dc115dc",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ghost-actual/Uni-Merge-Qwen4-35B-A3B-General-10in1-OBLITERATED",
+    "readme": "file:README.md@sha256:0d27da84c341d2ce55dde29b241a750a1abe34f59a9e0742c7926073dd9a3420"
+  },
+  "summary": {
+    "value": "Refusal-ablated derivative of inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1 (Qwen4-35B-A3B hybrid MoE merge, Apache-2.0), produced with OBLITERATUS 0.9.0 (qwen4moe architecture support) on 1× H200 SXM.",
+    "source": "file:README.md@sha256:0d27da84c341d2ce55dde29b241a750a1abe34f59a9e0742c7926073dd9a3420"
+  },
+  "glance": {
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Abiray/Inkling-2-Mini-Uncensored-Ortho-GGUF",
+  "revision": "fdd604db139d6caa6f3e957667e4ded33f1b8fe5",
+  "manifest": "blake3:6b6967d7c91150e298922225827bd97342f0705b09ac293897aefe671b520c87",
+  "addressed": true,
+  "generated": "2026-12-28",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Abiray/Inkling-2-Mini-Uncensored-Ortho-GGUF",
+    "readme": "file:README.md@sha256:2473b27f5db3525c2f3781e3536ec8e8c1e30d181496d23bb0dfc423873af4c5"
+  },
+  "summary": {
+    "value": "This repository provides quantized GGUF builds of an attention-only orthogonal fusion combining two fine-tunes of thinkingmachines/Inkling-2-Mini onto AgentionAI AP and ISTA-DASLab GSQ-RCO quantized backbones:",
+    "source": "file:README.md@sha256:2473b27f5db3525c2f3781e3536ec8e8c1e30d181496d23bb0dfc423873af4c5"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26070386048,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-02",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 21,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 17375,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2604.18556",
+        "title": "GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling",
+        "first_author": "Alireza Dadgarnia",
+        "authors": 6,
+        "year": "2026"
+      },
+      {
+        "id": "2605.00649",
+        "title": "Model Compression with Exact Budget Constraints via Riemannian Manifolds",
+        "first_author": "Michael Helcig",
+        "authors": 2,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

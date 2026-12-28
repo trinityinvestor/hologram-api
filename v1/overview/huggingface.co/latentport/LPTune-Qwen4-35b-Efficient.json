@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "latentport/LPTune-Qwen4-35b-Efficient",
-  "revision": "ef5fe5b3c7742e71df10bcf539b1dedc6fc4cd77",
-  "manifest": "blake3:149ce632fb8aaebe01086e48587ffc240736f569dbb1793b94658908f4c0046a",
+  "revision": "4c782d92f9afd2bd4e2cd2da260e316d19972e90",
+  "manifest": "blake3:d40876dac7d96a9087ca77b9e8842767485b2d5acd92b3bc417b2a2068ed6e57",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/latentport/LPTune-Qwen4-35b-Efficient",
-    "readme": "file:README.md@sha256:c92e0dc6e08402c2f305c2e1ccb18135a51ff65c2f1ca1471efba49a08df6f0b",
+    "readme": "file:README.md@sha256:3dc852ba3f0c78ef50eb5896c3b7d16071126f7576d1366030324b4a3825e23d",
     "config": "file:config.json@sha256:314cc44fb2488398b748f3ed39b0fedf724af279f1cab84664f9bae8fc63068c"
   },
   "summary": {
     "value": "LPTune is a free, open-source method that helps coding agents solve tasks with fewer output tokens. That can mean less time waiting for a fix and lower costs when you pay per token.",
-    "source": "file:README.md@sha256:c92e0dc6e08402c2f305c2e1ccb18135a51ff65c2f1ca1471efba49a08df6f0b"
+    "source": "file:README.md@sha256:3dc852ba3f0c78ef50eb5896c3b7d16071126f7576d1366030324b4a3825e23d"
   },
   "glance": {
     "parameters": {
@@ -42,7 +42,7 @@
     },
     "base": {
       "value": {
-        "relation": "Fine tuned from",
+        "relation": "Adapter for",
         "models": [
           "Qwen/Qwen4-35B-A3B"
         ]
@@ -54,15 +54,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-27",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 17,
+      "value": 21,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6,
+      "value": 240,
       "source": "api:downloadsAllTime"
     }
   }

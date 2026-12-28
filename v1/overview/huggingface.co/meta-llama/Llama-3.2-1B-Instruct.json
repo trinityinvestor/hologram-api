@@ -3,7 +3,7 @@
   "name": "meta-llama/Llama-3.2-1B-Instruct",
   "revision": "9213176726f574b556790deb65791e0c5aa438b6",
   "addressed": false,
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/meta-llama/Llama-3.2-1B-Instruct",
     "readme": "file:README.md@sha256:18564977261167ff9f76d8ee3a94c8d1cc59c0e143ba054f1187744086004a93"
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2157,
+      "value": 2161,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 112129225,
+      "value": 112153039,
       "source": "api:downloadsAllTime"
     }
   },
@@ -109,18 +109,18 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 706,
+        "Adapter": 705,
         "Merged": 14,
-        "Quantized": 464,
+        "Quantized": 466,
         "Fine tuned": 1900
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 706,
+        "adapter": 705,
         "merge": 14,
-        "quantized": 464,
+        "quantized": 466,
         "finetune": 1900
       },
       "source": "api:childrenModelCount"
@@ -160,7 +160,7 @@
       "count": 100,
       "top": [
         "allenai/reward-bench",
-        "embedl/hfviewer",
+        "cvachet/pdf-chatbot",
         "HuggingFaceH4/blogpost-scaling-test-time-compute"
       ]
     },

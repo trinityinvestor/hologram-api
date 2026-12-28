@@ -4,7 +4,7 @@
   "revision": "59826072b7838eb48154cea46568777a0d984677",
   "manifest": "blake3:c32a085fe763830e28ca87fdd9093190c298b9925d71e870760a5fd8f76c78ec",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/freakyskittle/DeepSeek-V4.1-Flash-1214-DERISKED-GGUF",
     "readme": "file:README.md@sha256:40fa3519f305cf8dc7f3db4444d1624854c93d4a26accbfacc473721b541893e"
@@ -70,15 +70,6 @@
       ],
       "source": "api:cardData.language"
     },
-    "base": {
-      "value": {
-        "relation": "Quantized from",
-        "models": [
-          "Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8"
-        ]
-      },
-      "source": "api:baseModels"
-    },
     "released": {
       "value": "2026-12-15",
       "source": "api:createdAt"
@@ -88,11 +79,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1,
+      "value": 2,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 24025,
+      "value": 37239,
       "source": "api:downloadsAllTime"
     }
   }

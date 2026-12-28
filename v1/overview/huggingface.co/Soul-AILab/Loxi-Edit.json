@@ -4,7 +4,7 @@
   "revision": "e1b108f9da487a4a7cc8cf5b11abf4964e7c7825",
   "manifest": "blake3:85a39c6b8228cff142001c9a9064f56e2aceb3fa5605f034046f18090c6d9c8a",
   "addressed": true,
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/Soul-AILab/Loxi-Edit",
     "readme": "file:README.md@sha256:afa211d3fe4df7a35331caac635103364621c12d8fe888fc812f121433a5cf7c"
@@ -49,7 +49,7 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 21,
+      "value": 39,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -60,13 +60,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 1,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 1,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
@@ -85,9 +87,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "hugging-apps/loxi-edit"
+        "zhendch/loxi-edit",
+        "xiaoxin03/loxi-edit"
       ]
     },
     "source": "api:spaces"
