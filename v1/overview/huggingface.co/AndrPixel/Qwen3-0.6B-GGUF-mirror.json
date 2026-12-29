@@ -1,0 +1,72 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AndrPixel/Qwen3-0.6B-GGUF-mirror",
+  "revision": "b3f13442c8bcf674b51bcde4a6012a2feae5c6ce",
+  "manifest": "blake3:d459520ae853d4bf6a20963a071301542e64ae27f5498ccd5a241dea6ec7ffab",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AndrPixel/Qwen3-0.6B-GGUF-mirror",
+    "readme": "file:README.md@sha256:cdf175cde5ec168a8fc3b0eb35edabc547bbe1ed381663c8a6bde639e5c620e5"
+  },
+  "summary": {
+    "value": "Копия байт-в-байт файла Qwen3-0.6B-Q80.gguf из Qwen/Qwen3-0.6B-GGUF на ревизии 23749fefcc72300e3a2ad315e1317431b06b590a — без изменений, SHA-256 совпадает: 9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031. Это не официальная публикация разработчика. Автор модели и правообладатель — см. оригинал.…",
+    "source": "file:README.md@sha256:cdf175cde5ec168a8fc3b0eb35edabc547bbe1ed381663c8a6bde639e5c620e5"
+  },
+  "glance": {
+    "parameters": {
+      "value": 596049920,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen3-0.6B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-12",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-12",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 226,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

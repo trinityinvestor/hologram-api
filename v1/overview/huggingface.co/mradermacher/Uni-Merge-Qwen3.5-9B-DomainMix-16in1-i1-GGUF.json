@@ -1,0 +1,118 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF",
+  "revision": "c837f2d7d4b645ead56690613cd5fba277a0ab81",
+  "manifest": "blake3:1543f959a79882dae46f8a24c60901a326516f32779ce75562b77d687c2401de",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF",
+    "readme": "file:README.md@sha256:3ac600d9f07e6c6d26df9911b4866b21ca722ea0d29bb99166e380f0cdd3945d"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:3ac600d9f07e6c6d26df9911b4866b21ca722ea0d29bb99166e380f0cdd3945d"
+  },
+  "glance": {
+    "task": {
+      "value": "Translation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9197093888,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 7550,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.38977",
+        "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+        "first_author": "Yan Hong",
+        "authors": 8,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

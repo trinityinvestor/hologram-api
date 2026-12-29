@@ -1,26 +1,26 @@
 {
   "format": "hologram.overview/v1",
   "name": "Twu31/Skydive-Style-Looped-Transformer",
-  "revision": "05f99c3b739c5f9640d8f1b0014547afbc08e6d9",
-  "manifest": "blake3:be6ffd4234948ceb3368a0b35006d5efa206b90521f8199b0e759b9518772948",
+  "revision": "b9ae8b262dd694cb1b4cf6523f6f458e8811a896",
+  "manifest": "blake3:296fbc66a309f4f8e6c78d30bd34c7a01e26290d08688084b7ff9171908041a8",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Twu31/Skydive-Style-Looped-Transformer",
-    "readme": "file:README.md@sha256:292273db2704c89c4246eeefebf2c0db1705b53bbf3da7d4f0deeffe5dc80c4a",
-    "config": "file:config.json@sha256:721aa2cc30977fa131ec0f6fdef16b781d6163258417757d3daa3ea250b53ce3"
+    "readme": "file:README.md@sha256:b0f201d91bf0aea72e4f21f3acbb327331a1ed9430da7aacf3a7888986eb5355",
+    "config": "file:config.json@sha256:aeeda0f8054dd87b6fe6912f157fe5bf9b6601680a7b71db3bc1452cdbf378db"
   },
   "summary": {
-    "value": "SkyWiggle is a Skydive-style desktop agent for Windows and Mac. Its Looped Transformer runs locally on your CPU.",
-    "source": "file:README.md@sha256:292273db2704c89c4246eeefebf2c0db1705b53bbf3da7d4f0deeffe5dc80c4a"
+    "value": "SkyWiggle’s Looped Transformer picked a new target in 16.2 microseconds on a verified frame in our Windows CPU replay. The 920,972-byte checkpoint includes the visual controller and all five vision networks.",
+    "source": "file:README.md@sha256:b0f201d91bf0aea72e4f21f3acbb327331a1ed9430da7aacf3a7888986eb5355"
   },
   "glance": {
     "parameters": {
-      "value": 252065,
+      "value": 280873,
       "source": "api:safetensors.total"
     },
     "precision": {
-      "value": "FP32",
+      "value": "FP32 61%, FP16 39%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -41,26 +41,26 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 18,
+      "value": 19,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 133,
+      "value": 271,
       "source": "api:downloadsAllTime"
     }
   },
   "architecture": {
     "hidden": {
       "value": 24,
-      "source": "file:config.json@sha256:721aa2cc30977fa131ec0f6fdef16b781d6163258417757d3daa3ea250b53ce3#hidden_size"
+      "source": "file:config.json@sha256:aeeda0f8054dd87b6fe6912f157fe5bf9b6601680a7b71db3bc1452cdbf378db#hidden_size"
     },
     "heads": {
       "value": 3,
-      "source": "file:config.json@sha256:721aa2cc30977fa131ec0f6fdef16b781d6163258417757d3daa3ea250b53ce3#num_heads"
+      "source": "file:config.json@sha256:aeeda0f8054dd87b6fe6912f157fe5bf9b6601680a7b71db3bc1452cdbf378db#num_heads"
     }
   }
 }

@@ -1,0 +1,78 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mesmertech/MAGI-2-NVFP4",
+  "revision": "95c0f349df0df9356a58e0f1babaa47ace4782fa",
+  "manifest": "blake3:f219db96aed28f68a2a9182f315538669b50da0385a64a63bf9e258cc8d7ab84",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mesmertech/MAGI-2-NVFP4",
+    "readme": "file:README.md@sha256:6e013fcc103834a418a0fa5438cf7d4646ef0e4d466c391191a9bd4805fc0b18"
+  },
+  "summary": {
+    "value": "Non-commercial use only under the MAGI Model Community License Agreement v1.0. Downloading or using these files binds you to the full agreement, including the use restrictions, the Acceptable Use Policy in Annex 1, the disclaimers and the liability limits.",
+    "source": "file:README.md@sha256:6e013fcc103834a418a0fa5438cf7d4646ef0e4d466c391191a9bd4805fc0b18"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 271395324752,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "UINT8 89%, FP8 11%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "sand-ai/MAGI-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

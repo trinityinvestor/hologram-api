@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-  "revision": "a08b6fd522cfca5b2a5d63cb075073da944125c9",
-  "manifest": "blake3:94e5ff0c1e9207aca5e94d0cec5698be324f974bcc01e59f3c6ca1f028da03cc",
+  "revision": "c54007852fd390fc32b80d2174e755cc09a29484",
+  "manifest": "blake3:901f0bf230e926f852efbdc423c67e29e816a0a45474e4676f43e57da4c3187d",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-    "readme": "file:README.md@sha256:fdf71d67c6b1e7409eed9fb09a2426666f5cae4034a123ba03ee20275091355d"
+    "readme": "file:README.md@sha256:4939aa53dbc99a6ba4309fb032c9530ee009ccec6e485f354111c7d0b6bef10a"
   },
   "summary": {
     "value": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a 4B-parameter looped language model developed by NVIDIA.",
-    "source": "file:README.md@sha256:fdf71d67c6b1e7409eed9fb09a2426666f5cae4034a123ba03ee20275091355d"
+    "source": "file:README.md@sha256:4939aa53dbc99a6ba4309fb032c9530ee009ccec6e485f354111c7d0b6bef10a"
   },
   "glance": {
     "task": {
@@ -72,16 +72,32 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-22",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 41,
+      "value": 575,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 148800,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 7,
+        "Fine tuned": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 7,
+        "finetune": 4
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {
@@ -102,5 +118,16 @@
       "nvidia/nemotron-pre-training-datasets"
     ],
     "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 5,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "ginigen-ai/edge-ai-news",
+        "paulccg/nemotron-dory2-gguf"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

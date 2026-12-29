@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "superbolt-labs/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF",
-  "revision": "d7489baab5a2ae5fda81baefedbf9857c1370bcb",
-  "manifest": "blake3:7d425a1cb77726925a47e62b3178641ce614b4c74b00c34e709d4b691b11974a",
+  "revision": "7afa7552123140f32f036bb0490d1dddc0fc6185",
+  "manifest": "blake3:b8a81bf2669e84e315244b6db8c9b70494addcbd60a7860bebe2011ceaa4c614",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/superbolt-labs/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF",
-    "readme": "file:README.md@sha256:f67ddfdc29636f4f6eac464e75d2d0773e8bd20de52876b6163cc75467458562",
+    "readme": "file:README.md@sha256:bb2909cbaa1fe36008b1f5855ecdb68d8cb7c55ea8bd98251e50155884ea491f",
     "config": "file:config.json@sha256:7fb26c7c33532b8274c150c00b412e771c2d8cd051cf92dbd269efbda3ee8105"
   },
   "summary": {
     "value": "Loop-aware SuperBolt Dynamic GGUF quantizations of nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 (NVIDIA, OpenMDW-1.1), calibrated, KLD-verified, and pre-configured at k=3 recurrent loops (14 input + 24 × 3 recurrent + 14 output = 100 virtual layers) — bundled with a matching k=1 Companion Self-Speculative Draft GGUF…",
-    "source": "file:README.md@sha256:f67ddfdc29636f4f6eac464e75d2d0773e8bd20de52876b6163cc75467458562"
+    "source": "file:README.md@sha256:bb2909cbaa1fe36008b1f5855ecdb68d8cb7c55ea8bd98251e50155884ea491f"
   },
   "glance": {
     "task": {
@@ -76,15 +76,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 3,
+      "value": 5,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8457,
+      "value": 16094,
       "source": "api:downloadsAllTime"
     }
   },

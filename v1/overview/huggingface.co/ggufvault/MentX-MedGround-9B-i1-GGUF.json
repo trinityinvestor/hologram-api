@@ -1,0 +1,105 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ggufvault/MentX-MedGround-9B-i1-GGUF",
+  "revision": "3d42ccae80a002951efa7cb3fcf6660722bf65de",
+  "manifest": "blake3:5b23d19d678d6e14db741211432bd835e75ea55df4bcd7b1251366dd9a2dc60e",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ggufvault/MentX-MedGround-9B-i1-GGUF",
+    "readme": "file:README.md@sha256:cfa8e1cf0f6532ed29d170ee5d4493190e1a9c119aab999b5174bc2f7a4e6bb2"
+  },
+  "summary": {
+    "value": "This repository provides quantized GGUF model files (IQ4XS) for MentX-MedAI/MentX-MedGround-9B built with llama.cpp — ready for local deployment on Ollama, llama.cpp, LM Studio, Jan, and Open WebUI.",
+    "source": "file:README.md@sha256:cfa8e1cf0f6532ed29d170ee5d4493190e1a9c119aab999b5174bc2f7a4e6bb2"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9197093888,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "MentX-MedAI/MentX-MedGround-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 9,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

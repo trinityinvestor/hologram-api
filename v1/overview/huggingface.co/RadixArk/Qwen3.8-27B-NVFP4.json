@@ -4,7 +4,7 @@
   "revision": "319f741cce68d7914884900c138a1fbb70a42f30",
   "manifest": "blake3:3b4f61b1da465122baae36feffa322e540b09099084b0f150928c6d00a131f36",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/RadixArk/Qwen3.8-27B-NVFP4",
     "readme": "file:README.md@sha256:3cfd18e07422e6eff20fcdf8dcdb3c864976dcef0e1e0f2c3f8bf788603203c2",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 119,
+      "value": 118,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5079428,
+      "value": 5201745,
       "source": "api:downloadsAllTime"
     }
   },
@@ -136,7 +136,7 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2,
+        "Quantized": 1,
         "drafter": 2,
         "Fine tuned": 3
       },
@@ -144,7 +144,7 @@
     },
     "children_raw": {
       "value": {
-        "quantized": 2,
+        "quantized": 1,
         "drafter": 2,
         "finetune": 3
       },
@@ -155,8 +155,8 @@
     "value": {
       "count": 3,
       "top": [
-        "embedl/hfviewer",
         "quaedra/best-local-llm-for-your-gpu",
+        "embedl/hfviewer",
         "kutaelee/Qwen3.8-27B-RTX5090-128K-Recipe"
       ]
     },

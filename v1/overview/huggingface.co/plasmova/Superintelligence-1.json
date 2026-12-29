@@ -1,0 +1,171 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "plasmova/Superintelligence-1",
+  "revision": "ba4ae3a5e9423f31fd2fe5d1c654ce124374acce",
+  "manifest": "blake3:2083ac327b53be82ca2ea2ecfb5992a412426aafad6561682c94b95b35da2bf9",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/plasmova/Superintelligence-1",
+    "readme": "file:README.md@sha256:b3f32196f22337041c31c912a25690146dd022e3bb18cf3fbd6ae59d2058c4dc",
+    "config": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1"
+  },
+  "summary": {
+    "value": "Superintelligence 1 (v1.1.0, 72.9M params, 20B tokens) beats every major open model under 400M on GSM8K math reasoning alongside Gemma 1 2B, TinyLlama 1.1B, Qwen1.5 0.5B, Falcon 7B, Llama-2 7B, LLaMA-1 13B, LaMDA 137B, and GPT-3 175B, while also beating Llama-2 13B on single-try competition math (MATH-500) and…",
+    "source": "file:README.md@sha256:b3f32196f22337041c31c912a25690146dd022e3bb18cf3fbd6ae59d2058c4dc"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 72903680,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Reasoning Lm",
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#model_type"
+    },
+    "architecture_id": {
+      "value": "reasoning_lm",
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#model_type"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 748,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 20,
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 512,
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#hidden_size"
+    },
+    "heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 32064,
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#vocab_size"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 100000.0,
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#rope_theta"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:7c6d8f4f7d3b3d53f1c570587bb13babf15324cc786ed1d89c4820b3d4e641d1#tie_word_embeddings"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "openai/gsm8k",
+        "task": "gsm8k",
+        "value": 18.95,
+        "date": "2026-12-26",
+        "verified": false,
+        "source": "https://huggingface.co/plasmova/Superintelligence-1/blob/main/benchmarks/v1.1.0_results.json",
+        "notes": "0-shot greedy pass@1 (250/1319) at 72.9M params, Reasoning effort: medium, maj@8 reaches 23.58%."
+      },
+      {
+        "dataset": "HuggingFaceH4/MATH-500",
+        "task": "math_500",
+        "value": 4,
+        "date": "2026-12-26",
+        "verified": false,
+        "source": "https://huggingface.co/plasmova/Superintelligence-1/blob/main/benchmarks/v1.1.0_results.json",
+        "notes": "0-shot greedy pass@1 (20/500) at 72.9M params, Reasoning effort: medium, maj@8 reaches 7.20%, pass@8 19.00%."
+      }
+    ],
+    "source": "api:evalResults"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

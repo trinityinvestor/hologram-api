@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "facebook/stem-fission",
+  "revision": "ae009a93ae9a4eeecc05568b55ce9f13056ca335",
+  "manifest": "blake3:2336344b088a9ae5ead15edb4c887d4d5ce8b7f82783244df9402d16b72df7b2",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/facebook/stem-fission",
+    "readme": "file:README.md@sha256:e27391fba9a3f9a3e0cda98704eaa046a002232684f36ca08bd22a3ba4d7a769"
+  },
+  "summary": {
+    "value": "Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments.",
+    "source": "file:README.md@sha256:e27391fba9a3f9a3e0cda98704eaa046a002232684f36ca08bd22a3ba4d7a769"
+  },
+  "glance": {
+    "task": {
+      "value": "Audio to audio",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 89,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.27694",
+        "title": "Stem Fission: Source Separation Using Pre-learned Embeddings",
+        "first_author": "Reuben Dunn",
+        "authors": 5,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/stem-fission"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

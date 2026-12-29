@@ -4,7 +4,7 @@
   "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
   "manifest": "blake3:d1196d327a58d94337ba5523e04acb44a08c9fe17ce0bed9588c9a9a95f4bc8a",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/FacebookAI/xlm-roberta-base",
     "readme": "file:README.md@sha256:bec9f2cd81f7396a64ee474145117d81139906443a21480cbe4993c97cb499aa",
@@ -176,11 +176,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 902,
+      "value": 913,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 750913877,
+      "value": 754588871,
       "source": "api:downloadsAllTime"
     }
   },
@@ -210,16 +210,16 @@
     "children": {
       "value": {
         "Adapter": 75,
-        "Quantized": 67,
-        "Fine tuned": 4444
+        "Quantized": 66,
+        "Fine tuned": 4460
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 75,
-        "quantized": 67,
-        "finetune": 4444
+        "quantized": 66,
+        "finetune": 4460
       },
       "source": "api:childrenModelCount"
     }
@@ -261,8 +261,8 @@
       "count": 100,
       "top": [
         "embedl/hfviewer",
-        "jiteshhh/hinglish-pii-demo",
-        "yenniejun/tokenizers-languages"
+        "yenniejun/tokenizers-languages",
+        "society-ethics/model-card-regulatory-check"
       ]
     },
     "source": "api:spaces"

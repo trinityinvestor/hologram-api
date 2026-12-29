@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
-  "revision": "b2ba2a33a33b9885ec2795ad418bcf54735499d1",
-  "manifest": "blake3:7f8d657fe6f6a61a271af822c3ac7c76d446623836cd96f909a03e238dd5e298",
+  "revision": "d1223e32c3fcd2bcd984824c7ec2f5d7bd55921e",
+  "manifest": "blake3:c694c81ba76c14b019d951c666a318cb88090fcf5b1e90ed7570151ec5fc0ebe",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
-    "readme": "file:README.md@sha256:669e0723c9d9442d5c0bbebcd984819373ea58015104c531161176523eb65d67",
+    "readme": "file:README.md@sha256:4f49cf64f29581b4686e6d92515242e29a7f1dd7e54bfbd687a655e8389afb74",
     "config": "file:config.json@sha256:bdbe3b2d72d1a5b32b0b11a5a71ab9330631c150ce9cdf7b1cbd3731efed9066"
   },
   "summary": {
     "value": "The 12.8 GB n-gram table can stay on SSD with the SSD N-gram Offload model setting in oMLX, which reads only the rows each token needs. KV cache and runtime buffers come on top of these numbers.",
-    "source": "file:README.md@sha256:669e0723c9d9442d5c0bbebcd984819373ea58015104c531161176523eb65d67"
+    "source": "file:README.md@sha256:4f49cf64f29581b4686e6d92515242e29a7f1dd7e54bfbd687a655e8389afb74"
   },
   "glance": {
     "task": {
@@ -91,15 +91,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-07",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 504,
+      "value": 527,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 148106,
+      "value": 166958,
       "source": "api:downloadsAllTime"
     }
   },
@@ -152,19 +152,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
-        "Merged": 3,
-        "Quantized": 4,
-        "Fine tuned": 5
+        "Adapter": 2,
+        "Quantized": 5,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
-        "merge": 3,
-        "quantized": 4,
-        "finetune": 5
+        "adapter": 2,
+        "quantized": 5,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }

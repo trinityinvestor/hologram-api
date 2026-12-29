@@ -1,0 +1,91 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "KarlKinda/NemoChonk-Nano-95B-A7B-Preview-Unbound-GSQ-RCO-GGUF",
+  "revision": "2693ccf6bfd7c7b64dc6f144785b06e9841f5b2a",
+  "manifest": "blake3:b2b785b18607cc45ea0144bbfab6f25117e12b408a24ce18e9f769d5c47d0747",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/KarlKinda/NemoChonk-Nano-95B-A7B-Preview-Unbound-GSQ-RCO-GGUF",
+    "readme": "file:README.md@sha256:8b65788eba9ced1dd950168ad5fa5349f9aa80cbef5d6bfab4817f3102e1013a"
+  },
+  "summary": {
+    "value": "nokeep's Mistral-5-Nano-95B-A7B-Unbound in the tensor layout of ISTA-DASLab's GSQ-RCO GGUFs, in all five of their sizes.",
+    "source": "file:README.md@sha256:8b65788eba9ced1dd950168ad5fa5349f9aa80cbef5d6bfab4817f3102e1013a"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nokeepai/Mistral-5-Nano-95B-A7B-Unbound"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-  "revision": "f022d0a377748caa0442ee6b008d2b7f1113a7d2",
-  "manifest": "blake3:d2138177a8e55b6944517c3e35f7ff5759e7951c379faba31316a351c6d4ed9d",
+  "revision": "c742a9b455dc13e157115dbffad89115a73572c4",
+  "manifest": "blake3:91c56eefa49fcbfc19125c2a1bffb09c1a7bd9b92705218130d54c3a7fde7995",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-    "readme": "file:README.md@sha256:021ce8c7b8d6681d086aa848a9aafb7a86ccc651dd77fc9ddb2a9840452260f6",
+    "readme": "file:README.md@sha256:e08a8b33ee4b0edae67e75d5361251012c75d67475bede34cbdceb37dc7a109a",
     "config": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d"
   },
   "summary": {
     "value": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4 is a 4B-parameter looped language model developed by NVIDIA.",
-    "source": "file:README.md@sha256:021ce8c7b8d6681d086aa848a9aafb7a86ccc651dd77fc9ddb2a9840452260f6"
+    "source": "file:README.md@sha256:e08a8b33ee4b0edae67e75d5361251012c75d67475bede34cbdceb37dc7a109a"
   },
   "glance": {
     "task": {
@@ -77,15 +77,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-22",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 32,
+      "value": 132,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 339,
+      "value": 3765,
       "source": "api:downloadsAllTime"
     }
   },
@@ -119,6 +119,20 @@
       "source": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d#tie_word_embeddings"
     }
   },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
   "run": {
     "auto_model": {
       "value": "AutoModelForCausalLM",
@@ -143,5 +157,14 @@
       "nvidia/nemotron-pre-training-datasets"
     ],
     "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

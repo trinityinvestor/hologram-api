@@ -4,7 +4,7 @@
   "revision": "5d529b8956d58702ed11a3fdec0ab2d8f789f290",
   "manifest": "blake3:32a037fa29a5204cd4455f5da1fb77fc27c14ad0572a3963b8ea8f69a3d6ae05",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Maincode/Matilda-Quokka-1-40B",
     "readme": "file:README.md@sha256:f708c61c82dcbe814c0e85a1dfbba0909e5de459233513f0ca2ddf84c093a295",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 411,
+      "value": 539,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3039,
+      "value": 5991,
       "source": "api:downloadsAllTime"
     }
   },
@@ -123,15 +123,17 @@
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Quantized": 15,
-        "Fine tuned": 2
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "quantized": 15,
-        "finetune": 2
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
@@ -141,14 +143,5 @@
       "value": "AutoModelForImageTextToText",
       "source": "api:transformersInfo.auto_model"
     }
-  },
-  "spaces": {
-    "value": {
-      "count": 1,
-      "top": [
-        "VIDraft/AI-Model-Market"
-      ]
-    },
-    "source": "api:spaces"
   }
 }

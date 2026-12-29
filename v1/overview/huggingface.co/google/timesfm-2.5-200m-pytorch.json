@@ -4,7 +4,7 @@
   "revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
   "manifest": "blake3:ce16f4f5f8bfd7c3f488e09246f8dbf2b7e0e7acd21c4c9b609d49fc51bfd9c8",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/timesfm-2.5-200m-pytorch",
     "readme": "file:README.md@sha256:4c3f16633a3d8b9324904bf004429aced2ee009b84e64effb59a902520cc7f2e",
@@ -73,11 +73,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 283,
+      "value": 285,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8041652,
+      "value": 8372592,
       "source": "api:downloadsAllTime"
     }
   },
@@ -99,7 +99,7 @@
     "children": {
       "value": {
         "Adapter": 2,
-        "Quantized": 3,
+        "Quantized": 4,
         "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
@@ -107,7 +107,7 @@
     "children_raw": {
       "value": {
         "adapter": 2,
-        "quantized": 3,
+        "quantized": 4,
         "finetune": 3
       },
       "source": "api:childrenModelCount"
@@ -129,9 +129,9 @@
     "value": {
       "count": 51,
       "top": [
+        "JayLacoma/Trader_Technical_Indicators",
         "embedl/hfviewer",
-        "Forgis/CAFE-leaderboard",
-        "JayLacoma/Trader_Technical_Indicators"
+        "Forgis/CAFE-leaderboard"
       ]
     },
     "source": "api:spaces"

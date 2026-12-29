@@ -4,7 +4,7 @@
   "revision": "dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f",
   "manifest": "blake3:7db3ecc7de74248dbd4a812fd527e9e5e34135224848c23c9e46d25e5c9f0291",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
     "readme": "file:README.md@sha256:06f349f02b364c5ff6d92562be82ddd190e00b7e161a749c297766d372068c18",
@@ -90,11 +90,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 142,
+      "value": 143,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 10616763,
+      "value": 10628343,
       "source": "api:downloadsAllTime"
     }
   },
@@ -128,22 +128,36 @@
       "source": "file:config.json@sha256:fde9241f66cd414458df444a80eb535f53aef2b4b240a91f092e651fa6f27219#tie_word_embeddings"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "allenai/IFBench_test",
+        "task": "prompt_level_loose",
+        "value": 42,
+        "date": "2026-12-27",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/AlElG/NVIDIA-Nemotron-3-Nano-4B-BF16-IFBench/blob/8877164c22da8b742493a866f1a4fbea4428de53/README.md",
+        "notes": "Independent BF16 run. 126/300 prompts, thinking off, greedy decoding, native chat template, 4096 new tokens. 52 capped answers retained. Model revision dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f."
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
-        "Adapter": 30,
+        "Adapter": 31,
         "Merged": 3,
-        "Quantized": 64,
-        "Fine tuned": 79
+        "Quantized": 66,
+        "Fine tuned": 81
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 30,
+        "adapter": 31,
         "merge": 3,
-        "quantized": 64,
-        "finetune": 79
+        "quantized": 66,
+        "finetune": 81
       },
       "source": "api:childrenModelCount"
     }
@@ -216,7 +230,7 @@
   },
   "spaces": {
     "value": {
-      "count": 60,
+      "count": 59,
       "top": [
         "webml-community/Nemotron-3-Nano-WebGPU",
         "build-small-hackathon/tutori",

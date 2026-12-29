@@ -4,14 +4,13 @@
   "revision": "cfe5da6df1b4e22baf864e33f5132a6202c821e3",
   "manifest": "blake3:7d82b7fe02b5b6a4d3ef7184f1ff072ed352bfc44563b21600fb606c28c4543f",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
-    "api": "https://huggingface.co/api/models/Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder-GGUF",
-    "readme": "file:README.md@sha256:da66fd61c1c2952d85bc2164302b648cd4221a4d621652aa0234fa78d553acf6"
+    "api": "https://huggingface.co/api/models/Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder-GGUF"
   },
   "summary": {
-    "value": "This repository provides a zero-loss uncensored (abliterated) build of ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF, created via surgical tensor transplantation from AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GGUF.",
-    "source": "file:README.md@sha256:da66fd61c1c2952d85bc2164302b648cd4221a4d621652aa0234fa78d553acf6"
+    "value": "DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder-GGUF is a model for text generation by Abiray, released Nov 2026, under MIT.",
+    "source": "derived:template"
   },
   "glance": {
     "task": {
@@ -29,14 +28,6 @@
         "text"
       ],
       "source": "derived:pipeline_tag"
-    },
-    "parameters": {
-      "value": 196613849600,
-      "source": "api:gguf.total"
-    },
-    "format": {
-      "value": "GGUF",
-      "source": "api:safetensors|gguf"
     },
     "library": {
       "value": "gguf",
@@ -65,16 +56,25 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-02",
+      "value": "2026-12-24",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 50,
+      "value": 51,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 257025,
+      "value": 265444,
       "source": "api:downloadsAllTime"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "rOOTLAB12/qwen4-35b-a3b-abliterated"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

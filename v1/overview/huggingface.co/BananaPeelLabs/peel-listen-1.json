@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "BananaPeelLabs/peel-listen-1",
-  "revision": "53107e98fa259856a11193e615781767f2d0a968",
-  "manifest": "blake3:ba0464adf598bc382d26c31c9257326720042dd0fe296b20742ab678a5aeed1d",
+  "revision": "e0b0d515b74bdc63f7ca8dd63a95493038d35392",
+  "manifest": "blake3:5fa6e5f5e5b53762d88c1cbecf9734f67ad846dd941516c693901a0e6b8083fb",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/BananaPeelLabs/peel-listen-1",
-    "readme": "file:README.md@sha256:a816587bdf4d5dc274cf1018ddf7ac2028ee41fd36dda0953d5436370bc33aab",
+    "readme": "file:README.md@sha256:4676efe1e3f47595895cd55a0bd43a229b08e619dfc28adee731f68aba49c16e",
     "config": "file:config.json@sha256:c3ba0c7bf83e0e450b2eab39fe08d5cd7dea5394bec322fb7d75d758b317bd56"
   },
   "summary": {
-    "value": "Press a button, talk, and see your words. The demo downloads 61 MB the first time, then runs on your own computer.",
-    "source": "file:README.md@sha256:a816587bdf4d5dc274cf1018ddf7ac2028ee41fd36dda0953d5436370bc33aab"
+    "value": "In the browser demo, press a button, talk, and see your words. It downloads 61 MB the first time, then runs on your own computer.",
+    "source": "file:README.md@sha256:4676efe1e3f47595895cd55a0bd43a229b08e619dfc28adee731f68aba49c16e"
   },
   "glance": {
     "task": {
@@ -76,11 +76,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 16,
+      "value": 51,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 33,
       "source": "api:downloadsAllTime"
     }
   },
@@ -98,8 +98,8 @@
       {
         "dataset": "hf-audio/open-asr-leaderboard",
         "task": "voxpopuli_cleaned_aa_wer",
-        "value": 3.52,
-        "date": "2026-12-27",
+        "value": 3.55,
+        "date": "2026-12-28",
         "verified": false,
         "source": "https://huggingface.co/BananaPeelLabs/peel-listen-1",
         "notes": "Our own run of the 71 MB version (8-bit) in sherpa-onnx 2.0.4 with a beam of 4."

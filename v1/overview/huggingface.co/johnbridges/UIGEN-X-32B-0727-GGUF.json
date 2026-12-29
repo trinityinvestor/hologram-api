@@ -1,0 +1,88 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "johnbridges/UIGEN-X-32B-0727-GGUF",
+  "revision": "a0cfaefa013542311af622d82e1f185e16bca448",
+  "manifest": "blake3:1506b03fe39821526c4a01b0c41b02d085507b6d21ae3c4a323372f75476834e",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/johnbridges/UIGEN-X-32B-0727-GGUF",
+    "readme": "file:README.md@sha256:06d9e8cf6035d53e89b8990153e4fd6c81ccf3fcb010c3f6d3b7b7c751ea373e"
+  },
+  "summary": {
+    "value": "I've been experimenting with a new quantization approach that selectively elevates the precision of key layers beyond what the default IMatrix configuration provides.",
+    "source": "file:README.md@sha256:06d9e8cf6035d53e89b8990153e4fd6c81ccf3fcb010c3f6d3b7b7c751ea373e"
+  },
+  "glance": {
+    "parameters": {
+      "value": 32762123264,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen3-32B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-08-05",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-08-06",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 91329,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

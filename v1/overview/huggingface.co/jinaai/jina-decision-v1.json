@@ -4,7 +4,7 @@
   "revision": "906212586beb86beec4c089b5ddaa214bbcf8294",
   "manifest": "blake3:2a02f60db9ebdfc70403c0ac2e02aa2bd70e9519b47d05e0f19f84a5ee02cced",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/jinaai/jina-decision-v1",
     "readme": "file:README.md@sha256:6ec86ac427177d9d3a00ff4e03a5bf0b400a9bf58b3bce2ad0c841f538360fa4",
@@ -96,15 +96,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 26,
+      "value": 28,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 581,
+      "value": 952,
       "source": "api:downloadsAllTime"
     }
   },
@@ -149,6 +149,29 @@
       "value": "gemma4_vision",
       "source": "file:config.json@sha256:6e42f1a55dcc50faf530bd56e306b426951d266691895b4e03db7a4e50a9e776#vision_config"
     }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "artemsnegirev/razvilka",
+        "task": "short_text",
+        "value": 91.2925,
+        "date": "2026-12-21T21:57:54.000Z",
+        "verified": false,
+        "source": "https://github.com/ai-forever/FRIDA/blob/2ffa799f858f64edbc09508bf287a40e830864b8/benchmarks/razvilka/results/jina_decision_v1/default.jsonl",
+        "notes": "Top-1 accuracy (%). 671/735 correct, 735/735 answered. BF16, vLLM 0.34.0 with Transformers 5.24.1, up to 32 requests per batch. Model revision 5c294bed9209531d5ee74b824728f0b6db0fe801."
+      },
+      {
+        "dataset": "artemsnegirev/razvilka",
+        "task": "long_text",
+        "value": 68.3467,
+        "date": "2026-12-21T21:57:54.000Z",
+        "verified": false,
+        "source": "https://github.com/ai-forever/FRIDA/blob/2ffa799f858f64edbc09508bf287a40e830864b8/benchmarks/razvilka/results/jina_decision_v1/long_text.jsonl",
+        "notes": "Top-1 accuracy (%). 3146/4603 correct, 4603/4603 answered. BF16, vLLM 0.34.0 with Transformers 5.24.1, up to 32 requests per batch. Model revision 5c294bed9209531d5ee74b824728f0b6db0fe801. A second run scored 3149/4603."
+      }
+    ],
+    "source": "api:evalResults"
   },
   "family": {
     "children": {

@@ -1,0 +1,61 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "sayakaaiart/gnm-v4-lite",
+  "revision": "5c626890145ff9773ec131a3516e336d206893e8",
+  "manifest": "blake3:b55f8ccb17c594b01e1aa15a006b102578f15be377fd9c664f9e8cebd08ca90d",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/sayakaaiart/gnm-v4-lite",
+    "readme": "file:README.md@sha256:022a7c1c03c0bee8c58c91cd02a9b080f774b5f72d970de6dfc33fc628af728d",
+    "config": "file:config.json@sha256:24bd5b114967da1bf3e6ef2dd66b20b4f488eef85a4b8d0f7fd353fd59799d60"
+  },
+  "summary": {
+    "value": "Estimates the parameters of Google's GNM Head v4 from a face image or video, on a CPU at about 30 fps. It returns the same four arrays as Google's GMR, with a 38 MB download instead of 1.87 GB.",
+    "source": "file:README.md@sha256:022a7c1c03c0bee8c58c91cd02a9b080f774b5f72d970de6dfc33fc628af728d"
+  },
+  "glance": {
+    "task": {
+      "value": "image-to-3d",
+      "source": "api:pipeline_tag"
+    },
+    "library": {
+      "value": "onnx",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "google/glr-v4"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 20,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

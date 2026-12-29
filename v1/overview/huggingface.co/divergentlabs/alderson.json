@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "divergentlabs/alderson",
-  "revision": "e61213d34cdc1f019d47b759140ec07abc5e6e5f",
-  "manifest": "blake3:0774b9265d72344098081567fef8c6702877c9746d5d2a057884cffad5122bf1",
+  "revision": "131183b4703f5b39b4af7fc8013c91186cda61fd",
+  "manifest": "blake3:b4d4a0e3e2c3419c91cb39c456a6c55e05820df940b1ab9112e213924acf99d9",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/divergentlabs/alderson",
-    "readme": "file:README.md@sha256:755f81c25da3b79d3805a103dae513e5721b264cefe9dec3e77edd1fc8d89b41"
+    "readme": "file:README.md@sha256:ac7ffa9ef00f3f07b74f1894577919f46b4e26ab2a93a3b0f415b48447d5662b"
   },
   "summary": {
-    "value": "Alderson is a self-hosted streaming telemetry classifier with 4.54M active non-embedding parameters. It runs on CPU through ONNX Runtime inside the aldersond Rust sidecar or the Python ONNX runtime, with no GPU or PyTorch required.",
-    "source": "file:README.md@sha256:755f81c25da3b79d3805a103dae513e5721b264cefe9dec3e77edd1fc8d89b41"
+    "value": "Alderson v3 is a self-hosted streaming telemetry classifier with 2.48M active non-embedding parameters. It runs on CPU through ONNX Runtime inside the aldersond Rust sidecar or the Python ONNX runtime, with no GPU or PyTorch required.",
+    "source": "file:README.md@sha256:ac7ffa9ef00f3f07b74f1894577919f46b4e26ab2a93a3b0f415b48447d5662b"
   },
   "glance": {
     "library": {
@@ -32,11 +32,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 64,
+      "value": 114,
       "source": "api:likes"
     },
     "downloads_all_time": {

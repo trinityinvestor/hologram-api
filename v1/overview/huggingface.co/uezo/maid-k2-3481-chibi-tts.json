@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "uezo/maid-k2-3481-chibi-tts",
+  "revision": "2292b1cd5ee37b0d00de0b29c5b33f7c34a52d25",
+  "manifest": "blake3:d21a1c293048c455d221aebdb9d787c6d26291da2e96f144e93445d065c3e5dc",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/uezo/maid-k2-3481-chibi-tts",
+    "readme": "file:README.md@sha256:228331129a4e22cc8ac2661fdf2529442c9fe91100a4778a5daf3d309589ab06",
+    "config": "file:config.json@sha256:d467790250065cb8212a94d2d7700a265db7d26be3cabd88b6166308649e745a"
+  },
+  "summary": {
+    "value": "Japanese text to speech, starting at 3.10 MB. K2-3481 is a synthetic Japanese voice for chibi-tts.",
+    "source": "file:README.md@sha256:228331129a4e22cc8ac2661fdf2529442c9fe91100a4778a5daf3d309589ab06"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4532683,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Chibi TTS",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "chibi-tts",
+      "source": "api:config.model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "chibi-tts",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "simulacra-inc/chibi-tts"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

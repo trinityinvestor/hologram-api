@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mradermacher/Minico-M2.1-1.7B-i1-GGUF",
+  "revision": "4fa40923aaab67698b7d741790cc23c14691c7d4",
+  "manifest": "blake3:e5188a93c13bd023a2d5e7cb499b602d9c6a7f593b8d654339726f9896281e8c",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mradermacher/Minico-M2.1-1.7B-i1-GGUF",
+    "readme": "file:README.md@sha256:ce79908b9970eff5c81e20fca614a2485a3d068c2bfb29bb59b3ccb4dfd9c73d"
+  },
+  "summary": {
+    "value": "For a convenient overview and download list, visit our model page for this model.",
+    "source": "file:README.md@sha256:ce79908b9970eff5c81e20fca614a2485a3d068c2bfb29bb59b3ccb4dfd9c73d"
+  },
+  "glance": {
+    "parameters": {
+      "value": 1728801600,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Lfm3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "lfm3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Mincofficial/Minico-M2.1-1.7B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "b2df0e5fcedd292f502e92255d5d3db5b8070685",
   "manifest": "blake3:928f20af617479744426c1e3064429d7510d9a8221fe82bc36e4570d1e2980cc",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Nemotron-3.5-Parse",
     "readme": "file:README.md@sha256:e9cc208ef6b406b39178306a3af299f80d4387ab46878949a7a6802ff513d330",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 279,
+      "value": 284,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 54175,
+      "value": 58496,
       "source": "api:downloadsAllTime"
     }
   },
@@ -270,6 +270,51 @@
         "verified": false,
         "source": "https://huggingface.co/nvidia/Nemotron-3.5-Parse/blob/main/reference/parsebench/pipeline/validation_metrics.json",
         "notes": "Pipeline name: Nemotron 3.5 Parse; triple pass with region union"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "headline_v1_1",
+        "value": 70.59,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Nemotron 3.5 Parse'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 65.72,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Nemotron 3.5 Parse'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 69.59,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Nemotron 3.5 Parse'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "layout_v1_1",
+        "value": 76.47,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Nemotron 3.5 Parse'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 43.38,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Nemotron 3.5 Parse'"
       }
     ],
     "source": "api:evalResults"
@@ -278,16 +323,18 @@
     "children": {
       "value": {
         "Adapter": 2,
-        "Quantized": 12,
-        "Fine tuned": 15
+        "Quantized": 14,
+        "drafter": 1,
+        "Fine tuned": 16
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 2,
-        "quantized": 12,
-        "finetune": 15
+        "quantized": 14,
+        "drafter": 1,
+        "finetune": 16
       },
       "source": "api:childrenModelCount"
     }
@@ -304,7 +351,7 @@
   },
   "spaces": {
     "value": {
-      "count": 5,
+      "count": 6,
       "top": [
         "nebius-build-week/britannica-across-time",
         "nvidia/Nemotron-Parse-3.5",

@@ -4,7 +4,7 @@
   "revision": "335001fb9e5455d68a0caa18ec2e319072150328",
   "manifest": "blake3:cde073b4b12956a78233eb4f19ff8c3ee1857613580aa35cd6ed9e9b3d6628da",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/alibaba-pai/MiniMax-H3-Acc-LoRAs",
     "readme": "file:README.md@sha256:cc991358040580279e8f38097e80bc6ee45742c7ab25154d817d1f50e0defeaf"
@@ -59,24 +59,24 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 280,
+      "value": 278,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 227012,
+      "value": 233966,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 1
+        "Adapter": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1
+        "adapter": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -95,11 +95,11 @@
   },
   "spaces": {
     "value": {
-      "count": 6,
+      "count": 7,
       "top": [
-        "mezroui/MiniMax-H3-Acc-LoRAs-demo",
+        "X-HighVoltage-X/Minimax-H3-Pruned-Motion-Enhancer",
         "dagloop5/TestingStagedDenoisingH3",
-        "Cauthyyy/minimax-h3-reference-performance"
+        "mezroui/MiniMax-H3-Acc-LoRAs-demo"
       ]
     },
     "source": "api:spaces"

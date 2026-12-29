@@ -1,0 +1,111 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "sand-ai/MAGI-2",
+  "revision": "b2622a9d6c127c66ca73d28a73fdd7050f9e171c",
+  "manifest": "blake3:4144b7e55ce2bd8764a98f01c315f9f10906593cd98a1f83f6e71c5f80798dd5",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/sand-ai/MAGI-2",
+    "readme": "file:README.md@sha256:a761da8e5e2ad1b80e88bdc188fab21e84c582ffa3fe811a553f1d753b6b5409",
+    "config": "file:config.json@sha256:0cfe996fb700ef6d06817647d205a61f510d694aeaf301327d222cf0b418f478"
+  },
+  "summary": {
+    "value": "MAGI-2 is an audio-video generation model with 482B parameters, about 27B of them active per token. It generates a video together with its sound in one pass: from a text prompt (T2V), from a prompt plus a first-frame image (I2V), or from a prompt plus reference images, videos and audio (R2V).",
+    "source": "file:README.md@sha256:a761da8e5e2ad1b80e88bdc188fab21e84c582ffa3fe811a553f1d753b6b5409"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 482259460480,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "magi-2",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 404,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:0cfe996fb700ef6d06817647d205a61f510d694aeaf301327d222cf0b418f478#num_layers"
+    },
+    "hidden": {
+      "value": 6144,
+      "source": "file:config.json@sha256:0cfe996fb700ef6d06817647d205a61f510d694aeaf301327d222cf0b418f478#hidden_size"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 11,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 11,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 4,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "Lawrence-cj/magi2-motion-prompt-ab",
+        "Lawrence-cj/magi2-motion-prompt-ab-media"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

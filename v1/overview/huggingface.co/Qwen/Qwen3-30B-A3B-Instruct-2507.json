@@ -4,7 +4,7 @@
   "revision": "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
   "manifest": "blake3:7890ce9a03a8ec5b60cceb14fdb374356c24bd5b482101c10c7bdbb67cfa213c",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-30B-A3B-Instruct-2507",
     "readme": "file:README.md@sha256:5d25d4b43cdfaf83e3d71df8f3436703ab26d92c07305053be667f577a49bb9e",
@@ -89,7 +89,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 19715610,
+      "value": 19801839,
       "source": "api:downloadsAllTime"
     }
   },
@@ -151,21 +151,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 90,
-        "Merged": 12,
-        "Quantized": 159,
+        "Adapter": 89,
+        "Merged": 13,
+        "Quantized": 165,
         "drafter": 2,
-        "Fine tuned": 132
+        "Fine tuned": 133
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 90,
-        "merge": 12,
-        "quantized": 159,
+        "adapter": 89,
+        "merge": 13,
+        "quantized": 165,
         "drafter": 2,
-        "finetune": 132
+        "finetune": 133
       },
       "source": "api:childrenModelCount"
     }
@@ -178,16 +178,6 @@
     "processor": {
       "value": "AutoTokenizer",
       "source": "api:transformersInfo.processor"
-    },
-    "providers": {
-      "value": [
-        {
-          "provider": "nebius",
-          "status": "live",
-          "task": "conversational"
-        }
-      ],
-      "source": "api:inferenceProviderMapping"
     }
   },
   "papers": {
@@ -234,9 +224,9 @@
     "value": {
       "count": 100,
       "top": [
-        "fastgpu/vram-and-gpu-cost-calculator",
         "quaedra/best-local-llm-for-your-gpu",
-        "ohthatjeff/plansmall"
+        "Alex990910/zhiaijia-workbench-demo",
+        "Alibaba-NLP/Tongyi-DeepResearch"
       ]
     },
     "source": "api:spaces"

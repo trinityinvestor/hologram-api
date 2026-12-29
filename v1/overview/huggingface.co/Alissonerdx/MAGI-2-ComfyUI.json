@@ -1,0 +1,66 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Alissonerdx/MAGI-2-ComfyUI",
+  "revision": "e7b47efc7554cde378346795306601d3967f3820",
+  "manifest": "blake3:c8bc19d73c28a1a453a9a6fb845dc5881ace10ae7f76ceed9c1d9a4a0469ca66",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Alissonerdx/MAGI-2-ComfyUI",
+    "readme": "file:README.md@sha256:d94d1292d83403ff93345bea19c254934d92237ef1ae01e25f920247e86dd9d4"
+  },
+  "summary": {
+    "value": "ComfyUI-compatible W4A8 int (asymw4a8int8 + ConvRot group 256) quantizations of sand-ai/MAGI-2 (482B MoE audio-video diffusion transformer) and its Qwen/Qwen3.5-27B text encoder — quantized with LatentFlow and designed to run on consumer PCs with ≤ 32 GB VRAM (8–12 GB / 16 GB / 24 GB / 32 GB GPUs).",
+    "source": "file:README.md@sha256:d94d1292d83403ff93345bea19c254934d92237ef1ae01e25f920247e86dd9d4"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "sand-ai/MAGI-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 70,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

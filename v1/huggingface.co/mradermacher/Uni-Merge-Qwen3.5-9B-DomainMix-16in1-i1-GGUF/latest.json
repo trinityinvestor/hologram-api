@@ -1,0 +1,197 @@
+{
+ "name": "mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "c837f2d7d4b645ead56690613cd5fba277a0ab81",
+ "manifest": "blake3:1543f959a79882dae46f8a24c60901a326516f32779ce75562b77d687c2401de",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 3705,
+   "hub_etag": "gitsha1:1eec173dc69ae0acfa4b9d9853a1908c00255d01",
+   "address": "sha256:4866e03f64832d66d70b73bb1af517014e973308d0036f033fa4fe04e64ba664",
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 7528,
+   "hub_etag": "gitsha1:5bdbdadf9522dfec00942eec2c4d8ec8843f1a6e",
+   "address": "sha256:3ac600d9f07e6c6d26df9911b4866b21ca722ea0d29bb99166e380f0cdd3945d",
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/README.md"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ1_M.gguf",
+   "size": 3082294720,
+   "address": "sha256:febbb05c4b9f40dbdd4daa595950c0dac6f69fa340c6a72dd31a1f811ef8bf75",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ1_M.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ1_S.gguf",
+   "size": 2952041920,
+   "address": "sha256:ce43f394ceb7478797f0f9360087ddc3b91a02f60d9b81b97a0530ca6660eae9",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ1_S.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ2_M.gguf",
+   "size": 3796424128,
+   "address": "sha256:ee3a8d4f8b452b80f5e66f06beecd6c20eec0552aca93859e91d50b4c77c0bcc",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ2_M.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ2_S.gguf",
+   "size": 3622753728,
+   "address": "sha256:7303cd7a82a1a9f0bf77a8690cbbd8dd191a84fb5fe2743da61ca879a7d5dde9",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ2_S.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ2_XS.gguf",
+   "size": 3477771712,
+   "address": "sha256:a3a63076a5f829561cb94aa48ec35d616da5ba70eba4a3789013dddd15a225f8",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ2_XS.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ2_XXS.gguf",
+   "size": 3299382720,
+   "address": "sha256:662d12de9d162395e832df486c5b8539d7f55187ac9a04dedd1e1b67516fe486",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ2_XXS.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ3_M.gguf",
+   "size": 4586149312,
+   "address": "sha256:1849d3aea4e52d33b4d391d05b9397afe4fefd188b00b466a2ba9a80cd13e9be",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ3_M.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ3_S.gguf",
+   "size": 4539356608,
+   "address": "sha256:ec68b0f11d62a6212d9f276ec7b8807b741f1a3b3aae427b45ac0eda758e4049",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ3_S.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ3_XS.gguf",
+   "size": 4410185152,
+   "address": "sha256:d436468438f60b3790064fb3cf2542ae42f8d1a045d6a31094a8354384e3bf7a",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ3_XS.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ3_XXS.gguf",
+   "size": 4113094080,
+   "address": "sha256:1430c2b50ded55fbcd7afb5c1c38ee9661388703e0032d61229d4c7ac21e083e",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ3_XXS.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ4_NL.gguf",
+   "size": 5615048128,
+   "address": "sha256:6ca39c3cbe9fe87b1dfe3c58487653d0c8e5b6f2f3b12f44b8c59435ce92e86e",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ4_NL.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ4_XS.gguf",
+   "size": 5398582720,
+   "address": "sha256:ab15bf598d35126011fb180593ea1d921a63fef986008c36ecc9178ffccd4bea",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-IQ4_XS.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q2_K.gguf",
+   "size": 4019869120,
+   "address": "sha256:ef572d6718f950f60fa7b18cd6a849feb733e8d905f505331dddcc8aa7e751c6",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q2_K.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q2_K_S.gguf",
+   "size": 3883029952,
+   "address": "sha256:3fb4dc7ecb3a0b05519f1a454fc1770cffbd00491a92a80d07b528f9d9773b8c",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q2_K_S.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q3_K_L.gguf",
+   "size": 5162210752,
+   "address": "sha256:60cb701ff36449369dbc2e2bb85721902446b14e066cc3af4bd26a3bf07e0dfc",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q3_K_L.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q3_K_M.gguf",
+   "size": 4805170624,
+   "address": "sha256:27a3133013768ae9691dae4d6fff9301e1d714b6f27942d6f82e31b58adc85ce",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q3_K_M.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q3_K_S.gguf",
+   "size": 4373910976,
+   "address": "sha256:8cad96407569f349467b2a5e91e34000dcb430de166b11b5f7b634fd22e1b79f",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q3_K_S.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q4_0.gguf",
+   "size": 5471917504,
+   "address": "sha256:5dcc2a2e7f48f2242406f917e708852b56c1846057e27fd64db07635ca34601c",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q4_0.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q4_1.gguf",
+   "size": 5970122176,
+   "address": "sha256:e70eacaa299c89ccfd26c8c6eb7e5e50916f25eb1d7d63aedfe2bd417996a758",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q4_1.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q4_K_M.gguf",
+   "size": 5841049024,
+   "address": "sha256:2951ee0f2cc47e610054899fc3d671090d5cea3732a08cce9b9a82f7b3b711e1",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q4_K_M.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q4_K_S.gguf",
+   "size": 5503899072,
+   "address": "sha256:68b3f5ce24d1915b37f6e8e63d5a5d532490b334aa51537931ad5b285218a607",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q4_K_S.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q5_K_M.gguf",
+   "size": 6677550528,
+   "address": "sha256:77c04145c6714f94e9f4aeb0b15cef9d8bf0103f84565be29b45acecd5935854",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q5_K_M.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q5_K_S.gguf",
+   "size": 6480909760,
+   "address": "sha256:02cc965f6c21419a86ad5155fef707e6850ab68ca3d23ca4a6164bf04a33b215",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q5_K_S.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q6_K.gguf",
+   "size": 7566333376,
+   "address": "sha256:6c798f472239722631d8d4bbdb4e9818775705cc1526637be3a01059aa24094a",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.i1-Q6_K.gguf"
+  },
+  {
+   "path": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1.imatrix.gguf",
+   "size": 9102720,
+   "address": "sha256:d078a3bce2d1202e987cc46c3e35d996de4a8d80175b37e48c3aac7ecd5575c4",
+   "weights": true,
+   "url": "https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-DomainMix-16in1-i1-GGUF/resolve/c837f2d7d4b645ead56690613cd5fba277a0ab81/Uni-Merge-Qwen3.5-9B-DomainMix-16in1.imatrix.gguf"
+  }
+ ]
+}

@@ -4,7 +4,7 @@
   "revision": "e434a23f91ba5b4923cf6c9d9a238eb4a08e3a11",
   "manifest": "blake3:25d02f9efaa7362958a9fbd2257a8aadab31dbe3cef6ca4e19a3be5d79cd3fb1",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
     "readme": "file:README.md@sha256:4ebcf2e32bb7d1343d49d2b25b6910bfee18e02998e33d1fcf68ed206255b8fd",
@@ -87,7 +87,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11265091,
+      "value": 11278530,
       "source": "api:downloadsAllTime"
     }
   },
@@ -150,16 +150,16 @@
     "children": {
       "value": {
         "Adapter": 8,
-        "Quantized": 75,
-        "Fine tuned": 16
+        "Quantized": 76,
+        "Fine tuned": 17
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 8,
-        "quantized": 75,
-        "finetune": 16
+        "quantized": 76,
+        "finetune": 17
       },
       "source": "api:childrenModelCount"
     }
@@ -190,8 +190,8 @@
     "value": {
       "count": 84,
       "top": [
-        "KBaba7/Quant",
         "FallnAI/Quantize-HF-Models",
+        "KBaba7/Quant",
         "openfree/LLM_Quantization"
       ]
     },

@@ -1,0 +1,106 @@
+{
+ "name": "VCLab-PolyU/VOVR",
+ "substrate": "huggingface.co",
+ "revision": "525d81109ca516d555732b3c3ba673502e7e50b8",
+ "manifest": "blake3:2a19b19c5b6eb20a1236f7b3e20c019b4aed8a642d88f65a45cc70560b51fb08",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1519,
+   "hub_etag": "gitsha1:a6344aac8c09253b3b630fb776ae94478aa0275b",
+   "address": "sha256:11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 2737,
+   "hub_etag": "gitsha1:3687311431545acda0277b615ccb8ce4791d7c32",
+   "address": "sha256:a02fc909f1d62f31e909df2cf2386a4233155b34ba458fce8c15bec7ef656786",
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/README.md"
+  },
+  {
+   "path": "common/gmflow-scale2-regrefine6-mixdata-train320x576-4e7b215d.pth",
+   "size": 29500177,
+   "address": "sha256:4e7b215d5a25dc3b41bd2fb55cbbfe1b715a9c279bdcc8ad30bc31afe69421ca",
+   "weights": true,
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/common/gmflow-scale2-regrefine6-mixdata-train320x576-4e7b215d.pth"
+  },
+  {
+   "path": "logo.svg",
+   "size": 23088,
+   "hub_etag": "gitsha1:c938254a5449a0a37ab6f47845613dda56da3055",
+   "address": "sha256:96c1a854736067d1141b52d698faaf529592ac64e8b6923fb19806850e597c81",
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/logo.svg"
+  },
+  {
+   "path": "paper/bivae_100k_ema.pt",
+   "size": 506978372,
+   "address": "sha256:4701f49ba49b5a285d4b8373fb497beb83ead74fe06b6030b7aeebd6d992367b",
+   "weights": true,
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/paper/bivae_100k_ema.pt"
+  },
+  {
+   "path": "paper/dit_gan_4k_ema.pt",
+   "size": 5824404748,
+   "address": "sha256:3d813114545a5f4b6d9064b769cfac39e8153d1958b7042dc02e453f1ffd1181",
+   "weights": true,
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/paper/dit_gan_4k_ema.pt"
+  },
+  {
+   "path": "project-page.svg",
+   "size": 8021,
+   "hub_etag": "gitsha1:948fe0e9654a76a48fddc484ec0119a262e4371d",
+   "address": "sha256:a92630e4fc8053770b9a3254e16710a900febb060329665fa181b3a1ad64c0c8",
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/project-page.svg"
+  },
+  {
+   "path": "release/dit_g02_2k_ema.pt",
+   "size": 5824307520,
+   "address": "sha256:99faf81bca34ab6351fcce2a60f1d9b2299bdb7d4638a304e5fdeb35df1636fe",
+   "weights": true,
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/release/dit_g02_2k_ema.pt"
+  },
+  {
+   "path": "release/fcvae_ema.pt",
+   "size": 506962874,
+   "address": "sha256:5a5a7a2d80ca51e2ce84d857b09e1fa3632441926589a88803904c829ba5d6d7",
+   "weights": true,
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/release/fcvae_ema.pt"
+  },
+  {
+   "path": "release/lrdec_4k_ema.pt",
+   "size": 110414296,
+   "address": "sha256:7aa8adcf73dbaafed17e0e0daba26ba8820a29ba80aeffede48b032c28c09fbb",
+   "weights": true,
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/release/lrdec_4k_ema.pt"
+  },
+  {
+   "path": "release/tae_bi_ema.pt",
+   "size": 83116848,
+   "address": "sha256:f7a3d49cb5458a314855eb2f78e90338101aa1f301725276d6724aadd0725414",
+   "weights": true,
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/release/tae_bi_ema.pt"
+  },
+  {
+   "path": "visual_comparison_t2v_0504_2.svg",
+   "size": 218659,
+   "hub_etag": "gitsha1:487efb5a3af54094b7340c6c653263934ecafb59",
+   "address": "sha256:21e342bb47cdbe9ba1bad98fe931b596ce816dc170bf382043aa5a4d75d59dfd",
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/visual_comparison_t2v_0504_2.svg"
+  },
+  {
+   "path": "visual_comparison_t2v_0504_3.svg",
+   "size": 121079,
+   "hub_etag": "gitsha1:992f2c1e6fdc281396f449f9e0cfc141a1a751f0",
+   "address": "sha256:a6624b6f94d9eef77c7d98e2d86fde1cfcd54cc48917d0235faadb635e327559",
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/visual_comparison_t2v_0504_3.svg"
+  },
+  {
+   "path": "vovr-title.png",
+   "size": 19577,
+   "hub_etag": "gitsha1:8a251dd542b5eede8b232803ac5df887733e2ab8",
+   "address": "sha256:b5b103d319808cf220dceb64c9637c1f5d40479b791f05ac1b9e9b9f742470e6",
+   "url": "https://huggingface.co/VCLab-PolyU/VOVR/resolve/525d81109ca516d555732b3c3ba673502e7e50b8/vovr-title.png"
+  }
+ ]
+}

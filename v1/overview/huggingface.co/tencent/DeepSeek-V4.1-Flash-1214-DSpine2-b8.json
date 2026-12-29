@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
-  "revision": "2cb6d68d0533f9c227490f6c9a4f9cbe1023f364",
-  "manifest": "blake3:b88192a0884ac6ca9719dccf27b3bd7b98970c426c6047222f00618a7d8b548f",
+  "revision": "d5ccbc3d21a242c2a2f09daaf7a39c59e5f3fae9",
+  "manifest": "blake3:82ac08acc5e10ee022ced4f282cdad94b87d1f087bbcd6688db0baecc6d6e86a",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
-    "readme": "file:README.md@sha256:bcf075e24dc2dde83f0e12056728fbff5837551cd5b55357a3f1a557fb3d42bc",
+    "readme": "file:README.md@sha256:6d4a2b0a12c356120631f4b1ca9b580c9cf486cbae6f07bef16b438424a1cc35",
     "config": "file:config.json@sha256:f01c4a021ed9af3cec88cb2339328e2ab025daf371056ac8ad6283b053f0c20f"
   },
   "summary": {
     "value": "This repository contains the DSpine2 parallel speculative draft model (B = 8 draft tokens) for DeepSeek-V4.1-Flash-1214.",
-    "source": "file:README.md@sha256:bcf075e24dc2dde83f0e12056728fbff5837551cd5b55357a3f1a557fb3d42bc"
+    "source": "file:README.md@sha256:6d4a2b0a12c356120631f4b1ca9b580c9cf486cbae6f07bef16b438424a1cc35"
   },
   "glance": {
     "task": {
@@ -77,15 +77,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 12,
+      "value": 23,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 996,
       "source": "api:downloadsAllTime"
     }
   },
@@ -138,5 +138,17 @@
       "value": "deepseek_v41_vision",
       "source": "file:config.json@sha256:f01c4a021ed9af3cec88cb2339328e2ab025daf371056ac8ad6283b053f0c20f#vision_config"
     }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.42290",
+        "title": "DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation",
+        "first_author": "Haohui Zhang",
+        "authors": 30,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
   }
 }

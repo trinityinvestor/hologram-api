@@ -4,7 +4,7 @@
   "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
   "manifest": "blake3:75420b73a6c9243d134d5a96bf0dad1b766b8b844a5dacadf08210af301725a0",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/openai/clip-vit-large-patch14",
     "readme": "file:README.md@sha256:de4274ec48590ab3aa1c239720ff55e99a37f4165c117ba3ad7af2b7df72687c",
@@ -69,11 +69,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2061,
+      "value": 2073,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1212812748,
+      "value": 1214070406,
       "source": "api:downloadsAllTime"
     }
   },
@@ -110,17 +110,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 11,
+        "Adapter": 12,
         "Quantized": 10,
-        "Fine tuned": 171
+        "Fine tuned": 173
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 11,
+        "adapter": 12,
         "quantized": 10,
-        "finetune": 171
+        "finetune": 173
       },
       "source": "api:childrenModelCount"
     }
@@ -158,9 +158,9 @@
     "value": {
       "count": 100,
       "top": [
+        "pharmapsychotic/CLIP-Interrogator",
         "weikaih/BLIP-3D",
-        "TencentARC/Pixal3D",
-        "embedl/hfviewer"
+        "AI4Editing/MagicQuill"
       ]
     },
     "source": "api:spaces"

@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "inclusionAI/LLaDA3.0-Live",
+  "revision": "a6f6eff27417e24a8f90dd04bc9e58ec5f2a55e5",
+  "manifest": "blake3:bd45c748a8a92244e0ed4005a1f75a12c452aa366d9dfeefd9b243dcea3905a9",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Live",
+    "readme": "file:README.md@sha256:8bcc76e55ba25f3c58fc5068a7b96611748fe90413c58e52cb755c051d81e4ac",
+    "config": "file:config.json@sha256:20cd6f2e622a0769e2fd2191ba2564e3a9e984ae3a8d11967dfadf506b57c297"
+  },
+  "summary": {
+    "value": "LLaDA3.0-Live is an open-source, full-duplex speech-to-speech model for Chinese and English. It listens while it speaks, so it can keep talking through a brief “mm-hmm” or pause when you interrupt.",
+    "source": "file:README.md@sha256:8bcc76e55ba25f3c58fc5068a7b96611748fe90413c58e52cb755c051d81e4ac"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 24,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.44721",
+        "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+        "first_author": "Haoxing Chen",
+        "authors": 38,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/llada3-live"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

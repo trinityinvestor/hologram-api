@@ -4,7 +4,7 @@
   "revision": "001e8a39c5a0559a4da5683056bcc5547f0a2a18",
   "manifest": "blake3:45c37c4a911f9e797eafd673208dddef0eeb5f1dd9bfea87d7366cf1aff03f42",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "readme": "file:README.md@sha256:be54cc52f7d865b7ce6fe4f7aad3e2062e53c7f828327836404587cef1bed436"
@@ -101,11 +101,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2079,
+      "value": 3117,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 24547,
+      "value": 55069,
       "source": "api:downloadsAllTime"
     }
   },
@@ -153,17 +153,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 9,
-        "Quantized": 208,
-        "Fine tuned": 90
+        "Adapter": 28,
+        "Quantized": 360,
+        "drafter": 4,
+        "Fine tuned": 136
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 9,
-        "quantized": 208,
-        "finetune": 90
+        "adapter": 28,
+        "quantized": 360,
+        "drafter": 4,
+        "finetune": 136
       },
       "source": "api:childrenModelCount"
     }
@@ -182,11 +184,11 @@
   },
   "spaces": {
     "value": {
-      "count": 6,
+      "count": 18,
       "top": [
+        "harness-hub/harness-leaderboard",
         "VIDraft/AI-Model-Market",
-        "fastgpu/vram-and-gpu-cost-calculator",
-        "quantid/measurement-lab"
+        "quantid/huggingface-official-benchmark-leaderboards"
       ]
     },
     "source": "api:spaces"

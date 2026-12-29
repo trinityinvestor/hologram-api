@@ -4,7 +4,7 @@
   "revision": "b5968e9190ef611bbf34a7229255be88a0e937c1",
   "manifest": "blake3:8bacb6f77cac3dde14b6bdb4fcfb1cdf96ab1ec4e3ffb7232ff5c61b03e87669",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Pro",
     "readme": "file:README.md@sha256:c4d714818a4d3333542edc7d38ea065825a0cf7aa8fea3605bbd1d1c18e4a610",
@@ -85,11 +85,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 5675,
+      "value": 5671,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11429839,
+      "value": 11494290,
       "source": "api:downloadsAllTime"
     }
   },
@@ -442,14 +442,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 31,
+        "Quantized": 30,
         "Fine tuned": 17
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 31,
+        "quantized": 30,
         "finetune": 17
       },
       "source": "api:childrenModelCount"
@@ -491,9 +491,9 @@
     "value": {
       "count": 100,
       "top": [
+        "quantid/huggingface-official-benchmark-leaderboards",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "akhaliq/DeepSeek-V4-Pro",
-        "smolagents/ml-intern"
+        "FINAL-Bench/ViKernel-Scanner"
       ]
     },
     "source": "api:spaces"

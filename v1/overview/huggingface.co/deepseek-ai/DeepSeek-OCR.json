@@ -4,7 +4,7 @@
   "revision": "9f30c71f441d010e5429c532364a86705536c53a",
   "manifest": "blake3:29b3eb50b05870a51f97a15d49c541757195b77719e5dec6a98fa521f43844b6",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-OCR",
     "readme": "file:README.md@sha256:4f5e1d9e3b0c65c442f9c57c708e15d06ba9e277bb58db49bc9ba833f62f8f76",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 3360,
+      "value": 3356,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 41654595,
+      "value": 42139765,
       "source": "api:downloadsAllTime"
     }
   },
@@ -444,8 +444,8 @@
       "value": {
         "Adapter": 28,
         "Merged": 3,
-        "Quantized": 11,
-        "Fine tuned": 133
+        "Quantized": 13,
+        "Fine tuned": 132
       },
       "source": "api:childrenModelCount"
     },
@@ -453,8 +453,8 @@
       "value": {
         "adapter": 28,
         "merge": 3,
-        "quantized": 11,
-        "finetune": 133
+        "quantized": 13,
+        "finetune": 132
       },
       "source": "api:childrenModelCount"
     }
@@ -485,9 +485,9 @@
     "value": {
       "count": 100,
       "top": [
-        "embedl/hfviewer",
+        "finebooks/bhl-ocr-leaderboard",
         "khang119966/DeepSeek-OCR-DEMO",
-        "prithivMLmods/Super-OCRs-Demo"
+        "embedl/hfviewer"
       ]
     },
     "source": "api:spaces"

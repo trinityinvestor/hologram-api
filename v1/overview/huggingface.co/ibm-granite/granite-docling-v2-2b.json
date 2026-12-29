@@ -4,7 +4,7 @@
   "revision": "1188de9c73d1944d15bbd03ea8691fffe9d1ac09",
   "manifest": "blake3:9c78ee24d1acdd19990cc7acb0b184a2bc604870ec76b4a924702381bd9a617c",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/ibm-granite/granite-docling-v2-2b",
     "readme": "file:README.md@sha256:6cd27aeaaf792aacc1ec35f27db4f3a630fff69b28b3890810a10bbe2b559b8e",
@@ -104,11 +104,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1219,
+      "value": 1233,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 59531,
+      "value": 78329,
       "source": "api:downloadsAllTime"
     }
   },
@@ -148,6 +148,51 @@
   },
   "benchmarks": {
     "value": [
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "headline_v1_1",
+        "value": 70.82,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Granite-Docling'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 66.53,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Granite-Docling'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 68.47,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Granite-Docling'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "layout_v1_1",
+        "value": 77.45,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Granite-Docling'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 23.45,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'Granite-Docling'"
+      },
       {
         "dataset": "llamaindex/ParseBench-2",
         "task": "overall",
@@ -218,14 +263,14 @@
     "children": {
       "value": {
         "Quantized": 30,
-        "Fine tuned": 6
+        "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 30,
-        "finetune": 6
+        "finetune": 7
       },
       "source": "api:childrenModelCount"
     }

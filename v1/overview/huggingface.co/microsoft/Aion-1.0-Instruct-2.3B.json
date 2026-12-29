@@ -4,7 +4,7 @@
   "revision": "28902cbfd9f4e0347d6c853aa1301f5d559b2fc0",
   "manifest": "blake3:3d4bf3cff5b0acde5fc907e5106c5ec85a2c6c3fb3d9f3d2f1c0d93c42dbeb6b",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/microsoft/Aion-1.0-Instruct-2.3B",
     "readme": "file:README.md@sha256:6b06c356f57f149323d0db7b6ea2fe7f20c504054c1cc1ef1af10b0d3030cea8",
@@ -94,7 +94,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 25268,
+      "value": 37196,
       "source": "api:downloadsAllTime"
     }
   },
@@ -178,15 +178,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 20,
-        "Fine tuned": 6
+        "Quantized": 27,
+        "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 20,
-        "finetune": 6
+        "quantized": 27,
+        "finetune": 7
       },
       "source": "api:childrenModelCount"
     }
@@ -196,14 +196,5 @@
       "value": "AutoModelForCausalLM",
       "source": "api:transformersInfo.auto_model"
     }
-  },
-  "spaces": {
-    "value": {
-      "count": 1,
-      "top": [
-        "AlElG/small-model-benchmarks"
-      ]
-    },
-    "source": "api:spaces"
   }
 }

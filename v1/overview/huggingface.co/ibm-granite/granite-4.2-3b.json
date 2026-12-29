@@ -4,7 +4,7 @@
   "revision": "4e9c275e232f10211ec88644d106a1f6a1b60e06",
   "manifest": "blake3:fc6e2a36b4c346d492db07308e5ec1361705e8bb6918ea3110002b2ceb0c35f4",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/ibm-granite/granite-4.2-3b",
     "readme": "file:README.md@sha256:8f22ddce440f0c15ecb58fc9f8501b882baf5f2b7ab0d13872fe77d88c1ad792",
@@ -103,11 +103,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 146,
+      "value": 149,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 172080,
+      "value": 183550,
       "source": "api:downloadsAllTime"
     }
   },
@@ -148,6 +148,15 @@
   "benchmarks": {
     "value": [
       {
+        "dataset": "allenai/IFBench_test",
+        "task": "prompt_level_loose",
+        "value": 35.333333333333336,
+        "date": "2026-12-27",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/AlElG/granite-4.2-3b-IFBench/blob/902087c626c405d3424140a47a97f5fe23f6f904/README.md",
+        "notes": "Independent BF16 run. 106/300 prompts, thinking off, greedy decoding, native chat template, 4096 new tokens. 51 capped answers retained. Model revision 4e9c275e232f10211ec88644d106a1f6a1b60e06."
+      },
+      {
         "dataset": "TIGER-Lab/MMLU-Pro",
         "task": "mmlu_pro",
         "value": 67.84,
@@ -162,18 +171,18 @@
     "children": {
       "value": {
         "Adapter": 13,
-        "Quantized": 81,
+        "Quantized": 88,
         "drafter": 1,
-        "Fine tuned": 24
+        "Fine tuned": 29
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 13,
-        "quantized": 81,
+        "quantized": 88,
         "drafter": 1,
-        "finetune": 24
+        "finetune": 29
       },
       "source": "api:childrenModelCount"
     }

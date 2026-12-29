@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
-  "revision": "7bf24b817a042159b96bf286bfff055f1806d701",
-  "manifest": "blake3:56799a2c316367e43f9ecb419362cea8f3c9ba384dffc6b13cf7bd92d9ffd10d",
+  "revision": "dbb21dab7bfef8c159dc3b583974fdd417f1847f",
+  "manifest": "blake3:c6d3febcdb116d5bdfcbb26e24bafbee3ac01511c6de022480ba0959ad70e2ae",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
-    "readme": "file:README.md@sha256:e3f9f912f333c72fbb13ed860138cc24d5c11e012520b4371fba1dcc0e77f35d",
+    "readme": "file:README.md@sha256:9698065c5d3057f0576311cb24a5e0ea4242dae72879ce810756ef31d7021763",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
-    "value": "🌐 Project Page · 🧰 GitHub Toolkit · 📄 Paper (arXiv:2612.38977) · PDF · 🤗 Collection · Base: Qwen4-35B-A3B · GGUF (gguf/) · ✉️ Contact",
-    "source": "file:README.md@sha256:e3f9f912f333c72fbb13ed860138cc24d5c11e012520b4371fba1dcc0e77f35d"
+    "value": "🌐 Project Page · 🧰 GitHub Toolkit · 📄 Paper (arXiv:2612.38977) · PDF · 🤗 Collection · Base: Qwen4-35B-A3B · 🟢 GGUF⚡️ (gguf/) · ✉️ Contact",
+    "source": "file:README.md@sha256:9698065c5d3057f0576311cb24a5e0ea4242dae72879ce810756ef31d7021763"
   },
   "glance": {
     "task": {
@@ -112,11 +112,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 25,
+      "value": 48,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 170,
+      "value": 6503,
       "source": "api:downloadsAllTime"
     }
   },
@@ -165,13 +165,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 6
+        "Quantized": 7,
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 6
+        "quantized": 7,
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }

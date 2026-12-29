@@ -1,0 +1,91 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "JackAgentLead/Jack-v.3-NemoChonk-95B-A7B-GSQ-IQ3_XXS-GGUF",
+  "revision": "c25725eb3b84ae33a28c3af02fdf869b2446800a",
+  "manifest": "blake3:11c222adc9bd78a481b4f0bbbe9b0f40c613ca4b932d3a1cf4aabca86b49a42e",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/JackAgentLead/Jack-v.3-NemoChonk-95B-A7B-GSQ-IQ3_XXS-GGUF",
+    "readme": "file:README.md@sha256:8d42ee9963b0f4e6f6bcd03ec62c1bb210ebfed10130709500dd2517e8396518"
+  },
+  "summary": {
+    "value": "This is an ongoing research project. This is not a claim of the best tune, only to show what is possible.",
+    "source": "file:README.md@sha256:8d42ee9963b0f4e6f6bcd03ec62c1bb210ebfed10130709500dd2517e8396518"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 3,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1190,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

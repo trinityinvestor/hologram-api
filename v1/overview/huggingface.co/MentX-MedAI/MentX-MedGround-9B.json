@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "MentX-MedAI/MentX-MedGround-9B",
-  "revision": "ff529e39058cfe5691e17f1d995eeb3b029bd95b",
-  "manifest": "blake3:b6f85e5919ad327f6ea50ec7bc2360622e5d93b7622330d2edc3c1047179c19e",
+  "revision": "97d7a82c217db64f10ccdae951a38864689bf000",
+  "manifest": "blake3:012f6ca8172d0cdd20de060e1460e263eef06f18dd8cb4c6f48001c59e5ee517",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/MentX-MedAI/MentX-MedGround-9B",
-    "readme": "file:README.md@sha256:f03da2febd6a2703a3ea0c7c51312e13d7fa43fbdf17b1d1172077739a94c21f",
+    "readme": "file:README.md@sha256:3a64df7fb005625929da9ba57e696257279a75f200ccb720df01dca86ac5e05f",
     "config": "file:config.json@sha256:d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05"
   },
   "summary": {
     "value": "Real-world clinical practice is too diverse and safety-critical to be solved by a single monolithic generalist model.",
-    "source": "file:README.md@sha256:f03da2febd6a2703a3ea0c7c51312e13d7fa43fbdf17b1d1172077739a94c21f"
+    "source": "file:README.md@sha256:3a64df7fb005625929da9ba57e696257279a75f200ccb720df01dca86ac5e05f"
   },
   "glance": {
     "task": {
@@ -90,15 +90,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 12,
+      "value": 14,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 53,
+      "value": 81,
       "source": "api:downloadsAllTime"
     }
   },
@@ -139,13 +139,13 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 4
+        "Quantized": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 4
+        "quantized": 5
       },
       "source": "api:childrenModelCount"
     }

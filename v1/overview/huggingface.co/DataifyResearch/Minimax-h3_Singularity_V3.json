@@ -4,7 +4,7 @@
   "revision": "6a071b1cab44c5ace5b611644673683005d42653",
   "manifest": "blake3:4e88c141335e6b9392e24db8cd85d2b16153a9f4c82c467a32c8fc5b7bf56ab8",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/DataifyResearch/Minimax-h3_Singularity_V3",
     "readme": "file:README.md@sha256:c1a90d0bb12c717810dd80c23b2a653f5f078070ec0b58b7a86a9d668c23a0da"
@@ -50,11 +50,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 169,
+      "value": 554,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 246175,
+      "value": 835533,
       "source": "api:downloadsAllTime"
     }
   },
@@ -62,24 +62,27 @@
     "children": {
       "value": {
         "Adapter": 1,
+        "Merged": 1,
         "Quantized": 1,
-        "Fine tuned": 2
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
+        "merge": 1,
         "quantized": 1,
-        "finetune": 2
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 4,
       "top": [
+        "AlexSinHF/CodecOPSD-H3-Ref2VA-Pro",
         "VIDraft/AI-Model-Market",
         "mmd18/minimax-h3-int4"
       ]

@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "inclusionAI/Agent-Venus-125BA6B",
-  "revision": "9a2d2b8b7ced6bb795341d32ec644393eb913ff1",
-  "manifest": "blake3:0b0c1c5166b5a41a67230637aaaeb77857ba578d43b0cbadd8a11ba1ec02e36b",
+  "revision": "828b875dd47e297239e270d345e760f31ff36b6c",
+  "manifest": "blake3:0ee6ce0ad48037b1c75c0e0c71603c22f91f27f01442cc915522b38871c90fa1",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Agent-Venus-125BA6B",
-    "readme": "file:README.md@sha256:ba06a1b8db92013b7b6c9917269fc4a101e20dc7fd174aa975f08835fe6dc5b4",
+    "readme": "file:README.md@sha256:4c97a7a7a74e18fcaee38396ccb1e73838f47236625b84f3f2882cedbd90a5a2",
     "config": "file:config.json@sha256:889658f2508e8c61d409b02e70e0d78d8d4452ec65aaafbe129805d213d2e74b"
   },
   "summary": {
-    "value": "2026-12-25 · We released the Agent-Venus CUA Skill with desktop tool checks and a macOS click demo.",
-    "source": "file:README.md@sha256:ba06a1b8db92013b7b6c9917269fc4a101e20dc7fd174aa975f08835fe6dc5b4"
+    "value": "Agent-Venus is a family of multimodal mixture-of-experts (MoE) agents for working with tools, files, browsers and desktop applications. We train the models to complete tasks efficiently while respecting the scope of a user's request.",
+    "source": "file:README.md@sha256:4c97a7a7a74e18fcaee38396ccb1e73838f47236625b84f3f2882cedbd90a5a2"
   },
   "glance": {
     "task": {
@@ -96,15 +96,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 65,
+      "value": 224,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1582,
+      "value": 3975,
       "source": "api:downloadsAllTime"
     }
   },
@@ -153,15 +153,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 7,
-        "Fine tuned": 2
+        "Quantized": 15,
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 7,
-        "finetune": 2
+        "quantized": 15,
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }

@@ -1,0 +1,71 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "WaveCut/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-NInfer-all",
+  "revision": "52e07e4b85ed02ac00cc67d8ceb2e74251c18b3e",
+  "manifest": "blake3:7f2c6673ac5f74985a22d1a9f72f81fbf33c8aac40004f24c27fc84aa4ee33c3",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/WaveCut/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-NInfer-all",
+    "readme": "file:README.md@sha256:db48607be9f8831df0bf221d24dbd091863b7ceb07070bfa5d7bb29dd9e96635"
+  },
+  "summary": {
+    "value": "This file contains the OpenUncensored version of NemoChonk Nano in NInfer v4. OpenUncensored modified Mistral 5 Nano Preview, a multimodal model with 95.2B parameters and 6.7B active per token.",
+    "source": "file:README.md@sha256:db48607be9f8831df0bf221d24dbd091863b7ceb07070bfa5d7bb29dd9e96635"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "ninfer",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 501338,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

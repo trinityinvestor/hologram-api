@@ -4,7 +4,7 @@
   "revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
   "manifest": "blake3:2227bd80097a220e6c2e4cabb1bdf295d51792df8dca903d1311068c7224eef6",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
     "readme": "file:README.md@sha256:816554be63d52aceaf640948c87ae0888887846ee2d2cdcc48231b3322089e37"
@@ -71,30 +71,30 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 184,
+      "value": 186,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3799419,
+      "value": 3940983,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 20,
+        "Adapter": 23,
         "Merged": 1,
         "Quantized": 1,
-        "Fine tuned": 59
+        "Fine tuned": 61
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 20,
+        "adapter": 23,
         "merge": 1,
         "quantized": 1,
-        "finetune": 59
+        "finetune": 61
       },
       "source": "api:childrenModelCount"
     }
@@ -104,8 +104,8 @@
       "count": 100,
       "top": [
         "webgpu-kernels/diffusers.js",
-        "Zhu-FaceOnLive/diffusers.js",
-        "Yupip111/UniGen"
+        "aldofanfarillo/on-browser-generation",
+        "multimodalart/civitai-to-hf"
       ]
     },
     "source": "api:spaces"

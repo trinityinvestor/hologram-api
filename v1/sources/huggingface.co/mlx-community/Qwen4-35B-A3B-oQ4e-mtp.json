@@ -1,18 +1,18 @@
 {
   "name": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
-  "manifest": "blake3:7f8d657fe6f6a61a271af822c3ac7c76d446623836cd96f909a03e238dd5e298",
-  "revision": "b2ba2a33a33b9885ec2795ad418bcf54735499d1",
-  "checked": "2026-12-28",
+  "manifest": "blake3:c694c81ba76c14b019d951c666a318cb88090fcf5b1e90ed7570151ec5fc0ebe",
+  "revision": "d1223e32c3fcd2bcd984824c7ec2f5d7bd55921e",
+  "checked": "2026-12-29",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
       "page": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
-      "files": 22,
-      "identical": 22,
-      "weights": 8,
-      "weights_identical": 8
+      "files": 27,
+      "identical": 27,
+      "weights": 9,
+      "weights_identical": 9
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,18 @@
       "repo": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
       "page": "https://modelscope.cn/models/mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
       "resolve": "https://modelscope.cn/models/mlx-community/Qwen4-35B-A3B-oQ4e-mtp/resolve/master/",
-      "files": 22,
-      "identical": 21,
-      "weights": 8,
+      "files": 27,
+      "identical": 20,
+      "weights": 9,
       "weights_identical": 8,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "tokenizer-compat/chat_template.jinja",
+        "tokenizer-compat/merges.txt",
+        "tokenizer-compat/tokenizer.json",
+        "tokenizer-compat/tokenizer_config.json",
+        "tokenizer-compat/vocab.json"
       ]
     }
   ]

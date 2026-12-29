@@ -1,0 +1,54 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "sand-ai/MAGI-2-TurboVAED",
+  "revision": "e71461270f40d2d3f0105961213ba959e06d668b",
+  "manifest": "blake3:e8e43577e857f16fb5c2769da9e039691e35b3dd0abc586df403cac6e91d7336",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/sand-ai/MAGI-2-TurboVAED",
+    "readme": "file:README.md@sha256:96f7cd1b738b1cf30f485b991c27de0188765349b42413898a47c97588f6269d",
+    "config": "file:config.json@sha256:5d0a43babc4e07a02409e407d58dac17b53fbab8f963fa9da981eaa2e5925c90"
+  },
+  "summary": {
+    "value": "The video decoder MAGI-2 uses by default. It decodes the latents of the Wan2.2 VAE into RGB video, in place of the Wan2.2 VAE's own decoder, and is faster.",
+    "source": "file:README.md@sha256:96f7cd1b738b1cf30f485b991c27de0188765349b42413898a47c97588f6269d"
+  },
+  "glance": {
+    "parameters": {
+      "value": 107122892,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

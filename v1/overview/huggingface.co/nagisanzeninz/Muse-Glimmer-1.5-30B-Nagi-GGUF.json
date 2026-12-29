@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF",
+  "revision": "33048020b3ed697c542d6dccf5f3e0d9539dd7d2",
+  "manifest": "blake3:e4148a59050d1e3f933e48ac77cfce75b3976537122152376750e7252092860c",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF",
+    "readme": "file:README.md@sha256:d542fc02c38ee6316c3130bc9fe15ac7f03b251c1ac85213efe412aaaf063465"
+  },
+  "summary": {
+    "value": "Cite NAGI v3 · Research paper · VCQ Standalone Paper · BibTeX",
+    "source": "file:README.md@sha256:d542fc02c38ee6316c3130bc9fe15ac7f03b251c1ac85213efe412aaaf063465"
+  },
+  "glance": {
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 13474,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

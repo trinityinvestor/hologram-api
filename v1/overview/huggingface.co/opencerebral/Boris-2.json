@@ -4,7 +4,7 @@
   "revision": "118661fe24f6234eaaad7b71324cfb146de46764",
   "manifest": "blake3:e0f25580cbfd4c4b55837ea5cb14661ca21418ef66142c0768098d0c4a25ac9a",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/opencerebral/Boris-2",
     "readme": "file:README.md@sha256:78ef4951c288d5ef3c514a00d7016c115de7ed11fd9b03ed3e8f0d0fe2a231c6",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 29,
+      "value": 30,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1869,
+      "value": 1969,
       "source": "api:downloadsAllTime"
     }
   },
@@ -168,13 +168,13 @@
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 4
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 4
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }
@@ -204,9 +204,9 @@
     "value": {
       "count": 4,
       "top": [
-        "Glint-Research/Tiny-ML-Leaderboard",
+        "LizardModels/SLM-Leaderboard",
         "StentorLabs/SLM_Arena",
-        "LizardModels/SLM-Leaderboard"
+        "opencerebral/MESA-leaderboard"
       ]
     },
     "source": "api:spaces"

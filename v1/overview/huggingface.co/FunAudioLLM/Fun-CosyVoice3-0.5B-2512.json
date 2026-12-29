@@ -4,7 +4,7 @@
   "revision": "29e01c4e8d000f4bcd70751be16fa94bf3d85a18",
   "manifest": "blake3:0cc329dcf657edb377ae386b1f8772b6f2ccab493c985b204c028acb6ee54e0d",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
     "readme": "file:README.md@sha256:d4ec0fe1342b60a424ce1cd8971c670d26be38068a96148bcb6a1b8a334c3088",
@@ -63,30 +63,30 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 708,
+      "value": 712,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1293475,
+      "value": 1324433,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 5,
-        "Quantized": 33,
+        "Adapter": 7,
+        "Quantized": 36,
         "drafter": 1,
-        "Fine tuned": 24
+        "Fine tuned": 29
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 5,
-        "quantized": 33,
+        "adapter": 7,
+        "quantized": 36,
         "drafter": 1,
-        "finetune": 24
+        "finetune": 29
       },
       "source": "api:childrenModelCount"
     }
@@ -119,7 +119,7 @@
   },
   "spaces": {
     "value": {
-      "count": 39,
+      "count": 38,
       "top": [
         "hf-audio/open_tts_leaderboard",
         "FunAudioLLM/Fun-CosyVoice3-0.5B",

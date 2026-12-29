@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Helsinki-NLP/opus-mt-en-ru",
-  "revision": "bb09c99d180016eac6819df3dae68edb1690fdee",
-  "manifest": "blake3:17f820d06db88e4a1ac33e612785e947b5de346deeba52d5875b1abe0e041046",
+  "revision": "38dc7d959c73074ee92f9e31a44ae8f942563679",
+  "manifest": "blake3:36ca5b864144df807ccd774503bd97a6665546e4cb2db1513769372ca06fe7b5",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Helsinki-NLP/opus-mt-en-ru",
-    "readme": "file:README.md@sha256:020bfd697b7d0da0338611cf445eb44ae45dda27ff49f2bf64e21ee46882b48b",
+    "readme": "file:README.md@sha256:13279ecc3a48ea4c30ca46fc97dd15373bce7c246a99461aa35af46494854d0a",
     "config": "file:config.json@sha256:d3c2614fd099bc228fc257f047e46f1c6f94cfa12dee2b1fa6c0d780e6b7de06"
   },
   "summary": {
-    "value": "opus-mt-en-ru is a Marian model for translation by Helsinki-NLP, released Mar 2022, under Apache 2.0.",
-    "source": "derived:template"
+    "value": "If you use this model, please cite Democratizing neural machine translation with OPUS-MT:",
+    "source": "file:README.md@sha256:13279ecc3a48ea4c30ca46fc97dd15373bce7c246a99461aa35af46494854d0a"
   },
   "glance": {
     "task": {
@@ -61,7 +61,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2023-08-16",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
@@ -69,7 +69,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 9373352,
+      "value": 9560905,
       "source": "api:downloadsAllTime"
     }
   },
@@ -94,15 +94,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 7,
-        "Fine tuned": 34
+        "Quantized": 8,
+        "Fine tuned": 35
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 7,
-        "finetune": 34
+        "quantized": 8,
+        "finetune": 35
       },
       "source": "api:childrenModelCount"
     }

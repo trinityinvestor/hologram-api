@@ -2,7 +2,7 @@
   "name": "DevQuasar/nvidia.Nemotron-Cascade-14B-Thinking-GGUF",
   "manifest": "blake3:49da5f33942a69a0b8c8a9279cd1309d114faede88dfeca94086b5d99897e950",
   "revision": "0a4dabb22c17c8e74414fa18f01c23b9961129bc",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,15 @@
       "page": "https://modelscope.cn/models/DevQuasar/nvidia.Nemotron-Cascade-14B-Thinking-GGUF",
       "resolve": "https://modelscope.cn/models/DevQuasar/nvidia.Nemotron-Cascade-14B-Thinking-GGUF/resolve/master/",
       "files": 13,
-      "identical": 12,
+      "identical": 8,
       "weights": 11,
-      "weights_identical": 11,
+      "weights_identical": 7,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "nvidia.Nemotron-Cascade-14B-Thinking.Q3_K_L.gguf",
+        "nvidia.Nemotron-Cascade-14B-Thinking.Q3_K_S.gguf",
+        "nvidia.Nemotron-Cascade-14B-Thinking.Q4_K_S.gguf",
+        "nvidia.Nemotron-Cascade-14B-Thinking.Q5_K_S.gguf"
       ]
     }
   ]

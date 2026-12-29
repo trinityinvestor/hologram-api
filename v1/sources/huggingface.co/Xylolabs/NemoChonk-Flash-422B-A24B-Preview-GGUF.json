@@ -2,7 +2,7 @@
   "name": "Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF",
   "manifest": "blake3:293e8635502e763651e27593f551746452010223cfd0b48ad44a95e237d77cf1",
   "revision": "6f2fe695bd807a00a1459a2858bb93d19f4b13ce",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,12 +21,19 @@
       "page": "https://modelscope.cn/models/Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF/resolve/master/",
       "files": 37,
-      "identical": 32,
+      "identical": 25,
       "weights": 28,
-      "weights_identical": 28,
+      "weights_identical": 22,
       "missing": [
         ".gitattributes",
+        "BENCHMARKS.md",
+        "IQ1_M/NemoChonk-Flash-422B-A24B-Preview-IQ1_M-00001-of-00003.gguf",
+        "IQ2_XS/NemoChonk-Flash-422B-A24B-Preview-IQ2_XS-00001-of-00004.gguf",
+        "IQ2_XXS/NemoChonk-Flash-422B-A24B-Preview-IQ2_XXS-00001-of-00003.gguf",
+        "IQ3_XXS/NemoChonk-Flash-422B-A24B-Preview-IQ3_XXS-00001-of-00004.gguf",
         "MANIFEST",
+        "MXFP4_MOE/NemoChonk-Flash-422B-A24B-Preview-MXFP4_MOE-00001-of-00006.gguf",
+        "Q3_K_XL/NemoChonk-Flash-422B-A24B-Preview-Q3_K_XL-00001-of-00005.gguf",
         "README.md",
         "accuracy-mean-kl-dark.png",
         "accuracy-top1-dark.png"

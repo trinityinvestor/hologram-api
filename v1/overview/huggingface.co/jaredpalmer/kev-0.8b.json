@@ -4,7 +4,7 @@
   "revision": "bf75a6a8848ea6960ff2ed108d9ed44c2941174f",
   "manifest": "blake3:c4e8b6cf74096c444574b960980d574acd509f2423dd9cc93696524a18b31d59",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/jaredpalmer/kev-0.8b",
     "readme": "file:README.md@sha256:96df0121af5e6097916920c1c3a119600cddfe0af8cd0d90b2f16de7d1f2e185"
@@ -71,7 +71,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 43924,
+      "value": 45491,
       "source": "api:downloadsAllTime"
     }
   },
@@ -155,7 +155,7 @@
       "value": {
         "Adapter": 12,
         "Merged": 2,
-        "Quantized": 18,
+        "Quantized": 19,
         "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
@@ -164,7 +164,7 @@
       "value": {
         "adapter": 12,
         "merge": 2,
-        "quantized": 18,
+        "quantized": 19,
         "finetune": 6
       },
       "source": "api:childrenModelCount"
@@ -190,11 +190,11 @@
   },
   "spaces": {
     "value": {
-      "count": 15,
+      "count": 16,
       "top": [
-        "jaredpalmer/kev",
         "hotchpotch/S1MB-leaderboard",
-        "MahmoudGhraibeh/kev-decisions"
+        "assix-research/jev-decision-index",
+        "jaredpalmer/kev"
       ]
     },
     "source": "api:spaces"

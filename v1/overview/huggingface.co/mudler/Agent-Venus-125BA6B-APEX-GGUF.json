@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mudler/Agent-Venus-125BA6B-APEX-GGUF",
+  "revision": "d621f7e901e481d8a9b5e4b45cf27ec0077d6ab0",
+  "manifest": "blake3:0eb40232f6226a3e7ee213ee0b596dc03aade55aaf0c8bcdddccd3f57353cd9b",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mudler/Agent-Venus-125BA6B-APEX-GGUF",
+    "readme": "file:README.md@sha256:798e4462b95d17657ffe183ba74813414460e40174a07008e981241e24507231"
+  },
+  "summary": {
+    "value": "Unevaluated preview. These files were smoke-tested, not benchmarked.",
+    "source": "file:README.md@sha256:798e4462b95d17657ffe183ba74813414460e40174a07008e981241e24507231"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 179551050368,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Agent-Venus-125BA6B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6792,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

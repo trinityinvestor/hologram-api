@@ -4,7 +4,7 @@
   "revision": "ce09c67b53bc8739eef83fe67b2f5d293c270632",
   "manifest": "blake3:bf7f4a368f2412cb0445e8e2c754c646314a788f801f0dfc640f51afd0da83fe",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/Qwen3-Coder-Next-GGUF",
     "readme": "file:README.md@sha256:1254040b59e3933e2f5199c817b69cc359197233a2f72bbc5b7082746c3f02b1"
@@ -77,17 +77,18 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 903,
+      "value": 910,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5729788,
+      "value": 6067690,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Quantized": 1,
         "Fine tuned": 1
       },
@@ -95,6 +96,7 @@
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "quantized": 1,
         "finetune": 1
       },
@@ -105,8 +107,8 @@
     "value": {
       "count": 8,
       "top": [
-        "211wxe/Noramid-baster-api",
         "quaedra/best-local-llm-for-your-gpu",
+        "211wxe/Noramid-baster-api",
         "rahul7star/Qwen3-Coder-Next"
       ]
     },

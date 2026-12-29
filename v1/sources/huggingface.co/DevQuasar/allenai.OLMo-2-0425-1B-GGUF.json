@@ -2,7 +2,7 @@
   "name": "DevQuasar/allenai.OLMo-2-0425-1B-GGUF",
   "manifest": "blake3:71d6e67baef917b87aed93bdad2e9066b785b2320cb7e11194ecd7955f1cc2cd",
   "revision": "ef64973e781474c309434acedd8728fade114dc5",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,15 @@
       "page": "https://modelscope.cn/models/DevQuasar/allenai.OLMo-2-0425-1B-GGUF",
       "resolve": "https://modelscope.cn/models/DevQuasar/allenai.OLMo-2-0425-1B-GGUF/resolve/master/",
       "files": 13,
-      "identical": 12,
+      "identical": 8,
       "weights": 11,
-      "weights_identical": 11,
+      "weights_identical": 7,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "allenai.OLMo-2-0425-1B.Q3_K_L.gguf",
+        "allenai.OLMo-2-0425-1B.Q3_K_S.gguf",
+        "allenai.OLMo-2-0425-1B.Q4_K_S.gguf",
+        "allenai.OLMo-2-0425-1B.Q5_K_S.gguf"
       ]
     }
   ]

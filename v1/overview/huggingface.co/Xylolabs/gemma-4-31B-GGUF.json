@@ -4,7 +4,7 @@
   "revision": "05243be621f8c17754110a928cbd7465e96c47c3",
   "manifest": "blake3:b90ece4d1eafaf5165d7683ae18e1dc6aad8ce3641e3f88031eed6c14782326f",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/gemma-4-31B-GGUF",
     "readme": "file:README.md@sha256:a186d243035ba6e2ecb2b0274bee26944ddcc81d558274d30c780b8a18680680"
@@ -15,11 +15,12 @@
   },
   "glance": {
     "task": {
-      "value": "Text generation",
+      "value": "Vision language",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
+        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -84,7 +85,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-20",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
@@ -92,7 +93,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 29901,
+      "value": 54187,
       "source": "api:downloadsAllTime"
     }
   }

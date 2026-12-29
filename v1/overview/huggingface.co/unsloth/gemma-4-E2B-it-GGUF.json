@@ -4,7 +4,7 @@
   "revision": "0314792d7f1f7e229411f620751375812bb9faf2",
   "manifest": "blake3:1bf0f2c957698ccf0b94803fee37c69f2da65deff1518bc438c61aa983390dfd",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/gemma-4-E2B-it-GGUF",
     "readme": "file:README.md@sha256:173b08337366fc43e08da282611a99cd569302b5459035037532a6e961e1fe63",
@@ -79,11 +79,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 389,
+      "value": 403,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7168930,
+      "value": 7732206,
       "source": "api:downloadsAllTime"
     }
   },
@@ -128,28 +128,28 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
+        "Adapter": 2,
         "Quantized": 6,
-        "Fine tuned": 4
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
+        "adapter": 2,
         "quantized": 6,
-        "finetune": 4
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 41,
+      "count": 42,
       "top": [
+        "saksornr/humanizer-mcp",
         "Monster/gemma-4-E2B-it-GGUF",
-        "RaBU1234/gemma-4-E2B-it-GGUF",
-        "ramedde/gemma4cpu"
+        "RaBU1234/gemma-4-E2B-it-GGUF"
       ]
     },
     "source": "api:spaces"

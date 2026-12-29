@@ -1,0 +1,155 @@
+{
+ "name": "cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "5104d11a1ffbf185a50dfeb6f957cce46ac2754a",
+ "manifest": "blake3:273b68a565b8e4ae3acabdca9a78939466d0a81423b74895c7d75c0d3040db34",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1659,
+   "hub_etag": "gitsha1:122f9c18a20105ba6b0330410f02f9ec5d0e970f",
+   "address": "sha256:5d685ff4019843bf274b27e57b9a7d0257408e7e90c7b37397ed5ea3e2b67793",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/.gitattributes"
+  },
+  {
+   "path": "Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP.gguf",
+   "size": 31686409920,
+   "address": "sha256:7e4194fc6dff07ae7dd44561fdb7c6222c97562c35562b79e1a8d94e43cd70e3",
+   "weights": true,
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP.gguf"
+  },
+  {
+   "path": "README.md",
+   "size": 23305,
+   "hub_etag": "gitsha1:833c3ce225b648126285d7ca389cb23474733558",
+   "address": "sha256:ff1347796d7ae9dd3601892fba937e9a7320b6b932508d387ff857986869479f",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 1768,
+   "hub_etag": "gitsha1:b71a96036262d2971acb7112c746a0f508c7a77e",
+   "address": "sha256:9b02757d5d8d0b9444914460530cd48089e16f53182b72d00ff22e21b943e821",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/SHA256SUMS"
+  },
+  {
+   "path": "assets/far-end.png",
+   "size": 124446,
+   "address": "sha256:af67f23c8d47c483971256ee509729943ab192dbcd2cd46febce4bbdd1117626",
+   "weights": true,
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/assets/far-end.png"
+  },
+  {
+   "path": "bench/README.md",
+   "size": 3047,
+   "hub_etag": "gitsha1:bd26c98f45da5236458bb0c00e0debeaaf23288f",
+   "address": "sha256:467257892e7de57f0fb2b08723bac5dd2911a4d93fb54f22770c3fb8829dd1ed",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/README.md"
+  },
+  {
+   "path": "bench/expected.csv",
+   "size": 1162,
+   "hub_etag": "gitsha1:2f7140c3bc2552ce9485c2dce37b81c45a2c83e0",
+   "address": "sha256:3c423ab76af1581ccf06c4884d62d26854d3a40969b502ab0a9d3ed35245f030",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/expected.csv"
+  },
+  {
+   "path": "bench/far-end-task/README.md",
+   "size": 2311,
+   "hub_etag": "gitsha1:8c1fe95df98508502a5cbc700c8f8259fee8d17a",
+   "address": "sha256:4cb0a3c99721d6ea097a9e14ec8e631aa124d60dc8911a48a62bc9d1e6c61c24",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/far-end-task/README.md"
+  },
+  {
+   "path": "bench/far-end-task/attempt1-thinking-off-assert.md",
+   "size": 6578,
+   "hub_etag": "gitsha1:b213568e782e1d612b608d9b40e4eaec31fd5331",
+   "address": "sha256:6d08cd4fefefec8cff9e0337b30d7049a9c86f5ee27e212f9dc637c1648c8473",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/far-end-task/attempt1-thinking-off-assert.md"
+  },
+  {
+   "path": "bench/far-end-task/attempt1-thinking-off-getenv.md",
+   "size": 1495,
+   "hub_etag": "gitsha1:166d9db02d66f6851a6291d2468be670f5ad562f",
+   "address": "sha256:90316a48dbd0104fc4328935acea6f0dc4be82034cd466eea43cc03c85bcb05c",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/far-end-task/attempt1-thinking-off-getenv.md"
+  },
+  {
+   "path": "bench/far-end-task/attempt2-thinking-on-assert.md",
+   "size": 21029,
+   "hub_etag": "gitsha1:cf3a8f7ecf02128c2fb591965930ba268e5a5d0a",
+   "address": "sha256:9ff8ebe2c4ed2b163ea855c970f35edcc1526f3be37286f8d4c01b5547c402a3",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/far-end-task/attempt2-thinking-on-assert.md"
+  },
+  {
+   "path": "bench/far-end-task/attempt2-thinking-on-getenv.md",
+   "size": 6156,
+   "hub_etag": "gitsha1:a4ddc454816954082b5cc89c40cf43e96a67b1d3",
+   "address": "sha256:906656f7331b90d5b2aaca5bdd07628568e840b024c0a43915e7a82edbaa445b",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/far-end-task/attempt2-thinking-on-getenv.md"
+  },
+  {
+   "path": "bench/far-end-task/attempt3-format-assert.md",
+   "size": 1589,
+   "hub_etag": "gitsha1:2a2d21c0bc310abc1e38855b541744159a0439dc",
+   "address": "sha256:bc594ff5210005fcc49a77637731ef7361be95b3c386bef39b9fbfc6ae52ad3c",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/far-end-task/attempt3-format-assert.md"
+  },
+  {
+   "path": "bench/far-end-task/build_corpus.py",
+   "size": 3126,
+   "hub_etag": "gitsha1:d0104f4fe7cebdb3ec7da35b46471a34763a4a93",
+   "address": "sha256:7c306cb5b994eae079a6b6603d444fca22e13e20fd3d708703add74bdbb69a04",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/far-end-task/build_corpus.py"
+  },
+  {
+   "path": "bench/far-end-task/corpus-files.json",
+   "size": 13992,
+   "hub_etag": "gitsha1:b67fe547971e181466361437b82ff49279df09a4",
+   "address": "sha256:1d3133b0c1e13732a934a82dbade1812f71001e2baecd613827da5208506c3fb",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/far-end-task/corpus-files.json"
+  },
+  {
+   "path": "bench/fixtures-sha256.json",
+   "size": 4533,
+   "hub_etag": "gitsha1:f2bf82928c7b073129915494933b7e15d3cc6e6f",
+   "address": "sha256:4aa9cae95909646bf8981ba8a89c752ae06965dc8193154efe22db59ecf738fb",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/fixtures-sha256.json"
+  },
+  {
+   "path": "bench/qwen4_bench.py",
+   "size": 5519,
+   "hub_etag": "gitsha1:6bac07112337742f3637f7b621e389bdc7d9b7c6",
+   "address": "sha256:0e600ba86e45375a67e6c5f72e8d5724fbeac287c6e3c4e81d04e967c0ca7675",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/bench/qwen4_bench.py"
+  },
+  {
+   "path": "pin-ngram.py",
+   "size": 4101,
+   "hub_etag": "gitsha1:9dc02b726d7397af521e21d5e27ad53c53cab848",
+   "address": "sha256:e1fa127e1eb1882442fc9ee2359e59b4d9232a9b3ef02a56d230cf32a8789adf",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/pin-ngram.py"
+  },
+  {
+   "path": "recipe/corpus-manifest.json",
+   "size": 2406,
+   "hub_etag": "gitsha1:d0f2bf3be5e05dfa8edc3c753892a6c06f6b6b5c",
+   "address": "sha256:a945503af49c4dbac2d834833cb88bd14cbd22635e0c9cf801f12d39161619c2",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/recipe/corpus-manifest.json"
+  },
+  {
+   "path": "recipe/tensor-types.txt",
+   "size": 41983,
+   "hub_etag": "gitsha1:d9d9d0ec60f0b0aac0eb4988a2ea6c78456f8d59",
+   "address": "sha256:81d05a497bf272fc750d354c6e53d658f515a7bc1bd62131241d4cc773bff24c",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/recipe/tensor-types.txt"
+  },
+  {
+   "path": "run-qwen4-1m.sh",
+   "size": 4133,
+   "hub_etag": "gitsha1:f94e92a210c1b7dfb37f4f4c244f6a869d36c870",
+   "address": "sha256:d6db481cc571dea8541ed056648cf72e6a57beeb956ab52f4e7ed991b39a0c18",
+   "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF/resolve/5104d11a1ffbf185a50dfeb6f957cce46ac2754a/run-qwen4-1m.sh"
+  }
+ ]
+}

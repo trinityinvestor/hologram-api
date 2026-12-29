@@ -1,0 +1,81 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "0ppxnhximxr/Refrain",
+  "revision": "73f6f8829861b00226598a0490081ef46f60d675",
+  "manifest": "blake3:d3ea8a66dd5b2933ff34d5680e04c9ca1d5bdaa4a64f73530b290a41c9a133bf",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/0ppxnhximxr/Refrain",
+    "readme": "file:README.md@sha256:18f825a0b40b5a0571574e930739520a5b7681370e8d2462a5ac0b6b04170939"
+  },
+  "summary": {
+    "value": "Guide characters and art style with up to eight reference images using SnapRef.",
+    "source": "file:README.md@sha256:18f825a0b40b5a0571574e930739520a5b7681370e8d2462a5ac0b6b04170939"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Gazingstars123/Anima-2.9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/refrain"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

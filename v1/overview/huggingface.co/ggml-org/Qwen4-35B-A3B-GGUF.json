@@ -4,7 +4,7 @@
   "revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
   "manifest": "blake3:72f821a629ecd5b17abb6ca687c22a4b62acc23d7c20ce2759db9c65ad9e785a",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/ggml-org/Qwen4-35B-A3B-GGUF",
     "readme": "file:README.md@sha256:c05be12a71ea58bfa2bb3a477319d7ed93d77ebf068c2112a62b49c5be562a8a"
@@ -78,13 +78,27 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 169,
+      "value": 201,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2099022,
+      "value": 2399228,
       "source": "api:downloadsAllTime"
     }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "Idavidrein/gpqa",
+        "task": "diamond",
+        "value": 85.35,
+        "date": "2026-12-20",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/evaleval/EEE_datastore/discussions/306",
+        "notes": "Q4_K_M file, llama.cpp b13368 (Vulkan) on a Ryzen AI Max+ 395. All 198 questions, one attempt, 95% interval 79.8-89.6. Thinking level high, 65,536-token limit; 8 answers cut off there count as wrong."
+      }
+    ],
+    "source": "api:evalResults"
   },
   "family": {
     "children": {
@@ -104,11 +118,11 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 7,
       "top": [
         "VIDraft/AI-Model-Market",
-        "Modelflare/blog",
-        "joshuaswarren/local-llm-benchmark-explorer"
+        "paulccg/which-gguf",
+        "Modelflare/blog"
       ]
     },
     "source": "api:spaces"

@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
-  "revision": "e19a28a9bebfb9e64c188b22f7bb35fc303815a8",
-  "manifest": "blake3:66d9a785b80a100cb3505fafc899c58f1b6601183dd80a12701b6de8f8d1fa3b",
+  "revision": "3391f58804da748d8eb037a9c9be68d99726088e",
+  "manifest": "blake3:5932ecd5d6978b8007432a4741da236541a2590fc3b36305306cc2ff28f98d23",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
     "readme": "file:README.md@sha256:a195b6d7ef2f4de95f3c78d4a59c5a002c6fb6b5998c4e199a9b4f3f8d2920a6"
@@ -76,15 +76,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-27",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 68,
+      "value": 129,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 186545,
       "source": "api:downloadsAllTime"
     }
   },
@@ -120,5 +120,14 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

@@ -4,7 +4,7 @@
   "revision": "bc0c77de0a043ffb361e03d240f1aeec35b127fd",
   "manifest": "blake3:52abbf423f2ec592b60a6f17f654941a2b43108e114634690afd6ca0d0bc3fe6",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/LiquidAI/LFM3-1.7B-NVFP4",
     "readme": "file:README.md@sha256:b6537e48551c3a43a801c4798a42eb1df3a5d78304a093acb7be070ec03b1bb5",
@@ -15,24 +15,8 @@
     "source": "file:README.md@sha256:b6537e48551c3a43a801c4798a42eb1df3a5d78304a093acb7be070ec03b1bb5"
   },
   "glance": {
-    "task": {
-      "value": "Text generation",
-      "source": "api:pipeline_tag"
-    },
-    "input": {
-      "value": [
-        "text"
-      ],
-      "source": "derived:pipeline_tag"
-    },
-    "output": {
-      "value": [
-        "text"
-      ],
-      "source": "derived:pipeline_tag"
-    },
     "parameters": {
-      "value": 1728801536,
+      "value": 1234922240,
       "source": "api:safetensors.total"
     },
     "architecture": {
@@ -48,27 +32,16 @@
       "source": "file:config.json@sha256:5185e01ebcdc0133a8ae3ad96a0eb429a4db6dcc1e9d30a2c85a89d96acefb25#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT8 66%, BF16 34%",
+      "value": "UINT8 70%, BF16 21%, FP8 9%",
       "source": "api:safetensors.parameters"
     },
     "format": {
       "value": "Safetensors",
       "source": "api:safetensors|gguf"
     },
-    "library": {
-      "value": "transformers",
-      "source": "api:library_name"
-    },
-    "license": {
-      "value": {
-        "id": "other",
-        "name": "other"
-      },
-      "source": "api:cardData.license"
-    },
     "base": {
       "value": {
-        "relation": "Quantized from",
+        "relation": "Fine tuned from",
         "models": [
           "LiquidAI/LFM3-1.7B"
         ]
@@ -80,15 +53,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-06",
+      "value": "2026-12-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 30,
+      "value": 32,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 10587,
+      "value": 11260,
       "source": "api:downloadsAllTime"
     }
   },
@@ -138,16 +111,6 @@
         "quantized": 2
       },
       "source": "api:childrenModelCount"
-    }
-  },
-  "run": {
-    "auto_model": {
-      "value": "AutoModelForCausalLM",
-      "source": "api:transformersInfo.auto_model"
-    },
-    "processor": {
-      "value": "AutoTokenizer",
-      "source": "api:transformersInfo.processor"
     }
   }
 }

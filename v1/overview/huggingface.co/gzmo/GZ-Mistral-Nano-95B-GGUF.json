@@ -1,0 +1,105 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "gzmo/GZ-Mistral-Nano-95B-GGUF",
+  "revision": "bf85f4eec3060c3c015168068624c0a95a5ac9da",
+  "manifest": "blake3:721cb28e4572a041a962c7b8631112e6bce2cdd38cbf38c1cdf4ed5a36d91f06",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/gzmo/GZ-Mistral-Nano-95B-GGUF",
+    "readme": "file:README.md@sha256:1fd0579dbb912d80121672d3b59c7ea9a7c1cc7366f61d9d4fcc6449287f80a7"
+  },
+  "summary": {
+    "value": "IQ2XXS (26.96 GiB / 28.95 GB, Q80 shared matrices) Mistral 5 MoE-95B-A7B checkpoint for the GZ-Series Sovereign Edge Stack — engineered to fit 128K context completely in VRAM across 2× 16 GiB GPUs (2× RTX 5070 Ti, 32.6 GiB total VRAM).",
+    "source": "file:README.md@sha256:1fd0579dbb912d80121672d3b59c7ea9a7c1cc7366f61d9d4fcc6449287f80a7"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 95192439439,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Nemochonk",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "nemochonk",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "gzmo/sovereign-edge-pareto-showcase"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

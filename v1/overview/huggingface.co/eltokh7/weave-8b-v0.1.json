@@ -1,0 +1,58 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "eltokh7/weave-8b-v0.1",
+  "revision": "9130527e6712e0f2d9f20e837f8f86e7a146d73c",
+  "manifest": "blake3:a7c9cd33e77e378b1070745992369fa3dd7b1718d02d0c45d9a65084363f9b9a",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/eltokh7/weave-8b-v0.1",
+    "readme": "file:README.md@sha256:eaaa1f3ac6d54f544a02b962f2c84def7b69dc386eb20bc518f24c2d5282e802"
+  },
+  "summary": {
+    "value": "Weave-8B is an open-weights 8B relational model built on Qwen/Qwen3-Embedding-8B (text-only, licensed under CC-BY-NC-4.0).",
+    "source": "file:README.md@sha256:eaaa1f3ac6d54f544a02b962f2c84def7b69dc386eb20bc518f24c2d5282e802"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3-Embedding-8B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 19,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

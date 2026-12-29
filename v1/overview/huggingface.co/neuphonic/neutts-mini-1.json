@@ -1,16 +1,16 @@
 {
   "format": "hologram.overview/v1",
   "name": "neuphonic/neutts-mini-1",
-  "revision": "0d00c58515ae2063ef41a9781a64005a0bab6ed0",
+  "revision": "cf1cb9bf36a6e6119c2949077b0fcbc919219c73",
   "addressed": false,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/neuphonic/neutts-mini-1",
-    "readme": "file:README.md@sha256:a34b26e98c6478070f48a5e8b0d245856ab803cd1f19a9ebe4260699ef4f97fa"
+    "readme": "file:README.md@sha256:e1b66aca2751e2b03d3c8605cff0df90d55240f7f8a66e911c6abd5d2c131625"
   },
   "summary": {
     "value": "NeuTTS Mini 1 is a small text-to-speech model that runs on your own device: phones, laptops and servers. It speaks nine languages, streams its audio while the rest of the sentence is still being made, gives the time of each word, and clones a voice from a few seconds of audio, all on the device.",
-    "source": "file:README.md@sha256:a34b26e98c6478070f48a5e8b0d245856ab803cd1f19a9ebe4260699ef4f97fa"
+    "source": "file:README.md@sha256:e1b66aca2751e2b03d3c8605cff0df90d55240f7f8a66e911c6abd5d2c131625"
   },
   "glance": {
     "task": {
@@ -71,30 +71,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-22",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 487,
+      "value": 668,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 9539,
+      "value": 11747,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 6,
-        "Fine tuned": 3
+        "Quantized": 7,
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 6,
-        "finetune": 3
+        "quantized": 7,
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }

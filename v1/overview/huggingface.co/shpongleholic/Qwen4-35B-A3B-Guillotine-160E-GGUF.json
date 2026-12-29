@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "shpongleholic/Qwen4-35B-A3B-Guillotine-160E-GGUF",
-  "revision": "04186f27761c31e04235002693faed96f8922b2f",
-  "manifest": "blake3:b80b2dc9a0f23307d8f1c38e59fb881c54701eb264b88df250469ddb9e3f8868",
+  "revision": "99cd6a84396f012bbfe547c9d19e3d99e363f2e6",
+  "manifest": "blake3:5419bd65f5315bdd406ddcee2010f911a7faa81b0e725d34dada10f25a2294e3",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/shpongleholic/Qwen4-35B-A3B-Guillotine-160E-GGUF",
-    "readme": "file:README.md@sha256:1ef7a667a568a8bfc5208bc55b4ffeacbe80363910c7e088ceba96e22489ec30"
+    "readme": "file:README.md@sha256:8faf232ed189067fcf792b1c93bde1d396e1dbbab058a4b0ba8ed5188a77e100"
   },
   "summary": {
-    "value": "Zero-loss physically pruned version of Qwen4-35B-A3B-UD-IQ4XS (256 → 160 experts per MoE layer) — 6.79 GB smaller core, +21% faster lossless generation, full HTML/CSS/JS & multi-step tool-calling preserved.",
-    "source": "file:README.md@sha256:1ef7a667a568a8bfc5208bc55b4ffeacbe80363910c7e088ceba96e22489ec30"
+    "value": "Веса не менялись. Повторно скачивать те же файлы ради этого обновления не нужно. Ранее мы слишком широко использовали термин «без потерь». Сохранённые блоки весов копируются без повторного квантования, но удаление экспертов может изменить ответы.",
+    "source": "file:README.md@sha256:8faf232ed189067fcf792b1c93bde1d396e1dbbab058a4b0ba8ed5188a77e100"
   },
   "glance": {
     "task": {
@@ -80,15 +80,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-27",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 21,
+      "value": 26,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2074,
+      "value": 11292,
       "source": "api:downloadsAllTime"
     }
   }

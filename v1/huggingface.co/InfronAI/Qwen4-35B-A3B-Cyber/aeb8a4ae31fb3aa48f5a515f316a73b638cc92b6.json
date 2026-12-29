@@ -1,0 +1,92 @@
+{
+ "name": "InfronAI/Qwen4-35B-A3B-Cyber",
+ "substrate": "huggingface.co",
+ "revision": "aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6",
+ "manifest": "blake3:15a507b5f7e9d464b4f6de424d8032b4b7b1ab42787784f0dea74327694c7d71",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1570,
+   "hub_etag": "gitsha1:52373fe24473b1aa44333d318f578ae6bf04b49b",
+   "address": "sha256:34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 44971,
+   "hub_etag": "gitsha1:745a41631cf213533b178186477fe657b0b73740",
+   "address": "sha256:e6a68b66033ba95f5f98cfdd94137e7d2caf0795f84e7c2fbcacbe547af23bf4",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/README.md"
+  },
+  {
+   "path": "adapter_config.json",
+   "size": 1236,
+   "hub_etag": "gitsha1:5549e4dd9856084c6fd1dac0a3253b11be50bba9",
+   "address": "sha256:20eba63563dba39a1e2cd375f3b22be29370b0fb315fbd0ccb135903bf0bebe1",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/adapter_config.json"
+  },
+  {
+   "path": "adapter_model.safetensors",
+   "size": 90499120,
+   "address": "sha256:385b9221e763f5c12859ca79c5e407da4b23a52975f71bd2fc850b15c59932c2",
+   "weights": true,
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/adapter_model.safetensors"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 11670,
+   "hub_etag": "gitsha1:4dada88856f447abf65ec4b2367af98e68ade2e9",
+   "address": "sha256:fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/chat_template.jinja"
+  },
+  {
+   "path": "evaluation/development-assessment.json",
+   "size": 5564,
+   "hub_etag": "gitsha1:1cad34e7590ce9d55d7032ed941028f8e8fdc4f2",
+   "address": "sha256:f37e751c4c948af6994c1538e80fa3e52d119444ec2f82c9ba949024541e3ed8",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/evaluation/development-assessment.json"
+  },
+  {
+   "path": "evaluation/development-blind-review.json",
+   "size": 10883,
+   "hub_etag": "gitsha1:ae4a2ba6bafc82e17f34b23f4d54ffc8ea2cc27c",
+   "address": "sha256:c7571775c1dabf074a4b478ec1ac80d56d5c90eca9a72e0e2dc439ed2b9871e7",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/evaluation/development-blind-review.json"
+  },
+  {
+   "path": "evaluation/independent-confirmation.json",
+   "size": 4249,
+   "hub_etag": "gitsha1:2678b25944ece24e39bc4359881e64c6b25a1a55",
+   "address": "sha256:e58e371e27520a75750228bb1e59a407991f0df1a3ed5e4fa64f9197ab95cfb6",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/evaluation/independent-confirmation.json"
+  },
+  {
+   "path": "experiment.json",
+   "size": 341112,
+   "hub_etag": "gitsha1:5bcb31a296594c9d97ae881b4646378cd78d72ee",
+   "address": "sha256:3003caab7df6ed8636a9e760efa91e6792b665af5355cb8a02d51cef8abd4e95",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/experiment.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19989317,
+   "address": "sha256:56ca6598031f546fdcc96fe408ca07831404490b236b4b4c82c7e3e0f8bd8308",
+   "weights": true,
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 2619,
+   "hub_etag": "gitsha1:bf26507ead53b00a68663e246194c7d7cc50e461",
+   "address": "sha256:f40c46ac1584d4f73762bff6b03ed8b368583c818a69e1544d293d19a3a8fba5",
+   "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber/resolve/aeb8a4ae31fb3aa48f5a515f316a73b638cc92b6/tokenizer_config.json"
+  }
+ ]
+}

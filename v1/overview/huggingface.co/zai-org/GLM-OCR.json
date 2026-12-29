@@ -4,7 +4,7 @@
   "revision": "2e85a62840ccac27daa451df36c736c4636b8628",
   "manifest": "blake3:a4abf6895179ea4485dfe234e12b6a354ba871a1988aa7fe8a4c3705a32ced20",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/zai-org/GLM-OCR",
     "readme": "file:README.md@sha256:172334449c3df98650bc9a42781c254c64c9d466b440e2ca8ce31f99829212b2",
@@ -90,11 +90,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2255,
+      "value": 2261,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 37463127,
+      "value": 37755852,
       "source": "api:downloadsAllTime"
     }
   },
@@ -385,6 +385,51 @@
       },
       {
         "dataset": "datalab-to/omni_parse_bench",
+        "task": "headline_v1_1",
+        "value": 71.19,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'GLM-OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 66.79,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'GLM-OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 64.28,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'GLM-OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "layout_v1_1",
+        "value": 82.49,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'GLM-OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 27.81,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'GLM-OCR'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
         "task": "headline_v1",
         "value": 80.09,
         "date": "2026-12-07",
@@ -528,7 +573,7 @@
     "children": {
       "value": {
         "Adapter": 16,
-        "Quantized": 45,
+        "Quantized": 48,
         "Fine tuned": 45
       },
       "source": "api:childrenModelCount"
@@ -536,7 +581,7 @@
     "children_raw": {
       "value": {
         "adapter": 16,
-        "quantized": 45,
+        "quantized": 48,
         "finetune": 45
       },
       "source": "api:childrenModelCount"
@@ -568,8 +613,8 @@
     "value": {
       "count": 100,
       "top": [
-        "prithivMLmods/GLM-OCR-Demo",
         "finebooks/bhl-ocr-leaderboard",
+        "prithivMLmods/GLM-OCR-Demo",
         "uv-scripts/run-on-jobs"
       ]
     },

@@ -1,18 +1,18 @@
 {
   "name": "divergentlabs/alderson",
-  "manifest": "blake3:0774b9265d72344098081567fef8c6702877c9746d5d2a057884cffad5122bf1",
-  "revision": "e61213d34cdc1f019d47b759140ec07abc5e6e5f",
-  "checked": "2026-12-28",
+  "manifest": "blake3:b4d4a0e3e2c3419c91cb39c456a6c55e05820df940b1ab9112e213924acf99d9",
+  "revision": "131183b4703f5b39b4af7fc8013c91186cda61fd",
+  "checked": "2026-12-29",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "divergentlabs/alderson",
       "page": "https://huggingface.co/divergentlabs/alderson",
-      "files": 12,
-      "identical": 12,
-      "weights": 7,
-      "weights_identical": 7
+      "files": 13,
+      "identical": 13,
+      "weights": 8,
+      "weights_identical": 8
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,19 @@
       "repo": "divergentlabs/alderson",
       "page": "https://modelscope.cn/models/divergentlabs/alderson",
       "resolve": "https://modelscope.cn/models/divergentlabs/alderson/resolve/master/",
-      "files": 12,
-      "identical": 11,
-      "weights": 7,
-      "weights_identical": 7,
+      "files": 13,
+      "identical": 5,
+      "weights": 8,
+      "weights_identical": 3,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "alderson-v3.safetensors",
+        "assets/socbench_benchmark.png",
+        "onnx/encoder.onnx",
+        "onnx/encoder_int8.onnx",
+        "onnx/manifest.json",
+        "onnx/state_step.onnx"
       ]
     }
   ]

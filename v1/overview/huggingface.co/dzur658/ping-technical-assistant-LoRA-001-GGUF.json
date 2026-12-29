@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dzur658/ping-technical-assistant-LoRA-001-GGUF",
+  "revision": "29afefcfcc30a968ab8ef968f7d6324bb5c9d471",
+  "manifest": "blake3:57037e3a04f0ec031020149ffb621756b7fe5893aca92034b0ba07b986a6b700",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dzur658/ping-technical-assistant-LoRA-001-GGUF",
+    "readme": "file:README.md@sha256:ba815ae4bfd7436a4c3be42263d7f2e1d1cf7d3e43cd012744376ed9689ab693"
+  },
+  "summary": {
+    "value": "ping-technical-assistant-LoRA-001-GGUF is a 8.7M Qwen 3 model for text generation by dzur658, released Feb 2026, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8716288,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen3-1.7B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-02-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-02-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 172,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

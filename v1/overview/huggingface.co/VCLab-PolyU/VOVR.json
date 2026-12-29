@@ -1,0 +1,74 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "VCLab-PolyU/VOVR",
+  "revision": "525d81109ca516d555732b3c3ba673502e7e50b8",
+  "manifest": "blake3:2a19b19c5b6eb20a1236f7b3e20c019b4aed8a642d88f65a45cc70560b51fb08",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/VCLab-PolyU/VOVR",
+    "readme": "file:README.md@sha256:a02fc909f1d62f31e909df2cf2386a4233155b34ba458fce8c15bec7ef656786"
+  },
+  "summary": {
+    "value": "VOVR restores and upscales videos in a single diffusion step, using only the input video as guidance. For your own videos, start with VOVR-Fast (the default) and add --decoder fc if you prefer finer details.",
+    "source": "file:README.md@sha256:a02fc909f1d62f31e909df2cf2386a4233155b34ba458fce8c15bec7ef656786"
+  },
+  "glance": {
+    "task": {
+      "value": "video-to-video",
+      "source": "api:pipeline_tag"
+    },
+    "library": {
+      "value": "pytorch",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-21",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "townbox/VOVR"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

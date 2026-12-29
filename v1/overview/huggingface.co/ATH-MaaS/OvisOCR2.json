@@ -4,7 +4,7 @@
   "revision": "1fc9221b7823a371d6e97f92d527cc847e24e107",
   "manifest": "blake3:9095bec723f4cd1484da2f00bc74faef3c239e08c1f77dab4557bf41bb05bf46",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/ATH-MaaS/OvisOCR2",
     "readme": "file:README.md@sha256:03c876522bb7be5e8410eed758854dbb933204935afa898758d929c10725945d",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 498,
+      "value": 497,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 599230,
+      "value": 600832,
       "source": "api:downloadsAllTime"
     }
   },
@@ -198,6 +198,33 @@
         "source": "https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench"
       },
       {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 71.22,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'OvisOCR2'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 69.16,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'OvisOCR2'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 29.15,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'OvisOCR2'"
+      },
+      {
         "dataset": "llamaindex/ParseBench",
         "task": "mean",
         "value": 40.84,
@@ -257,15 +284,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 28,
-        "Fine tuned": 6
+        "Quantized": 30,
+        "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 28,
-        "finetune": 6
+        "quantized": 30,
+        "finetune": 7
       },
       "source": "api:childrenModelCount"
     }
@@ -296,8 +323,8 @@
     "value": {
       "count": 12,
       "top": [
-        "ATH-MaaS/OvisOCR2",
         "finebooks/bhl-ocr-leaderboard",
+        "ATH-MaaS/OvisOCR2",
         "uv-scripts/run-on-jobs"
       ]
     },

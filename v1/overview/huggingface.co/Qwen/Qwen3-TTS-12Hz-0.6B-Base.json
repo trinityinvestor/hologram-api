@@ -4,7 +4,7 @@
   "revision": "5d83992436eae1d760afd27aff78a71d676296fc",
   "manifest": "blake3:b609971013360305f02e3d05a8bd44ba34388d3cff77150e9ed6810ade61854e",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-TTS-12Hz-0.6B-Base",
     "readme": "file:README.md@sha256:181187b6057906bd960bc7f938d0b7a16652509776a0d52c4885b4ae5ccda0ea",
@@ -84,28 +84,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 387,
+      "value": 388,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7169110,
+      "value": 7506903,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 14,
-        "Quantized": 59,
-        "Fine tuned": 68
+        "Adapter": 16,
+        "Quantized": 63,
+        "Fine tuned": 71
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 14,
-        "quantized": 59,
-        "finetune": 68
+        "adapter": 16,
+        "quantized": 63,
+        "finetune": 71
       },
       "source": "api:childrenModelCount"
     }
@@ -126,9 +126,9 @@
     "value": {
       "count": 100,
       "top": [
+        "Little-Wang/wang-hongwen-voice",
         "HuggingFaceM4/faster-qwen3-tts-demo",
-        "akshaybouroju/voice-clone",
-        "NeuralFalcon/Qwen3-TTS-Colab"
+        "akshaybouroju/voice-clone"
       ]
     },
     "source": "api:spaces"

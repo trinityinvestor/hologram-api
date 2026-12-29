@@ -1,0 +1,316 @@
+{
+ "name": "Twu31/Skydive-Style-Looped-Transformer",
+ "substrate": "huggingface.co",
+ "revision": "b9ae8b262dd694cb1b4cf6523f6f458e8811a896",
+ "manifest": "blake3:296fbc66a309f4f8e6c78d30bd34c7a01e26290d08688084b7ff9171908041a8",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1519,
+   "hub_etag": "gitsha1:a6344aac8c09253b3b630fb776ae94478aa0275b",
+   "address": "sha256:11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11357,
+   "hub_etag": "gitsha1:261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "address": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1655,
+   "hub_etag": "gitsha1:bfd3cbd25eeaeb9ff77847eff2f6d1a9abb3e0f6",
+   "address": "sha256:879b423b963464a1237d946b26015f536882503e8d3106e260dd468c17c0ae35",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/NOTICE"
+  },
+  {
+   "path": "Qwen4.LICENSE",
+   "size": 11544,
+   "hub_etag": "gitsha1:f938136e3adacfd92be087f6e113b5d6d97f678f",
+   "address": "sha256:bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/Qwen4.LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 22327,
+   "hub_etag": "gitsha1:bd7d3009ea9dddc344613fc6a0eca3b2786b90e6",
+   "address": "sha256:b0f201d91bf0aea72e4f21f3acbb327331a1ed9430da7aacf3a7888986eb5355",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/README.md"
+  },
+  {
+   "path": "challenges.py",
+   "size": 9943,
+   "hub_etag": "gitsha1:a9775647b685834520f3300812f15ca2dba372aa",
+   "address": "sha256:c4e9f027f0a40a07bb7890b4a981af314f278e5aaf4091267df5061965ef1495",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/challenges.py"
+  },
+  {
+   "path": "config.json",
+   "size": 20986,
+   "hub_etag": "gitsha1:dac54db8eb6e5481889782b91473fc20125ec6c4",
+   "address": "sha256:aeeda0f8054dd87b6fe6912f157fe5bf9b6601680a7b71db3bc1452cdbf378db",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/config.json"
+  },
+  {
+   "path": "controller.py",
+   "size": 9041,
+   "hub_etag": "gitsha1:518237920b30ef96501d923cc25f60dc4122a170",
+   "address": "sha256:36f5e22d51788137f1c11c6a5d2038c94f915d2ea844b5b5b857f6521211e05f",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/controller.py"
+  },
+  {
+   "path": "desktop/macos/src/VisualKernels.h",
+   "size": 3158,
+   "hub_etag": "gitsha1:bd5d4746d85c3ea48c322b401a2067a691b0a3ef",
+   "address": "sha256:57b356aa89b89abfadda329d542ae8576234ef0d8ef1ae370bf0a6b2b8e98a50",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/desktop/macos/src/VisualKernels.h"
+  },
+  {
+   "path": "desktop/macos/src/locator.diff",
+   "size": 18992,
+   "hub_etag": "gitsha1:3551d3ba6089b225e32d7059aac3f138f3ba52b8",
+   "address": "sha256:5fe156d40bf95d8cdb3729c9bd581f446ef02d1e54937b03a1d57ed9d2ae2008",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/desktop/macos/src/locator.diff"
+  },
+  {
+   "path": "desktop/windows/native/VisualKernels.h",
+   "size": 5553,
+   "hub_etag": "gitsha1:fb01ac0bd02503fafac2d67f101e9ce58b26402b",
+   "address": "sha256:394e804e1a8d5d59203fed88ce0fd4f2aed9d99924c9dcefb05673e4947b3a39",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/desktop/windows/native/VisualKernels.h"
+  },
+  {
+   "path": "desktop/windows/native/sky.cpp",
+   "size": 29025,
+   "hub_etag": "gitsha1:b6674b175a5bae697d8cf266898b12d539bcb20e",
+   "address": "sha256:d7e8ddc2d9083e41e0411ca30c4388cea3f6da51254e5a21a93822b98c2d59b9",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/desktop/windows/native/sky.cpp"
+  },
+  {
+   "path": "evaluate.py",
+   "size": 12324,
+   "hub_etag": "gitsha1:fce497221636c837494d824a809c38178614ba23",
+   "address": "sha256:bf344f99a98e5388d3564258d7b59e58812c7aeef1f3a777e71caa8461721a03",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/evaluate.py"
+  },
+  {
+   "path": "examples/episodes.json",
+   "size": 171254,
+   "hub_etag": "gitsha1:11cb0f1b1b0c01ff194f36a4651c64353ca90afe",
+   "address": "sha256:fb9946e583797c7445715d5e0ccc311669064016aef0e27b7a572e4e6eb55de4",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/examples/episodes.json"
+  },
+  {
+   "path": "examples/frame0.png",
+   "size": 66669,
+   "hub_etag": "gitsha1:702912e036f1e7d1aba06979e008f0fe53993f45",
+   "address": "sha256:6ac77a5c516b91a68a2ac3a629387e92fb65d0d8563465c0b0dbcb6902f287ae",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/examples/frame0.png"
+  },
+  {
+   "path": "examples/frame1.png",
+   "size": 66895,
+   "hub_etag": "gitsha1:7162a6f68a11e8d786c1a275a548ffa3009f017a",
+   "address": "sha256:8e4892542e928b81c3d497f1d27d84fb744134fd9583754e0cd97e94def50ca1",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/examples/frame1.png"
+  },
+  {
+   "path": "examples/frame2.png",
+   "size": 66508,
+   "hub_etag": "gitsha1:49e55392ceac04f9a0ebc3042ba771bea43e4d76",
+   "address": "sha256:c9211cdb6629407d301390d23d08c168b686eb3093bf778de1f883a19e102db7",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/examples/frame2.png"
+  },
+  {
+   "path": "examples/frame3.png",
+   "size": 66386,
+   "hub_etag": "gitsha1:4d47a4f202d14984fa2a0a7a7f22eba41ec121c6",
+   "address": "sha256:37b6377f12860f9055b78739e4485dedf9a62c6cd6cc8f9fce2ae495320a3fbd",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/examples/frame3.png"
+  },
+  {
+   "path": "examples/frame4.png",
+   "size": 64649,
+   "hub_etag": "gitsha1:92f8ab51118f18984c3a2258f86194e2fb232f79",
+   "address": "sha256:f33f34d7c0310ff61d234526c659f5614a6516d88f3291684f01461c19dfdb6b",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/examples/frame4.png"
+  },
+  {
+   "path": "examples/frame5.png",
+   "size": 65856,
+   "hub_etag": "gitsha1:bef2807f79adef8291264380bdb0d57a2e37261d",
+   "address": "sha256:e2ba03fbb034ec04c37da64f5caa67dd9f163563e6ea3bf5d6353595cfb6bf44",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/examples/frame5.png"
+  },
+  {
+   "path": "examples/scenario.json",
+   "size": 632,
+   "hub_etag": "gitsha1:81258e4419b1c28aab2369182cb25a5a0f409b06",
+   "address": "sha256:a04df1fb1b8e2bc32b0cfcc1c6e1985c18e58191da9f872d1efc195ec0ae8c69",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/examples/scenario.json"
+  },
+  {
+   "path": "feedback.py",
+   "size": 2000,
+   "hub_etag": "gitsha1:a686ccd31f43eb692f837560ec86b6d0f57c8994",
+   "address": "sha256:cea40a3a7432f7b885c429f02572f0fc70c8b443a4481610f9535291c9e6b5f1",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/feedback.py"
+  },
+  {
+   "path": "menus.py",
+   "size": 2917,
+   "hub_etag": "gitsha1:976627639c613b1f8b44e6c9f6f429c39f966795",
+   "address": "sha256:fed4f5579b147fa23c0d2d894d905ad7285a9a8d2d5baf0474ff809436803c72",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/menus.py"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 920972,
+   "address": "sha256:3dc74252e99c8d0df44ba28bf1c2d220b5925243721997df8291c88b80775585",
+   "weights": true,
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/model.safetensors"
+  },
+  {
+   "path": "native/desktop_damage.inc",
+   "size": 5399,
+   "hub_etag": "gitsha1:da6d2a22bf291ba29ba1b28b24680848f5a238c4",
+   "address": "sha256:0bf48f523fa55fa6a5893b65c3cd78f4e97c69d5ef9b549ab9b53cafb4c55029",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/desktop_damage.inc"
+  },
+  {
+   "path": "native/desktop_prompt.h",
+   "size": 1868,
+   "hub_etag": "gitsha1:237530103247ad9ead37d6d8075bc6c91f393f83",
+   "address": "sha256:3e8a0a4d82d8abf07565bfefb520aedaedc4efade78332c737f70e72ea67186e",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/desktop_prompt.h"
+  },
+  {
+   "path": "native/desktop_snapshot.h",
+   "size": 824,
+   "hub_etag": "gitsha1:a3a5189e687e1199dac9e1bf598372f0d853e3a2",
+   "address": "sha256:2297f92c42adc4208ebd2de0f5dab132585e19d99bd0013e096ce57327a2c076",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/desktop_snapshot.h"
+  },
+  {
+   "path": "native/desktop_snapshot.inc",
+   "size": 1313,
+   "hub_etag": "gitsha1:d033822a847198e3a3d19eb59723017afcc1aba9",
+   "address": "sha256:e0b1d2eafbec0cdff4e3008d5bbe4cd024e84d562aa66da04a78803a82e10eda",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/desktop_snapshot.inc"
+  },
+  {
+   "path": "native/desktop_sparse.inc",
+   "size": 8918,
+   "hub_etag": "gitsha1:b51025bb759811a6fcac4d0b34ceb9a1c75ce6c5",
+   "address": "sha256:1529225ab73cf6b4461ebef2ccdb1f35f4d096de2a6c332627a6693ed54fbce8",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/desktop_sparse.inc"
+  },
+  {
+   "path": "native/digit_guard.h",
+   "size": 2651,
+   "hub_etag": "gitsha1:39e75fc6f7565f07667db14adf98576ff6a2c729",
+   "address": "sha256:41a29c545b58058a03d45918191084505cd098f3135d23ca00cb1f12599cf863",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/digit_guard.h"
+  },
+  {
+   "path": "native/loop_choice.inc",
+   "size": 2824,
+   "hub_etag": "gitsha1:9fd45876ba8a903f74c410cc0420ac4f07b5dec3",
+   "address": "sha256:bdf21876b89b5e14929dfdd90c8afeda04549853200acb2d86322197cdd68918",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/loop_choice.inc"
+  },
+  {
+   "path": "native/loop_core.inc",
+   "size": 10943,
+   "hub_etag": "gitsha1:3ed086edabe93277d06abbb3a05e56f391c68722",
+   "address": "sha256:2b35a14e6bf569bff5fae4e57571978bf48252aecce103740a96a2bef6ef60ed",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/loop_core.inc"
+  },
+  {
+   "path": "native/loop_pool.inc",
+   "size": 1670,
+   "hub_etag": "gitsha1:73c6e96b4946aba23724bce62ca0bbb572a30f52",
+   "address": "sha256:6517163a129521e86f0be981069b745ad3d254007c543571f434620a1f438356",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/loop_pool.inc"
+  },
+  {
+   "path": "native/loop_weights.py",
+   "size": 3775,
+   "hub_etag": "gitsha1:24aadd41c735da306bc14116c88e6b9b677060c3",
+   "address": "sha256:c71f02e9556d047741cb89af831b3b81b934afd91a766f12500687b335296ca7",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/loop_weights.py"
+  },
+  {
+   "path": "native/pack.py",
+   "size": 5660,
+   "hub_etag": "gitsha1:a87aca9b56905be983a0ad0e2e4a3da0c6d1e7b6",
+   "address": "sha256:849c50f950bfd8e90a37758a068f7180b9f5b112642e6d2ff2e50bb501b49510",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/pack.py"
+  },
+  {
+   "path": "native/sky.cpp",
+   "size": 22430,
+   "hub_etag": "gitsha1:a47056e41540aaeb03ede18795deef40c2b29f30",
+   "address": "sha256:263d5dd24cdbfe4d754326ceb49ce76290714cdbea64673a37990f05a61295ce",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/sky.cpp"
+  },
+  {
+   "path": "native/sky.h",
+   "size": 580,
+   "hub_etag": "gitsha1:bb159207896e7610eb8df8276fcdd0506bb71fb5",
+   "address": "sha256:26ec905f6c1fd659d4f138fcbce9b065831ae20b6ace76463b67c6c589ca7d29",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/native/sky.h"
+  },
+  {
+   "path": "no_target.py",
+   "size": 972,
+   "hub_etag": "gitsha1:1d933147c97e3211a9f05d16afea5b6623aa2f46",
+   "address": "sha256:9a73d3e333b74d94145dbb2a46e9b5d139018b24e3aaeb5bebcce904174d8ba9",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/no_target.py"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 42,
+   "hub_etag": "gitsha1:d35a496ebf181d594d21c7536d61c9c9569c1ece",
+   "address": "sha256:081fb72f37710cdc8623cc3a22880f67a1178ce5592a933389009f8f7fb68244",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/requirements.txt"
+  },
+  {
+   "path": "scripts/build.sh",
+   "size": 1324,
+   "hub_etag": "gitsha1:9082ab4625df31c1952205115fcafb38d0e7c45f",
+   "address": "sha256:43b9744e6328209232c3bfdaac10059c5ba7d71410f0a1b054b0d55fc21159f6",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/scripts/build.sh"
+  },
+  {
+   "path": "scripts/build_windows.cmd",
+   "size": 504,
+   "hub_etag": "gitsha1:ba964591de708f7843082270c20ed682b35b1824",
+   "address": "sha256:686035bb780de63287eca87838f0c2be44e6520d5b56a0a749d620f7b5b5cfce",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/scripts/build_windows.cmd"
+  },
+  {
+   "path": "scripts/check_snapshots.py",
+   "size": 1904,
+   "hub_etag": "gitsha1:ae68039c51835b6602071730d7706b669040e574",
+   "address": "sha256:b723cb022e9f11cb16ec29519db15a6660604b419d9879b23c7bbab2a24f09a8",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/scripts/check_snapshots.py"
+  },
+  {
+   "path": "skywiggle.py",
+   "size": 12034,
+   "hub_etag": "gitsha1:4b9d9bd2a2aee04fe0077d2c967f268ebf46941f",
+   "address": "sha256:38189d517fd0fb6eff72b3eb0cea2857567bfa04e2de8b469754914dde5125c5",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/skywiggle.py"
+  },
+  {
+   "path": "workflow.py",
+   "size": 4202,
+   "hub_etag": "gitsha1:9fa9493bdae212a44ca578816559335d01277550",
+   "address": "sha256:e3b27e26e020cf474c0de77e82b54ddbe55af7fc1e0cd71ace788bdc2c615ecb",
+   "url": "https://huggingface.co/Twu31/Skydive-Style-Looped-Transformer/resolve/b9ae8b262dd694cb1b4cf6523f6f458e8811a896/workflow.py"
+  }
+ ]
+}

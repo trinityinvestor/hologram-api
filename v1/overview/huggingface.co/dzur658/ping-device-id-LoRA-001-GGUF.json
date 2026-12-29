@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dzur658/ping-device-id-LoRA-001-GGUF",
+  "revision": "02083ff78266a734c5e45e248c3000f326c84d14",
+  "manifest": "blake3:18caead9f6bfd2ec99798c16b22749a07617d165817682678e128a244bbab3c8",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dzur658/ping-device-id-LoRA-001-GGUF",
+    "readme": "file:README.md@sha256:e67c1c02788a449d8dd5c46afbde8f88b2094711a4d7b56d70f94fb1eb3f23dd"
+  },
+  "summary": {
+    "value": "ping-device-id-LoRA-001-GGUF is a 10M Qwen 3 model for text generation by dzur658, released Feb 2026, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9961472,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen3-1.7B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-02-05",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-02-05",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 287,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

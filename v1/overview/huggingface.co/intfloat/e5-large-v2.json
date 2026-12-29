@@ -4,7 +4,7 @@
   "revision": "f169b11e22de13617baa190a028a32f3493550b6",
   "manifest": "blake3:d0140afb5dfbcb9d2927fb9db8546e89212138fc8338de0fb9b9f5dddd8d0481",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/intfloat/e5-large-v2",
     "readme": "file:README.md@sha256:478cc58fb7c5e4412a6c85f3fd0abb2898a1d7c2bc12db10d14892629e14d740",
@@ -87,7 +87,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 46737782,
+      "value": 47016676,
       "source": "api:downloadsAllTime"
     }
   },
@@ -7052,7 +7052,7 @@
     "children": {
       "value": {
         "Adapter": 2,
-        "Quantized": 12,
+        "Quantized": 13,
         "Fine tuned": 34
       },
       "source": "api:childrenModelCount"
@@ -7060,7 +7060,7 @@
     "children_raw": {
       "value": {
         "adapter": 2,
-        "quantized": 12,
+        "quantized": 13,
         "finetune": 34
       },
       "source": "api:childrenModelCount"
@@ -7113,9 +7113,9 @@
     "value": {
       "count": 100,
       "top": [
+        "multabench/leaderboard",
         "hakari-bench/leaderboard",
-        "camel-ai/Paper2Poster",
-        "agora-protocol/agora-demo"
+        "camel-ai/Paper2Poster"
       ]
     },
     "source": "api:spaces"

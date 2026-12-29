@@ -1,0 +1,146 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Blackfrost-Research/IceWall-8B",
+  "revision": "eb466d8c21d50750b85a9b9ca4b8cce603b3dd08",
+  "manifest": "blake3:f50a3b51f0010cb9f54f3bc53f2a4480f4572952cd69b88af2a6fa4ffd18810e",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Blackfrost-Research/IceWall-8B",
+    "readme": "file:README.md@sha256:7943cfd0a4db01a8742d90e32a1a1925b1a487cc28f85de2bed7e099b164fb89",
+    "config": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f"
+  },
+  "summary": {
+    "value": "A Cold Barrier of Defense — Open-Weights 8B 7-Pillar Security Decider (NemotronForDecision · 8.49B Dense Bidirectional Transformer · Native 128K Context) · Single-Pass Calibrated noul / choice / score Verdicts · Native \"options\" &amp; \"criteria\" Schema Parity · OCSF v1.3 + Envoy extauthz + Prometheus Ready",
+    "source": "file:README.md@sha256:7943cfd0a4db01a8742d90e32a1a1925b1a487cc28f85de2bed7e099b164fb89"
+  },
+  "glance": {
+    "task": {
+      "value": "Text classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8489553920,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Ministral3",
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#model_type"
+    },
+    "architecture_id": {
+      "value": "ministral3",
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "vllm",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 90,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 34,
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 131072,
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:b72d81397c22a82bc351d97e9f58d8a3101ee05a8615ee94574744b53945582f#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

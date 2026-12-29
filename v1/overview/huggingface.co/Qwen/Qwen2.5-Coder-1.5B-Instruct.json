@@ -4,7 +4,7 @@
   "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
   "manifest": "blake3:3d087e0ec9eec1d556233b405ffbc11823ea3af27a5a316727262d1abdba9d57",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-1.5B-Instruct",
     "readme": "file:README.md@sha256:a8504fd3e1247c90e4fe640d84df963237134bf29db02b0de7d502eed6c93c33",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 167,
+      "value": 168,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8442693,
+      "value": 8525589,
       "source": "api:downloadsAllTime"
     }
   },
@@ -137,19 +137,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 306,
+        "Adapter": 323,
         "Merged": 41,
-        "Quantized": 238,
-        "Fine tuned": 273
+        "Quantized": 244,
+        "Fine tuned": 282
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 306,
+        "adapter": 323,
         "merge": 41,
-        "quantized": 238,
-        "finetune": 273
+        "quantized": 244,
+        "finetune": 282
       },
       "source": "api:childrenModelCount"
     }
@@ -187,9 +187,9 @@
     "value": {
       "count": 100,
       "top": [
+        "Speedofmastery/orynxml-backend",
         "BoltzmannEntropy/QuantumLLMInstruct",
-        "sitammeur/Qwen-Coder-llamacpp",
-        "K00B404/HugChatWrap"
+        "sitammeur/Qwen-Coder-llamacpp"
       ]
     },
     "source": "api:spaces"

@@ -1,0 +1,80 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "florian862-art/Hy4.1-flash-STQ-Basalt",
+  "revision": "9f39825cb4d11b81d66e1eea88c8a200c7abbac1",
+  "manifest": "blake3:a7da95a37800619886c29c015fe5c49d7fb06703917dbf5aaf86928a2ae160d0",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/florian862-art/Hy4.1-flash-STQ-Basalt",
+    "readme": "file:README.md@sha256:6fd554e7bc9128849c149f4b68d69e0055ec1292e989fcd482c015f4a9ff1348"
+  },
+  "summary": {
+    "value": "From custom GPU quantization to hand-tuned PC decode kernels, these packs run on the native STQ-Trellis stack I engineered for Basalt:",
+    "source": "file:README.md@sha256:6fd554e7bc9128849c149f4b68d69e0055ec1292e989fcd482c015f4a9ff1348"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "de",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "tencent/Hy4.1-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 77973,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

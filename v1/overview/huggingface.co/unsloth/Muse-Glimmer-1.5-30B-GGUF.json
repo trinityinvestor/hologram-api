@@ -4,7 +4,7 @@
   "revision": "3fd47b689ebdc2e160b537717cae869a85e1811a",
   "manifest": "blake3:ac798196fe88d69731a08e550382cdbd4ead932fa89ef230e76eee04de3ab4ba",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/Muse-Glimmer-1.5-30B-GGUF",
     "readme": "file:README.md@sha256:8711a27248ab384647213867745d68f192c4397bbf1ff6fe9bef6283553d1fc5"
@@ -82,28 +82,30 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 535,
+      "value": 1164,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1540448,
+      "value": 4040423,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 3,
-        "drafter": 1,
-        "Fine tuned": 2
+        "Adapter": 1,
+        "Quantized": 9,
+        "drafter": 8,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3,
-        "drafter": 1,
-        "finetune": 2
+        "adapter": 1,
+        "quantized": 9,
+        "drafter": 8,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }
@@ -128,11 +130,11 @@
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 6,
       "top": [
         "VIDraft/AI-Model-Market",
         "apathy-exe/Muse-Glimmer-1-5-30B",
-        "rsteele65/Muse-Glimmer-1-5-30B"
+        "paulccg/which-gguf"
       ]
     },
     "source": "api:spaces"

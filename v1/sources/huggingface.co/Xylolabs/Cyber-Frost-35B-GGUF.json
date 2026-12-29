@@ -2,7 +2,7 @@
   "name": "Xylolabs/Cyber-Frost-35B-GGUF",
   "manifest": "blake3:bfa679f8c4e6d5c0f6ae490e0c058b41936254ce53dfda1378575c07b953ba7a",
   "revision": "421b07e4927590764fdf106a1616f17c9dc6e8df",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,13 +21,18 @@
       "page": "https://modelscope.cn/models/Xylolabs/Cyber-Frost-35B-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/Cyber-Frost-35B-GGUF/resolve/master/",
       "files": 19,
-      "identical": 16,
+      "identical": 11,
       "weights": 12,
-      "weights_identical": 12,
+      "weights_identical": 10,
       "missing": [
         ".gitattributes",
+        "BENCHMARKS.md",
         "MANIFEST",
-        "README.md"
+        "NOTICE",
+        "README.md",
+        "accuracy-by-size.csv",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

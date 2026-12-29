@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "T0MANnn/llm-jp-4.2-8b-thinking-imatrix-GGUF",
+  "revision": "030ddf0ae564dd96bec6e3805e0bee09c3ce88c5",
+  "manifest": "blake3:55a182dd8e51a93d1290dc42ba4202de50f50b2be2132192ac13295b35e9d555",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/T0MANnn/llm-jp-4.2-8b-thinking-imatrix-GGUF",
+    "readme": "file:README.md@sha256:68073f235c545fd09085157ee6d73fe0426c96a52207b39e050abde3576aef60"
+  },
+  "summary": {
+    "value": "A complete 2-bit to 8-bit imatrix GGUF quantization suite of llm-jp/llm-jp-4.2-8b-thinking, calibrated on a bilingual Japanese + English + Code corpus using llama.cpp (b13747) and benchmarked with the official llama-perplexity --kl-divergence KLD suite against BF16 and the official Q4KM release.",
+    "source": "file:README.md@sha256:68073f235c545fd09085157ee6d73fe0426c96a52207b39e050abde3576aef60"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8590200832,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Llama",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "llama",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 65536,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "llm-jp/llm-jp-4.2-8b-thinking"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

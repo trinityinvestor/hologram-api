@@ -4,7 +4,7 @@
   "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "manifest": "blake3:06e2cad9c4c3e3653203578f0926f3dfca80035fdafe52d556181cf32bcd3ba8",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/flan-t5-base",
     "readme": "file:README.md@sha256:b6fb54f6831f3677f537cdb83d6f822e8705d203c605a9ec4c8192bda5a89828",
@@ -75,7 +75,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 68174987,
+      "value": 68344578,
       "source": "api:downloadsAllTime"
     }
   },
@@ -108,19 +108,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 338,
+        "Adapter": 340,
         "Merged": 2,
         "Quantized": 24,
-        "Fine tuned": 957
+        "Fine tuned": 960
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 338,
+        "adapter": 340,
         "merge": 2,
         "quantized": 24,
-        "finetune": 957
+        "finetune": 960
       },
       "source": "api:childrenModelCount"
     }
@@ -173,9 +173,9 @@
     "value": {
       "count": 100,
       "top": [
-        "patgpt4/MusicGen",
-        "Prof-Reza/Audiocraft_Music-Audio_Generation",
-        "teamup-tech/text2midi"
+        "facebook/MusicGen",
+        "townbox/character-animation-for-agents",
+        "Surn/UnlimitedMusicGen"
       ]
     },
     "source": "api:spaces"

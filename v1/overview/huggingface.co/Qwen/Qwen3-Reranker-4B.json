@@ -4,7 +4,7 @@
   "revision": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
   "manifest": "blake3:998ad44ac76f5878f6a71bbc22688a7010ca91bdba3cf328dffe15029fb1e134",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-Reranker-4B",
     "readme": "file:README.md@sha256:b7cf82b30d5e38cd1a02ca7cfd60c26c0e3664cb31b2c4b661550a93c9281bee",
@@ -74,11 +74,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 194,
+      "value": 199,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 20317487,
+      "value": 20770854,
       "source": "api:downloadsAllTime"
     }
   },
@@ -121,7 +121,7 @@
       "value": {
         "Adapter": 6,
         "Quantized": 73,
-        "Fine tuned": 24
+        "Fine tuned": 23
       },
       "source": "api:childrenModelCount"
     },
@@ -129,7 +129,7 @@
       "value": {
         "adapter": 6,
         "quantized": 73,
-        "finetune": 24
+        "finetune": 23
       },
       "source": "api:childrenModelCount"
     }
@@ -160,9 +160,9 @@
     "value": {
       "count": 23,
       "top": [
-        "embedl/hfviewer",
         "hotchpotch/S1MB-leaderboard",
-        "hakari-bench/leaderboard"
+        "benchmarkheaven/JevBench",
+        "embedl/hfviewer"
       ]
     },
     "source": "api:spaces"

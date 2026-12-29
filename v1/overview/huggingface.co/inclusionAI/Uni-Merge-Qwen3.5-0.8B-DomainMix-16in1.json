@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
-  "revision": "39ec1d56a5377609abde0db15f8dc1ab7292fd6a",
-  "manifest": "blake3:91fcf14a820338178244902d8c8751e073d84c4a444aea16e7040577dcd43ff8",
+  "revision": "9f504fa5cc9ebee4883a7542cf5ad4bbbec02b22",
+  "manifest": "blake3:4220345cecc2154723fb15aa8fe519cf975833131a47b0d04170f85ef9633942",
   "addressed": true,
-  "generated": "2026-12-27",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
-    "readme": "file:README.md@sha256:cef9e7a9c690a292d87c1c9a7537e858ec570aeb547d35b4a87945ca377cde74",
+    "readme": "file:README.md@sha256:dad9dd7efdb954dd52cb3f869f1db7a8f60bc3f866e4403a0db300e381e64d89",
     "config": "file:config.json@sha256:b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204"
   },
   "summary": {
     "value": "🌐 Project Page · 🧰 GitHub Toolkit · 📄 Paper (arXiv:2612.38977) · PDF · 🤗 Collection · Base: Qwen3.5-0.8B · 9B · 4B · 2B · 0.8B · General-10in1 · ✉️ Contact",
-    "source": "file:README.md@sha256:cef9e7a9c690a292d87c1c9a7537e858ec570aeb547d35b4a87945ca377cde74"
+    "source": "file:README.md@sha256:dad9dd7efdb954dd52cb3f869f1db7a8f60bc3f866e4403a0db300e381e64d89"
   },
   "glance": {
     "task": {
@@ -102,15 +102,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-27",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 54,
+      "value": 138,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 439,
+      "value": 13894,
       "source": "api:downloadsAllTime"
     }
   },
@@ -183,5 +183,14 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

@@ -4,7 +4,7 @@
   "revision": "aabba3b4719fd57174013a62edaf77c0accb6708",
   "manifest": "blake3:180435fa1e23fd04192e33c5a1f84b7f62ba6a65aab4a5a6b3906dc6604176a8",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
     "readme": "file:README.md@sha256:443e29225397291a262a341ed4ed2de4cc83d854351da42564664a94f3a884fb"
@@ -81,21 +81,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 84,
+      "value": 352,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 129742,
+      "value": 701823,
       "source": "api:downloadsAllTime"
     }
   },
-  "spaces": {
-    "value": {
-      "count": 1,
-      "top": [
-        "mmd18/heresy-chat"
-      ]
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
     },
-    "source": "api:spaces"
+    "children_raw": {
+      "value": {
+        "quantized": 2,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
   }
 }

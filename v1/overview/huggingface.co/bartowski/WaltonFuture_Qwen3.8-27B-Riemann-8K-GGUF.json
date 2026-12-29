@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "bartowski/WaltonFuture_Qwen3.8-27B-Riemann-8K-GGUF",
+  "revision": "bcc022df18ead4ce396dc7078d7f831218c8824c",
+  "manifest": "blake3:b18e5af26c6daef7fa3807bd74870bb7249e76d069d28cc4dbebbd2738ddaaad",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/bartowski/WaltonFuture_Qwen3.8-27B-Riemann-8K-GGUF",
+    "readme": "file:README.md@sha256:d4934a5c5171f4a40b549b1b377be1be0bbba3a545a90244d738dddafb89e1ff"
+  },
+  "summary": {
+    "value": "Model details: - Parameter count: 27B (source checkpoint) - Input support: text, image (with mmproj file) - details - Speculative decoding: no - imatrix: yes - details",
+    "source": "file:README.md@sha256:d4934a5c5171f4a40b549b1b377be1be0bbba3a545a90244d738dddafb89e1ff"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26895998464,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "WaltonFuture/Qwen3.8-27B-Riemann-8K"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 3,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "WaltonFuture/Riemann-8K-SFT"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

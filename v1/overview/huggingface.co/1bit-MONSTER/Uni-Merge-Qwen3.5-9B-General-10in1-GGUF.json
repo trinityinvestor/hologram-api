@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "1bit-MONSTER/Uni-Merge-Qwen3.5-9B-General-10in1-GGUF",
-  "revision": "dd7ae075817f20344592173b6cecad83c0339620",
-  "manifest": "blake3:7c3cba656928476098aca247e77fd400b56c0f18562b659cbf4a3e1bbbac0993",
+  "revision": "3f21d0439282075667e48d0916b1bea9f1b3addb",
+  "manifest": "blake3:0ee772a7f2eaad4bbfa35af8cf019dd906e2a68286eb44f17f373008853d55f5",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/1bit-MONSTER/Uni-Merge-Qwen3.5-9B-General-10in1-GGUF",
-    "readme": "file:README.md@sha256:4dbb009b47554849655b7ee86c117611aa67559e6da4f20d974e91c3ace7a1d2"
+    "readme": "file:README.md@sha256:d60fb317978b4c0b58b6a1bc914f729bd13c09b79809d99ce46fef05606ed468"
   },
   "summary": {
     "value": "A 9B dense hybrid (gated delta-net linear attention + full attention) model built on Qwen/Qwen3.5-9B by merging ten open community checkpoints with CADS-Flow. These GGUF files are converted from the authors' BF16 safetensors at the pinned revision below and quantized by 1bit-MONSTER; no earlier conversion is re-used.",
-    "source": "file:README.md@sha256:4dbb009b47554849655b7ee86c117611aa67559e6da4f20d974e91c3ace7a1d2"
+    "source": "file:README.md@sha256:d60fb317978b4c0b58b6a1bc914f729bd13c09b79809d99ce46fef05606ed468"
   },
   "glance": {
     "task": {
@@ -77,7 +77,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
@@ -85,7 +85,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 914,
+      "value": 1396,
       "source": "api:downloadsAllTime"
     }
   },

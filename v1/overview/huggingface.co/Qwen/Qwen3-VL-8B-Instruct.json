@@ -4,7 +4,7 @@
   "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
   "manifest": "blake3:90239f5b3a5140b786b6335b29b4884b5bcd51fb72feb3b949ad4a49733b3560",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-VL-8B-Instruct",
     "readme": "file:README.md@sha256:6d5d06e0c3f069097002445d30dce9ee107db3afaf15563f09e6df49b8dcb4d7",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1257,
+      "value": 1270,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 84439576,
+      "value": 84747874,
       "source": "api:downloadsAllTime"
     }
   },
@@ -312,6 +312,14 @@
         "source": "https://huggingface.co/datasets/Delores-Lin/MDPBench"
       },
       {
+        "dataset": "couto/petrobras-bench",
+        "task": "petrobras-2022-02-20",
+        "value": 65.21,
+        "date": "2026-12-21",
+        "verified": false,
+        "source": "https://github.com/matheusccouto/petrobras-bench"
+      },
+      {
         "dataset": "deep1024/dimbench-rfq",
         "task": "test",
         "value": 81.9,
@@ -443,21 +451,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 281,
+        "Adapter": 286,
         "Merged": 4,
-        "Quantized": 135,
+        "Quantized": 138,
         "drafter": 1,
-        "Fine tuned": 821
+        "Fine tuned": 844
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 281,
+        "adapter": 286,
         "merge": 4,
-        "quantized": 135,
+        "quantized": 138,
         "drafter": 1,
-        "finetune": 821
+        "finetune": 844
       },
       "source": "api:childrenModelCount"
     }
@@ -519,9 +527,9 @@
     "value": {
       "count": 100,
       "top": [
-        "VIDraft/AI-Model-Market",
         "RioShiina/ImageGen",
-        "LPX55/Qwen-Image-Edit-2511-Turbo-Lightning"
+        "VIDraft/AI-Model-Market",
+        "fastgpu/vram-and-gpu-cost-calculator"
       ]
     },
     "source": "api:spaces"

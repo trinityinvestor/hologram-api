@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "1bit-MONSTER/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF",
-  "revision": "08cecf3dcc8ec638c22282c8be6f63aa4496e6bc",
-  "manifest": "blake3:ddc78b300c1e14d87c58446a770b9e208ffa3000f4146cbc16f988259f1293a1",
+  "revision": "c46f2d527e173cf06ac89554ebb61c052cc7dce1",
+  "manifest": "blake3:33752f0a530dc3014effc6ca94c7013041dc4286a1888fe229d53c0aec7477e4",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/1bit-MONSTER/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-GGUF",
-    "readme": "file:README.md@sha256:9684729c44c1a3a2e5e535011c7dcb5eaaf9c354f779f6aea4b901ab7bed9ebc"
+    "readme": "file:README.md@sha256:f1aaadef82128c304a6dfcb53aa3442156200600ce1a5b64d14145b781a7b219"
   },
   "summary": {
     "value": "A 0.8B dense hybrid (gated delta-net linear attention + full attention) model built on Qwen/Qwen3.5-0.8B by merging sixteen Apache-2.0 open community checkpoints (10 General + 6 Vertical across LLM and MLLM) with ModuleFit (hierarchical FP64 activation fitting).",
-    "source": "file:README.md@sha256:9684729c44c1a3a2e5e535011c7dcb5eaaf9c354f779f6aea4b901ab7bed9ebc"
+    "source": "file:README.md@sha256:f1aaadef82128c304a6dfcb53aa3442156200600ce1a5b64d14145b781a7b219"
   },
   "glance": {
     "task": {
@@ -77,7 +77,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
@@ -85,8 +85,22 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 1214,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {

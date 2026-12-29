@@ -1,20 +1,37 @@
 {
   "format": "hologram.overview/v1",
   "name": "Trecto/Qwen4-35B-A3B-Fable-5-Coding-Distilled-BCQ-M",
-  "revision": "5495fae158f0ee84c8d162dcdea26932b31eef0e",
-  "manifest": "blake3:e540876b66e35c96d53c17b5a103ef146357027843a679925505950387eb6bf5",
+  "revision": "6dfe739aaa4f43d1cc932317ed8dbe6ec705fcaa",
+  "manifest": "blake3:9c44fbc0249d198c3615a9eeb16f81fe42017d9fcfb0b2fdb50424107b640795",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Trecto/Qwen4-35B-A3B-Fable-5-Coding-Distilled-BCQ-M",
-    "readme": "file:README.md@sha256:271b38eaf960b31902ccb657edcadc0de195d41ec544cb2ec0ba215815cb9f9e",
+    "readme": "file:README.md@sha256:2dd21a045c469531877152e15f099ad3d1a95e0368d79cd4b603891c0e033190",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
     "value": "A BCQ-M quantization (built from BF16, not GGUF) of banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF, a coding-distilled fine-tune of Qwen4-35B-A3B. All credit for the base model goes to its author.",
-    "source": "file:README.md@sha256:271b38eaf960b31902ccb657edcadc0de195d41ec544cb2ec0ba215815cb9f9e"
+    "source": "file:README.md@sha256:2dd21a045c469531877152e15f099ad3d1a95e0368d79cd4b603891c0e033190"
   },
   "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "parameters": {
       "value": 20480458752,
       "source": "api:gguf.total"
@@ -80,7 +97,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
@@ -88,7 +105,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 341,
+      "value": 796,
       "source": "api:downloadsAllTime"
     }
   },

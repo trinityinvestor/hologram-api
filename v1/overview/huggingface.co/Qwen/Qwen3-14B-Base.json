@@ -4,7 +4,7 @@
   "revision": "0b0bd3732e2c374d483664439ea334928b65f304",
   "manifest": "blake3:02a3c75a8df3c05d3a84c0633fbebe5e40051c9998384982c22cce11522e96fb",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-14B-Base",
     "readme": "file:README.md@sha256:dd321759a5304d5c2a253310585f3bfe1e011e9bb24202562d2cc306dde991ca",
@@ -77,11 +77,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 64,
+      "value": 65,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2594336,
+      "value": 2604780,
       "source": "api:downloadsAllTime"
     }
   },
@@ -122,19 +122,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 45,
+        "Adapter": 49,
         "Merged": 4,
-        "Quantized": 29,
-        "Fine tuned": 118
+        "Quantized": 31,
+        "Fine tuned": 120
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 45,
+        "adapter": 49,
         "merge": 4,
-        "quantized": 29,
-        "finetune": 118
+        "quantized": 31,
+        "finetune": 120
       },
       "source": "api:childrenModelCount"
     }
@@ -163,7 +163,7 @@
   },
   "spaces": {
     "value": {
-      "count": 9,
+      "count": 10,
       "top": [
         "dqy08/InfoLens1",
         "Girlz/TokenTrace",

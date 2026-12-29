@@ -4,7 +4,7 @@
   "revision": "36f171c15db66576b4b40a4011eb77fe9ac770c2",
   "manifest": "blake3:bc8ecdb38059759b4bf3d5e660acbdda0f79d2ab3bffa4e40c08472115a29688",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5",
     "readme": "file:README.md@sha256:5beeeeabe5ce0b077b647b2aded823688db437f4c80248a9fa031014d5f31f5c",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1395,
+      "value": 1393,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6877731,
+      "value": 6908095,
       "source": "api:downloadsAllTime"
     }
   },
@@ -238,7 +238,7 @@
       "value": {
         "Adapter": 1,
         "Merged": 2,
-        "Quantized": 65,
+        "Quantized": 64,
         "drafter": 2,
         "Fine tuned": 26
       },
@@ -248,7 +248,7 @@
       "value": {
         "adapter": 1,
         "merge": 2,
-        "quantized": 65,
+        "quantized": 64,
         "drafter": 2,
         "finetune": 26
       },
@@ -280,8 +280,8 @@
       "count": 100,
       "top": [
         "pliny-the-prompter/obliteratus",
-        "fastgpu/vram-and-gpu-cost-calculator",
-        "quaedra/best-local-llm-for-your-gpu"
+        "akhaliq/anycoder",
+        "fastgpu/vram-and-gpu-cost-calculator"
       ]
     },
     "source": "api:spaces"

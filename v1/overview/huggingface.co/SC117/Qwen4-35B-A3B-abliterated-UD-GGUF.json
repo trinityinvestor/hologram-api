@@ -1,13 +1,13 @@
 {
   "format": "hologram.overview/v1",
   "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-  "revision": "f0341d188c5a9b7b1189705216afc071a94646c7",
-  "manifest": "blake3:5343e5c1b88521d348afae6bad524b5e22edfbf80023e7ec48ef348ed0c510f0",
+  "revision": "bcecd41730a26cb047d276ed1597d60eeeff0214",
+  "manifest": "blake3:3e39159619da27499045ec60d1e5cb7959db2c31efac83edf83d2df6d309f397",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-    "readme": "file:README.md@sha256:0c5786fe74ed70422a799ec558f2ef0f7f97088db9df6e92546c57782cfaf367"
+    "readme": "file:README.md@sha256:779f7fdd74aa342f683c0cc645b1b6e4bc3c4c87b9635ecf7fe14d20c7499d06"
   },
   "summary": {
     "value": "Qwen4-35B-A3B-abliterated-UD-GGUF is a 34.5M Qwen4exp model for vision language by SC117, released Dec 2026, under Apache 2.0.",
@@ -81,15 +81,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1838,
+      "value": 2167,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 10471830,
+      "value": 12236714,
       "source": "api:downloadsAllTime"
     }
   },
@@ -98,8 +98,8 @@
       "value": {
         "Adapter": 3,
         "Merged": 3,
-        "Quantized": 11,
-        "Fine tuned": 4
+        "Quantized": 13,
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
@@ -107,18 +107,17 @@
       "value": {
         "adapter": 3,
         "merge": 3,
-        "quantized": 11,
-        "finetune": 4
+        "quantized": 13,
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 1,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "rOOTLAB12/qwen-cpu-abliterated"
+        "VIDraft/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

@@ -4,7 +4,7 @@
   "revision": "04cc4abb7c5069926f75c9bfde9ef43d49423021",
   "manifest": "blake3:aa8c8b30eba3a26c9440e3b041f6b54578ea3966708e803e442372c44951280f",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Tongyi-MAI/Z-Image",
     "readme": "file:README.md@sha256:c81937fd3861492e5f343efd68eff5d1ed412f46ed8ac676a33044970d901ab7"
@@ -70,18 +70,18 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1300,
+      "value": 1299,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 514368,
+      "value": 523211,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 171,
+        "Adapter": 174,
         "Merged": 4,
         "Quantized": 32,
         "Fine tuned": 74
@@ -90,7 +90,7 @@
     },
     "children_raw": {
       "value": {
-        "adapter": 171,
+        "adapter": 174,
         "merge": 4,
         "quantized": 32,
         "finetune": 74
@@ -101,11 +101,6 @@
   "run": {
     "providers": {
       "value": [
-        {
-          "provider": "fal-ai",
-          "status": "live",
-          "task": "text-to-image"
-        },
         {
           "provider": "wavespeed",
           "status": "live",
@@ -131,9 +126,9 @@
     "value": {
       "count": 100,
       "top": [
-        "fastgpu/vram-and-gpu-cost-calculator",
-        "mcp-tools/Z-Image-Turbo",
-        "Tongyi-MAI/Z-Image-Turbo"
+        "Tongyi-MAI/Z-Image-Turbo",
+        "RioShiina/ImageGen",
+        "fastgpu/vram-and-gpu-cost-calculator"
       ]
     },
     "source": "api:spaces"

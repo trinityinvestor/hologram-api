@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "unsloth/Qwen4-35B-A3B-GGUF",
-  "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
-  "manifest": "blake3:15137d6cabd76df0d2c7c75e7a3b11e29b7898151da97780780c7de6eb9fd459",
+  "revision": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+  "manifest": "blake3:dfcfbb2f61a9921fba4c486481d1957007b28488c286ee40e013eded810856ba",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-GGUF",
-    "readme": "file:README.md@sha256:5ef6b5573cbb545ac90f877ba31b7057e0f46b97324ee1c2352c3d7147578699"
+    "readme": "file:README.md@sha256:df96c95e3e5dbe1bf4ae648892e728a1b91bc944da1cc6b6eae6dfeb80d7e46d"
   },
   "summary": {
     "value": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.",
-    "source": "file:README.md@sha256:5ef6b5573cbb545ac90f877ba31b7057e0f46b97324ee1c2352c3d7147578699"
+    "source": "file:README.md@sha256:df96c95e3e5dbe1bf4ae648892e728a1b91bc944da1cc6b6eae6dfeb80d7e46d"
   },
   "glance": {
     "task": {
@@ -74,45 +74,59 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-09",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 4793,
+      "value": 5132,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 43338531,
+      "value": 47589146,
       "source": "api:downloadsAllTime"
     }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "Idavidrein/gpqa",
+        "task": "diamond",
+        "value": 84.85,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/evaleval/EEE_datastore/discussions/306",
+        "notes": "UD-Q4_K_XL file, Gufo 0.44.0 with the DFlash2 drafter on a Ryzen AI Max+ 395. All 198 questions, one attempt, 95% interval 79.2-89.2. Thinking level high, 65,536-token limit; 4 answers cut off there count as wrong."
+      }
+    ],
+    "source": "api:evalResults"
   },
   "family": {
     "children": {
       "value": {
         "Adapter": 10,
-        "Merged": 3,
-        "Quantized": 74,
-        "Fine tuned": 27
+        "Merged": 4,
+        "Quantized": 86,
+        "Fine tuned": 31
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 10,
-        "merge": 3,
-        "quantized": 74,
-        "finetune": 27
+        "merge": 4,
+        "quantized": 86,
+        "finetune": 31
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 38,
+      "count": 42,
       "top": [
         "OpenEvals/local-llm-leaderboard",
-        "VIDraft/AI-Model-Market",
-        "webml-community/Qwen4-WebGPU"
+        "webml-community/Qwen4-WebGPU",
+        "VIDraft/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

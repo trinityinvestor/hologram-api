@@ -1,0 +1,104 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "aspaslabs/pascal-mini-base",
+  "revision": "b2bafc64569b34672c0c4ae39ec51619dd5d5f98",
+  "manifest": "blake3:0612f16c839020d67df985e3bf25c2748534f1e2d2ca0fae217b44bd1cc5bf73",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/aspaslabs/pascal-mini-base",
+    "readme": "file:README.md@sha256:32495799ece8a7a7fb69e9312c9c1c4677c510722d8e285b999eea31118be83a",
+    "config": "file:config.json@sha256:8d069ea896a000405afc03ee5c0f0084205a828f011dc0c7233b487833064e57"
+  },
+  "summary": {
+    "value": "Pascal Mini Base is a recurrent mixture-of-experts language model pretrained from scratch in Brazil. We trained it on 15 billion tokens, giving Brazilian Portuguese and English equal shares of the training budget.",
+    "source": "file:README.md@sha256:32495799ece8a7a7fb69e9312c9c1c4677c510722d8e285b999eea31118be83a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1098312198,
+      "source": "api:safetensors.total"
+    },
+    "context": {
+      "value": 32768,
+      "source": "file:config.json@sha256:8d069ea896a000405afc03ee5c0f0084205a828f011dc0c7233b487833064e57#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "languages": {
+      "value": [
+        "pt",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 52,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "hidden": {
+      "value": 1536,
+      "source": "file:config.json@sha256:8d069ea896a000405afc03ee5c0f0084205a828f011dc0c7233b487833064e57#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:8d069ea896a000405afc03ee5c0f0084205a828f011dc0c7233b487833064e57#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:8d069ea896a000405afc03ee5c0f0084205a828f011dc0c7233b487833064e57#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 49152,
+      "source": "file:config.json@sha256:8d069ea896a000405afc03ee5c0f0084205a828f011dc0c7233b487833064e57#vocab_size"
+    },
+    "context": {
+      "value": 32768,
+      "source": "file:config.json@sha256:8d069ea896a000405afc03ee5c0f0084205a828f011dc0c7233b487833064e57#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 500000.0,
+      "source": "file:config.json@sha256:8d069ea896a000405afc03ee5c0f0084205a828f011dc0c7233b487833064e57#rope_theta"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:8d069ea896a000405afc03ee5c0f0084205a828f011dc0c7233b487833064e57#tie_word_embeddings"
+    }
+  }
+}

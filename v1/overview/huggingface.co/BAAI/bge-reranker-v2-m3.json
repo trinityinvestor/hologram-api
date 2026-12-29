@@ -4,7 +4,7 @@
   "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
   "manifest": "blake3:385a92ca3fc9a7b95856a25a92d9bb4877d21a27c7b4da9d04810a91cda70148",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3",
     "readme": "file:README.md@sha256:c887aa6dd2598f908bf0582ca7068cc816585c7a1b6a07df305b631ede0cb174",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1266,
+      "value": 1287,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 185922778,
+      "value": 189243180,
       "source": "api:downloadsAllTime"
     }
   },
@@ -118,8 +118,8 @@
       "value": {
         "Adapter": 8,
         "Merged": 4,
-        "Quantized": 80,
-        "Fine tuned": 162
+        "Quantized": 83,
+        "Fine tuned": 160
       },
       "source": "api:childrenModelCount"
     },
@@ -127,8 +127,8 @@
       "value": {
         "adapter": 8,
         "merge": 4,
-        "quantized": 80,
-        "finetune": 162
+        "quantized": 83,
+        "finetune": 160
       },
       "source": "api:childrenModelCount"
     }
@@ -177,8 +177,8 @@
       "count": 100,
       "top": [
         "mteb/leaderboard",
-        "embedl/hfviewer",
-        "Mavigal/rag1-earnings-calls"
+        "benchmarkheaven/JevBench",
+        "embedl/hfviewer"
       ]
     },
     "source": "api:spaces"

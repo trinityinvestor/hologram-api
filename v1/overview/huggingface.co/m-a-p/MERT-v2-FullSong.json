@@ -4,7 +4,7 @@
   "revision": "ef3b0e441d17b9f6ecd3b031d8d6d2d8f25fc683",
   "manifest": "blake3:b31f44dfb95f2254162484913d7b9178fe23b057d5de34303a78c8b81e73d765",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/m-a-p/MERT-v2-FullSong",
     "readme": "file:README.md@sha256:5ebef050996b86f585898646effc0f9c8c5aaa610cd5f9a0a170b683adc8ad6f",
@@ -73,11 +73,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 109,
+      "value": 114,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 62438,
+      "value": 74322,
       "source": "api:downloadsAllTime"
     }
   },
@@ -99,7 +99,7 @@
     "children": {
       "value": {
         "Adapter": 9,
-        "Quantized": 1,
+        "Quantized": 2,
         "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
@@ -107,7 +107,7 @@
     "children_raw": {
       "value": {
         "adapter": 9,
-        "quantized": 1,
+        "quantized": 2,
         "finetune": 5
       },
       "source": "api:childrenModelCount"
@@ -133,11 +133,11 @@
   },
   "spaces": {
     "value": {
-      "count": 15,
+      "count": 19,
       "top": [
         "ACE-Music/ACE-Music-V1-Flash",
-        "akhaliq/flash-demo",
-        "townbox/ace-music-flash-lab"
+        "directedbykobyperez/YuE2-Create",
+        "Aichatbot12321/ACE-Music-V1-Flash"
       ]
     },
     "source": "api:spaces"

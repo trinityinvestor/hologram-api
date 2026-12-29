@@ -1,0 +1,95 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "sweetand/qwen4-35b-a3b-1c",
+  "revision": "60163ce8b768f3010c37ec5e46849df85ae553ec",
+  "addressed": false,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/sweetand/qwen4-35b-a3b-1c",
+    "readme": "file:README.md@sha256:247598af9043e146477354461523a5110ea3ee524cf0291d830fe89a1fc592a1"
+  },
+  "summary": {
+    "value": "CPT-адаптация Qwen&#x2F;Qwen4-35B-A3B-FP8 для разработки на платформе 1C:Enterprise: код на BSL, структура выгрузок BSL+XML, схемы XML и типовые практики конфигураций. Модель ориентирована на ассистента разработчика 1С: навигация по метаданным&#x2F;XML-выгрузке, пояснение и правка BSL, следование внутренним…",
+    "source": "file:README.md@sha256:247598af9043e146477354461523a5110ea3ee524cf0291d830fe89a1fc592a1"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 20480458752,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ru",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Qwen/Qwen4-35B-A3B-FP8"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 11,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 10587,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

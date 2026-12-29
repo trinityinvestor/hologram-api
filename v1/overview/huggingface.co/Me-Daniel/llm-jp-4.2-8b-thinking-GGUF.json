@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Me-Daniel/llm-jp-4.2-8b-thinking-GGUF",
+  "revision": "ee3bc9b92f952f529d6c180db98779239e9a40dc",
+  "manifest": "blake3:bac24626ad67c4995852441652578bf14c9074d7285bef33f52e00d2e95579cd",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Me-Daniel/llm-jp-4.2-8b-thinking-GGUF",
+    "readme": "file:README.md@sha256:df5a223cbd3e039b13489cad3e173df3b07f908cf34a216449ce980466fdc618"
+  },
+  "summary": {
+    "value": "Two sizes with less drift from the original: 5.5 GB with 48% less than the official Q4KM, 4.4 GB with 52% less than a Q3KM of the same size. Drift is how far a file's word choices move away from the original model's.",
+    "source": "file:README.md@sha256:df5a223cbd3e039b13489cad3e173df3b07f908cf34a216449ce980466fdc618"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8590200832,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Llama",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "llama",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 65536,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ja",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "llm-jp/llm-jp-4.2-8b-thinking"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -4,14 +4,13 @@
   "revision": "e3c951336dbf3424c95d4a9d56774716bfd6cdd9",
   "manifest": "blake3:1ae6808aa3399081fcd9667be0b0b826a0c06f32515bbe9fb7136fe72cf2e04d",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
-    "api": "https://huggingface.co/api/models/SC117/Spark-X2.5-4B-abliterated-FIT-GGUF",
-    "readme": "file:README.md@sha256:74c81504536468ee156d5a5813886f00b7f776ef2eacedb50ac6c1e911b5fd0c"
+    "api": "https://huggingface.co/api/models/SC117/Spark-X2.5-4B-abliterated-FIT-GGUF"
   },
   "summary": {
-    "value": "./llama-cli \\ -m Spark-X2.5-4B-abliterated-FIT-QUALITY-3.15GiB-Q6K.gguf \\ -ngl 99 -c 8192 -p \"Hello\" -n 256The chat template is embedded in every file. Once Spark25 support merges, any llama.cpp-based runner (llama-cli, llama-server, LM Studio, KoboldCpp, Jan, …) loads these files directly.",
-    "source": "file:README.md@sha256:74c81504536468ee156d5a5813886f00b7f776ef2eacedb50ac6c1e911b5fd0c"
+    "value": "Spark-X2.5-4B-abliterated-FIT-GGUF is a 4.1B Spark2 5 model for text generation by SC117, released Sep 2026, under Apache 2.0.",
+    "source": "derived:template"
   },
   "glance": {
     "task": {
@@ -84,7 +83,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-14",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
@@ -92,7 +91,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 47728,
+      "value": 47885,
       "source": "api:downloadsAllTime"
     }
   },

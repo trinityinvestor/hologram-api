@@ -1,0 +1,519 @@
+{
+ "name": "Fuwia/kestane-74m",
+ "substrate": "huggingface.co",
+ "revision": "cc2022e62f50bba5f3efec9f258d515810192f0a",
+ "manifest": "blake3:81e7815ed968c19538677aec286a9b256f104a085a5049f4c74c5452b916dc49",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1962,
+   "hub_etag": "gitsha1:4c7e2894713135b404c3abadf4d414f9c7f3878e",
+   "address": "sha256:e06f1b5537574565a178e491ae88416028dee092153f05f8ca735e774fef8f41",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:57bc88a15a0ee8266c259b2667e64608d3f7e292",
+   "address": "sha256:c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 16614,
+   "hub_etag": "gitsha1:1cdbacb3976c48d0b6c04afa27da52982745ea2e",
+   "address": "sha256:5c6dc451bdd590e1e5b89e8865e32563c5df18748932c2a77e533ad8decaa62f",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/README.md"
+  },
+  {
+   "path": "TOKENIZER-LICENSE",
+   "size": 1105,
+   "hub_etag": "gitsha1:700edcc5f42c4816520bc554926ad7e0d9e613d7",
+   "address": "sha256:c49419617a6070bcb197cfe272f7007fdec3e790dbb529cb995473bd69c0bd51",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/TOKENIZER-LICENSE"
+  },
+  {
+   "path": "TOKENIZER-UPSTREAM-NOTICE.md",
+   "size": 1809,
+   "hub_etag": "gitsha1:56ff7dcadd87eb0bec57dbba00f005b6622c2809",
+   "address": "sha256:a3386cc7125ec75ed34d4f0a340c47782982095e251d322e01d8ecab22d87ba4",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/TOKENIZER-UPSTREAM-NOTICE.md"
+  },
+  {
+   "path": "assets/belebele-tr.png",
+   "size": 49489,
+   "hub_etag": "gitsha1:0460d9057a53bfc792405ff9de3527b738d48b41",
+   "address": "sha256:18bfbf98bbdbb375d62e4a8a46cbb57825dd38666fa5d0d823540eda1dedccec",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/assets/belebele-tr.png"
+  },
+  {
+   "path": "assets/diyalog-100.png",
+   "size": 110659,
+   "address": "sha256:d54f9bbb75b5eafdb28c9d8d4784d565843096c0c58d063066cf5a8825bd75c1",
+   "weights": true,
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/assets/diyalog-100.png"
+  },
+  {
+   "path": "assets/evaluation-v4-v5.png",
+   "size": 68376,
+   "hub_etag": "gitsha1:51151fed8a26eb681a270ffb22a86b34e80add74",
+   "address": "sha256:e37ddc339d0dbc7579ca7cbaead84588b4bc8aea34e336d49ffdf907200b6eac",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/assets/evaluation-v4-v5.png"
+  },
+  {
+   "path": "assets/kestane-banner.png",
+   "size": 35275,
+   "hub_etag": "gitsha1:86eef9e0d5b600cc0f1365edacd0a784696fc50c",
+   "address": "sha256:5aa7bb5b1955b4ccb8543423d8120e64d49dd518d6f00174e12cb36c1a1baedc",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/assets/kestane-banner.png"
+  },
+  {
+   "path": "assets/kestane-nanochat-tr.png",
+   "size": 283071,
+   "address": "sha256:a9717bc78be7576f35c7d53cb9031365670e079b243859023760f7448f30760b",
+   "weights": true,
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/assets/kestane-nanochat-tr.png"
+  },
+  {
+   "path": "assets/kestane-v5.png",
+   "size": 736362,
+   "address": "sha256:631e4365ebedf65dada9a29c377f8232ccf382f0fc6fcc3c07ce845bd656d958",
+   "weights": true,
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/assets/kestane-v5.png"
+  },
+  {
+   "path": "assets/tokenizer-21.png",
+   "size": 129465,
+   "address": "sha256:dc5b37eb6c66297b369f1c52549efb59df9bdb3352e3ce1e25712defea532b1f",
+   "weights": true,
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/assets/tokenizer-21.png"
+  },
+  {
+   "path": "assets/tokenizer-training.png",
+   "size": 67720,
+   "hub_etag": "gitsha1:bce200251ff6e9faa4ae97f6ef81dba2cd8c1b32",
+   "address": "sha256:9bde0014ab8a9faa3f4896f5a9b6f54bb15ff3ed056c04c748274b3a84035304",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/assets/tokenizer-training.png"
+  },
+  {
+   "path": "assets/turkce-token.png",
+   "size": 85100,
+   "hub_etag": "gitsha1:d6dfd7b633cb49c604610a7cd5955a715e0b9641",
+   "address": "sha256:5aadee6d7610e100e5d87eef3aa9cb92b7e91c4ad6aaa618f43675a7fa1940df",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/assets/turkce-token.png"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 533,
+   "hub_etag": "gitsha1:46a32c3a28060e78cb497a9d90766ebd4d266595",
+   "address": "sha256:58feb6102cd51ef792e0301a04e180bf970c815b727332d93e502c9caa25757e",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 949,
+   "hub_etag": "gitsha1:f15aa0bbcc258196ee102d434f5469741de81964",
+   "address": "sha256:4a2e91d349f6037e4c5a423405fe18997b88e821b396167db244a26955290314",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/config.json"
+  },
+  {
+   "path": "config.py",
+   "size": 3449,
+   "hub_etag": "gitsha1:61e8eee0be81ac1ee3056920f8fa93d546a7d306",
+   "address": "sha256:4140c4cb7cd6c94b52fe6228b692c9d3825d163dc5720d4641d9d51ef6542982",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/config.py"
+  },
+  {
+   "path": "evaluation/README.md",
+   "size": 4700,
+   "hub_etag": "gitsha1:a38f1c5179473f54d9d8abe0efd42fc4bfe28ab9",
+   "address": "sha256:9a7321a914bc3265facd312c0ae0c29221356aa0216b619f7f7c83d22967293d",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/README.md"
+  },
+  {
+   "path": "evaluation/belebele/README.md",
+   "size": 4821,
+   "hub_etag": "gitsha1:ccc5fe9d3b1c46bcfc1d8853b18770b58e0215d7",
+   "address": "sha256:32d572ad8cd7788af6e55450984973adfe41e16a4c9165c1d2ea53c05ed2618c",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/belebele/README.md"
+  },
+  {
+   "path": "evaluation/belebele/base-eng.csv",
+   "size": 17591,
+   "hub_etag": "gitsha1:03d01b9ef6fb3ddf6e3c69ecaea56bd86630cc52",
+   "address": "sha256:c9e8c33ea0f2d46816910494aef4b429ba7ad9a687f2e759ca3be6217a2ee82e",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/belebele/base-eng.csv"
+  },
+  {
+   "path": "evaluation/belebele/base-tur.csv",
+   "size": 59690,
+   "hub_etag": "gitsha1:164a9ff988d0a2400b1ecc3bc723693256680207",
+   "address": "sha256:09e24d8b8534fd0fc033f69c6070cb730b4895e4645d09816ea4dd8062b99c3e",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/belebele/base-tur.csv"
+  },
+  {
+   "path": "evaluation/belebele/run.py",
+   "size": 5203,
+   "hub_etag": "gitsha1:1eea256da5d6fdba895479294c5379a62bd99788",
+   "address": "sha256:ab583f056e1b519d2737d845a2217f1c3f6a6d35a8531d2afedb683c9604ddb0",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/belebele/run.py"
+  },
+  {
+   "path": "evaluation/belebele/summarize.py",
+   "size": 3361,
+   "hub_etag": "gitsha1:b85e16360cecbcf67e1731f9a6b027aa8542b3fd",
+   "address": "sha256:83742bf28906eb62bc0bbc19bf50c910ca99f903722369dfe99be8c6c18daef4",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/belebele/summarize.py"
+  },
+  {
+   "path": "evaluation/belebele/summary.json",
+   "size": 1461,
+   "hub_etag": "gitsha1:fca99a947bc5d3120671e167f3b11a519fcfe3d5",
+   "address": "sha256:eb53af54d4aabc2df38c7be608907b9007635e84e7ce34ed4e971d085c892e77",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/belebele/summary.json"
+  },
+  {
+   "path": "evaluation/belebele/v5-eng.csv",
+   "size": 17598,
+   "hub_etag": "gitsha1:bbcf8a3f70144718cd0a25279641398717bfaf1b",
+   "address": "sha256:ebfc128c77d7af5275a9d1dfe900ad6667cf78b2d9b37a96f259a8be8df5c2fe",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/belebele/v5-eng.csv"
+  },
+  {
+   "path": "evaluation/belebele/v5-tur.csv",
+   "size": 59430,
+   "hub_etag": "gitsha1:ab08207dbd856797241f9d88e5ffcdfa85061596",
+   "address": "sha256:ae6cf88c647a4aa9b14e8033d4feac0e0b96d1aeea52670ae925829ccaa25c73",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/belebele/v5-tur.csv"
+  },
+  {
+   "path": "evaluation/blind_key.json",
+   "size": 6902,
+   "hub_etag": "gitsha1:ef1accb0dbdff18dcf0eb35fd15e6037d705722c",
+   "address": "sha256:bd23454f8f25bff8b8f85e49599978169ca8cd942ff07918c2713dc48c1fb980",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/blind_key.json"
+  },
+  {
+   "path": "evaluation/blind_pairs.jsonl",
+   "size": 35989,
+   "hub_etag": "gitsha1:894cb9b90f77aea6f057922e48a9d98a8225fa6d",
+   "address": "sha256:b6c42129e0cbaef11fa30759bea19ed519ce13de309838e9ba821f92399cffaa",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/blind_pairs.jsonl"
+  },
+  {
+   "path": "evaluation/blind_scores.json",
+   "size": 21230,
+   "hub_etag": "gitsha1:eb1d58af961ec37f03e30ca4c15a9dae57c0606c",
+   "address": "sha256:22fc626013fc9c2b3ccf07e3412664cfc2026a5225f2e77ec7097356fa00e1f7",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/blind_scores.json"
+  },
+  {
+   "path": "evaluation/chat/README.md",
+   "size": 5141,
+   "hub_etag": "gitsha1:b1fea3ea20adaee46ff87f36742b925a3f94241e",
+   "address": "sha256:adefdecfa65ce47d3339ca97f97e006b24df110b8feef8a3a13a9808cf72baf7",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/chat/README.md"
+  },
+  {
+   "path": "evaluation/chat/review.jsonl",
+   "size": 41433,
+   "hub_etag": "gitsha1:328e245b8671b4bb31756774a1f8a3e8a6a6079f",
+   "address": "sha256:ac20d4b0b0ce46812d6ad4ae62aae72df40ae10cb41f5a4f5245d14d232ae53a",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/chat/review.jsonl"
+  },
+  {
+   "path": "evaluation/chat/run.py",
+   "size": 4017,
+   "hub_etag": "gitsha1:193e8662cb0531ea02b19cdcd090e755c883a8ca",
+   "address": "sha256:4ceb32f83f389b60b57db5cff1201334e93f9d41fd3041d28e12ad5035f0e4e5",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/chat/run.py"
+  },
+  {
+   "path": "evaluation/chat/summary.py",
+   "size": 875,
+   "hub_etag": "gitsha1:719273e220ff0f4d10c5b33b78f5086ea79df4a4",
+   "address": "sha256:285cc04a1673dafd732ea3743bda80675bd56f977354c607ebb6621989e769be",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/chat/summary.py"
+  },
+  {
+   "path": "evaluation/check_dialogue.py",
+   "size": 3404,
+   "hub_etag": "gitsha1:e759d5448ad2dbc2b626e688f8863b2f847f8b9e",
+   "address": "sha256:0718b0bf9970b6727c00f00772d105080832534343776d7f3d39c8f0f15af646",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/check_dialogue.py"
+  },
+  {
+   "path": "evaluation/eval_final100.jsonl",
+   "size": 23718,
+   "hub_etag": "gitsha1:f82a314edef2414ab20bf43019823c7a57da878e",
+   "address": "sha256:568ef267d1ded1a6e9c51fe6259538eb3eecf7eac82db74c308f717db4a7bb9d",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/eval_final100.jsonl"
+  },
+  {
+   "path": "evaluation/mapped_scores.json",
+   "size": 63879,
+   "hub_etag": "gitsha1:26d9bc890b1b96e87afbeccfb4a4f2410a7c66c5",
+   "address": "sha256:b341c00491922e95453b9726973c9297a635da337ffb8dbc93fde95f620b1ff7",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/mapped_scores.json"
+  },
+  {
+   "path": "evaluation/rubric.md",
+   "size": 1807,
+   "hub_etag": "gitsha1:102bf36327ad4e71433e2ebaf31ad65d34c8f35f",
+   "address": "sha256:578a4822efcb9246476dce2c7cdf94ba18caee9cf5fa9b807f18608d54742f0c",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/rubric.md"
+  },
+  {
+   "path": "evaluation/selection.json",
+   "size": 651,
+   "hub_etag": "gitsha1:8da801f97407d9b5ea9c22538ca8a20979c54da0",
+   "address": "sha256:74087a24c0f3fdc1fe21563a7c8abb0d003f486c8a8f9d8f02357f0ede8acf17",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/selection.json"
+  },
+  {
+   "path": "evaluation/summary.json",
+   "size": 1508,
+   "hub_etag": "gitsha1:cfe255374a94b2125f46dc06d0273639c9f1f44f",
+   "address": "sha256:4e967d4946e65af9d703aa46668d2650a9b8b0457d82098fc3e6f9dbc6b076c3",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/summary.json"
+  },
+  {
+   "path": "evaluation/tokenizers/README.md",
+   "size": 7827,
+   "hub_etag": "gitsha1:665a9580273d2e41f667d2aaaf7edc927a7e10e3",
+   "address": "sha256:33e41c41fab4cf5cf6b8d754986bf6faa820bd170aa873a694922a7b925e0f65",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/tokenizers/README.md"
+  },
+  {
+   "path": "evaluation/tokenizers/compare.py",
+   "size": 4316,
+   "hub_etag": "gitsha1:65d82c6f8bf5adc161af8bb609f517f5b20dcc2d",
+   "address": "sha256:4692189b265b5fa1d4d7358cfdbd4d7f882a24cf3a786832449cbf1e1d009f7e",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/tokenizers/compare.py"
+  },
+  {
+   "path": "evaluation/tokenizers/counts.csv",
+   "size": 227656,
+   "hub_etag": "gitsha1:dce3bd89c68988c5d9ee7bebfff3122f7d1ac4b8",
+   "address": "sha256:f9a21718d2d95800fb0cf4f053fb6e0d62759261337d219c8681b3cc89d4f694",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/tokenizers/counts.csv"
+  },
+  {
+   "path": "evaluation/tokenizers/sources.json",
+   "size": 5605,
+   "hub_etag": "gitsha1:1305cb60164dbbbbec235bc3adb79cbe1441b238",
+   "address": "sha256:9ef4d67acdac00028c00ce9f5c6761c2c0e3be2f58bab79a79f701aa47b6bee8",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/tokenizers/sources.json"
+  },
+  {
+   "path": "evaluation/tokenizers/summary.csv",
+   "size": 7537,
+   "hub_etag": "gitsha1:c680fb3f0a9d989ae993a8f720e5d4c12fbcc7ae",
+   "address": "sha256:b38cc14334cf25d1cb35accc9662c9befb7105bf4fc18c471ac9a7a0d76550c8",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/tokenizers/summary.csv"
+  },
+  {
+   "path": "evaluation/training_reports/baseline.json",
+   "size": 380,
+   "hub_etag": "gitsha1:aa049d49fca831ec83aa7a9b29b1082091d59163",
+   "address": "sha256:dcc95298268722eec91965b3100aa57cdf773fe1c3eefbcfb507fa8472bc36a1",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/training_reports/baseline.json"
+  },
+  {
+   "path": "evaluation/training_reports/cpt-final-report.json",
+   "size": 2923,
+   "hub_etag": "gitsha1:a2c52167358bed3e5c9369d0b5c1d8f575488c87",
+   "address": "sha256:e0caab75f3016f1c1bbe6e21e207c3437a176a5cba175bb53a553c48dcaa994f",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/training_reports/cpt-final-report.json"
+  },
+  {
+   "path": "evaluation/training_reports/result.json",
+   "size": 261,
+   "hub_etag": "gitsha1:75f341a3ec5598217a4d7cbc72f905dfa02de8d3",
+   "address": "sha256:dc8f47baa88550c97d6a0c5d62b4b0fe8db42f9465349c01c53cfbbd351cd92a",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/training_reports/result.json"
+  },
+  {
+   "path": "evaluation/training_reports/sft-epoch1-dev-test.json",
+   "size": 40329,
+   "hub_etag": "gitsha1:bbd6d60aa0592dd036c629352a992166229ec8ff",
+   "address": "sha256:9dc5a9c88b6f3bc9751a162e4070017150b37cdec3fe77eb401796d189b6a9fd",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/training_reports/sft-epoch1-dev-test.json"
+  },
+  {
+   "path": "evaluation/training_reports/sft-epoch1-report.json",
+   "size": 634,
+   "hub_etag": "gitsha1:be2fd65d203d3f8962e8a0c517828b173846e39a",
+   "address": "sha256:6b931516dd5226802ec51154f56abdc457bdd6f8339a87d2d7c0bf83fff8c6d2",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/training_reports/sft-epoch1-report.json"
+  },
+  {
+   "path": "evaluation/training_reports/sft-epoch2-dev-test.json",
+   "size": 40245,
+   "hub_etag": "gitsha1:c98248f6d7cde2e5168b7053eff0ad0eabb0b30a",
+   "address": "sha256:c3a3f2987365cd202e49a898f1d8597184991394bc6256cb54f24614952bdabf",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/training_reports/sft-epoch2-dev-test.json"
+  },
+  {
+   "path": "evaluation/training_reports/sft-epoch2-report.json",
+   "size": 633,
+   "hub_etag": "gitsha1:438bdaf2b00ae8ba0879a3e830d02641b87b6a22",
+   "address": "sha256:27db357d74c1a34a3b8a0e8dde4aac6f48cf3ee773dce37761c06631828fe7b1",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/training_reports/sft-epoch2-report.json"
+  },
+  {
+   "path": "evaluation/training_reports/sft-result.json",
+   "size": 1554,
+   "hub_etag": "gitsha1:4aa19a20714ab0742ec62f7f48dcc8656a73e0d3",
+   "address": "sha256:f19da6eeca8e19ab97fd4502baf74c352643feb40f5520c284e98b43a026b5ab",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/training_reports/sft-result.json"
+  },
+  {
+   "path": "evaluation/v4/baseline_test.json",
+   "size": 45186,
+   "hub_etag": "gitsha1:8d0e487fd1732717c596059c4ca9147d1a520a4c",
+   "address": "sha256:9e1e4599318261ad645f3f46b779d797ea738128d20a236e4291226b4f654bc4",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/v4/baseline_test.json"
+  },
+  {
+   "path": "evaluation/v4/baseline_validation.json",
+   "size": 298,
+   "hub_etag": "gitsha1:ae6fed8788f5c306471dc6470d5f3491310b0461",
+   "address": "sha256:c4eca8084c9b7637b9fbf49a48a19776f619de4d88e75cf9aa7508c1b9577878",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/v4/baseline_validation.json"
+  },
+  {
+   "path": "evaluation/v5/baseline_test.json",
+   "size": 45387,
+   "hub_etag": "gitsha1:c7eac375487be18094c44809ec97e8b716fafe4a",
+   "address": "sha256:8dae4f2fab4f28c74c07ba2b39a0446ae69bb2f88b4a53d53e276b17751c5bc1",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/v5/baseline_test.json"
+  },
+  {
+   "path": "evaluation/v5/baseline_validation.json",
+   "size": 301,
+   "hub_etag": "gitsha1:0a958442e507526bf19ea12f1c82b2e7110f4307",
+   "address": "sha256:31b01742554f05f35b5702282d75b702953e522ca86fde318e154864b988cf7b",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/evaluation/v5/baseline_validation.json"
+  },
+  {
+   "path": "generate_native.py",
+   "size": 1758,
+   "hub_etag": "gitsha1:e69e7af18484b617e7ba689946658c7d1031cbc0",
+   "address": "sha256:2dda043206197fe173c30900cdcd45b8ebad09d1a7d708e3f370af0f844c1179",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/generate_native.py"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 145,
+   "hub_etag": "gitsha1:f5ffd3d2b709fabdfb566a68899e6d22f45a22cb",
+   "address": "sha256:1ebc30d0d9c642aa6014399e2f9e37260fefa34dc13c83fc82f9069a8cf2f082",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/generation_config.json"
+  },
+  {
+   "path": "gguf/Kestane-74M-V5-F16.gguf",
+   "size": 148733408,
+   "address": "sha256:4958ec9fcfd9c8c6865e1fd15fa2040692afdbeb222fff8dbbeee2412b52a459",
+   "weights": true,
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/gguf/Kestane-74M-V5-F16.gguf"
+  },
+  {
+   "path": "gguf/Kestane-74M-V5-Q4_K_M.gguf",
+   "size": 51702624,
+   "address": "sha256:cdb91fc1c03057bbc1155a8aff6748e6a834d62034b35854ea7e77fb624756ac",
+   "weights": true,
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/gguf/Kestane-74M-V5-Q4_K_M.gguf"
+  },
+  {
+   "path": "gguf/Kestane-74M-V5-Q8_0.gguf",
+   "size": 79473440,
+   "address": "sha256:3eef88598cbcde17a0e65dbdbcdcb3487a13d314e07126715890ed878dd957fc",
+   "weights": true,
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/gguf/Kestane-74M-V5-Q8_0.gguf"
+  },
+  {
+   "path": "gguf/README.md",
+   "size": 3740,
+   "hub_etag": "gitsha1:adbcae748f2e75aac7b2cb847cd3bb3a21fee62f",
+   "address": "sha256:baf1be11aa896aadee35cb2a5a12a7c6ac75f15bc3dab364a06f0ee836e5a848",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/gguf/README.md"
+  },
+  {
+   "path": "gguf/SHA256SUMS",
+   "size": 274,
+   "hub_etag": "gitsha1:a26671ff7196b4fa4e6368f7e8077e427c28d07f",
+   "address": "sha256:dee8efef4f636ffd7621003fc3dc7f59e85658533ba9d9b699623b7e0f305e38",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/gguf/SHA256SUMS"
+  },
+  {
+   "path": "lineage.json",
+   "size": 4287,
+   "hub_etag": "gitsha1:5a875540c176290cd4e098f8963390d649eda1f2",
+   "address": "sha256:88be3ab189cc4b6a79f306444c6a0b1b379f3b7614e9496c1ad04f27d727685c",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/lineage.json"
+  },
+  {
+   "path": "model.py",
+   "size": 21180,
+   "hub_etag": "gitsha1:9ec3c2071afb072fce8d91bb284bf0b5329a8189",
+   "address": "sha256:aadf65ed81d3fb933e52a81ee81582202816cb9d570a3fbc32dc2af1be9ef9f7",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/model.py"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 295742188,
+   "address": "sha256:d145158d967230e1037add3523cb4f67aebf4c6a1411f3de6ecc790b05529aeb",
+   "weights": true,
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/model.safetensors"
+  },
+  {
+   "path": "modeling_reasoning_lm.py",
+   "size": 27104,
+   "hub_etag": "gitsha1:c37a1130e043dd9fb2f8d0106a3b68ddece0e517",
+   "address": "sha256:eee3897dc3f0df53e291415e3182ecef973b4e8751ce9fc72e5b1aba74dfc378",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/modeling_reasoning_lm.py"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 1664092,
+   "hub_etag": "gitsha1:dc4f8dcc1fc1faa7c4bfeeda03bfc9549893187e",
+   "address": "sha256:9042e9e2ecb57b8821595ce2bc917794705b3f169c6fe75efc2494a565a37718",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1044,
+   "hub_etag": "gitsha1:7f0177cbf24089d55afb3182ddec93243eb424ef",
+   "address": "sha256:40cf1cd16dc208de4411fa5338042a207ebf6721a869e9c6caca7673420831f8",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/tokenizer_config.json"
+  },
+  {
+   "path": "training-data-notices/casual-LICENSE",
+   "size": 11338,
+   "hub_etag": "gitsha1:536fdb21a857cadffb06a25f7b64162d7c253b85",
+   "address": "sha256:fa4151a8cca507e9ff741cf9f1ccbcd297395f52f3807db3ce4c1ac5e3ad1573",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/training-data-notices/casual-LICENSE"
+  },
+  {
+   "path": "training-data-notices/daily-LICENSE",
+   "size": 18566,
+   "hub_etag": "gitsha1:cab8f2577db825b02af87b386c03d53d747e664a",
+   "address": "sha256:dcbe9d3097e6133b741c26c33f23cd6ad8a38cedf57988b33e7b3898e7bf7727",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/training-data-notices/daily-LICENSE"
+  },
+  {
+   "path": "training-data-notices/marul-LICENSE",
+   "size": 11355,
+   "hub_etag": "gitsha1:a93433c4b1f1687a23f92898594c88b836e3cbe4",
+   "address": "sha256:c889f95ff0252f58691d81a6fab1f594d90f21db1e55ff0cfd2da45146e360b7",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/training-data-notices/marul-LICENSE"
+  },
+  {
+   "path": "training-data-notices/marul-NOTICE",
+   "size": 656,
+   "hub_etag": "gitsha1:f0180e73277eb5d53c3f22021f06e36e31d24cee",
+   "address": "sha256:75e5255147f3e1287dbe6e1a2857b0be5c2d71feca3ac2ef19ca5accb6b46122",
+   "url": "https://huggingface.co/Fuwia/kestane-74m/resolve/cc2022e62f50bba5f3efec9f258d515810192f0a/training-data-notices/marul-NOTICE"
+  }
+ ]
+}

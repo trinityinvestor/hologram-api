@@ -4,7 +4,7 @@
   "revision": "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
   "manifest": "blake3:f2b1e0ceeff9e464260f3b0b8b8d9a2f71be6a5339415c5b8fd464dc26cb5819",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/gemma-4-31B",
     "readme": "file:README.md@sha256:9871799033826e5aca148dfd2c8167c5386fedb669aa486846dadbd11d42a872",
@@ -78,11 +78,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 642,
+      "value": 643,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4126896,
+      "value": 4135408,
       "source": "api:downloadsAllTime"
     }
   },
@@ -124,20 +124,20 @@
     "children": {
       "value": {
         "Adapter": 5,
-        "Merged": 6,
-        "Quantized": 52,
+        "Merged": 7,
+        "Quantized": 53,
         "drafter": 1,
-        "Fine tuned": 117
+        "Fine tuned": 122
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 5,
-        "merge": 6,
-        "quantized": 52,
+        "merge": 7,
+        "quantized": 53,
         "drafter": 1,
-        "finetune": 117
+        "finetune": 122
       },
       "source": "api:childrenModelCount"
     }
@@ -166,11 +166,11 @@
   },
   "spaces": {
     "value": {
-      "count": 15,
+      "count": 16,
       "top": [
+        "assix-research/jev-decision-index",
         "EuroEval/euroeval_leaderboard",
-        "BRR1154/airllm-openai-api",
-        "uulonger/jev-decision-index"
+        "BRR1154/airllm-openai-api"
       ]
     },
     "source": "api:spaces"

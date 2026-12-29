@@ -4,7 +4,7 @@
   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
   "manifest": "blake3:f8bed75897334505df1454b25cbee1cd26381092dd9fd68daba951d60b19b3a8",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/gemma-4-31B-it",
     "readme": "file:README.md@sha256:e209f5c435b1e66055bd6d7c29185103ae8d2027a03a96b359335154f206b82b",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 4517,
+      "value": 4553,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 80364580,
+      "value": 81217614,
       "source": "api:downloadsAllTime"
     }
   },
@@ -138,6 +138,14 @@
         "date": "2026-05-12",
         "verified": false,
         "source": "https://huggingface.co/google/gemma-4-31B-it"
+      },
+      {
+        "dataset": "couto/petrobras-bench",
+        "task": "petrobras-2022-02-20",
+        "value": 97,
+        "date": "2026-12-21",
+        "verified": false,
+        "source": "https://github.com/matheusccouto/petrobras-bench"
       },
       {
         "dataset": "facebook/multiloko",
@@ -951,21 +959,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 428,
-        "Merged": 54,
-        "Quantized": 428,
-        "drafter": 7,
-        "Fine tuned": 471
+        "Adapter": 434,
+        "Merged": 56,
+        "Quantized": 458,
+        "drafter": 8,
+        "Fine tuned": 481
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 428,
-        "merge": 54,
-        "quantized": 428,
-        "drafter": 7,
-        "finetune": 471
+        "adapter": 434,
+        "merge": 56,
+        "quantized": 458,
+        "drafter": 8,
+        "finetune": 481
       },
       "source": "api:childrenModelCount"
     }
@@ -1032,8 +1040,8 @@
       "count": 100,
       "top": [
         "VIDraft/AI-Model-Market",
-        "multimodalart/krea2-lora-trainer",
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "quaedra/best-local-llm-for-your-gpu"
       ]
     },
     "source": "api:spaces"

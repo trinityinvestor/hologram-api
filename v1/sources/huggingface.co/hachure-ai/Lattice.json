@@ -1,18 +1,18 @@
 {
   "name": "hachure-ai/Lattice",
-  "manifest": "blake3:3a158f121144cf0adefee618a354f4f8a36501ef04763b28b46891a169b89325",
-  "revision": "0861bc3587778e64e865bd3208d35a637fafb73c",
-  "checked": "2026-12-28",
+  "manifest": "blake3:be7617ddb06b5675a4660776ff47c09dc999100d87a4a4ff57e89ea5d3c3c79a",
+  "revision": "c5e091638476696c72d1939ba1a9bf0663482a09",
+  "checked": "2026-12-29",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "hachure-ai/Lattice",
       "page": "https://huggingface.co/hachure-ai/Lattice",
-      "files": 8,
-      "identical": 8,
-      "weights": 3,
-      "weights_identical": 3
+      "files": 10,
+      "identical": 10,
+      "weights": 5,
+      "weights_identical": 5
     },
     {
       "kind": "modelscope.cn",
@@ -20,9 +20,9 @@
       "repo": "hachure-ai/Lattice",
       "page": "https://modelscope.cn/models/hachure-ai/Lattice",
       "resolve": "https://modelscope.cn/models/hachure-ai/Lattice/resolve/master/",
-      "files": 8,
+      "files": 10,
       "identical": 1,
-      "weights": 3,
+      "weights": 5,
       "weights_identical": 1,
       "missing": [
         ".gitattributes",
@@ -31,7 +31,9 @@
         "config.json",
         "lattice-lockup-dark.svg",
         "lattice-lockup.svg",
-        "reg.ckpt"
+        "reg.ckpt",
+        "v1.1/cls.ckpt",
+        "v1.1/reg.ckpt"
       ]
     }
   ]

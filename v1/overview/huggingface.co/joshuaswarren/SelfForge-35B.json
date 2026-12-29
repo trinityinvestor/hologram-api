@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "joshuaswarren/SelfForge-35B",
-  "revision": "9eb9c32426bda6dd1ac9534d368f7e18b93a7149",
-  "manifest": "blake3:031777e1ba5e18e322a13b82cc199cf46511a0a1d7a09148bdd2d9d9b814adb4",
+  "revision": "6b908430f7390882fa17a858bb9ec9c6668eae41",
+  "manifest": "blake3:a061ec222e374f12595ab8343f159209c99f3967508e20c311872dc4ac625e02",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/joshuaswarren/SelfForge-35B",
-    "readme": "file:README.md@sha256:85fd96b8a1832f24887c422181f87788397432cd14d0f789ad08e3cbd242917d"
+    "readme": "file:README.md@sha256:5f184c2a8301f51c65b7fb277ff2ab49c38d9c6f0e06184997e935bc8131a975"
   },
   "summary": {
-    "value": "SelfForge-35B is an open-weights local coding model trained through an automated self-improvement loop: it writes real GPU kernel and systems-engineering patches, compiles and verifies them on real hardware, mines verified wins and failure traces into fresh training sets, and promotes new weights into this flagship…",
-    "source": "file:README.md@sha256:85fd96b8a1832f24887c422181f87788397432cd14d0f789ad08e3cbd242917d"
+    "value": "LoRA adapter for Qwen/Qwen4-35B-A3B at c93e56b88723044caa5fb44d752795e41f7a0cc8. It targets 40 attention projections with rank 32 and alpha 64.",
+    "source": "file:README.md@sha256:5f184c2a8301f51c65b7fb277ff2ab49c38d9c6f0e06184997e935bc8131a975"
   },
   "glance": {
     "task": {
@@ -83,15 +83,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 69,
+      "value": 72,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1933440,
+      "value": 2143218,
       "source": "api:downloadsAllTime"
     }
   },

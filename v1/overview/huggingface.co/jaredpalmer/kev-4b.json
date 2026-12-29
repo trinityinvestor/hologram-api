@@ -4,7 +4,7 @@
   "revision": "6cfce5c2fa4b4bd64026336ab649c5ca78857d52",
   "manifest": "blake3:6821d161d9f2c47b6cb395444cca03607700e1f7f89b8ad4bbd9d6bb6a66198d",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/jaredpalmer/kev-4b",
     "readme": "file:README.md@sha256:e423ce0e3caf0a1e6ff996a58522946a97711e0439c5fea332a8861b02498435"
@@ -67,81 +67,43 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 216,
+      "value": 220,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 46976,
+      "value": 48554,
       "source": "api:downloadsAllTime"
     }
   },
   "benchmarks": {
     "value": [
       {
-        "dataset": "transfer-v4 test: six never-trained public sources and held-out policy structures (656 questions)",
+        "dataset": "naturalinc/instinctbench",
         "task": "accuracy",
-        "value": 0.838,
+        "value": 0.7136,
+        "date": "2026-12-27",
         "verified": false,
-        "source": "model card"
+        "source": "https://github.com/naturalintell/instinctbench/blob/a48c4c94793d0a04eba17b9028ceffa60a081ed5/results/open/kev-4b.jsonl",
+        "notes": "BF16 GGUF in llama.cpp, one pass, no reasoning. 3,663 items, 0 failed and counted as wrong."
       },
       {
-        "dataset": "transfer-v4 test: six never-trained public sources and held-out policy structures (656 questions)",
-        "task": "brier_score",
-        "value": 0.224,
+        "dataset": "naturalinc/instinctbench",
+        "task": "calibration_error",
+        "value": 0.0284,
+        "date": "2026-12-27",
         "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "breadth-v1 test: 14 held-out public datasets (3,089 questions)",
-        "task": "accuracy",
-        "value": 0.69,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "tasksource-heldout-v1 development: 17 of 24 held-out task families (1,993 questions)",
-        "task": "accuracy",
-        "value": 0.677,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "hard-v1 test (1,088 questions; programmatic labels, held-out templates)",
-        "task": "accuracy",
-        "value": 0.803,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "hard-v1 test (1,088 questions; programmatic labels, held-out templates)",
-        "task": "brier_score",
-        "value": 0.278,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "devtools-v1 test (1,071 questions; six public developer-tooling sources)",
-        "task": "accuracy",
-        "value": 0.756,
-        "verified": false,
-        "source": "model card"
-      },
-      {
-        "dataset": "devtools-v1 test (1,071 questions; six public developer-tooling sources)",
-        "task": "brier_score",
-        "value": 0.342,
-        "verified": false,
-        "source": "model card"
+        "source": "https://github.com/naturalintell/instinctbench/blob/a48c4c94793d0a04eba17b9028ceffa60a081ed5/results/open/kev-4b.jsonl",
+        "notes": "BF16 GGUF in llama.cpp, one pass, no reasoning. 3,663 items, 0 failed and counted as wrong."
       }
     ],
-    "source": "api:cardData.model-index"
+    "source": "api:evalResults"
   },
   "family": {
     "children": {
       "value": {
         "Adapter": 12,
         "Merged": 2,
-        "Quantized": 15,
+        "Quantized": 16,
         "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
@@ -150,7 +112,7 @@
       "value": {
         "adapter": 12,
         "merge": 2,
-        "quantized": 15,
+        "quantized": 16,
         "finetune": 7
       },
       "source": "api:childrenModelCount"
@@ -176,11 +138,11 @@
   },
   "spaces": {
     "value": {
-      "count": 16,
+      "count": 17,
       "top": [
-        "jaredpalmer/kev",
         "hotchpotch/S1MB-leaderboard",
-        "jaredpalmer/kev-4b-decision-demo"
+        "mayafree/typed-decision-leaderboard",
+        "assix-research/jev-decision-index"
       ]
     },
     "source": "api:spaces"

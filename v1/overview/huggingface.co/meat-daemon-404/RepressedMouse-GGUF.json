@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "meat-daemon-404/RepressedMouse-GGUF",
+  "revision": "7236f15669a8de1c8f936485b8e9ed89dd8aefe5",
+  "manifest": "blake3:401bca307a98b6b63cca436486eeaac7eeec221629437b3b903c04a978ea69ab",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/meat-daemon-404/RepressedMouse-GGUF",
+    "readme": "file:README.md@sha256:3a7f84f1694bd168c66fdc00a2005e3af19e13f5e1c83e6ac5388c34e9654d14"
+  },
+  "summary": {
+    "value": "基于 Eas00000n/RepressedMouse（google/gemma-4-12B-it，11.96B 原生统一多模态，Apache 2.0）直接从 BF16 原权重出发、使用中文人设 + 二次元服饰词表 imatrix（80 chunks）+ 分层动态保护制作的 GGUF 量化集合，无二次量化折损。",
+    "source": "file:README.md@sha256:3a7f84f1694bd168c66fdc00a2005e3af19e13f5e1c83e6ac5388c34e9654d14"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 11907350576,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Eas00000n/RepressedMouse"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

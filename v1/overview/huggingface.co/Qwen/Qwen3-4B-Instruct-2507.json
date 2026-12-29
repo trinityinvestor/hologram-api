@@ -4,7 +4,7 @@
   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
   "manifest": "blake3:022819d71430fe54cd6e5e2c3bb28746fe24d0a1e7d5c79f0fcf66e29112c629",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507",
     "readme": "file:README.md@sha256:8e3dd0c3b5b11897cc71092ccfe517bb7a9783479baa3665aad73c8d1a2041cd",
@@ -77,11 +77,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1107,
+      "value": 1134,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 84310290,
+      "value": 84618423,
       "source": "api:downloadsAllTime"
     }
   },
@@ -143,21 +143,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 6066,
+        "Adapter": 6093,
         "Merged": 42,
-        "Quantized": 476,
+        "Quantized": 494,
         "drafter": 144,
-        "Fine tuned": 2873
+        "Fine tuned": 2895
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 6066,
+        "adapter": 6093,
         "merge": 42,
-        "quantized": 476,
+        "quantized": 494,
         "drafter": 144,
-        "finetune": 2873
+        "finetune": 2895
       },
       "source": "api:childrenModelCount"
     }
@@ -189,8 +189,8 @@
       "count": 100,
       "top": [
         "VIDraft/AI-Model-Market",
-        "Efficient-Large-Model/SANA-Video-2.5",
-        "embedl/hfviewer"
+        "quaedra/best-local-llm-for-your-gpu",
+        "benchmarkheaven/JevBench"
       ]
     },
     "source": "api:spaces"

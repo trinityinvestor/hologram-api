@@ -1,0 +1,166 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "basically-ai/Pebble-1.5",
+  "revision": "fa847ce19a3f026d8c78f3c29842b7d82215f178",
+  "manifest": "blake3:a9267f93b9bd328870bd8c60ce49cb15bb69ce3cf69bb7db209be393c0cec520",
+  "addressed": true,
+  "generated": "2026-12-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/basically-ai/Pebble-1.5",
+    "readme": "file:README.md@sha256:cb0234d2f686175e271939500d86f81d826208f519488b3000a6f3f98c1127c3",
+    "config": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21"
+  },
+  "summary": {
+    "value": "Pebble 1.5 is basically AI's second-generation language model and our largest model to date. It brings multilingual and multimodal capabilities to the 100M parameter class, with just 97.5M parameters in a single model.",
+    "source": "file:README.md@sha256:cb0234d2f686175e271939500d86f81d826208f519488b3000a6f3f98c1127c3"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 97521776,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Pebble 1.5",
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#model_type"
+    },
+    "architecture_id": {
+      "value": "pebble_1_5",
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 99%, FP32 1%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "de",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 24,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 512,
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#hidden_size"
+    },
+    "heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 32768,
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#vocab_size"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 100000,
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#rope_theta"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:dff4b4d0ee8933646375c58d86d3ec2ffb73c3928d654579a56f3b0cde840b21#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "datasets": {
+    "value": [
+      "OptimalScale/ClimbMix",
+      "IFM/TxT360-v2",
+      "openbmb/UltraData-Math",
+      "openbmb/UltraData-Code",
+      "nvidia/OpenMathInstruct-2",
+      "HuggingFaceFW/fineweb-2",
+      "HuggingFaceTB/smollm-corpus",
+      "HuggingFaceTB/finemath",
+      "slmconsortium/OpenThink",
+      "allenai/tulu-3-sft-mixture",
+      "m-a-p/CodeFeedback-Filtered-Instruction",
+      "HuggingFaceM4/the_cauldron",
+      "HuggingFaceFW/fineweb-edu",
+      "nvidia/OpenCodeReasoning",
+      "OpenAssistant/oasst1"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Hoglet-33/Pebble-1.5-demo"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

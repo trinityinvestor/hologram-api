@@ -3,7 +3,7 @@
   "name": "google/embeddinggemma-300m",
   "revision": "57c266a740f537b4dc058e1b0cda161fd15afa75",
   "addressed": false,
-  "generated": "2026-12-16",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/embeddinggemma-300m",
     "readme": "file:README.md@sha256:e53702f564878ea87085742fe3f485872bef81317086e9ffe37125a81809772a"
@@ -71,11 +71,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2146,
+      "value": 2187,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 23605376,
+      "value": 24548339,
       "source": "api:downloadsAllTime"
     }
   },
@@ -105,17 +105,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 10,
-        "Quantized": 329,
-        "Fine tuned": 307
+        "Adapter": 11,
+        "Quantized": 332,
+        "Fine tuned": 312
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 10,
-        "quantized": 329,
-        "finetune": 307
+        "adapter": 11,
+        "quantized": 332,
+        "finetune": 312
       },
       "source": "api:childrenModelCount"
     }
@@ -148,9 +148,9 @@
     "value": {
       "count": 100,
       "top": [
-        "KIT-MRT/KITScenes-LongTail-Challenge",
+        "quantid/huggingface-official-benchmark-leaderboards",
         "MTEB-BR/leaderboard",
-        "tuliodisanto/buscador_analistas_IA"
+        "embedl/hfviewer"
       ]
     },
     "source": "api:spaces"

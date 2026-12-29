@@ -4,7 +4,7 @@
   "revision": "0a6536713b0b03f3be97494e5cf8d22f668a3164",
   "manifest": "blake3:b09218076f9e4f1a50c45bb8b42418204e7528514c67be51fcb44d258606ae37",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.7",
     "readme": "file:README.md@sha256:10cf56dab273a7524ddeae9c156c9ea9549b94577bd6864c78151cf5a735027a",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1251,
+      "value": 1250,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8229321,
+      "value": 8240562,
       "source": "api:downloadsAllTime"
     }
   },
@@ -253,18 +253,18 @@
     "children": {
       "value": {
         "Merged": 2,
-        "Quantized": 111,
+        "Quantized": 107,
         "drafter": 2,
-        "Fine tuned": 26
+        "Fine tuned": 27
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "merge": 2,
-        "quantized": 111,
+        "quantized": 107,
         "drafter": 2,
-        "finetune": 26
+        "finetune": 27
       },
       "source": "api:childrenModelCount"
     }
@@ -284,8 +284,8 @@
       "count": 100,
       "top": [
         "ginigen-ai/open-router-leaderboard",
-        "sbrandeis/tokenizers-wasm-demo",
-        "Zakaryabeta/MiniMaxAI-MiniMax-M2.7"
+        "dromerosm/crewai-multiagent-research",
+        "sbrandeis/tokenizers-wasm-demo"
       ]
     },
     "source": "api:spaces"

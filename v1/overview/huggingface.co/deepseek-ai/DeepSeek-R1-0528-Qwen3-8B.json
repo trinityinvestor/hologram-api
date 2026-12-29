@@ -4,7 +4,7 @@
   "revision": "6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
   "manifest": "blake3:42d2af14a939d7cbfebab288b91c86a8386c657664d8bc257badde68f5210ad2",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
     "readme": "file:README.md@sha256:ee003a09ddabff67a5b0d2394bea65c6ce523e4994f3208d6a58613e27834d8a",
@@ -77,11 +77,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1106,
+      "value": 1105,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 9109846,
+      "value": 9114520,
       "source": "api:downloadsAllTime"
     }
   },
@@ -122,20 +122,20 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 18,
+        "Adapter": 19,
         "Merged": 36,
-        "Quantized": 95,
-        "drafter": 1,
+        "Quantized": 98,
+        "drafter": 3,
         "Fine tuned": 71
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 18,
+        "adapter": 19,
         "merge": 36,
-        "quantized": 95,
-        "drafter": 1,
+        "quantized": 98,
+        "drafter": 3,
         "finetune": 71
       },
       "source": "api:childrenModelCount"
@@ -168,8 +168,8 @@
       "count": 100,
       "top": [
         "pliny-the-prompter/obliteratus",
-        "flaviojoshua/Jabotbot-Multi_model-Obliterated",
-        "aiqcamp/deepseek-r1-0528-qwen3-8b"
+        "aiqcamp/deepseek-r1-0528-qwen3-8b",
+        "jairwaal/image"
       ]
     },
     "source": "api:spaces"

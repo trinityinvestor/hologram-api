@@ -4,7 +4,7 @@
   "revision": "133a221b8aa7292a167afc5127cb63fb5005638b",
   "manifest": "blake3:951b83dda8c6ecda5a76dd76ed3d7519f84b27c8e509e137898066e6534bf6f3",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/CompVis/stable-diffusion-v1-4",
     "readme": "file:README.md@sha256:4eb72f9e6bdbfcf359ad66cdd7e26984449f47692069f81205f2217c9a821ba2"
@@ -64,18 +64,18 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 7067,
+      "value": 7073,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 55537254,
+      "value": 55549613,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 641,
+        "Adapter": 640,
         "Quantized": 3,
         "Fine tuned": 878
       },
@@ -83,7 +83,7 @@
     },
     "children_raw": {
       "value": {
-        "adapter": 641,
+        "adapter": 640,
         "quantized": 3,
         "finetune": 878
       },
@@ -135,8 +135,8 @@
       "count": 100,
       "top": [
         "microsoft/HuggingGPT",
-        "huggingface-projects/diffuse-the-rest",
-        "fffiloni/LatentSync"
+        "baulab/SliderSpace",
+        "daniel-kim/daniel-kim-agents-autonomous"
       ]
     },
     "source": "api:spaces"

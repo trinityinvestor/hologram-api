@@ -1,19 +1,35 @@
 {
   "format": "hologram.overview/v1",
   "name": "Hob-forge/Loyal-Puli-30B-GGUF",
-  "revision": "7e4bdfe601c0b03cb864459ad540b25a07d9301d",
-  "manifest": "blake3:b099df42dcd23da5c5fcd7ea6efad5a384ad8b3f2ff9459674ce52290d412361",
+  "revision": "4b537e668bf7fe7310f7cb41b46deca9b822c134",
+  "manifest": "blake3:7ce65965e45a6fd0cf6a40062b0c1abf3ee667485e3ace112243e78806bd237f",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/Hob-forge/Loyal-Puli-30B-GGUF",
-    "readme": "file:README.md@sha256:87ca44bb0bf1c3759255e76b393549a3a55d6f2e893e4b77e0c919cf24ed15ad"
+    "readme": "file:README.md@sha256:538108cb3981ef95860d3517d96df3822477ce40e2c67358405d99b3dd2e428a"
   },
   "summary": {
     "value": "Protected-precision Q80, Q6K, Q5KM, Q4KM, and IQ4XS GGUF quantizations of LoyalAI/Loyal-Puli-30B (28B–30B dense Muse-Glimmer architecture, 52 layers, hybrid sliding-window + full attention, 131K native context, native reasoning & tool calling).",
-    "source": "file:README.md@sha256:87ca44bb0bf1c3759255e76b393549a3a55d6f2e893e4b77e0c919cf24ed15ad"
+    "source": "file:README.md@sha256:538108cb3981ef95860d3517d96df3822477ce40e2c67358405d99b3dd2e428a"
   },
   "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "parameters": {
       "value": 27854794240,
       "source": "api:gguf.total"
@@ -63,7 +79,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 45,
       "source": "api:downloadsAllTime"
     }
   }

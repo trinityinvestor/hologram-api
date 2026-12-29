@@ -4,7 +4,7 @@
   "revision": "bc7cb792152134294667bfa476e4144360b59ab1",
   "manifest": "blake3:4a46dff9f2b3ca793a3c9d1e02454e1e7d51b167659317e636a620f3174e5916",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
     "readme": "file:README.md@sha256:9824f1fa5e351c398641751f6cab307295401fb51abc77856b1fe02e8582f601"
@@ -81,25 +81,27 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 593,
+      "value": 818,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 708467,
+      "value": 1025161,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 4,
+        "Merged": 1,
+        "Quantized": 6,
         "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 4,
+        "merge": 1,
+        "quantized": 6,
         "finetune": 2
       },
       "source": "api:childrenModelCount"
@@ -113,9 +115,8 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 1,
       "top": [
-        "VIDraft/AI-Model-Market",
         "jollyanthem65/qwen4-fable-coding-eval"
       ]
     },

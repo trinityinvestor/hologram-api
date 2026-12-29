@@ -4,14 +4,13 @@
   "revision": "5fee44808148828299dec576603a58b74e41a393",
   "manifest": "blake3:a71527f1777da17af070af7f9148ecda3734c7e89be052870441d75966cdff0f",
   "addressed": true,
-  "generated": "2026-11-15",
+  "generated": "2026-12-29",
   "provenance": {
-    "api": "https://huggingface.co/api/models/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF",
-    "readme": "file:README.md@sha256:f9a70d0ddeb023990a70f9a03a87308e2c897d08779a553bc4021dda8b7ba539"
+    "api": "https://huggingface.co/api/models/LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF"
   },
   "summary": {
-    "value": "If Genesis models have improved your local AI experience, consider supporting their continued development.",
-    "source": "file:README.md@sha256:f9a70d0ddeb023990a70f9a03a87308e2c897d08779a553bc4021dda8b7ba539"
+    "value": "Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-MTP-GGUF is a 35.5B Qwen35moe model for vision language by LuffyTheFox, released Dec 2026, under Apache 2.0.",
+    "source": "derived:template"
   },
   "glance": {
     "task": {
@@ -32,7 +31,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 34660610688,
+      "value": 35505251456,
       "source": "api:gguf.total"
     },
     "architecture": {
@@ -74,7 +73,7 @@
     },
     "base": {
       "value": {
-        "relation": "Quantized from",
+        "relation": "Adapter for",
         "models": [
           "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"
         ]
@@ -82,52 +81,52 @@
       "source": "api:baseModels"
     },
     "released": {
-      "value": "2026-07-13",
+      "value": "2026-12-27",
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-06",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 732,
+      "value": 2,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2332952,
+      "value": 2111,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 18,
-        "Fine tuned": 5
+        "Quantized": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 18,
-        "finetune": 5
+        "quantized": 1
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2605.29843",
+        "title": "HARP: Hadamard-Preconditioned Adaptive Rotation Processor for Extreme LLM Quantization",
+        "first_author": "Artur Zagitov",
+        "authors": 3,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
   },
   "datasets": {
     "value": [
       "NousResearch/hermes-function-calling-v1"
     ],
     "source": "api:cardData.datasets"
-  },
-  "spaces": {
-    "value": {
-      "count": 2,
-      "top": [
-        "QwaZer7/qwen36-genesis-hermes-v6-demo",
-        "xkampi/qwen36-genesis-hermes-v7-demo"
-      ]
-    },
-    "source": "api:spaces"
   }
 }

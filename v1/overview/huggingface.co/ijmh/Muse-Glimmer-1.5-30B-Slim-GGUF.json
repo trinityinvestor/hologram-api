@@ -4,7 +4,7 @@
   "revision": "a6af88173778f7bc8583253d13cd7ebd5d3b07ab",
   "manifest": "blake3:3c4a2fb51d7d40fbe95e719304ab4e4182b9de604df9f0853369ad844113df5a",
   "addressed": true,
-  "generated": "2026-12-21",
+  "generated": "2026-12-29",
   "provenance": {
     "api": "https://huggingface.co/api/models/ijmh/Muse-Glimmer-1.5-30B-Slim-GGUF",
     "readme": "file:README.md@sha256:bc367d5ff7256e798f25c9d446a7cc1f009f405a52af47fd10a7f4613f69cfbd"
@@ -83,12 +83,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2,
+      "value": 4,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 446,
+      "value": 926,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }
