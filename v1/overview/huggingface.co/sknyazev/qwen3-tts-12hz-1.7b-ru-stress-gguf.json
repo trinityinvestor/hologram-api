@@ -1,0 +1,104 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "sknyazev/qwen3-tts-12hz-1.7b-ru-stress-gguf",
+  "revision": "e644ae00257fdd4db0e51b11057370dff6be8bc2",
+  "manifest": "blake3:932a749bf51d8ba2f9d1796e70516b97f6fb8ee2a7bf86ac6500960eb3884def",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/sknyazev/qwen3-tts-12hz-1.7b-ru-stress-gguf",
+    "readme": "file:README.md@sha256:990ddc35175bf5b9a5a49180ad5f7d7d3f1434265024f31970362ecf9ca4d898"
+  },
+  "summary": {
+    "value": "Qwen3-TTS-12Hz-1.7B-Base, дообученная слушаться знака ударения в тексте: сто́ит и стои́т, за́мок и замо́к она читает так, как размечено. Исходная модель обучалась без разметки ударений: знак она не понимает, а слово с ним ещё и коверкает.",
+    "source": "file:README.md@sha256:990ddc35175bf5b9a5a49180ad5f7d7d3f1434265024f31970362ecf9ca4d898"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 141570304,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 32768,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "voicy",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ru"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-09-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-09-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 405730,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "istupakov/russian_librispeech"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

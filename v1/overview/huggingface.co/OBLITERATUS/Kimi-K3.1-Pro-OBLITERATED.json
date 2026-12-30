@@ -4,7 +4,7 @@
   "revision": "0cd69a6683b54efb224f75cc78f88d40a760f36e",
   "manifest": "blake3:e4d8ba922dd386c5babb21a58cb2915e9c606565602c1f81e9fb7ea9d87e7871",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
     "readme": "file:README.md@sha256:06b7f7b6721c09153fc61624498ede690974348222e2d30082a5ee748590b472",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 375,
+      "value": 413,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1905,
+      "value": 3163,
       "source": "api:downloadsAllTime"
     }
   },
@@ -146,6 +146,20 @@
       "source": "file:config.json@sha256:d95037631e3f23bf527a9f476f25209b231b46853a84877b9c56d5672b8d1202#vision_config"
     }
   },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
   "run": {
     "auto_model": {
       "value": "AutoModelForSeq2SeqLM",
@@ -154,9 +168,8 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 1,
       "top": [
-        "VIDraft/AI-Model-Market",
         "ZeTShi/kimik31_demo"
       ]
     },

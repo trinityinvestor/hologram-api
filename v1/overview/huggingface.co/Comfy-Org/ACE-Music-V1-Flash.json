@@ -4,7 +4,7 @@
   "revision": "1979a25ee34ef091fe5db38db08f4d6ad0649d0f",
   "manifest": "blake3:cdcf94c9fb16b4268cc88f62fccf97795a2328e90e0b5a3f17f39f01a1b1a58f",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/Comfy-Org/ACE-Music-V1-Flash",
     "readme": "file:README.md@sha256:0632b494be02a79fb075b1aa1e8b5090dbc5687b61154dfe3d4189113fa8cb64"
@@ -63,16 +63,31 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 151073,
+      "value": 274210,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "directedbykobyperez/ACE-Music-V1-Flash-Create",
-        "eustlb/text-to-audio-models-on-the-hub"
+        "eustlb/text-to-audio-models-on-the-hub",
+        "E-Labs-AI/comfyui-text-encoder-vae-list"
       ]
     },
     "source": "api:spaces"

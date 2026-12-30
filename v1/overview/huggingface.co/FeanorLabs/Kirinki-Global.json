@@ -1,0 +1,196 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "FeanorLabs/Kirinki-Global",
+  "revision": "89ee3f888432076d31830bc5373405cdd62b317a",
+  "manifest": "blake3:e54721911db5f06277c795e61a65a4daee453119a58035f1340e42a9359e6c22",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/FeanorLabs/Kirinki-Global",
+    "readme": "file:README.md@sha256:5cd4e06ff22f407e7ee67ae51265afbc3bf8d3b701c30bd344f2697c3f97e9ff",
+    "config": "file:config.json@sha256:1ddc429540de3de66b21e0bcce362167bb31195df6d9927f1f1ba1913d457410"
+  },
+  "summary": {
+    "value": "Kirinki-Global is a 135 MB, Apache-2.0 on-device speech-to-text model for iPhone, iPad, Android, Mac, and Python (transformers), built by Feanor Labs for Auri.",
+    "source": "file:README.md@sha256:5cd4e06ff22f407e7ee67ae51265afbc3bf8d3b701c30bd344f2697c3f97e9ff"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 442536960,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Cohere ASR V2",
+      "source": "file:config.json@sha256:1ddc429540de3de66b21e0bcce362167bb31195df6d9927f1f1ba1913d457410#model_type"
+    },
+    "architecture_id": {
+      "value": "cohere_asr_v2",
+      "source": "file:config.json@sha256:1ddc429540de3de66b21e0bcce362167bb31195df6d9927f1f1ba1913d457410#model_type"
+    },
+    "precision": {
+      "value": "FP16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "pl",
+        "zh",
+        "ja",
+        "ko",
+        "ar",
+        "vi"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "CohereLabs/cohere-transcribe-2.0-nano"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 167,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "vocab": {
+      "value": 16384,
+      "source": "file:config.json@sha256:1ddc429540de3de66b21e0bcce362167bb31195df6d9927f1f1ba1913d457410#vocab_size"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:1ddc429540de3de66b21e0bcce362167bb31195df6d9927f1f1ba1913d457410#tie_word_embeddings"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "FLEURS 12-language average",
+        "task": "FLEURS 12-language average",
+        "value": 5.39,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Open ASR English average (with LibriSpeech)",
+        "task": "Open ASR English average (with LibriSpeech)",
+        "value": 4.96,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Open ASR Leaderboard v1.18 English average",
+        "task": "Open ASR Leaderboard v1.18 English average",
+        "value": 6.27,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "DisfluencySpeech (Clean mode)",
+        "task": "DisfluencySpeech (Clean mode)",
+        "value": 9.1,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "VoiceArena Dictation (with number formatter)",
+        "task": "VoiceArena Dictation (with number formatter)",
+        "value": 8.5,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "VoiceArena Entity ASR",
+        "task": "VoiceArena Entity ASR",
+        "value": 14.56,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSpeechSeq2Seq",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "datasets": {
+    "value": [
+      "google/fleurs",
+      "hf-audio/open-asr-leaderboard",
+      "amaai-lab/DisfluencySpeech",
+      "VoiceArena/Dictation_Dataset",
+      "VoiceArena/Entity_ASR_Dataset"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "FeanorLabs/Kirinki-Global-Demo"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

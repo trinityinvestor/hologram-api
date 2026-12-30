@@ -1,0 +1,72 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ai-forever/russian-omni-duplex",
+  "revision": "fda6aaccf5c132789067bdb44d0570c6fb583861",
+  "manifest": "blake3:bcc671176596cf41feceec395a4fac994ca9b0085f6fef9b3ece2c6a4c5aa70e",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ai-forever/russian-omni-duplex",
+    "readme": "file:README.md@sha256:49d7716cdde2eb7064c6d1e04596c6292f9af843fe1ee024172957218917f4e8"
+  },
+  "summary": {
+    "value": "OMNIVIA (Omni-Modal Neural Interactive Voice & Intelligence Assistant) — the first open Russian‑language omnimodal full‑duplex system. Your personal assistant that sees and listens while it speaks.",
+    "source": "file:README.md@sha256:49d7716cdde2eb7064c6d1e04596c6292f9af843fe1ee024172957218917f4e8"
+  },
+  "glance": {
+    "library": {
+      "value": "nemo",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ru"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 22,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 551,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.45296",
+        "title": "OMNIVIA Technical Report",
+        "first_author": "Maxim Smolyakov",
+        "authors": 20,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/omnivia"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

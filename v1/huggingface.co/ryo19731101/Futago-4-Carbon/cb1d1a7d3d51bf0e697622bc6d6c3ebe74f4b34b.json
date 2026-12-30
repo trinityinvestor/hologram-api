@@ -1,0 +1,3396 @@
+{
+ "name": "ryo19731101/Futago-4-Carbon",
+ "substrate": "huggingface.co",
+ "revision": "cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b",
+ "manifest": "blake3:adc46a3889bf8077bb295b50ff95c280e89b971c875d965ed3d4c25971258b12",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1573,
+   "hub_etag": "gitsha1:dc2bcc07b74cf2a3801194970a2499ab412df1e1",
+   "address": "sha256:0e5bd5acdf976820c13e6ee85f04ca52619b13946d56f44e3a4913b96a60e7e1",
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 2560,
+   "hub_etag": "gitsha1:93e58cc2286eabd88094a3483ff9fc85bb673d12",
+   "address": "sha256:a89cf54ec42c7ab95709d2b982aad4f6431d735d7c91e21d22ae8bbc663b31f0",
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/README.md"
+  },
+  {
+   "path": "assets/banner.png",
+   "size": 1293699,
+   "address": "sha256:cedd2d3429254cd162b3ab8540ed59b934f0bf30cf95ce4d358db61b51e4f629",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/assets/banner.png"
+  },
+  {
+   "path": "config.json",
+   "size": 511,
+   "hub_etag": "gitsha1:e4260e6ecc7212617f1f7a22def64044cc9135ed",
+   "address": "sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa",
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/config.json"
+  },
+  {
+   "path": "model-00001-of-00928.safetensors",
+   "size": 4531971200,
+   "address": "sha256:3581e77d967be177546490d20a43072eed81b3c91863144acd38549b164632c9",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00001-of-00928.safetensors"
+  },
+  {
+   "path": "model-00002-of-00928.safetensors",
+   "size": 4630529160,
+   "address": "sha256:eb3c01d5315a567f95f609474f153956c3aeda603ac6d2a4153ba8cfd4d4e3fa",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00002-of-00928.safetensors"
+  },
+  {
+   "path": "model-00003-of-00928.safetensors",
+   "size": 4429201840,
+   "address": "sha256:55eca29c246d2f2768cb272bd6697702957375078009d143ed501368772607f7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00003-of-00928.safetensors"
+  },
+  {
+   "path": "model-00004-of-00928.safetensors",
+   "size": 3623892488,
+   "address": "sha256:cdab529e9dbcafefc59daf2cfcaea8f23e2002d8bafdf53c1d5fa6c0a017837f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00004-of-00928.safetensors"
+  },
+  {
+   "path": "model-00005-of-00928.safetensors",
+   "size": 3623892488,
+   "address": "sha256:77f3a38693345e06eb506e0d608e51c1eb004d7ccc0c5b771825034125764cb2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00005-of-00928.safetensors"
+  },
+  {
+   "path": "model-00006-of-00928.safetensors",
+   "size": 3623892488,
+   "address": "sha256:5061362a4060e9632a6a070e5239d8e2a73e511b3c21e4ea6c37b1c6d8187935",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00006-of-00928.safetensors"
+  },
+  {
+   "path": "model-00007-of-00928.safetensors",
+   "size": 3623892488,
+   "address": "sha256:485a308b219a55ee2533f70953d30eec36acf6da4fe9b47b677965c51bae40a8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00007-of-00928.safetensors"
+  },
+  {
+   "path": "model-00008-of-00928.safetensors",
+   "size": 3391124152,
+   "address": "sha256:0710aba97cf25de098aee15688fb237650d4dd9aa653bc581016b68ae6d02c17",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00008-of-00928.safetensors"
+  },
+  {
+   "path": "model-00009-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:70e5bc189e9d2fb7b723de7d5944a6e388ab4f0bf37bd1c652cc967d29badf40",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00009-of-00928.safetensors"
+  },
+  {
+   "path": "model-00010-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:03858d30068a7627ef64e2a720423ad3e92fe71d31f028940499eca9747f1bd8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00010-of-00928.safetensors"
+  },
+  {
+   "path": "model-00011-of-00928.safetensors",
+   "size": 3221237752,
+   "address": "sha256:e781703e091b47dfa20c6c015a2bf727ce5fc887fa903d3adef1c475ecdfeac7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00011-of-00928.safetensors"
+  },
+  {
+   "path": "model-00012-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:d220603e50d68e9d76c4b6b52fdb8f1a933a941598d94298ce373b1743c348d6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00012-of-00928.safetensors"
+  },
+  {
+   "path": "model-00013-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:41733230ee00708378aa0840b1967fc33af61a97f20cc598c8e6cef7bd12cf6a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00013-of-00928.safetensors"
+  },
+  {
+   "path": "model-00014-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:8bf4f60e961509bd6615bac735a14571e514d73b99f30d7ad891a7d44ace71bd",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00014-of-00928.safetensors"
+  },
+  {
+   "path": "model-00015-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:bca6330f5bf5d9dd3cea52a590e8fc8087a032d733601ce83ef19db1a861e141",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00015-of-00928.safetensors"
+  },
+  {
+   "path": "model-00016-of-00928.safetensors",
+   "size": 3391124152,
+   "address": "sha256:3509d7468d0ad8c2b05abbb6885af5f242821945018f18218bf19866fb694db6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00016-of-00928.safetensors"
+  },
+  {
+   "path": "model-00017-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:3d6742039af5065bebf6fd9a11f1390f59ddd2418c4d8cc63ac10d4e815be57d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00017-of-00928.safetensors"
+  },
+  {
+   "path": "model-00018-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:3504fe7d465434d70c46d7112f968dd56c819d35c204f9f3a24a1853414bb40f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00018-of-00928.safetensors"
+  },
+  {
+   "path": "model-00019-of-00928.safetensors",
+   "size": 3221237752,
+   "address": "sha256:dd362a637b8c9611730bce30d026571f77c462101652dc36455664702126355f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00019-of-00928.safetensors"
+  },
+  {
+   "path": "model-00020-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:a7ca8df254ebb299beac79877bd14560c85632d1e4443cd1371df43934c0d8fc",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00020-of-00928.safetensors"
+  },
+  {
+   "path": "model-00021-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:68876784a8b1af185655bfeea5420fcb8098687160004ae6d1646578b091efc9",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00021-of-00928.safetensors"
+  },
+  {
+   "path": "model-00022-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:55d372d9b7ebcdccbf9a6b5d3b5c181a235c50883ec713f0722b29e042d87c6b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00022-of-00928.safetensors"
+  },
+  {
+   "path": "model-00023-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:76120a979bfb3bcde66fe1a972bd8f923a71a6cbce4f0c7595038dde7023bd72",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00023-of-00928.safetensors"
+  },
+  {
+   "path": "model-00024-of-00928.safetensors",
+   "size": 3391124152,
+   "address": "sha256:018a0c66275bded2350b14c1feafbb28e8210ffeea43d1a2641274d004b1be6a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00024-of-00928.safetensors"
+  },
+  {
+   "path": "model-00025-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:ce936dc01000942c9a81ef6663f477a50e1c2f0926b6249e32c901d5c2e99597",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00025-of-00928.safetensors"
+  },
+  {
+   "path": "model-00026-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:fda23ec6ae6bf769c7085fed6521c428b24edb89f72b75c9c6f3b6661e93418c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00026-of-00928.safetensors"
+  },
+  {
+   "path": "model-00027-of-00928.safetensors",
+   "size": 3221237752,
+   "address": "sha256:4a510ec62b9ed9e924ad75adbb5740d1ab3da6693077a625c7dbcb5055b1755c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00027-of-00928.safetensors"
+  },
+  {
+   "path": "model-00028-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:ec33ccf7f3f5fc01dea117261aae05c85e6fdabd2a5e77798f52151c1f95a5da",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00028-of-00928.safetensors"
+  },
+  {
+   "path": "model-00029-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:416811a096e793dd83520d56992c58528080e3a4a5f6a0c52c46c26e6300fb72",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00029-of-00928.safetensors"
+  },
+  {
+   "path": "model-00030-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:701fa190ce0259faad793d306b035cc02a32188697d86121bbca6a579344ca2e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00030-of-00928.safetensors"
+  },
+  {
+   "path": "model-00031-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:79d550f682673bb3d550e71b43f1cb0655c43dc90c1639a86ca95ee78c368e1e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00031-of-00928.safetensors"
+  },
+  {
+   "path": "model-00032-of-00928.safetensors",
+   "size": 3391124152,
+   "address": "sha256:a91a678eb9b726bf23701e21bd01df123d4a6d3ac0d75c8471d20268c1710d59",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00032-of-00928.safetensors"
+  },
+  {
+   "path": "model-00033-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:11c54ea0c5afa18158eac38513345ee5f9428cde0766738a8cb7648224331cf7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00033-of-00928.safetensors"
+  },
+  {
+   "path": "model-00034-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:455feade7e89ce1b7209d2a9cf43fee30990289e4ce244017f80ec3dedc73c8b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00034-of-00928.safetensors"
+  },
+  {
+   "path": "model-00035-of-00928.safetensors",
+   "size": 3221237752,
+   "address": "sha256:ff8c198a8c864db8d287dd92a1168cf966dcd61e7f5920653d71c83905e288ac",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00035-of-00928.safetensors"
+  },
+  {
+   "path": "model-00036-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:99c3ddfe8a3b91cce1dee7260478f2618911eb14f8e27ba380b75f7a2c3775c0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00036-of-00928.safetensors"
+  },
+  {
+   "path": "model-00037-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:371886203aa6759efc2e72fbca7cde1d4495d483812ebb85b065768a5e7f4591",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00037-of-00928.safetensors"
+  },
+  {
+   "path": "model-00038-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:70a3b7634cfd0fbbe59faa5e46fac6b90a8bd563d8535a250c3f08042c66991f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00038-of-00928.safetensors"
+  },
+  {
+   "path": "model-00039-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:1f436bbf105d106778b433a43690de28ca468007c478f4f1421e754237bb9102",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00039-of-00928.safetensors"
+  },
+  {
+   "path": "model-00040-of-00928.safetensors",
+   "size": 3391124152,
+   "address": "sha256:e22b0c2de2277d687e8b770ee06a01ee7d76a88c17b5f15ad26cf8589ff990d9",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00040-of-00928.safetensors"
+  },
+  {
+   "path": "model-00041-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:2aa4ce96a69452e1d8d7715ae2315bfb5df9389c5b22ebf609fb66f8e972627a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00041-of-00928.safetensors"
+  },
+  {
+   "path": "model-00042-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:02715d1c9a97b4abbd0d722e5bdf1c1b7650e993855624cd9bd948095b5503b2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00042-of-00928.safetensors"
+  },
+  {
+   "path": "model-00043-of-00928.safetensors",
+   "size": 3221237752,
+   "address": "sha256:81e410f769f4492dcc8c07b380ef43eed2bbf1cd37553add7a2ef90716f5c4c7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00043-of-00928.safetensors"
+  },
+  {
+   "path": "model-00044-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:8d99922646d22cdde72d0b3b78c368bad73079ea080c3ce7270d8bc3357fd7e2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00044-of-00928.safetensors"
+  },
+  {
+   "path": "model-00045-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:19e6a99c0ef4f421eaa9fe98f04246945b0a9a20ff9f738d9a0fe9aca957779d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00045-of-00928.safetensors"
+  },
+  {
+   "path": "model-00046-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:8ef606594314bf95d7b300d8462943aa9fe10ecda15953d4afdc43f06c6a240d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00046-of-00928.safetensors"
+  },
+  {
+   "path": "model-00047-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:3cce33655eb1b799ece200a023a43d0c9ad0cca4254724c47459025e941ed2b8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00047-of-00928.safetensors"
+  },
+  {
+   "path": "model-00048-of-00928.safetensors",
+   "size": 3391124152,
+   "address": "sha256:5f7dc9d1fd47d164ce62b126c346e8f4ff0af479bc132fa5d5be4111bf44fd8d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00048-of-00928.safetensors"
+  },
+  {
+   "path": "model-00049-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:06f3b92d202daafba73bdf7d87c57512c496ef9b071b263ee5755fb564b35d55",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00049-of-00928.safetensors"
+  },
+  {
+   "path": "model-00050-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:4c65c20715379791fb76825ab4c70e2eabfb95b20e4fbaf0ed4c2768b50e65dc",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00050-of-00928.safetensors"
+  },
+  {
+   "path": "model-00051-of-00928.safetensors",
+   "size": 3221237752,
+   "address": "sha256:475f7214820a4d0dd898864ed232f9a895ab9a2d96a471d012b709631c6b9355",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00051-of-00928.safetensors"
+  },
+  {
+   "path": "model-00052-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:c91b130aae27e1c8283cf580e1db3bb61ec028689931faef194b42eef4943e64",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00052-of-00928.safetensors"
+  },
+  {
+   "path": "model-00053-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:06d2075787fc63f1799e1ca49be6154d56d49dbb1be651fd35c618a9350ff76c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00053-of-00928.safetensors"
+  },
+  {
+   "path": "model-00054-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:f8e46340ae0dc5b2e6098a44bb4aa1bf405f42e33abf65779d51374c7976ae25",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00054-of-00928.safetensors"
+  },
+  {
+   "path": "model-00055-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:dec6a46c7341851fbb1ef2694cfe9a05edd159451b3c49b0eeaf1e09cf751f5d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00055-of-00928.safetensors"
+  },
+  {
+   "path": "model-00056-of-00928.safetensors",
+   "size": 3391124152,
+   "address": "sha256:42bdc84c1f51e885591dbdaa6fcadf7ecd183d6c6e3a34b1e20361939df33514",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00056-of-00928.safetensors"
+  },
+  {
+   "path": "model-00057-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:f7be644adede34a1c4ac66d8522b2a7f3c11cf4a0a346ffa833691d6efc0d511",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00057-of-00928.safetensors"
+  },
+  {
+   "path": "model-00058-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:045dfc99436f42c74fcebb24c6a9ad0ea60d58bd2e04873e168ba218f771f545",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00058-of-00928.safetensors"
+  },
+  {
+   "path": "model-00059-of-00928.safetensors",
+   "size": 3221237752,
+   "address": "sha256:5efdbd1dbdabe698fad9746d3946814bb60e5117108b4322a793d4510b8b9d78",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00059-of-00928.safetensors"
+  },
+  {
+   "path": "model-00060-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:244b7c92006a04a783a4ae7c65b14402151e5c3565f591c1e4d8eec2928aa9ef",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00060-of-00928.safetensors"
+  },
+  {
+   "path": "model-00061-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:3b36c6d81b85f3fdae14de269804b701fe4611e3f4069874f5edafd6f4b3277c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00061-of-00928.safetensors"
+  },
+  {
+   "path": "model-00062-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:b6bc33405ff05a1ac47a0244175d88aaf6583afe0ad7715b9d509a213321fb32",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00062-of-00928.safetensors"
+  },
+  {
+   "path": "model-00063-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:81b543878ecf123ea5248dd163ac752cebed54ff2af547dd69a2701d2fdbf829",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00063-of-00928.safetensors"
+  },
+  {
+   "path": "model-00064-of-00928.safetensors",
+   "size": 3391124152,
+   "address": "sha256:b933dae105a7ddb30aae7bc8b0a4616ed0257d8ea643e011963a6df485c37bbc",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00064-of-00928.safetensors"
+  },
+  {
+   "path": "model-00065-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:e0b390b00a3fd43438bfa00426d8a8bec3759546c91b07c680b60267c58cae4a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00065-of-00928.safetensors"
+  },
+  {
+   "path": "model-00066-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:87ac9fcf7c6c32139e9da0c1843a3801977b6e3e1544263d0a4cab69ea750f83",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00066-of-00928.safetensors"
+  },
+  {
+   "path": "model-00067-of-00928.safetensors",
+   "size": 3221237752,
+   "address": "sha256:d8008630ec5c007587b05aebe5905753cfc9799bf891f42e8dd53a1283586646",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00067-of-00928.safetensors"
+  },
+  {
+   "path": "model-00068-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:6000f8ad3121ef8fb2ac8c0756bb36e07aecfd6e393b79840f1c87c4df15a625",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00068-of-00928.safetensors"
+  },
+  {
+   "path": "model-00069-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:1c2b251c415b05898237d33de51969d08ecf8579c503a82723dd9e7acef28850",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00069-of-00928.safetensors"
+  },
+  {
+   "path": "model-00070-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:2b7f395582e3d2cd6d2140c86f6e59952a011a323657c6f10f580028fc2f096b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00070-of-00928.safetensors"
+  },
+  {
+   "path": "model-00071-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:281bb945f802df0da09b7013561baddd41e3468874b3af638dc2273068497df7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00071-of-00928.safetensors"
+  },
+  {
+   "path": "model-00072-of-00928.safetensors",
+   "size": 3391124152,
+   "address": "sha256:26529bd30eccaecb0dcc05e05d49d5e875cfbe38f8f6ab4fa2178b86030edde0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00072-of-00928.safetensors"
+  },
+  {
+   "path": "model-00073-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:b492f2f1fb02fc733d5b133e60150f3ff45ed84ff21ea869f0fb79fed0b190ee",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00073-of-00928.safetensors"
+  },
+  {
+   "path": "model-00074-of-00928.safetensors",
+   "size": 3221237672,
+   "address": "sha256:f91feeee0e577c6f7224dcb8d887ddd6b3d8b36f5d9fd369a4647969a1a07413",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00074-of-00928.safetensors"
+  },
+  {
+   "path": "model-00075-of-00928.safetensors",
+   "size": 3221237752,
+   "address": "sha256:d69a7a67f236c51d01c7eb56f419c7fd82c67587814a3b9b992d12204b220553",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00075-of-00928.safetensors"
+  },
+  {
+   "path": "model-00076-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:974b89ae42faca8084290220bb345de68007177fc2e6d215c5500be5f34cb7b9",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00076-of-00928.safetensors"
+  },
+  {
+   "path": "model-00077-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:e9755e18ca022d3f68a3ace652e65c5bfe9c708b30171ab587c6fae0c8e0caa8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00077-of-00928.safetensors"
+  },
+  {
+   "path": "model-00078-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:ee72a8a99c7615ced3d058d9323d7ad54d91fee2535223d607f274c4806c4435",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00078-of-00928.safetensors"
+  },
+  {
+   "path": "model-00079-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:4e4347f2861cee0c41678ce7a65d7a41d4ff98dcad9d1a68e915a601ad9ca976",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00079-of-00928.safetensors"
+  },
+  {
+   "path": "model-00080-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:e2751505d64306d1fad532c7f3cd6778916f7071985cae75f04f3a7bf9ab0e04",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00080-of-00928.safetensors"
+  },
+  {
+   "path": "model-00081-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:3fee2c109f5f532c53ee8da566df35daf4f1fa12ca50a9c8c364e0c12ff1e031",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00081-of-00928.safetensors"
+  },
+  {
+   "path": "model-00082-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:0019d44a79cfb091c4c3c49053fcd2e7d1934a647f348a6d8940f87ddc5d8eb6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00082-of-00928.safetensors"
+  },
+  {
+   "path": "model-00083-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:7b5fb0b96c48369b363ba42f77d5da22ef8ae3c49ac0b0d12f55647c5843c188",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00083-of-00928.safetensors"
+  },
+  {
+   "path": "model-00084-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:a88b0c06bae7a81cb364c0b1cd3ebf423ae18a33da38a9f8c9cd7e20bed59dfa",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00084-of-00928.safetensors"
+  },
+  {
+   "path": "model-00085-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:906974bc7ebc88b597ab8d5abecafca01f1cd2f2cecc44f80b3cbb1aa9eb1b24",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00085-of-00928.safetensors"
+  },
+  {
+   "path": "model-00086-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:1a98c7b35facb79e8defcd9eb5a2d5a8328ee4c9967f9506bad9609d8c399fa2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00086-of-00928.safetensors"
+  },
+  {
+   "path": "model-00087-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:6ccb46aa8206566d3a1049a987a882ac15953265128ab094150d6c6695cac37e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00087-of-00928.safetensors"
+  },
+  {
+   "path": "model-00088-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:536862d03682695ab1c9345842f6132bca46151e3ac0163e52661a4ef08fc2e4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00088-of-00928.safetensors"
+  },
+  {
+   "path": "model-00089-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:ba3c0e5924279c8036a4608013616ad604e5aa2a9e14eaee38152cd6ef0f5f4b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00089-of-00928.safetensors"
+  },
+  {
+   "path": "model-00090-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:e96554e3078efcc2b476b22ee06011ee465463f90f1fd003cb66ed082439392b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00090-of-00928.safetensors"
+  },
+  {
+   "path": "model-00091-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:3a6e59a8d0740de720029beb40a5e59740d9c2b5d56f0ec2b73f12a27b84486b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00091-of-00928.safetensors"
+  },
+  {
+   "path": "model-00092-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:91cabaabba438e324c86a120d99db6a9f32d15d7fe3763b73cbfff080666f9dd",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00092-of-00928.safetensors"
+  },
+  {
+   "path": "model-00093-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:6d2c52dca5f363477538a13f7f2c556d74379240e33db36b6874b61fc5b6c4a1",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00093-of-00928.safetensors"
+  },
+  {
+   "path": "model-00094-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:a3a5fa7a6d71102e66216c921279f31ff4ed1012a3ba648fa1d6f68f25596218",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00094-of-00928.safetensors"
+  },
+  {
+   "path": "model-00095-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:3808108e2c3b43d4956aa4c6ad58f982c29124209ee7801eb5bd5f5ba76355b4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00095-of-00928.safetensors"
+  },
+  {
+   "path": "model-00096-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:60c54a0ac636da40e70304a2283a68402c84ea636c72673b5c9aeb46a5b3bac3",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00096-of-00928.safetensors"
+  },
+  {
+   "path": "model-00097-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:bc6c26c443305eb791e338cdecd5f38b3b274d1f3b80feb3eb4bcee9bafc1f89",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00097-of-00928.safetensors"
+  },
+  {
+   "path": "model-00098-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:ce73b73682fabc5471aaad12f49ac7f7aedb2990b8bba0d263ae0dbc96f12842",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00098-of-00928.safetensors"
+  },
+  {
+   "path": "model-00099-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:d9d73e897fa5c28a0b1d9c6496e51b16c68620639c856a167c5d69c036975ead",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00099-of-00928.safetensors"
+  },
+  {
+   "path": "model-00100-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:658ce6e5d53f44bc3e3b7ebf268d8c82ab65dcceaefe07556a1991c6986aa8d6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00100-of-00928.safetensors"
+  },
+  {
+   "path": "model-00101-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:99639d25e4c7a40607ce55104bb08077914fdc703c5ba235709a7d1b00fc9ddf",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00101-of-00928.safetensors"
+  },
+  {
+   "path": "model-00102-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:ea71d098785ae521395371ee1f7b003d5e189fd31c83071cd40c7aebe6188102",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00102-of-00928.safetensors"
+  },
+  {
+   "path": "model-00103-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:edd9b6446be1a6b3097dbd3f0fe9c55a342acad836f7aec84b6cba7f2ac8f4e1",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00103-of-00928.safetensors"
+  },
+  {
+   "path": "model-00104-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:938651588123db8ca7cc3cef815063f24da544ce1fbb40699ab1933729edf9ca",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00104-of-00928.safetensors"
+  },
+  {
+   "path": "model-00105-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:4b806e2258a86887cbedbebad822ac5197989ea21d896cd5d283b2ed321c8600",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00105-of-00928.safetensors"
+  },
+  {
+   "path": "model-00106-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:898bedecb381caa296be2e2f9602d68d026accfb509ad8c3c26d0ded7c225bdd",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00106-of-00928.safetensors"
+  },
+  {
+   "path": "model-00107-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:5792abc9cd4f96b760bd45c2934f882ca242db4546a316d76ae9a431332443d9",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00107-of-00928.safetensors"
+  },
+  {
+   "path": "model-00108-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:263cfb8a2e874525df9007029065e4f2085932ff80ed3c723ae49ef2ac014686",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00108-of-00928.safetensors"
+  },
+  {
+   "path": "model-00109-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:4590f3628baad028296685ffa126649c2abfdfe2d273ebc6de1eafe90bb69578",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00109-of-00928.safetensors"
+  },
+  {
+   "path": "model-00110-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:1978264ccf690eabccacc00b115152ff4f371f6381728980960036a75a691316",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00110-of-00928.safetensors"
+  },
+  {
+   "path": "model-00111-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:08030506ca4c1b8720d5aef69853217a7ac5b016bef85e2daed6db2ffcbf7bb8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00111-of-00928.safetensors"
+  },
+  {
+   "path": "model-00112-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:b4674bdcd8d50d8a40f2577ec1a7384e7650c942bb3cba701e2c40599fc12697",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00112-of-00928.safetensors"
+  },
+  {
+   "path": "model-00113-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:401a1c0e717c410b656445dd9595284e6bfb01d935cadf4119e2ed14f41f197c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00113-of-00928.safetensors"
+  },
+  {
+   "path": "model-00114-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:dd96019e4b6090585015d2087f3421fbff06e15a160a4ec7d1654d7073283088",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00114-of-00928.safetensors"
+  },
+  {
+   "path": "model-00115-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:007e326585fecf56a115c4c818a0b43bf6cfa062b8ba7104eda5030a40cfc2b8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00115-of-00928.safetensors"
+  },
+  {
+   "path": "model-00116-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:934604e1b73036cd4d148d7b7cbc2f8bd6a67f4081f3484f3d055b2ad090cbab",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00116-of-00928.safetensors"
+  },
+  {
+   "path": "model-00117-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:ecc582838186b0962a1762f64b3f82d63be9c8649edc40f8819e5ef48ea90ad5",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00117-of-00928.safetensors"
+  },
+  {
+   "path": "model-00118-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:ac40710ceaf369df28d52acb737ec351bd83a0fe66a44d9506216e50294ad860",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00118-of-00928.safetensors"
+  },
+  {
+   "path": "model-00119-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:ffac91c2e1df5b0f589ba9fe86cd366a08e742fa2d96ceb7cc71429edfb6ccff",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00119-of-00928.safetensors"
+  },
+  {
+   "path": "model-00120-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:97ded877aeda5e27b9d57ce187d1a8337019821ff732c977127ee2e974ece777",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00120-of-00928.safetensors"
+  },
+  {
+   "path": "model-00121-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:7af9eda8ce9045b730467d60be452c9f2ede7769870b41add884ee88036fc520",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00121-of-00928.safetensors"
+  },
+  {
+   "path": "model-00122-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:c7e8179105f226d7abdc692b1b9cfecfe3c3d3d274cda1eee9485926195e6757",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00122-of-00928.safetensors"
+  },
+  {
+   "path": "model-00123-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:d756e0f0872b0a6511e08b1936f93c8727a0a3b8b83dabc8803e2463b586a865",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00123-of-00928.safetensors"
+  },
+  {
+   "path": "model-00124-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:e4853c57c49b7d46fca22f55f6b5530274b479eca5ceba93707fee2742fc974a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00124-of-00928.safetensors"
+  },
+  {
+   "path": "model-00125-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:34d3a368785f17ae63b717cbce114affeb11b0e9a2ed9811ad58987e280531b6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00125-of-00928.safetensors"
+  },
+  {
+   "path": "model-00126-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:30040dcc6e1512d5a2e9e04a60ebd07227c3bd4b62bb4c17b689d20a609fe584",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00126-of-00928.safetensors"
+  },
+  {
+   "path": "model-00127-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:5d73ed228c6c77d11409b846f38137c18fa47a251fe3d354f87d0f63184169af",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00127-of-00928.safetensors"
+  },
+  {
+   "path": "model-00128-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:288dacd7ccf2aeed69b348a9f33be5179b0d2114241a1437b6a26797da6b7174",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00128-of-00928.safetensors"
+  },
+  {
+   "path": "model-00129-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:1ff5ab889bec47d786539270c0efd48e9c9b1f3c6c4e41cd6b9918f693e155f1",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00129-of-00928.safetensors"
+  },
+  {
+   "path": "model-00130-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:bf5f843367cc9e102337bcd5cb6d052d737b33d5960c84b24e2826768b8e1c14",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00130-of-00928.safetensors"
+  },
+  {
+   "path": "model-00131-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:ad8df406c6a30a09ddcb6d6c4dbf0fe137df9455d6f03cc367f2843d9544726e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00131-of-00928.safetensors"
+  },
+  {
+   "path": "model-00132-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:c3c21745f71b8e41602acab27a6849dff65d748773465d026bcb87034657468a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00132-of-00928.safetensors"
+  },
+  {
+   "path": "model-00133-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:f2f8a9f40f482d30984c8a197f9757735b665e19042865b0b179b26e7098b924",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00133-of-00928.safetensors"
+  },
+  {
+   "path": "model-00134-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:cd63fdd73b2f3933abe2160d6db67d52f2b0507f3f826c9f03e3b3b86ef7f451",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00134-of-00928.safetensors"
+  },
+  {
+   "path": "model-00135-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:49e18b9b4200d4d67774b514463f45c74c0f1b42b5ba7c9f5784d4fdb4907f0c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00135-of-00928.safetensors"
+  },
+  {
+   "path": "model-00136-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:709f43e47d86353af3c83e7279a3a05732a20b1a47baad54dbacd23f9b6176c4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00136-of-00928.safetensors"
+  },
+  {
+   "path": "model-00137-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:2cc25fad3dfaf942fc5c21819930f21703aab723d7479e3478903da3a21f074c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00137-of-00928.safetensors"
+  },
+  {
+   "path": "model-00138-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:763a3bf59770b480366732d3289afd6058ef4ca1e9cfbbeed0bc487e82a9e85a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00138-of-00928.safetensors"
+  },
+  {
+   "path": "model-00139-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:a595cdeb65527879508b0fd152e04922090b0d201e47275f0150a9f7b91a5eff",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00139-of-00928.safetensors"
+  },
+  {
+   "path": "model-00140-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:7d173502af41558e487a54b1662bb8faf3e9285610469e1146b3bc2503382b57",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00140-of-00928.safetensors"
+  },
+  {
+   "path": "model-00141-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:0c53187caacb060a3abcaba19fb74f49100facfe3b4e6f0f2290223ca17e067f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00141-of-00928.safetensors"
+  },
+  {
+   "path": "model-00142-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:e21551fa3343c17d70310c7e2340133dabf67c60fa4851a4dbf2c931b83e4def",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00142-of-00928.safetensors"
+  },
+  {
+   "path": "model-00143-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:e11e65ef994112c256c2b63337b7fdd54536d7cb015b92c816d206f156ef0647",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00143-of-00928.safetensors"
+  },
+  {
+   "path": "model-00144-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:097b77a42d09c52f4db0012af99ae37eb0fc407fbb4d6e53873513ccc614ac7f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00144-of-00928.safetensors"
+  },
+  {
+   "path": "model-00145-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:8abf0da2352c05bab6601476d069b2c556cec24333ec2a016396f98d73c7ca18",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00145-of-00928.safetensors"
+  },
+  {
+   "path": "model-00146-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:e6af5618066003cb0e8aeef5aba3ddb37a7705d3f591836b363724181b9b9448",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00146-of-00928.safetensors"
+  },
+  {
+   "path": "model-00147-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:3d3f12c852c7662c89b7bc76ed0113fb4e54e18f9c2e03e8c4793aa17984b2a5",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00147-of-00928.safetensors"
+  },
+  {
+   "path": "model-00148-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:6aa2bdd4ca1dc76e98dc41b5c284e63449b69286e2849e95d8a5308ee8c00882",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00148-of-00928.safetensors"
+  },
+  {
+   "path": "model-00149-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:62b8b00d5eb762763b9ccb05c16f061774aa710617d76ddf1d66c5183868673e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00149-of-00928.safetensors"
+  },
+  {
+   "path": "model-00150-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:212cad22165335823853a3a441ba8931f9bb7049f28af332051e0265cdbdadd6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00150-of-00928.safetensors"
+  },
+  {
+   "path": "model-00151-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:86ccc668243bb1281e7c9c1a02f158d3b76c4e00563a8914edcc3708402bb5fa",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00151-of-00928.safetensors"
+  },
+  {
+   "path": "model-00152-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:5267c24a753a9f75bfaddcfdcb9f9d882a4d80f174f0cb017e7e39cd06db2d52",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00152-of-00928.safetensors"
+  },
+  {
+   "path": "model-00153-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:f7c30a6871eee353f7f31a2af8f95532b02516868e94c0a02bb1d4de10ffa22d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00153-of-00928.safetensors"
+  },
+  {
+   "path": "model-00154-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:2f8d8912790b435ff0dc5a11616ff6ba846dc3996aafb2901dcdddc9c18f41e7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00154-of-00928.safetensors"
+  },
+  {
+   "path": "model-00155-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:dd0766a2615a8532392bb31515d3a23a1837e036232b488e0140170483b9cca8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00155-of-00928.safetensors"
+  },
+  {
+   "path": "model-00156-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:bd9d3c777ada0d34fbe6677d4febab5a7d243e9116e886700af2483131a7e86d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00156-of-00928.safetensors"
+  },
+  {
+   "path": "model-00157-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:9e0a4aa6356450c0eaa6a1efb89b6df793256c680bc7469b6c569c6435de72bf",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00157-of-00928.safetensors"
+  },
+  {
+   "path": "model-00158-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:72da0c49062e41a488dcd12ebca320e1c170fd18051e647e71ff76dcc9bb0e3a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00158-of-00928.safetensors"
+  },
+  {
+   "path": "model-00159-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:555ea5418c3373db9631f07529634e99fd61fdc9b5824f14ca60c79ba54a3bf0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00159-of-00928.safetensors"
+  },
+  {
+   "path": "model-00160-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:3ef31e0023ead89ca68f5fd87a64d85c1b3dd7950bf326531cf0c7919473ef9f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00160-of-00928.safetensors"
+  },
+  {
+   "path": "model-00161-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:bed123269ecad30f923ba59855e0e75744117bb45f24d7b6f0f4221b74a4bbdd",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00161-of-00928.safetensors"
+  },
+  {
+   "path": "model-00162-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:7d26df4d05c6934cb76ee84ff0f8c319256f48ea9f9e3e590d853948b2fdb021",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00162-of-00928.safetensors"
+  },
+  {
+   "path": "model-00163-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:fd4f81113914539494f103de400ff0d2bcd11932631696d7805e765a87374812",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00163-of-00928.safetensors"
+  },
+  {
+   "path": "model-00164-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:b818270788515ff046e1efed5a5de4df8f672a86078bd5dc9b10a23e6ca36511",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00164-of-00928.safetensors"
+  },
+  {
+   "path": "model-00165-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:9c50fcad9eaf9df90361b834af810ea5664982db11a72005db798dadc61d6250",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00165-of-00928.safetensors"
+  },
+  {
+   "path": "model-00166-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:614b68447843ceca85551818cde3bd62c98cbabfd494d3c496fb3ca230d31b3f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00166-of-00928.safetensors"
+  },
+  {
+   "path": "model-00167-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:af091ba5ae6f91541524ff9ed85014595acef8c65555f170a2a819346a8ff43b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00167-of-00928.safetensors"
+  },
+  {
+   "path": "model-00168-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:9ddc5201914f65be7eb519a0e2ea275f8daf0a7bc3ac1fdc85b14a72ccf59b03",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00168-of-00928.safetensors"
+  },
+  {
+   "path": "model-00169-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:6c79b400d7b1f84b1a443eb2528f86a2482ccddbae859c1f976952c705a8a548",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00169-of-00928.safetensors"
+  },
+  {
+   "path": "model-00170-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:ed366b12961fd58e3d783cf603158dfca5fc18d2a00c3e6645f50204dcc71385",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00170-of-00928.safetensors"
+  },
+  {
+   "path": "model-00171-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:0da5b0e0f8f06b4a1df7cd46fcfadd2d5e5893796d2095c16b0cc49372ff6087",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00171-of-00928.safetensors"
+  },
+  {
+   "path": "model-00172-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:9bcfe45725b7bcd7e2f935ef596c3f60d6ea704c35af0883f6dfc4018032a5fc",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00172-of-00928.safetensors"
+  },
+  {
+   "path": "model-00173-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:f2855d8f4c52b8d1f0d50afaa780dc881200bd3f457f25c474a0e1dc2dca1158",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00173-of-00928.safetensors"
+  },
+  {
+   "path": "model-00174-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:b235f80fdecadba4902aefe42b0c55c56ac434474306279ca2fbc3b2c05ca9af",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00174-of-00928.safetensors"
+  },
+  {
+   "path": "model-00175-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:824bca01ea19a0b6c31764b3785158c72fcabd00717b18e8423831bd48c2a483",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00175-of-00928.safetensors"
+  },
+  {
+   "path": "model-00176-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:ffdbbc4a496f4883bb8154187f364c950bb625fc6116fdfb2fd66101b0b3a9e1",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00176-of-00928.safetensors"
+  },
+  {
+   "path": "model-00177-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:4064bff007645841373ec0b322db7de2f5304293a72fe3140f94f84fb30f6290",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00177-of-00928.safetensors"
+  },
+  {
+   "path": "model-00178-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:698ac3d83972ad9a2c67a4807e550350c2b5e03bd12a733e06001bbe99ff2ad3",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00178-of-00928.safetensors"
+  },
+  {
+   "path": "model-00179-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:4cbc73b58280edb807bbf407cdae0d5f9e32e541bd4ae1fe717d0624f73d2df9",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00179-of-00928.safetensors"
+  },
+  {
+   "path": "model-00180-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:8abb7405a1130e600ee391dd9b40b24f0c6e31141d6b60cefde9693dd556eb2f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00180-of-00928.safetensors"
+  },
+  {
+   "path": "model-00181-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:21330d28fbd6a06b8c4cc0f9e7d9a7a82d7f1f7bae547e8cad0393638fb21c22",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00181-of-00928.safetensors"
+  },
+  {
+   "path": "model-00182-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:dfc82ab6aeb0a695adea88258bfd631707ea1d9ad1c8f624a2cfc9249ad9348a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00182-of-00928.safetensors"
+  },
+  {
+   "path": "model-00183-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:06b8333744693cdfd9fec4ddc7800899408f577be5a690ae59886e926d490e29",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00183-of-00928.safetensors"
+  },
+  {
+   "path": "model-00184-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:5838125c35150cdc96c086d6c266a16f6447489099dda2ef5a036aebcb564096",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00184-of-00928.safetensors"
+  },
+  {
+   "path": "model-00185-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:a9860c9bfb5237967bc8ffaf61c03e7c6a6e8d2b9dc893f4593748d1795d6de0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00185-of-00928.safetensors"
+  },
+  {
+   "path": "model-00186-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:c2d247e8d1eb92b4b243836d173173d168a88e4f215ee7c0f88465ec9d1aaddf",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00186-of-00928.safetensors"
+  },
+  {
+   "path": "model-00187-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:1ad61f18c959ddf967b886cd67f9e6d4609c0040f3aaae94e77162aa5a8e5bf8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00187-of-00928.safetensors"
+  },
+  {
+   "path": "model-00188-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:64ef115af0db8b6c8adfe4467ece269437de8e46be7f74be9557276e509f1b89",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00188-of-00928.safetensors"
+  },
+  {
+   "path": "model-00189-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:56790d487be41e3fe90be2416de4923a00e577918804e9e1c997fa25dfc9eb42",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00189-of-00928.safetensors"
+  },
+  {
+   "path": "model-00190-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:c2e8d13d3575b08a10146f2cee161608db0c4d2e22be4257f8717c208de9a914",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00190-of-00928.safetensors"
+  },
+  {
+   "path": "model-00191-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:be07b53cd9e1c76d8e699a2c3636a357d490de3702c49b1542c673758f64ebfb",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00191-of-00928.safetensors"
+  },
+  {
+   "path": "model-00192-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:80a530991714745f9fa1350a3a2f4e279d7083f112699c7e77988d59ecfa6e4e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00192-of-00928.safetensors"
+  },
+  {
+   "path": "model-00193-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:70d065d605399db89ca488d6fcad30b84a83b48e8c6bc5c97a2d04e981e53af4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00193-of-00928.safetensors"
+  },
+  {
+   "path": "model-00194-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:c673ba6472e545b5435e17f5e8f97cac4067537c18c8a11a8db73d2fae62f1ab",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00194-of-00928.safetensors"
+  },
+  {
+   "path": "model-00195-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:78664d0a6393b07a912d378a9e108be0c6e06586288b108d360ca45f1e877287",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00195-of-00928.safetensors"
+  },
+  {
+   "path": "model-00196-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:99b9708369afeca93b5350ab5bd07a256dce27b14f11d426cf8b408fc2e2b9dc",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00196-of-00928.safetensors"
+  },
+  {
+   "path": "model-00197-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:c7f5b01e5499bbc8d658854a2ed312f48b6722af0244f204708ee50abdff6063",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00197-of-00928.safetensors"
+  },
+  {
+   "path": "model-00198-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:f7d7551f94e995acdc4a7048691eddb066fff446a04de19cec06d8880d9459ee",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00198-of-00928.safetensors"
+  },
+  {
+   "path": "model-00199-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:76e927c1988af89376c325cf68dcf7bcd608e9201e1bb6cbc0bf0516dde7b63b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00199-of-00928.safetensors"
+  },
+  {
+   "path": "model-00200-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:c39b57b0d1cf42eac883f98dadcce9d45809a2a17f6095de758fd5e08042ad89",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00200-of-00928.safetensors"
+  },
+  {
+   "path": "model-00201-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:ac71c55d629297a70f930f0ffe988bd548f35ccc4e03b531ee30a3ea057b3407",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00201-of-00928.safetensors"
+  },
+  {
+   "path": "model-00202-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:e759ec7d9abd3ee8900410239b8ea4e6bd91f8d96fe0cfc2f020154dc0596516",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00202-of-00928.safetensors"
+  },
+  {
+   "path": "model-00203-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:c22160b6faf45d91c5f731355150fe7d19d9b4804b632b42c907bac20d32f288",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00203-of-00928.safetensors"
+  },
+  {
+   "path": "model-00204-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:568437cba08c7b915d78c07d3598671ae552df0707f2d6f7a016fc7093947d0e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00204-of-00928.safetensors"
+  },
+  {
+   "path": "model-00205-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:7cf10c17278590436adaea2ac584e20ab73bb4488d3ad125e2f700b50aafda27",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00205-of-00928.safetensors"
+  },
+  {
+   "path": "model-00206-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:83b5984781a6890e4930fe213a5167ce72615a7076c1c08a18efa481b9b7e16c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00206-of-00928.safetensors"
+  },
+  {
+   "path": "model-00207-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:270ac97b6b2cb15b38814d92e83a9cd045db6e496e03d5e3c89cb84528e7195b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00207-of-00928.safetensors"
+  },
+  {
+   "path": "model-00208-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:473f46be86e44f8ae4126efcca3f25d6afceeaa8c8d3eaa251157af3a3d5582a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00208-of-00928.safetensors"
+  },
+  {
+   "path": "model-00209-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:8ebaa64d0906db4049519ee2bf38c72cd9674b97237ab3fb17063d78b0e67038",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00209-of-00928.safetensors"
+  },
+  {
+   "path": "model-00210-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:cc16e615f9275596f3609f717e3c23303095301cd0d6489547031e5242aaf7d2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00210-of-00928.safetensors"
+  },
+  {
+   "path": "model-00211-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:eb3c930938be5bea5aeb5bfe5efe8f262ced25d32e2e6d8844dd7836af494c14",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00211-of-00928.safetensors"
+  },
+  {
+   "path": "model-00212-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:fea0df38f548a7acadc88d670b8673026ee743d62555be27debf58ced5154c64",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00212-of-00928.safetensors"
+  },
+  {
+   "path": "model-00213-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:b8b20a995ddca4b78a5e2ba37d20f088cd3b1708f0de94f78aeb27d575853bcf",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00213-of-00928.safetensors"
+  },
+  {
+   "path": "model-00214-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:9e4853b4e349749ef98e2f694292e4eafbcfa73f851bb7ec5c61824a9f26cf70",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00214-of-00928.safetensors"
+  },
+  {
+   "path": "model-00215-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:fe9d62d37380067847dd5d9bc3ef72e38c445b82e4f3b6ce7c8c8bb63bf142d6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00215-of-00928.safetensors"
+  },
+  {
+   "path": "model-00216-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:9c1e4f3e2873f6266c50a158cbbbd04e12197297e15b2c888454725476ef09cc",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00216-of-00928.safetensors"
+  },
+  {
+   "path": "model-00217-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:7c4841bfe63e0efe16157cbb2901830dfceb302050b5007d3487267ef93742ee",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00217-of-00928.safetensors"
+  },
+  {
+   "path": "model-00218-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:fd53fda721b38cc831310daaf8efe1d1e9d976c8cb95dde858ed3d56064f5eb2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00218-of-00928.safetensors"
+  },
+  {
+   "path": "model-00219-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:41258540c10e07d761eec6af94dc494119e45541853f8b6ff63ae2b94e65582b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00219-of-00928.safetensors"
+  },
+  {
+   "path": "model-00220-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:2daf142669456cc59acbf11e8b59cc786ed576078854605694a510e4cd53edb6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00220-of-00928.safetensors"
+  },
+  {
+   "path": "model-00221-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:9630ea8d86244ee6822eafb327339e8036b9e69de161e2bcc4f5b6c27e26a5db",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00221-of-00928.safetensors"
+  },
+  {
+   "path": "model-00222-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:48881f3587b2b127116c535e57e5a2813980143123a27bf4623fa6b570816c96",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00222-of-00928.safetensors"
+  },
+  {
+   "path": "model-00223-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:164fdd572745a948a28ce481b2a5c3d6cf924575ae6e8176577d9c72c89de0b0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00223-of-00928.safetensors"
+  },
+  {
+   "path": "model-00224-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:221c6924d03ccc36ef585514db0678c7f14763007ae17433e21b999462652019",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00224-of-00928.safetensors"
+  },
+  {
+   "path": "model-00225-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:da8d7d1098ff5e9821981ec750309f5c9a01d020ecd0647144be89ca60e8aafb",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00225-of-00928.safetensors"
+  },
+  {
+   "path": "model-00226-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:6db44fa88149e60fee1f6a4cf4a43dfd8903e5bba0d07b3f70d3af3a1277daf2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00226-of-00928.safetensors"
+  },
+  {
+   "path": "model-00227-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:36ece72b6c4e0f6d7b92c693b4deddbc40894c210f0d212d9af38127d157b4a8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00227-of-00928.safetensors"
+  },
+  {
+   "path": "model-00228-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:a64fcf00fd6ada976c042ae4ec8298fe64201a9733861df4c99f03d18130e459",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00228-of-00928.safetensors"
+  },
+  {
+   "path": "model-00229-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:3c7b29b6c98f76062537006b6735212621b91017dd7abbbbd16e84ac02fcd709",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00229-of-00928.safetensors"
+  },
+  {
+   "path": "model-00230-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:0462942b21715b4ec5a429d0a96daebad848c154c40a48852e161d4950fa8c08",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00230-of-00928.safetensors"
+  },
+  {
+   "path": "model-00231-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:af5a76c5234d17266d30fcb7485542eebb76e351d4b693f4eeda2577a1178b99",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00231-of-00928.safetensors"
+  },
+  {
+   "path": "model-00232-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:1c74867a041e5f7de4e93bcb3a9b1e28bb61f49b8992240ea5570c91fffe8c3b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00232-of-00928.safetensors"
+  },
+  {
+   "path": "model-00233-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:8d9aa16c385b872379f42de59b046d8a266e0eec6365adbda1c4029a81e077cb",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00233-of-00928.safetensors"
+  },
+  {
+   "path": "model-00234-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:f5a87a5c89bf9302c8249b2cadd4faea1436900752e1ac7e04f2b8e95dfcf902",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00234-of-00928.safetensors"
+  },
+  {
+   "path": "model-00235-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:44ee5cb4de0cd888b50edf33870cc95485114cdff1bf0a5efc7e4f974407693c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00235-of-00928.safetensors"
+  },
+  {
+   "path": "model-00236-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:ae0fa94ff9256714d4d5187420be6ac04d3e7c060091cbf94e578191ab5aa755",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00236-of-00928.safetensors"
+  },
+  {
+   "path": "model-00237-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:c80233ac63434a0dc248768f2ba6c1c44554bfb63adb1dc5911820834cff0492",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00237-of-00928.safetensors"
+  },
+  {
+   "path": "model-00238-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:db1c0907386da63941da4ff7ca9fe8b2d328e7e08789dce98d96a5e2e8765624",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00238-of-00928.safetensors"
+  },
+  {
+   "path": "model-00239-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:30a896eb092c0341dbd50a23d0ccc6afab5a6b16e6a1d1b4a7a1355eb73f6aee",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00239-of-00928.safetensors"
+  },
+  {
+   "path": "model-00240-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:c23ae016323b756c8f56545c3a0c38929589e031a9d6dd3ca4a1b03c0cd30083",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00240-of-00928.safetensors"
+  },
+  {
+   "path": "model-00241-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:181cbc82b094bbd1b33c6abb9f9a612d8604951b414716b7d4b47a42c0ca1e72",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00241-of-00928.safetensors"
+  },
+  {
+   "path": "model-00242-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:e6327527d3d09e8d9fa9a6ff3af6d6224b58616681717ed49556fc6fce931dab",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00242-of-00928.safetensors"
+  },
+  {
+   "path": "model-00243-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:9df88da4489f97e81633f8a315f7f286f17f7b55252741b24abe9e34c3655987",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00243-of-00928.safetensors"
+  },
+  {
+   "path": "model-00244-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:a268978f8843a08d3c749f8a969c895e31e1fa8827276c5d0cfb4dcc6fead299",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00244-of-00928.safetensors"
+  },
+  {
+   "path": "model-00245-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:a9d48edde5c6e153618c31b25a1ec5b7dd0a6f7a2c30e53d4baeecb9ce3af772",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00245-of-00928.safetensors"
+  },
+  {
+   "path": "model-00246-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:ccc27013ebcfe0cc133f0949f535a87bf936ab568d0d3c939cee7c5ddafd168e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00246-of-00928.safetensors"
+  },
+  {
+   "path": "model-00247-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:a7d0b1412fc5f740742941997869a44d6a52ce3ec21ca1ef6aa9fb75dec54a64",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00247-of-00928.safetensors"
+  },
+  {
+   "path": "model-00248-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:b032811d3f0c6cdd2747f9c273ac6c12ad6c9fe892098b7f48d5a425a659f6a7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00248-of-00928.safetensors"
+  },
+  {
+   "path": "model-00249-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:a605b0be3c26f22ac7bd6880bc69414685f0ccbadee2e4edca3e520de96fb59b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00249-of-00928.safetensors"
+  },
+  {
+   "path": "model-00250-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:51bc2d979784c623fb361791d723e93b1cea0e10fe7ef5323c99dff2f239ac48",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00250-of-00928.safetensors"
+  },
+  {
+   "path": "model-00251-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:7e0410ce9904f86d6a2ecb5f8b515aa7a96ab744f1f6ecf74b21d1db9b73908f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00251-of-00928.safetensors"
+  },
+  {
+   "path": "model-00252-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:da20f3173cf16cb20320f59d66375e05b110642db92b127b87d5e90f4c32bcb5",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00252-of-00928.safetensors"
+  },
+  {
+   "path": "model-00253-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:3f7a631f915c16823c1250d302f82d326d66bf79fec6abd9af4513c805df0b2d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00253-of-00928.safetensors"
+  },
+  {
+   "path": "model-00254-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:45e32a0dfd12c784aff2fe833bea1af746788316d940201724be774d1e6a722e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00254-of-00928.safetensors"
+  },
+  {
+   "path": "model-00255-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:9d678f132faedc62c4d5bf543244bbc416cc36fc12b343d83fc0c1538050f23f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00255-of-00928.safetensors"
+  },
+  {
+   "path": "model-00256-of-00928.safetensors",
+   "size": 3391124248,
+   "address": "sha256:98ba8952459783e8d8de2b7305f2c495e35186f955ae3b0a255aed2c85a89968",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00256-of-00928.safetensors"
+  },
+  {
+   "path": "model-00257-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:711e703490e4a40f3f1090fd240c0f87726cc3368346809186210280a4c09386",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00257-of-00928.safetensors"
+  },
+  {
+   "path": "model-00258-of-00928.safetensors",
+   "size": 3221237768,
+   "address": "sha256:2a465b9303c68df1c730c86f5d0900b3add8a02ab704aaf772bf5c8bfdaf46eb",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00258-of-00928.safetensors"
+  },
+  {
+   "path": "model-00259-of-00928.safetensors",
+   "size": 3221237848,
+   "address": "sha256:a71d8dc0ef1a4e99c8fa54dccec26ca3660c614f44ffe111ac1ae718af612e1c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00259-of-00928.safetensors"
+  },
+  {
+   "path": "model-00260-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:b93fbaa9d63c1b9a64aea99577b77865822efef035d0225f4d9ec02ce2206824",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00260-of-00928.safetensors"
+  },
+  {
+   "path": "model-00261-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:f76f3f06e2859ba207d8c21c50f55f572742cfc9e4726a73dd846ecef43746ad",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00261-of-00928.safetensors"
+  },
+  {
+   "path": "model-00262-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:c8e1ad75111d848a0a9be63954b51f3aa23117fc44bd5d3082d260897b11e054",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00262-of-00928.safetensors"
+  },
+  {
+   "path": "model-00263-of-00928.safetensors",
+   "size": 3221237864,
+   "address": "sha256:db77c598f4758f7f4b6d68c97afc4ccdc8dbb3f65bbf034f3c1f8ec41c16053f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00263-of-00928.safetensors"
+  },
+  {
+   "path": "model-00264-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:71d3cfda2cc629d2a71507e415edb69a7d1a2e80fcd6963e0a388aa41a091299",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00264-of-00928.safetensors"
+  },
+  {
+   "path": "model-00265-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:3884448df4c8574f1ffdc6250cbabde529ab1049c32998200126118342503fb6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00265-of-00928.safetensors"
+  },
+  {
+   "path": "model-00266-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:c7d949c6e50063eec306a436e01823f96513875c6e8fbad6092b6772238388e8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00266-of-00928.safetensors"
+  },
+  {
+   "path": "model-00267-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:a9715139b2b8a2c5d88e531cafe8a0abc710b8b976a8515347c8d41521a3d37b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00267-of-00928.safetensors"
+  },
+  {
+   "path": "model-00268-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:4f13b9281dc06399a4a01186e9143b8b56bb404bd809b06b31bce6490d386b8b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00268-of-00928.safetensors"
+  },
+  {
+   "path": "model-00269-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:16a675c22698136ea8276c6690f4059f9c825e675e7dd11f7e57a71a11e520f7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00269-of-00928.safetensors"
+  },
+  {
+   "path": "model-00270-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:11eeffb897529319df801960491595ad126c1380efe4033592f9ed3a58ef5188",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00270-of-00928.safetensors"
+  },
+  {
+   "path": "model-00271-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:986b2de4be2dee846c80d979dd1fbe91f7dc6ca45469cd39ab5df564577d6a36",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00271-of-00928.safetensors"
+  },
+  {
+   "path": "model-00272-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:4f6bafa2efd8148f21ff200225432cc300cc2af1c8770a333661517464bbe5f4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00272-of-00928.safetensors"
+  },
+  {
+   "path": "model-00273-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:272b65b58f2bbcebd9f913f115a6a225f3e05bc5e5f7e362b88d41892aa7de57",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00273-of-00928.safetensors"
+  },
+  {
+   "path": "model-00274-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:773801ca597829fd2a8958ae5da233a4644256323a3eadcf41694af97a2aa475",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00274-of-00928.safetensors"
+  },
+  {
+   "path": "model-00275-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:cc0a6c88cb7909f7f22685afdfdd271490d166880de3c3d8bbbe6a4c7bc620ca",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00275-of-00928.safetensors"
+  },
+  {
+   "path": "model-00276-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:0552f6cbe7861aadde26f007ad2e58e7f8d58b7069c1b24f0a563d17615a0350",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00276-of-00928.safetensors"
+  },
+  {
+   "path": "model-00277-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:48d004a8ba04657ccf230074ab3375d7ae8c37410a7f0bbbf79869539f943d37",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00277-of-00928.safetensors"
+  },
+  {
+   "path": "model-00278-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:3a896ec80b532105d556782f4e4905fa34721d67e4b3c72a88556ea230218662",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00278-of-00928.safetensors"
+  },
+  {
+   "path": "model-00279-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:ec033f2e2fc47f8034394b76ebc928cd5d72d6b15cc69b3903fd1df93b6e7d4f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00279-of-00928.safetensors"
+  },
+  {
+   "path": "model-00280-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:2202695850a904aa512e3f7e67325056fa6adab04cc76abd2c0b40d537d27d30",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00280-of-00928.safetensors"
+  },
+  {
+   "path": "model-00281-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:8e4a023d1b97ae28aa7b3e5d413c169568593dfb0453d5675b267743c5752ead",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00281-of-00928.safetensors"
+  },
+  {
+   "path": "model-00282-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:a6168fc7575109ab42cb0e20a5e12d18a0cce01aecfa5134898f77ca195240ca",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00282-of-00928.safetensors"
+  },
+  {
+   "path": "model-00283-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:5a23ecf8e1e3e3fd2512a2710965eeaadd110f1b54f11430251634c84cc2c748",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00283-of-00928.safetensors"
+  },
+  {
+   "path": "model-00284-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:643e5c788f890a9928aca854ab7af1bcc608c2d3a60577effcb26914e701df58",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00284-of-00928.safetensors"
+  },
+  {
+   "path": "model-00285-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:cd0f1c3f6282fdb886d421cdc41e66a037d1bd7fd7b38226a21546aee05f8c69",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00285-of-00928.safetensors"
+  },
+  {
+   "path": "model-00286-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:a89745b63a4b5aaa26f0de610323e97acea674e70b3ea9aa65506823824e55f7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00286-of-00928.safetensors"
+  },
+  {
+   "path": "model-00287-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:282907cf43726cdf3937f36e11258cb92a1c97efd9c301006af082d706ef7a8c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00287-of-00928.safetensors"
+  },
+  {
+   "path": "model-00288-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:2c80a339695378c7eb4e24847d804588a19f45ce2d454df4ff4c431837996fc8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00288-of-00928.safetensors"
+  },
+  {
+   "path": "model-00289-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:1d0958cff9c8c0f0ac1e8a697c69f2615e287bc299f07c4266548fd094ee6d69",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00289-of-00928.safetensors"
+  },
+  {
+   "path": "model-00290-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:0be4bdf4ef2ce35e90abe2348b401d9a3464638252028d64fa4ac7636dfd7b95",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00290-of-00928.safetensors"
+  },
+  {
+   "path": "model-00291-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:932ff827992eb07c17922516633e273b268b0c2a0cfbc87d7968d295cf60d642",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00291-of-00928.safetensors"
+  },
+  {
+   "path": "model-00292-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:a787480cd9d96994a40fe69929b1e21c013e1407fdbb29f9d2ff5c2c7260e73c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00292-of-00928.safetensors"
+  },
+  {
+   "path": "model-00293-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:86ac51268df4505762361dbbe5c6448112bbbf68c8285a32ff438b10596a97d8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00293-of-00928.safetensors"
+  },
+  {
+   "path": "model-00294-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:baa577eabac03562feef70d71f796b711674aa2f757299ee3fec881ea49c7f56",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00294-of-00928.safetensors"
+  },
+  {
+   "path": "model-00295-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:00c491a6350cc64b016a1bfafe87cd49d443cd42db6330b9d8a616282ad44b52",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00295-of-00928.safetensors"
+  },
+  {
+   "path": "model-00296-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:92f112de6d00e72ba2078f83715919cbfb2725be741e69102007bc8163139669",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00296-of-00928.safetensors"
+  },
+  {
+   "path": "model-00297-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:e6b0f0abb0e551a9227b3ca620e051e06426c91eb77f156e392b61d6b158deed",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00297-of-00928.safetensors"
+  },
+  {
+   "path": "model-00298-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:069cccff73ad2889eddfaa3058ea0f098204b6344ca9a87fd5d158531cdcf0dd",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00298-of-00928.safetensors"
+  },
+  {
+   "path": "model-00299-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:dfc171cf8bc4d27cf59898e3749b6e0c1d96be1f30678e053de9d35042d07ff7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00299-of-00928.safetensors"
+  },
+  {
+   "path": "model-00300-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:b1fbe52fc3e57dcd37f7734e199b1df19362fed087f5891c0175dce6d17b393e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00300-of-00928.safetensors"
+  },
+  {
+   "path": "model-00301-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:8113053d6a035b1e2a46a5ebcaa2268c1bd9186191bca20cf9e579beb98fee39",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00301-of-00928.safetensors"
+  },
+  {
+   "path": "model-00302-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:f944b61727b4e7b404eb19d977618fad737ca6c6a9f50ffd1bbe57588528e259",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00302-of-00928.safetensors"
+  },
+  {
+   "path": "model-00303-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:bb8bfb1089c86963b850a775d312de02c926e9fd6792da9d02929e61c65c5067",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00303-of-00928.safetensors"
+  },
+  {
+   "path": "model-00304-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:8e3b60f268b7186bf29ad2e8e2c4c13507451bcbccc84159d1766120ea3d9694",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00304-of-00928.safetensors"
+  },
+  {
+   "path": "model-00305-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:8729790b70c0db92195ba1576f99c4c0b2d9cc03fda7277da87ecf81a3575d27",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00305-of-00928.safetensors"
+  },
+  {
+   "path": "model-00306-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:bfba1017b82ca4e19c2aefd4c0a4bd9e648d2c0c9809981d79de094ea8a46016",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00306-of-00928.safetensors"
+  },
+  {
+   "path": "model-00307-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:6e45a3c0663abe8fab3ceaa622e407a3b2ec5d75bb9b45df3bc81add61f129eb",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00307-of-00928.safetensors"
+  },
+  {
+   "path": "model-00308-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:71037f90c1c066e6a96e5c1861bd824f138d32bdc4d4386eca040584e8160b32",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00308-of-00928.safetensors"
+  },
+  {
+   "path": "model-00309-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:09001038611d3aca3ebdcfdcabad57c942baf1d7f261041bfa2df136d4e828e6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00309-of-00928.safetensors"
+  },
+  {
+   "path": "model-00310-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:f3d1a9bbccdfa75612ea283d9c221d189465eebd220eaaecffb32bed5b90d075",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00310-of-00928.safetensors"
+  },
+  {
+   "path": "model-00311-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:ba5056294068254455f4ce97110ee921c6e26deddb384017e14af5f0a0d485eb",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00311-of-00928.safetensors"
+  },
+  {
+   "path": "model-00312-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:85949a8eca999955362ccf85da292633f3d8e189eec36c4eb135ab096c1e8470",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00312-of-00928.safetensors"
+  },
+  {
+   "path": "model-00313-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:af9882fb4f78cefab3663ed2841205440765b81c059d4f5c6ebf7cb43d386235",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00313-of-00928.safetensors"
+  },
+  {
+   "path": "model-00314-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:7f522822d23153dbbdb7617b2af6e0ef9e0f1db64a507bf83e70aea30ad927ae",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00314-of-00928.safetensors"
+  },
+  {
+   "path": "model-00315-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:576dd315e6d798923a35dce954a732d0dcfe3b326cc713c9e2ba9311528e63a1",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00315-of-00928.safetensors"
+  },
+  {
+   "path": "model-00316-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:845289fe0ec6855d4151c26b0530bcbbc3aff9b523d0a704d34a16a7cd4e23a5",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00316-of-00928.safetensors"
+  },
+  {
+   "path": "model-00317-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:e40f090022fb71f2f3f52c014527968ea293171d87a5327ae3c7dad5b9a15480",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00317-of-00928.safetensors"
+  },
+  {
+   "path": "model-00318-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:610507c8f59da3e002fa8bda1a8fa14536f7312d1fbc1d5e225558b632273b6e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00318-of-00928.safetensors"
+  },
+  {
+   "path": "model-00319-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:babf1e83687320d46187e40e0d1786f774200ad1d02918f61d8ba2b6d53444a6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00319-of-00928.safetensors"
+  },
+  {
+   "path": "model-00320-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:f69189fd2ae5782c12ce03945735129d6710d2a5eff00614a3abe2521afaf95b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00320-of-00928.safetensors"
+  },
+  {
+   "path": "model-00321-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:3018e0ce2e1b4e8c5f625befaee99aeda5513021de95f828195f1da6ea654c79",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00321-of-00928.safetensors"
+  },
+  {
+   "path": "model-00322-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:adca1a51d3496be62c7e825862b8670c340af3dc170693ba326473b459f508f2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00322-of-00928.safetensors"
+  },
+  {
+   "path": "model-00323-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:877858b3a4c224f4c1589ef3895fd11ab10760ee0c9c670cc24ed92e3dac12ff",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00323-of-00928.safetensors"
+  },
+  {
+   "path": "model-00324-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:73b24cc109e6dd7ac7c41d17f738a5f471527ccfe48d0f6c97de19ec57e4aeb4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00324-of-00928.safetensors"
+  },
+  {
+   "path": "model-00325-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:c8b1b27a0fdd70f9f499ee6e7ff588cf13fff654b236f8f857fa77a67baa3c6a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00325-of-00928.safetensors"
+  },
+  {
+   "path": "model-00326-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:5582224f58e3a62adf6a33c4861d123252d232cbe1ae721b1cefbaf90cb8e58b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00326-of-00928.safetensors"
+  },
+  {
+   "path": "model-00327-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:427a6cf78310a3d393190d308fa165ff171c5c6744d7742069cc4568c02c9b79",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00327-of-00928.safetensors"
+  },
+  {
+   "path": "model-00328-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:b89fb163d76ca341d02d8b2497c71ab078f373bc44b5738c2668568eb8c68c3f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00328-of-00928.safetensors"
+  },
+  {
+   "path": "model-00329-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:e7a02a16bd3f9fedf3005c74f8c5ea559a18eecd47847f9f4f95cee95d5464d3",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00329-of-00928.safetensors"
+  },
+  {
+   "path": "model-00330-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:7772d620d4ce94850f324475774b648788b4e27baa83d11d91242919f18f063d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00330-of-00928.safetensors"
+  },
+  {
+   "path": "model-00331-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:f6c13c391d3001f90cec62b7f3258babd0d05d1ca1e0719cc31951a9c5617817",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00331-of-00928.safetensors"
+  },
+  {
+   "path": "model-00332-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:b8cba438cd356ae68455541a7f6539c4b396bdd324cead4c0b6653ab6e57fe80",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00332-of-00928.safetensors"
+  },
+  {
+   "path": "model-00333-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:f585fcb7351505da7c79f66c1e5ac9c001ab0abdddacf2bc57a01f5300a81ae4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00333-of-00928.safetensors"
+  },
+  {
+   "path": "model-00334-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:e503e0db6952f4a25f40c0d8436e4a3a8adf20a53b5a91e2e114f3a21cdc7aa5",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00334-of-00928.safetensors"
+  },
+  {
+   "path": "model-00335-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:49c86644c5a97c553c4410f7898510f577b2f3f462fe9ad7db25260255da8d4d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00335-of-00928.safetensors"
+  },
+  {
+   "path": "model-00336-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:ec439d75e4f056b8dd8ba6d0c845757448d9bb87adfae4c256d8ab8ff28c687b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00336-of-00928.safetensors"
+  },
+  {
+   "path": "model-00337-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:4236b52b53d563a172d97f01a0f5777de6e6d2a75c59c84ec76c3551f38dc1d0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00337-of-00928.safetensors"
+  },
+  {
+   "path": "model-00338-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:841b41d84d09b8b8531fa998f08217ce96122ca9126bfc0c689c5f8c526fa0b7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00338-of-00928.safetensors"
+  },
+  {
+   "path": "model-00339-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:11fbd3b5c0cf98a02aa12c9b24cb7a0bc94f61283f7655bdd92e92a447cc1896",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00339-of-00928.safetensors"
+  },
+  {
+   "path": "model-00340-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:690fbf5fc970a8bc6a2b03c09807ec826a341af846351da3535439131f913caa",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00340-of-00928.safetensors"
+  },
+  {
+   "path": "model-00341-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:880ca686f548bccffb13f536821c093efeb144d942146a5c536c071daf5875be",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00341-of-00928.safetensors"
+  },
+  {
+   "path": "model-00342-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:05997dceb32c9100d84b15cfcbdc1fb37f41dc208642e08983e46f21bb1392e4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00342-of-00928.safetensors"
+  },
+  {
+   "path": "model-00343-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:12dcaf1f3073fb56e263e906dca6e7bec22290ce96a709bce78bf0306d64d29c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00343-of-00928.safetensors"
+  },
+  {
+   "path": "model-00344-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:73184e4c2c87d578e86e5c9e1a301cd06ddeb5277faa7d28c8da74c36a99b963",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00344-of-00928.safetensors"
+  },
+  {
+   "path": "model-00345-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:ff2d4753d894919cab8c804226912cfdaaf94b641c0ed8b4f6d68ebd9038f9ee",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00345-of-00928.safetensors"
+  },
+  {
+   "path": "model-00346-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:00272e49509cf44049f9e55a2db48822693f68f853ffa01c34ab4a5bf023e6da",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00346-of-00928.safetensors"
+  },
+  {
+   "path": "model-00347-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:f96585d9ec4ad09e97fc36d429a7de685064e167aad547512ae272c1c97f3968",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00347-of-00928.safetensors"
+  },
+  {
+   "path": "model-00348-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:ba7b3b93194dc1d30c4d3b8c7b2516a91de46cd4582f8264af1d75daca86fb82",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00348-of-00928.safetensors"
+  },
+  {
+   "path": "model-00349-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:5841d9c5b0f38ed91d1340b48435c8b91d1c585c337a20be10e9107a7656880b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00349-of-00928.safetensors"
+  },
+  {
+   "path": "model-00350-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:937e4aa4a57cea7055a5ab6e5a9cf9d928077b02d3ecdecb49b49b3aa58ee94e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00350-of-00928.safetensors"
+  },
+  {
+   "path": "model-00351-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:e5b150b3334770da71b19d51c312ea0a0ae355a5a1b8a7700242ea6e293ca8a2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00351-of-00928.safetensors"
+  },
+  {
+   "path": "model-00352-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:05e459d8844d2aab82c9f937fb57c070f397eb967e862c1d4ed19d9a8701ae4c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00352-of-00928.safetensors"
+  },
+  {
+   "path": "model-00353-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:6c526b8d0fc93d049abfee8fa9485a4b8579d19f48ae52e36fa7dcc83c70688b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00353-of-00928.safetensors"
+  },
+  {
+   "path": "model-00354-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:48762e9f54b88186372bcb2ce6a9b81f38494d040e2a35436b8c383c996fda95",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00354-of-00928.safetensors"
+  },
+  {
+   "path": "model-00355-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:271c670fd57065af7d8b458cb90ad8ca255be05063925639dc6622516f3a80c9",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00355-of-00928.safetensors"
+  },
+  {
+   "path": "model-00356-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:521e5faf80c62806634f56e930a59ddfa436da3e8a89a0b1ef399d97b0ac549a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00356-of-00928.safetensors"
+  },
+  {
+   "path": "model-00357-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:977a3921c719a389e1432c63b6f59865664bbc9b14bed596a940612615f4849f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00357-of-00928.safetensors"
+  },
+  {
+   "path": "model-00358-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:a0e95ae6d5870b4053ca843b817efbbfb624bf2451cccfc0def5af0f065c67d7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00358-of-00928.safetensors"
+  },
+  {
+   "path": "model-00359-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:1a69dc00cd9ab68de9ff12396d7b775cb14170ef6eabd98f5dd756d2254c8e18",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00359-of-00928.safetensors"
+  },
+  {
+   "path": "model-00360-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:08071026fee10ad65fd5b9028412dcb3b2b56effa92d77faccd583f4b32f1ac4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00360-of-00928.safetensors"
+  },
+  {
+   "path": "model-00361-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:8c7452385a2477532fec3f5c7033258a61a5da63039f03122b2f46b3e888bb7f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00361-of-00928.safetensors"
+  },
+  {
+   "path": "model-00362-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:c59d7ea042766b3989154319fc30aea73de5c3300ef79f56e9d070329dc23ba5",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00362-of-00928.safetensors"
+  },
+  {
+   "path": "model-00363-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:f938dc01525ba3684c3328b3377685666cfd200addd3e9b0e80e43f4593c3a38",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00363-of-00928.safetensors"
+  },
+  {
+   "path": "model-00364-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:41ff83112b1f1552d173333588a570a9a52af79492cce33fffaf29cd8cfe8a8f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00364-of-00928.safetensors"
+  },
+  {
+   "path": "model-00365-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:ada6f262aeb449c720d528f242fff1130307187974d65432f634b62eca0b5168",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00365-of-00928.safetensors"
+  },
+  {
+   "path": "model-00366-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:7a0c6b9aa307239b4ef4258c8b069affe48d3c61cbd2976840aaa7a354f5aa9d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00366-of-00928.safetensors"
+  },
+  {
+   "path": "model-00367-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:911b869e51ca30d476444cc7366dcf7a257b40abdc62701062dc3eddbf905f9b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00367-of-00928.safetensors"
+  },
+  {
+   "path": "model-00368-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:0dc74383bf600870655b6a0bc577a5f69df99be663aee12ff00ad4787e98142d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00368-of-00928.safetensors"
+  },
+  {
+   "path": "model-00369-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:16458cf0d1714d66f0960b3e5aaf65c5272c7cfca5f63c828c9b0f1821965fd8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00369-of-00928.safetensors"
+  },
+  {
+   "path": "model-00370-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:943d93ba800d8a1ddcbe6530293497b817670fcb4a123d1daadcf26fc21a9129",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00370-of-00928.safetensors"
+  },
+  {
+   "path": "model-00371-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:ec9741d379f7e4cfbd2a7be86c86d06fdb8241365ab548dc0a90db8277de7731",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00371-of-00928.safetensors"
+  },
+  {
+   "path": "model-00372-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:6d34ca008836728e4c483fd25e2d560520c46f9cb10dd00eb17d5f1273f361df",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00372-of-00928.safetensors"
+  },
+  {
+   "path": "model-00373-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:f92e5be4531e9a4775645cb62e80c436fffdfff8bb96dc7a967b93ed39eb1c66",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00373-of-00928.safetensors"
+  },
+  {
+   "path": "model-00374-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:6a98735e666bb69e29a3706e7f12bb10a1f13f3cf59f26a754934e8560f5b598",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00374-of-00928.safetensors"
+  },
+  {
+   "path": "model-00375-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:349d1984386162e7d837f2d35d14093923a52befb443ed89b2d2bb42480c0977",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00375-of-00928.safetensors"
+  },
+  {
+   "path": "model-00376-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:e744551072a9e657d1fd76e43d28323d0a7ffa90aebb0c874a6c410dfcac05af",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00376-of-00928.safetensors"
+  },
+  {
+   "path": "model-00377-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:64cb8a6e644a766267d767c60088e3036a914d5449e4a537bdfd277ccd5279a8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00377-of-00928.safetensors"
+  },
+  {
+   "path": "model-00378-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:832febc2222b2026366da369ef81b35cfaec77eeb8d06ecbfb715a59befb706b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00378-of-00928.safetensors"
+  },
+  {
+   "path": "model-00379-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:28d803d9409591be4a4f3a3ad6f07b2e59e6c6252e66ffa4d1f34b43fa48c77b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00379-of-00928.safetensors"
+  },
+  {
+   "path": "model-00380-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:4e30d5cd22705afa1a85d3f5c7a60ffd48867dd16f5099b98e3e736acd426711",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00380-of-00928.safetensors"
+  },
+  {
+   "path": "model-00381-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:3d75f2eee765846e8b47aca4712baee81ea47a887b1c208568206fcd93f0b5a6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00381-of-00928.safetensors"
+  },
+  {
+   "path": "model-00382-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:70ec7dcd116c1be4dfc67f46a0d84c52f86e36fd86b1942ebcc79ee86dba1531",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00382-of-00928.safetensors"
+  },
+  {
+   "path": "model-00383-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:1481522c0774cbf324a87891e1fd03c3fe286cc6198a2d873ca59f6549de0df4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00383-of-00928.safetensors"
+  },
+  {
+   "path": "model-00384-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:9600601eb0cf82c685fb769981a1289306577a2bd5f19e0226048f54c6309d8c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00384-of-00928.safetensors"
+  },
+  {
+   "path": "model-00385-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:d789342b0c256e306b25fbfaf284ec8242fb18a7aa2afffb4a41b4d863b6e170",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00385-of-00928.safetensors"
+  },
+  {
+   "path": "model-00386-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:91ba667700bfd4c0e888dcd7b7f28d0b3ce534b0491a81bd992703d948e156c6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00386-of-00928.safetensors"
+  },
+  {
+   "path": "model-00387-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:68a61b62ca9bd1115d7fe13ce558f82f92dbc26bcb9121cf3068715dfd7c96e4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00387-of-00928.safetensors"
+  },
+  {
+   "path": "model-00388-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:81cad6087f224f5ff7897cc59402c67991dcce5db9328b240292964b49f5295a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00388-of-00928.safetensors"
+  },
+  {
+   "path": "model-00389-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:6e3155ae96b6003eb8b326c986fcf79543487d2e00e4dbe78bbe91b915c091c8",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00389-of-00928.safetensors"
+  },
+  {
+   "path": "model-00390-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:8b9e4763618008133583e261d5dcb2ffa850c6dc8fd0bc028849d9bc326c9375",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00390-of-00928.safetensors"
+  },
+  {
+   "path": "model-00391-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:cd75853198aaecbb7f76a347bbc9b5642d4297c24d68e044898168b8309ec291",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00391-of-00928.safetensors"
+  },
+  {
+   "path": "model-00392-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:73093e5209a07eaaa2f4be362b6ddf9b8845ecd758009e778a835f2cacf36580",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00392-of-00928.safetensors"
+  },
+  {
+   "path": "model-00393-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:a451defb12150498be486ccae85e23b7dcb431c77e9f9772a7f01780098b1148",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00393-of-00928.safetensors"
+  },
+  {
+   "path": "model-00394-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:f31fa127b2b98027470c85f8aecc16cd2fefa3784cb6e4c9323241c1e5c73fa5",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00394-of-00928.safetensors"
+  },
+  {
+   "path": "model-00395-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:bd7978bcba1b8d8ebec143796e31287051fc4d8ecc21aaad24b4adef5aef9a45",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00395-of-00928.safetensors"
+  },
+  {
+   "path": "model-00396-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:749436f6c50ce5259b60d297070a9021a8d80d95797a459ef88da2e1376b07b6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00396-of-00928.safetensors"
+  },
+  {
+   "path": "model-00397-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:fb3d4a401437175608baf49a6b873b007b90df78ec9587f0a583964e09a1474c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00397-of-00928.safetensors"
+  },
+  {
+   "path": "model-00398-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:44da9a3e15312a937d04379e02145081431b9f4f87236d8cf74948120874ea7a",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00398-of-00928.safetensors"
+  },
+  {
+   "path": "model-00399-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:1ed0aa68bde82b8d43b1a31ea777e091e836d8aa9873be7e17d3555dc843c552",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00399-of-00928.safetensors"
+  },
+  {
+   "path": "model-00400-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:b501dc965810b2d8509057f7dd5cecac6c429b5bb79f902271d9ef09bf83a4a9",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00400-of-00928.safetensors"
+  },
+  {
+   "path": "model-00401-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:5e5ad0f2a13eb8332c0334ce512c380b4f1e1771b9e45a411c30f23bf1332c23",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00401-of-00928.safetensors"
+  },
+  {
+   "path": "model-00402-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:4dbeb5517ece185306aed9e61cfe4dfc5759342c3dd4bb2a113c82240ca43ad9",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00402-of-00928.safetensors"
+  },
+  {
+   "path": "model-00403-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:4e51c1d21d95b316c898a74770c2ecb3dfc904fad2de697ce93c37c5f4ae679b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00403-of-00928.safetensors"
+  },
+  {
+   "path": "model-00404-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:373f51b0cfa8f1258aa140c753c561401748139dbe0b0c7f5a8bc6ce7d4fbadf",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00404-of-00928.safetensors"
+  },
+  {
+   "path": "model-00405-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:2d8fc1a43dd73d9f3fba1ac82a1839ad59bae59846962de727ecb5d99e4db0a1",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00405-of-00928.safetensors"
+  },
+  {
+   "path": "model-00406-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:ed1aa900282e9b633a2948da247d2ca547a6e74eba254f565ae9f1eddb2f5738",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00406-of-00928.safetensors"
+  },
+  {
+   "path": "model-00407-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:168008ae63b8bbfa1e7e7ec8702a49c600ed26f4612724cd905740416185ad65",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00407-of-00928.safetensors"
+  },
+  {
+   "path": "model-00408-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:1ee3cc255c1f55d4d00e581ebf311f3f096ad38c57303b1f9e4ecbb8275a529f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00408-of-00928.safetensors"
+  },
+  {
+   "path": "model-00409-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:674bccbb47a8932d3c98b350615fa5a97d15a97e4e2d83480b9af09ba384bc6c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00409-of-00928.safetensors"
+  },
+  {
+   "path": "model-00410-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:bbe809dec5c282610d1ca4f711b11b44f810f2ca8d9a5f98b3e0ec7dd9ea520f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00410-of-00928.safetensors"
+  },
+  {
+   "path": "model-00411-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:a426d5cd1fd67e946d501388b6e74962cf4be1ec3adb45b4de82689f48ab8437",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00411-of-00928.safetensors"
+  },
+  {
+   "path": "model-00412-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:8310cd4eadee08ae8c97b669a3dfae8d206c8f7a161c404d3696902d47ede3f3",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00412-of-00928.safetensors"
+  },
+  {
+   "path": "model-00413-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:7e42cacd66dca0eea773acf048e66fdf9e532f3cbad637bb3ffe14f0a891bda4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00413-of-00928.safetensors"
+  },
+  {
+   "path": "model-00414-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:464fc20314032a3ce81f81c947515734b9046d6864d073e46c37d3cd74f50eb3",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00414-of-00928.safetensors"
+  },
+  {
+   "path": "model-00415-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:7d1ef991f25954148faaa8dda5c3cca04339dfe0ac4b1eae59f6abacaa74461f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00415-of-00928.safetensors"
+  },
+  {
+   "path": "model-00416-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:8857bfc010fa367c63b24a2c358190c07ac8b71816653483e8d8657d73987717",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00416-of-00928.safetensors"
+  },
+  {
+   "path": "model-00417-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:f55d254614cc969e08736984955d2143d6373676db9dd396b7762fa573f3e5c1",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00417-of-00928.safetensors"
+  },
+  {
+   "path": "model-00418-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:0c7142849a96c070bcc8afa05f69d915f207196954fa8087e78f3b663a821748",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00418-of-00928.safetensors"
+  },
+  {
+   "path": "model-00419-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:b0109051532cba43aa026e3a35ac95eefcaf0738879342ae8ddd2b969a48059b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00419-of-00928.safetensors"
+  },
+  {
+   "path": "model-00420-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:16ece119255313d49fd47c4597f8d46331c613c70d88ff86b14a823b0c128551",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00420-of-00928.safetensors"
+  },
+  {
+   "path": "model-00421-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:2382c51c2ad5b97d2e83bde913090d8dddd0cbe3409ea0d5a050f721b344208c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00421-of-00928.safetensors"
+  },
+  {
+   "path": "model-00422-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:86f0fcc210b7e82c69bfdb0801583a3fe5bfba528a850a62047ed4c1fa0cadda",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00422-of-00928.safetensors"
+  },
+  {
+   "path": "model-00423-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:5603c22ed013cfe4e52a93ceb48fc88658279b457440b823178dbf4a8e10552c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00423-of-00928.safetensors"
+  },
+  {
+   "path": "model-00424-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:b93d32556285651b59ad081e5931c9bb3deb7110d97f9dd5d0446fdb5faa8ebe",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00424-of-00928.safetensors"
+  },
+  {
+   "path": "model-00425-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:19ff5301db9a7197fca3deba41daed7c0f6424e3d473634c3d590d46fb7d1662",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00425-of-00928.safetensors"
+  },
+  {
+   "path": "model-00426-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:8db644ca8f9118e8bfe09c55ec1e12534288e5dfd9f04b030a3ea6d1647e9797",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00426-of-00928.safetensors"
+  },
+  {
+   "path": "model-00427-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:3d52f3fbd93aea4a18ff72a522833aeb8a5f118878e221aa1e90aee81876705e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00427-of-00928.safetensors"
+  },
+  {
+   "path": "model-00428-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:dc0c7ef4f18ab4d5b369f8f3285043744f8c7cd25a2b4e8053db05fbdf8fe9f0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00428-of-00928.safetensors"
+  },
+  {
+   "path": "model-00429-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:c6d2e0b094d964d9ada1d3d341fde42e461116ce5972c259369ff0b21f2e0f53",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00429-of-00928.safetensors"
+  },
+  {
+   "path": "model-00430-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:65167d3aa8c3af2465cac05700f5fd89234fc01d68ca83e6cb63308992eeb6ca",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00430-of-00928.safetensors"
+  },
+  {
+   "path": "model-00431-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:da8b531dd0a2db7a30e6a60af7e39449d0223ce0613592bbbcfe586ab46c7e1d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00431-of-00928.safetensors"
+  },
+  {
+   "path": "model-00432-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:dd061af30c682fd206ae972fcdaaf32088a439be5ab1d5493cceed951aa94bfb",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00432-of-00928.safetensors"
+  },
+  {
+   "path": "model-00433-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:68959157f55ab949265d87e18e6429329c5b501e749d81dc50f52912309f1004",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00433-of-00928.safetensors"
+  },
+  {
+   "path": "model-00434-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:1e4be47ebc45f6cc6c9419bb3f611f4a6ed70b3cddc50c1011519a40850bcd50",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00434-of-00928.safetensors"
+  },
+  {
+   "path": "model-00435-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:2fb22d8b57e1c3fe969fad2b4506848d9ac666e38715cd402f7e6eddb9c1aa4c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00435-of-00928.safetensors"
+  },
+  {
+   "path": "model-00436-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:50592851afab9a62bb8b553c2f66f9b63f09200146fbe47a2f9111ae236fba70",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00436-of-00928.safetensors"
+  },
+  {
+   "path": "model-00437-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:49eea05b791959478971a06a1bf49378fee502292f3f96584ceccc6f67050a8f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00437-of-00928.safetensors"
+  },
+  {
+   "path": "model-00438-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:4f58938ad02d7cf62e1e516119e49dc1e437cd84ee117c2f101ebaa7d38495b7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00438-of-00928.safetensors"
+  },
+  {
+   "path": "model-00439-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:6f4f389c7d6307f255192ec7bd0e2fd62ad4d2ae1005f09c191ecb06b111c125",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00439-of-00928.safetensors"
+  },
+  {
+   "path": "model-00440-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:74c8888ddcf434565369619885bc62762ffdb8a4d69d47782484d7877c502532",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00440-of-00928.safetensors"
+  },
+  {
+   "path": "model-00441-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:5c142ea9f1d8fe8e31645316ed5c616712ac1cdbbc1c866d1f1d6520f8fbfbe4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00441-of-00928.safetensors"
+  },
+  {
+   "path": "model-00442-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:2c24789b7602b179607fee45fbf5578a12c5fe00fbf40395c67f9c64a9a6a0b7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00442-of-00928.safetensors"
+  },
+  {
+   "path": "model-00443-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:0b951b871272f567340112ced227f0665e4e9150c5278d2450a01a55385caa2e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00443-of-00928.safetensors"
+  },
+  {
+   "path": "model-00444-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:e9d74ef4afbfd0f8925c8d67839ead880105048461b6d228a9aac56918378fd2",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00444-of-00928.safetensors"
+  },
+  {
+   "path": "model-00445-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:006d17bfce06c339db2032b953c758c4e2c884de877ad2acec8208746e9ebc17",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00445-of-00928.safetensors"
+  },
+  {
+   "path": "model-00446-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:d119c50e9ce659a41db8ec31e23fe7d46671da139bbc0d1331f3c38695eb7de4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00446-of-00928.safetensors"
+  },
+  {
+   "path": "model-00447-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:3387549023b799b0c54089cfd66bc612b25054d53689b659b5d223d125185231",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00447-of-00928.safetensors"
+  },
+  {
+   "path": "model-00448-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:d7b76eacf0a10a77fc3dd37ef1d79858795b936a1b479d8ecc076c10b6f699fc",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00448-of-00928.safetensors"
+  },
+  {
+   "path": "model-00449-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:eed1437fa811708477f173a09ff87e1e02f845131ddc247ee798b5ba9ccdef04",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00449-of-00928.safetensors"
+  },
+  {
+   "path": "model-00450-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:08bbc926d030b140e26d297648d7cc8bc30a5f141e269d209f89ce8a5ca0d0d4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00450-of-00928.safetensors"
+  },
+  {
+   "path": "model-00451-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:a37353c3a3c163b1b76a9d6f8e57fdf29ae2a2ed35f3caf60706f98bdf52ff15",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00451-of-00928.safetensors"
+  },
+  {
+   "path": "model-00452-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:cdcd8cdbf466425585d7ef32affa16556d1c0156206b61ed63dabb11f3f1df06",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00452-of-00928.safetensors"
+  },
+  {
+   "path": "model-00453-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:54ff967db66efba24361456dbac27f4838985dc55bf6d398865b5a312db336a0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00453-of-00928.safetensors"
+  },
+  {
+   "path": "model-00454-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:7a30a66b64aab50cd64679deadb139cf76d85901c28062f9ea2b2114179f77b0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00454-of-00928.safetensors"
+  },
+  {
+   "path": "model-00455-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:6bd3394de73f9629af88349e85cc0f3fc70c5fd66ef6c8438ab6c8821b6457dd",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00455-of-00928.safetensors"
+  },
+  {
+   "path": "model-00456-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:04ceaf3b6b96a6d1831c273afa93c61830aae0ac5efcad6d8e5aed055f921a3f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00456-of-00928.safetensors"
+  },
+  {
+   "path": "model-00457-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:a5c05c9f2cce33b351348ee38261d35269baa8cc9a925cda96fcd6b26a06842f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00457-of-00928.safetensors"
+  },
+  {
+   "path": "model-00458-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:b63bd06f573adf50fae41d5a7b0c133e923a5e91485150b25ec8217ef7115387",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00458-of-00928.safetensors"
+  },
+  {
+   "path": "model-00459-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:8c8e7f8e1e10872703cf98e3bce5450baf6d58c5d21294e29fef18e5ecce9ec7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00459-of-00928.safetensors"
+  },
+  {
+   "path": "model-00460-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:109c64faed8403a38979189990c3e6800dcd96bdfc4b8cc6b853ecde0dd0572e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00460-of-00928.safetensors"
+  },
+  {
+   "path": "model-00461-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:92c03a55b300b2b3d6b2c81c3a7b7dacc6cf5c3dbe4785628b4c527948bd78f3",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00461-of-00928.safetensors"
+  },
+  {
+   "path": "model-00462-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:2b985ed9e5b7573e3cf520963879a84eb8009b535e5818333c8348b2544ea15b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00462-of-00928.safetensors"
+  },
+  {
+   "path": "model-00463-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:fcfa593f1921369b9b4684c4e5892fdfdf7d7102264c189a886d6ad9ca283d63",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00463-of-00928.safetensors"
+  },
+  {
+   "path": "model-00464-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:f804f0ff0e0b4339b18ef38aaa825b663682b85e8fe08653c7607c5d84814f64",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00464-of-00928.safetensors"
+  },
+  {
+   "path": "model-00465-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:d13707d3f649b49c5d30aee3ac50c256b4a186886a2047014b5f14008e43d039",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00465-of-00928.safetensors"
+  },
+  {
+   "path": "model-00466-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:97c9c10369c990ba2d2b23bf580574bd7c7a7ab91165a4864d4db72e62476c9f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00466-of-00928.safetensors"
+  },
+  {
+   "path": "model-00467-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:7e3c07da4aaf7e139622c89a1d0cae3a967c38cf6f23db65767682b41bd9847e",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00467-of-00928.safetensors"
+  },
+  {
+   "path": "model-00468-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:640b6090a328afc799561e8c258480127d04a37ae0c5b2ee013f52c93ae4b8e7",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00468-of-00928.safetensors"
+  },
+  {
+   "path": "model-00469-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:c3047ebdc3a07a6c545601019e80c925fc6d81333ecb5dd7cd1900340707d52d",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00469-of-00928.safetensors"
+  },
+  {
+   "path": "model-00470-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:ec7016225a8a718a766141300f5dd97bd949f016eb742748c2d8da80c31069d0",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00470-of-00928.safetensors"
+  },
+  {
+   "path": "model-00471-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:54ce82fbc26ea737b69716a2b4741629b6ea329db5ddbd318b4fdeaff7866ab6",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00471-of-00928.safetensors"
+  },
+  {
+   "path": "model-00472-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:64cfb84d4911483431b9d397c1cbe05ea80df0f7638c875d4131d1db73f250f5",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00472-of-00928.safetensors"
+  },
+  {
+   "path": "model-00473-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:0e7d627747dbfa9d7ad8c5dc6930c8be1855d4a4ff97154ec29208a6cd5a382c",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00473-of-00928.safetensors"
+  },
+  {
+   "path": "model-00474-of-00928.safetensors",
+   "size": 3894442656,
+   "address": "sha256:79d9739dbcfa2a31ef2dbf20256e5d04885aa2222c848130120fad814056fde4",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00474-of-00928.safetensors"
+  },
+  {
+   "path": "model-00475-of-00928.safetensors",
+   "size": 3724556168,
+   "address": "sha256:6fecbd5877da0bc04366fab85797eb3d8ec57da816eb9f922e663d342844af97",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00475-of-00928.safetensors"
+  },
+  {
+   "path": "model-00476-of-00928.safetensors",
+   "size": 3724556200,
+   "address": "sha256:0ba028003d62153979e0949ba582ed5113b361297bae49b4cd47a57c8973178b",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00476-of-00928.safetensors"
+  },
+  {
+   "path": "model-00477-of-00928.safetensors",
+   "size": 3724556280,
+   "address": "sha256:0588e7654a819461d86e6f32f2f71707edbcbe059848b4dfa63e3dc8bc043b20",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00477-of-00928.safetensors"
+  },
+  {
+   "path": "model-00478-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:4c037617b21db4e934a71e4380b0685dd864177351da036d88a1c1f875b5a779",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00478-of-00928.safetensors"
+  },
+  {
+   "path": "model-00479-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:68b5a1d96b21d124c4192982753283252fd5aaf9dd58874600ee36c34a014d3f",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00479-of-00928.safetensors"
+  },
+  {
+   "path": "model-00480-of-00928.safetensors",
+   "size": 3623892600,
+   "address": "sha256:2b42e65319c710eb9f43768da1b431822d4e462f949cf5c97e9b3d0c316cbb23",
+   "weights": true,
+   "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon/resolve/cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b/model-00480-of-00928.safetensors"
+  }
+ ]
+}

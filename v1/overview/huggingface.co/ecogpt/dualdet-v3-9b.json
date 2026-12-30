@@ -1,13 +1,14 @@
 {
   "format": "hologram.overview/v1",
   "name": "ecogpt/dualdet-v3-9b",
-  "revision": "8b159ed51bb06c37aebb0c86d08b913002cbfecf",
-  "manifest": "blake3:e1fb77a7cf54e1d9e8892fee7f1e32e97f1ab5a4bb5e426a1d008b9aa60f6950",
+  "revision": "74e53cc2a40ba22bff624ea6d9d710bf90ba41a2",
+  "manifest": "blake3:0165dccdecc795114307954d0f111ff2c33025c990b531a4f8fcf0676543204d",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/ecogpt/dualdet-v3-9b",
-    "readme": "file:README.md@sha256:6228642f9a49df0802e52f4d7e058f7d7c6dd6b74ad8b0fac6331b6c16dbedc4"
+    "readme": "file:README.md@sha256:6228642f9a49df0802e52f4d7e058f7d7c6dd6b74ad8b0fac6331b6c16dbedc4",
+    "config": "file:config.json@sha256:6620fd36514cf38852b64b154483c78d2ffa3559a43336284ea614289492a198"
   },
   "summary": {
     "value": "EcoSlop-9B is a 9B dense (9B total / 9B active backbone) multi-head AI-text detector fine-tuned from Qwen/Qwen3.5-9B-Base (Apache-2.0) by Karsten Palmer (@karsten-ml) for EcoGPT.",
@@ -57,16 +58,22 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 43,
+      "value": 50,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:6620fd36514cf38852b64b154483c78d2ffa3559a43336284ea614289492a198#hidden_size"
     }
   },
   "family": {

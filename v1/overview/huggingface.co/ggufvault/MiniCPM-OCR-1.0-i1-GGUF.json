@@ -1,0 +1,106 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ggufvault/MiniCPM-OCR-1.0-i1-GGUF",
+  "revision": "c2b46d5815803997a5abd6602bba08d8f61d2da3",
+  "manifest": "blake3:cdf601a97434f005e90601b543e512d3d542112959fd05d1ea66b303a7b72f58",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ggufvault/MiniCPM-OCR-1.0-i1-GGUF",
+    "readme": "file:README.md@sha256:2e8cfed18d102703e3ec4a1fd0fc3694045a1c7a0fb50ddcd37ae1a2181bfd27"
+  },
+  "summary": {
+    "value": "This repository provides quantized GGUF model files (IQ4NL, IQ4XS, IQ3M) for openbmb/MiniCPM-OCR-1.0 built with llama.cpp — ready for local deployment on Ollama, llama.cpp, LM Studio, Jan, and Open WebUI.",
+    "source": "file:README.md@sha256:2e8cfed18d102703e3ec4a1fd0fc3694045a1c7a0fb50ddcd37ae1a2181bfd27"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 752167744,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "openbmb/MiniCPM-OCR-1.0"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2623,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

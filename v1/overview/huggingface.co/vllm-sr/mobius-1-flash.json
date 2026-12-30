@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "vllm-sr/mobius-1-flash",
-  "revision": "975affaee21d6f93d6e87b07006d71fb7def7691",
-  "manifest": "blake3:18525dc85f173d6e212bfef7b90bba9d626255d539fdc13e365560fd0c5ab281",
+  "revision": "7eea6bf0946da8891cf52554b06a6e9030f55f96",
+  "manifest": "blake3:ba8e309f7795db4bb6a293948dae08ed3d006e414377619c989790ae3d4e54d9",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/vllm-sr/mobius-1-flash",
-    "readme": "file:README.md@sha256:6d19e4d5e98b813e2b51268ff17780903727a8f0f7b9fee8ee91aae374d80d16",
+    "readme": "file:README.md@sha256:822d678ad3d56ce497f9df4a16d6ff612c32871a3fb5a57b268a3730c9fcd87b",
     "config": "file:config.json@sha256:6a1829e66bedf753cdc1f93738fad606797f061a3eed8ab6de0efc3ba88d375a"
   },
   "summary": {
     "value": "Most models get one look at your question. This one gets two: the twelve layers in the middle run again, with the same weights, over what they have just understood.",
-    "source": "file:README.md@sha256:6d19e4d5e98b813e2b51268ff17780903727a8f0f7b9fee8ee91aae374d80d16"
+    "source": "file:README.md@sha256:822d678ad3d56ce497f9df4a16d6ff612c32871a3fb5a57b268a3730c9fcd87b"
   },
   "glance": {
     "task": {
@@ -73,15 +73,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-29",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 124,
+      "value": 195,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 97,
+      "value": 400,
       "source": "api:downloadsAllTime"
     }
   },
@@ -122,13 +122,13 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 3
+        "Quantized": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3
+        "quantized": 7
       },
       "source": "api:childrenModelCount"
     }
@@ -145,8 +145,9 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "VIDraft/AI-Model-Market",
         "vllm-sr/mobius-1-flash"
       ]
     },

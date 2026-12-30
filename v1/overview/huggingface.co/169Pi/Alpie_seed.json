@@ -4,7 +4,7 @@
   "revision": "c8f6ac9416ce5f6843f905b06d9dd695b40c85bc",
   "manifest": "blake3:2fa3da00ab75942bdc1b2acc72b4317c97404f8007ce0e5d4d004be6f1bbd7c9",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/169Pi/Alpie_seed",
     "readme": "file:README.md@sha256:c76664904b323ab322406ad31f17709dfa9f705bcf6604ab7cd60605a51d5a75",
@@ -107,7 +107,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1767,
+      "value": 2027,
       "source": "api:downloadsAllTime"
     }
   },
@@ -148,13 +148,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 5
+        "Quantized": 6,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 5
+        "quantized": 6,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

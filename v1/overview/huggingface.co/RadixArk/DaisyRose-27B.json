@@ -4,7 +4,7 @@
   "revision": "64a4ec665091bb0c1931babce4e97e686eef3c5c",
   "manifest": "blake3:ae0193fdc1d7150291b966953258dfa1c7371c8d55f2e980e8eeb84ff8ca1c82",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/RadixArk/DaisyRose-27B",
     "readme": "file:README.md@sha256:7f7a605a67cd00076c38673172812d428ca9064e9161a5a866705591fa95fb20",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 294,
+      "value": 290,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7560,
+      "value": 8480,
       "source": "api:downloadsAllTime"
     }
   },
@@ -197,19 +197,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
+        "Adapter": 2,
         "Merged": 8,
-        "Quantized": 58,
-        "Fine tuned": 4
+        "Quantized": 57,
+        "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
+        "adapter": 2,
         "merge": 8,
-        "quantized": 58,
-        "finetune": 4
+        "quantized": 57,
+        "finetune": 7
       },
       "source": "api:childrenModelCount"
     }
@@ -236,10 +236,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 5,
       "top": [
-        "fastgpu/vram-and-gpu-cost-calculator",
-        "Premyer/Unlimited-SVG-Agent"
+        "divinetribe/agent12-leaderboard",
+        "grid123456/omni-hub-api",
+        "Mecanical/Virtual-Kimi-meganova"
       ]
     },
     "source": "api:spaces"

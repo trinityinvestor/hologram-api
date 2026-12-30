@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/Unlimited-SVG-GGUF",
-  "revision": "db0963d0fc74a527682c59269c3fa862c58489c9",
-  "manifest": "blake3:8f5b704f0671b988a123e2cc2ebc5ac71f59c031dcee240c21b4b9917f7b5076",
+  "revision": "86bf9260479cd8bbf1f7f18c0486bcf39bef052b",
+  "manifest": "blake3:80d14f38479c2e7c2a801a6112439b0883631aed9003a33f5d679b003182e410",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/Unlimited-SVG-GGUF",
-    "readme": "file:README.md@sha256:a98270429cd0d2a5abcfaaa7cd918974f77c53d5278cd7903818f8b72f88b287"
+    "readme": "file:README.md@sha256:080e105f6a5c9479cea034e35c2fa5ef2526522bc6a5ce797bf372725543ebb4"
   },
   "summary": {
-    "value": "Quantized for llama.cpp from Baidu’s Unlimited-SVG (b75458ab68df). The vision projector takes one untiled 2048 × 2048 image.",
-    "source": "file:README.md@sha256:a98270429cd0d2a5abcfaaa7cd918974f77c53d5278cd7903818f8b72f88b287"
+    "value": "Quantized for llama.cpp from Baidu’s Unlimited-SVG (63a509cb38, with the weights Baidu published on December 14). The vision projector takes one untiled 2048 × 2048 image.",
+    "source": "file:README.md@sha256:080e105f6a5c9479cea034e35c2fa5ef2526522bc6a5ce797bf372725543ebb4"
   },
   "glance": {
     "task": {
@@ -78,7 +78,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
@@ -86,7 +86,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 40927,
+      "value": 42829,
       "source": "api:downloadsAllTime"
     }
   }

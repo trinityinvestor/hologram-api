@@ -1,0 +1,72 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Gavin-chen/gemma-4-E4B-it-Q3_8-Q2_8-GGUF",
+  "revision": "70fc76756a1efb5645f60eaf1f064bdb2df73439",
+  "manifest": "blake3:ec1ec1870e0abae3550535731fab2b51927215003fc479179a795e2214bdd12a",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Gavin-chen/gemma-4-E4B-it-Q3_8-Q2_8-GGUF",
+    "readme": "file:README.md@sha256:0404f589c1ef3cae6afecb94ad3cd09b74f0310c44a53d179060361bbf1d111d"
+  },
+  "summary": {
+    "value": "Pre-quantized GGUF checkpoints of Gemma 4 E4B Instruct quantized directly from native BF16 (unsloth/gemma-4-E4B-it-GGUF, 14.02 GiB) with Unsloth's importance matrix (imatrixunsloth.gguffile) using our four-tier zero-bias asymmetric mirror-codebook micro-block quantization family (QK = 256, 2x SoA, 2-byte aligned,…",
+    "source": "file:README.md@sha256:0404f589c1ef3cae6afecb94ad3cd09b74f0310c44a53d179060361bbf1d111d"
+  },
+  "glance": {
+    "parameters": {
+      "value": 7518069290,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "gemma",
+        "name": "Gemma Terms",
+        "commercial": "conditions",
+        "note": "Prohibited use policy applies"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/gemma-4-E4B-it-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 999,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

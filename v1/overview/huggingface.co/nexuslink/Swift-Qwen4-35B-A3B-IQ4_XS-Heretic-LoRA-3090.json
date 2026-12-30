@@ -1,19 +1,36 @@
 {
   "format": "hologram.overview/v1",
   "name": "nexuslink/Swift-Qwen4-35B-A3B-IQ4_XS-Heretic-LoRA-3090",
-  "revision": "086d0d4e5edec846243dfaa03cd3a3b451c637ee",
-  "manifest": "blake3:6266adc47961a1c28ed273cb8ebc235f2f716cfc3db95afca193c4c249986721",
+  "revision": "af2f41f01621789387770b2f000f5c0565c8031a",
+  "manifest": "blake3:e6d5dfad0d843b5c640077c152c0756d546e8456aec6b3af3207645634c5975e",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/nexuslink/Swift-Qwen4-35B-A3B-IQ4_XS-Heretic-LoRA-3090",
-    "readme": "file:README.md@sha256:b0fc8454f7b9fa13fa117df85e7bd4114c4f920066d90da6e034744243ddef59"
+    "readme": "file:README.md@sha256:1c8c8e8cbf1663172daa6026d74e8117c25d2ab862364e2a602ee03ad7b7e90b"
   },
   "summary": {
     "value": "Running a 35B reasoning model at 300 to 390+ tok/s in everyday writing (and 500+ tok/s on structured reasoning) with half a million tokens of context on a single six-year-old RTX 3090 should not work, yet here we are. This is my first public local inference build.",
-    "source": "file:README.md@sha256:b0fc8454f7b9fa13fa117df85e7bd4114c4f920066d90da6e034744243ddef59"
+    "source": "file:README.md@sha256:1c8c8e8cbf1663172daa6026d74e8117c25d2ab862364e2a602ee03ad7b7e90b"
   },
   "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "parameters": {
       "value": 49909760,
       "source": "api:gguf.total"
@@ -29,6 +46,10 @@
     "format": {
       "value": "GGUF",
       "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
     },
     "license": {
       "value": {
@@ -53,7 +74,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-13",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
@@ -61,7 +82,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2675,
+      "value": 2695,
       "source": "api:downloadsAllTime"
     }
   }

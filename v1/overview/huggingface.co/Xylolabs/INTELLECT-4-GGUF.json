@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/INTELLECT-4-GGUF",
-  "revision": "98823aaa065dd1225f96b7fad940e55c3ee36c59",
-  "manifest": "blake3:3831f916042954da8670fdba99c9bb52f111b1f375f3d0243e780f6951527f4b",
+  "revision": "a782931d0b6d61cb7799c19d9847e75fc4096df8",
+  "manifest": "blake3:5f90147c1d1e747238962b44c9d87f8b07fccc3b897d8a7534c0dc3b467d1d17",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/INTELLECT-4-GGUF",
-    "readme": "file:README.md@sha256:8bf73de22f42c89dd72faf3f1adafa89769dfdca28f3229f34641a8263f3e24b"
+    "readme": "file:README.md@sha256:68bc8cbd3f9ceed5f598c232caea6f715eda9c464ff0dcc9df7077838c6dd591"
   },
   "summary": {
-    "value": "A 305.07 GB Q80 GGUF of INTELLECT-4 for llama.cpp. It picks the same next token as the original MXFP8 model 97.5% of the time.",
-    "source": "file:README.md@sha256:8bf73de22f42c89dd72faf3f1adafa89769dfdca28f3229f34641a8263f3e24b"
+    "value": "INTELLECT-4 for llama.cpp in four sizes, from 82 to 305 GB. The routed experts take up most of the memory, so they carry the low bits.",
+    "source": "file:README.md@sha256:68bc8cbd3f9ceed5f598c232caea6f715eda9c464ff0dcc9df7077838c6dd591"
   },
   "glance": {
     "task": {
@@ -77,7 +77,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
@@ -85,7 +85,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4613,
+      "value": 4679,
       "source": "api:downloadsAllTime"
     }
   }

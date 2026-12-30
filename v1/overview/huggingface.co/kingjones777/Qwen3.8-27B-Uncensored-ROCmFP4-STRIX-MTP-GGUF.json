@@ -1,0 +1,88 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "kingjones777/Qwen3.8-27B-Uncensored-ROCmFP4-STRIX-MTP-GGUF",
+  "revision": "a7c8fb825265262b1b91028d80208520164a27de",
+  "manifest": "blake3:3bb793e63569065dea19a09423d859fb9f269770400c0485843c72253a477b87",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/kingjones777/Qwen3.8-27B-Uncensored-ROCmFP4-STRIX-MTP-GGUF",
+    "readme": "file:README.md@sha256:75cd6bc46e5ae6684472c1bc2a09052fdd510aeb9033b6a18967f910967a974a"
+  },
+  "summary": {
+    "value": "Whose work this is. The model: Qwen3.8-27B is Qwen's, Tim Rohrbaugh took the refusals out, and 0bserverx refined that further into the version used here.",
+    "source": "file:README.md@sha256:75cd6bc46e5ae6684472c1bc2a09052fdd510aeb9033b6a18967f910967a974a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26895998464,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-08-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 9,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 36743,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

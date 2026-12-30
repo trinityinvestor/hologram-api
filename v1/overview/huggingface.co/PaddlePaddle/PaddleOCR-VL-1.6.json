@@ -4,7 +4,7 @@
   "revision": "132c45f52c0a26ed5a6b2f6bd8e3985794cc27dd",
   "manifest": "blake3:c4b87305a945af25da946a5555b39c75079a879bffe1c3be54f0d6dc8769eddb",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/PaddlePaddle/PaddleOCR-VL-1.6",
     "readme": "file:README.md@sha256:d6c5b77a660577f6e18021defccd835bdc93a8c6538f5a479d597f3e94288abf",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 597,
+      "value": 591,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 457128,
+      "value": 472618,
       "source": "api:downloadsAllTime"
     }
   },
@@ -391,6 +391,51 @@
       },
       {
         "dataset": "datalab-to/omni_parse_bench",
+        "task": "headline_v1_1",
+        "value": 77.39,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'PaddleOCR-VL-1.6'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "text_v1_1",
+        "value": 72.04,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'PaddleOCR-VL-1.6'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "tables_v1_1",
+        "value": 72.36,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'PaddleOCR-VL-1.6'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "layout_v1_1",
+        "value": 87.75,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'PaddleOCR-VL-1.6'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
+        "task": "format_v1_1",
+        "value": 29.65,
+        "date": "2026-12-22",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/datalab-to/omni_parse_bench/viewer/results",
+        "notes": "OmniParseBench v1.1, omni-parse-bench 1.13.2; rows of results.parquet where system = 'PaddleOCR-VL-1.6'"
+      },
+      {
+        "dataset": "datalab-to/omni_parse_bench",
         "task": "headline_v1",
         "value": 80.78,
         "date": "2026-12-07",
@@ -560,7 +605,7 @@
         "Adapter": 8,
         "Merged": 1,
         "Quantized": 33,
-        "Fine tuned": 24
+        "Fine tuned": 27
       },
       "source": "api:childrenModelCount"
     },
@@ -569,7 +614,7 @@
         "adapter": 8,
         "merge": 1,
         "quantized": 33,
-        "finetune": 24
+        "finetune": 27
       },
       "source": "api:childrenModelCount"
     }
@@ -588,11 +633,11 @@
   },
   "spaces": {
     "value": {
-      "count": 36,
+      "count": 35,
       "top": [
-        "quantid/measurement-lab",
+        "finebooks/bhl-ocr-leaderboard",
         "PaddlePaddle/PaddleOCR-VL-1.6_Online_Demo",
-        "quantid/huggingface-official-benchmark-leaderboards"
+        "uv-scripts/run-on-jobs"
       ]
     },
     "source": "api:spaces"

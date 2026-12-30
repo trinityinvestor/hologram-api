@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "ElohimElElyon/Qwen4-35B-A3B-FP4-QAD-GGUF",
-  "revision": "4bd44679dcc00e01ef0fc3538e54ba0e53b0a831",
-  "manifest": "blake3:c7acb74226b5203996ddaaeb1d8ba125c83d825c1a76f0b1b7ffed5d77639018",
+  "revision": "a2065676f61c9d1e57c4845e2cbb33182a3e23ab",
+  "manifest": "blake3:9c44b4ac8843736a4d03e06c9089b05ecdd61aa1eb953c7d2584a47506ed8854",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/ElohimElElyon/Qwen4-35B-A3B-FP4-QAD-GGUF",
-    "readme": "file:README.md@sha256:e1aef89351147bd01fc3dca736c8cb439a7fed534a1d43d14d8e67f8505f3a68"
+    "readme": "file:README.md@sha256:e82b7935a0ec69db3f32ff1b51496ab32940ca4e3579b6a4a6661a9d9ce1d46d"
   },
   "summary": {
-    "value": "Direct GGUF conversion of nvidia/Qwen4-35B-A3B-FP4-Local (QAD-trained weights, including native MTP head and vision mmproj). Preserves NVIDIA's original NVFP4 (gs=16) MoE experts and native NVFP4 n-gram PLE table without requantization, with dense MXFP8/residual layers stored in Q80 for standard GGUF compatibility.",
-    "source": "file:README.md@sha256:e1aef89351147bd01fc3dca736c8cb439a7fed534a1d43d14d8e67f8505f3a68"
+    "value": "Bit-exact GGUF repack of nvidia/Qwen4-35B-A3B-FP4-Local (QAD-trained weights, including native MTP head and vision mmproj).",
+    "source": "file:README.md@sha256:e82b7935a0ec69db3f32ff1b51496ab32940ca4e3579b6a4a6661a9d9ce1d46d"
   },
   "glance": {
     "task": {
@@ -74,7 +74,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
@@ -82,7 +82,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 1009,
       "source": "api:downloadsAllTime"
     }
   }

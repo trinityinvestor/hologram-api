@@ -1,0 +1,98 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AtomicChat/MAGI-2-W3A8",
+  "revision": "9ccfc8b984aee062a1e533942e2da83830d8f6a9",
+  "manifest": "blake3:52e5065199ec133e83ef95a334e38452b06eddd77020c966e72531d575625149",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AtomicChat/MAGI-2-W3A8",
+    "readme": "file:README.md@sha256:5538a0c3bc105ad910e1bdaad418e9eb0834fb5596f01a4900f9b44970323c04",
+    "config": "file:config.json@sha256:0cfe996fb700ef6d06817647d205a61f510d694aeaf301327d222cf0b418f478"
+  },
+  "summary": {
+    "value": "RTX 5090 · 32 GB — one video with stereo audio in 2m 49s (22.75 GiB peak VRAM). A batch of four videos took 6m 44s (26.72 GiB peak VRAM).",
+    "source": "file:README.md@sha256:5538a0c3bc105ad910e1bdaad418e9eb0834fb5596f01a4900f9b44970323c04"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 211830789520,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "INT8 85%, FP8 14%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "sand-ai/MAGI-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 49,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:0cfe996fb700ef6d06817647d205a61f510d694aeaf301327d222cf0b418f478#num_layers"
+    },
+    "hidden": {
+      "value": 6144,
+      "source": "file:config.json@sha256:0cfe996fb700ef6d06817647d205a61f510d694aeaf301327d222cf0b418f478#hidden_size"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VVaez/Mo-Vaez-AtomicChat-GGUF"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

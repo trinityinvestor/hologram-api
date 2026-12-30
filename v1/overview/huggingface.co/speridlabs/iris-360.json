@@ -4,7 +4,7 @@
   "revision": "062d32569f5299e904003916be7141e9cce19244",
   "manifest": "blake3:83d9511f2690c6e321d40327a51af3a276530c45f700ebb71127323791a233f5",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/speridlabs/iris-360",
     "readme": "file:README.md@sha256:e120bf4cda41c913acda3ec6d63a3c4793c4e88c5270b22310d83db22a40fd2b"
@@ -65,7 +65,7 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 12,
+      "value": 339,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -73,11 +73,31 @@
       "source": "api:downloadsAllTime"
     }
   },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1,
+        "Quantized": 2,
+        "Fine tuned": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1,
+        "quantized": 2,
+        "finetune": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 5,
       "top": [
-        "speridlabs/iris-360"
+        "speridlabs/iris-360",
+        "memaybeo/AI-360-Panorama-Generator",
+        "VIDraft/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

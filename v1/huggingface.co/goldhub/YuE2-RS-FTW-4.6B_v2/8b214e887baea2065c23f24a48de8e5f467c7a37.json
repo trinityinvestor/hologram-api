@@ -1,0 +1,1219 @@
+{
+ "name": "goldhub/YuE2-RS-FTW-4.6B_v2",
+ "substrate": "huggingface.co",
+ "revision": "8b214e887baea2065c23f24a48de8e5f467c7a37",
+ "manifest": "blake3:f251a00417031d1fa013cb8704cb3be871ab6698a8dfddff551a4213ce73411b",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 7396,
+   "hub_etag": "gitsha1:3401f26af0f70853cab706d1a68e1645154a71b9",
+   "address": "sha256:d6235a8a902637f84836b47989c917d6fc87b774f703d8ae58ccf8ba3a1ae512",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/.gitattributes"
+  },
+  {
+   "path": "INFERENCE.md",
+   "size": 21038,
+   "hub_etag": "gitsha1:e532ad469be14e584ec2739a1d255467640f7716",
+   "address": "sha256:91ab89853373de3cbe91f9d7fd035202f99b7c51d2cb3f32be49cf6e6795e2b0",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/INFERENCE.md"
+  },
+  {
+   "path": "INTEGRATION.md",
+   "size": 16539,
+   "hub_etag": "gitsha1:4efee6f4c3e6a3516e13472250c839d354129614",
+   "address": "sha256:2586d65a9587bb39e136678d7683559f096ba11f1ec5952fdfe12060e80df5d1",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/INTEGRATION.md"
+  },
+  {
+   "path": "LICENSE",
+   "size": 20850,
+   "hub_etag": "gitsha1:7cdbe0b482f604a06a0988dad8877ae8d9257f7d",
+   "address": "sha256:e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 30736,
+   "hub_etag": "gitsha1:229d9379e602741cf377101c7c496e82b5ed6f59",
+   "address": "sha256:eb9c29c58198198c418be46739642ebb517798ed0c8038921d42769cd691b3bc",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 1905,
+   "hub_etag": "gitsha1:3a000f4c02a37f08054fbb3df2914bcebc0a0772",
+   "address": "sha256:a042bf561d6eb2dc902c7c0130fac6f6cf82a5f9e2c2a25b27420105a2e85a3d",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/SHA256SUMS"
+  },
+  {
+   "path": "YuE2-RS-FTW-4.6B-BF16.gguf",
+   "size": 9179529344,
+   "address": "sha256:4ac013e94b1e5333f1a071e646eb94fb0980439901afb125de1fb7967f56f378",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/YuE2-RS-FTW-4.6B-BF16.gguf"
+  },
+  {
+   "path": "YuE2-RS-FTW-4.6B-Q6_K.gguf",
+   "size": 3769449824,
+   "address": "sha256:0a4ccbea619d58316d619291cc2f47d3be050fb8e8f509f07d8ea0d19c906034",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/YuE2-RS-FTW-4.6B-Q6_K.gguf"
+  },
+  {
+   "path": "YuE2-RS-FTW-4.6B-Q8_0.gguf",
+   "size": 4880144736,
+   "address": "sha256:f9fc6881c28e979fd9a5d10da3945ea1407363e8accb14bde57f7d39cf284399",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/YuE2-RS-FTW-4.6B-Q8_0.gguf"
+  },
+  {
+   "path": "base/LICENSE",
+   "size": 20309,
+   "hub_etag": "gitsha1:5b4b50fd3e4d4cadbc54c49cab3552d0eb303d48",
+   "address": "sha256:060985741d20e70613b4c189c7de106cabd3fb2109fbbfb6d705c9d619417dd0",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/base/LICENSE"
+  },
+  {
+   "path": "base/THIRD_PARTY_NOTICES.md",
+   "size": 793,
+   "hub_etag": "gitsha1:8178461b1f6ec6f9977cf0e03b93abd39f5ba1af",
+   "address": "sha256:14d3fd9f6fee86b4260b69b0979735b99ffec8c6b4db254567047a4215cd9af3",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/base/THIRD_PARTY_NOTICES.md"
+  },
+  {
+   "path": "base/licenses/SnakeBeta-NVIDIA-MIT.txt",
+   "size": 1076,
+   "hub_etag": "gitsha1:e9663595cc28938f88d6299acd3ba791542e4c0c",
+   "address": "sha256:da9858d516047d82096d01c112a61bd67f26d289039464d668a1d45f91738ecc",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/base/licenses/SnakeBeta-NVIDIA-MIT.txt"
+  },
+  {
+   "path": "base/licenses/stable-audio-tools-MIT.txt",
+   "size": 1069,
+   "hub_etag": "gitsha1:f119f94cf2ec8269020dd0d8140a4c4b83cc65a1",
+   "address": "sha256:a1fac33b7bcd791b74fb33aeb439f825e7277e239fc119fb7d2ab6f084a0c101",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/base/licenses/stable-audio-tools-MIT.txt"
+  },
+  {
+   "path": "comfyui/comfyui-yue2-depth-from-checkpoint.patch",
+   "size": 4434,
+   "hub_etag": "gitsha1:90dced7a52a2a9448ff881d8083630f023d3d939",
+   "address": "sha256:4b7291448295aa816dd6282792b196ef4352a75d6d126d512b56c5ef13e93ee4",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/comfyui/comfyui-yue2-depth-from-checkpoint.patch"
+  },
+  {
+   "path": "comfyui/yue2_rs_ftw_4.6b_bf16.safetensors",
+   "size": 9813444956,
+   "address": "sha256:163a538c6fca8905cc65d76daa626fe2168e4a134a07828e147a971cfb9a8034",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/comfyui/yue2_rs_ftw_4.6b_bf16.safetensors"
+  },
+  {
+   "path": "comfyui/yue2_rs_ftw_4.6b_int8_convrot.safetensors",
+   "size": 4969432512,
+   "address": "sha256:0e0bbe22837e139ee3b33da044f8bbe9d29e0d27ee342a1a933534ce23bbf43d",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/comfyui/yue2_rs_ftw_4.6b_int8_convrot.safetensors"
+  },
+  {
+   "path": "config.json",
+   "size": 958,
+   "hub_etag": "gitsha1:3c2fef107dab8d43bf7dbca45aa2544ab3b0133c",
+   "address": "sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/config.json"
+  },
+  {
+   "path": "dictionary/FTW-VOCABULARY.md",
+   "size": 74648,
+   "hub_etag": "gitsha1:31e2dd9ad451ac8e0d39751d81bd47d1eff4bdf5",
+   "address": "sha256:1fd7d59ccaa8375a5a4e1f3a6907ea41368ae9359ec05e0a58146545772d1710",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/dictionary/FTW-VOCABULARY.md"
+  },
+  {
+   "path": "dictionary/ftw-vocabulary.json",
+   "size": 632832,
+   "hub_etag": "gitsha1:a59ad253aa96ab77d7680423e5efe9b0e0e937c3",
+   "address": "sha256:6aa55547f02b01674bbf574c300387c5f90963cbcbde2fd2b94e30fea308089d",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/dictionary/ftw-vocabulary.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 204,
+   "hub_etag": "gitsha1:041d89f512a1b79c13e1a3dee54b5a9bc7c26cad",
+   "address": "sha256:ccc842772f029049fadf9b288393bcdd9f79271b361c0f1875ec1218e4ba5170",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/generation_config.json"
+  },
+  {
+   "path": "heavy/1-1.mp3",
+   "size": 7263405,
+   "address": "sha256:1e94751a357b19688f87c18249e2d3ea656ed53aa2332b186325758a8b8cc408",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/heavy/1-1.mp3"
+  },
+  {
+   "path": "heavy/1-2.mp3",
+   "size": 8089965,
+   "address": "sha256:68a9ae1d44976f3a518e29dfd7d0c1e0c787767aed12fa99a9dfe7fda91e5eed",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/heavy/1-2.mp3"
+  },
+  {
+   "path": "heavy/2-1.mp3",
+   "size": 7175085,
+   "address": "sha256:f6dc6e91878d98145487d1d725bc32cac3bb3de02c41c142a473a8b614f68f8f",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/heavy/2-1.mp3"
+  },
+  {
+   "path": "heavy/2-2.mp3",
+   "size": 7283565,
+   "address": "sha256:7cc629838373b21676d06de2dccdee401b0010bcddb3f74c39f5596e7c8c8e76",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/heavy/2-2.mp3"
+  },
+  {
+   "path": "heavy/3-1.mp3",
+   "size": 8322285,
+   "address": "sha256:d221e6f381915f06c63d367b629918ffed6c56c78b7d45ce3ddafee302801755",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/heavy/3-1.mp3"
+  },
+  {
+   "path": "heavy/3-2.mp3",
+   "size": 6829485,
+   "address": "sha256:794c2ea836c7bf3aa80d162a7dc0b3f6f03d7486821cbf1dc898e4318d5c4094",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/heavy/3-2.mp3"
+  },
+  {
+   "path": "heavy/4-1.mp3",
+   "size": 5488365,
+   "address": "sha256:1d7baaf58e58a8d85e30e7c6798bd97da6a5f3e42c0799282d09a307a66698cf",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/heavy/4-1.mp3"
+  },
+  {
+   "path": "heavy/4-2.mp3",
+   "size": 5396205,
+   "address": "sha256:32ec04537d7150f017612034cc15590eee24df5ac1115a65a872385382b83170",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/heavy/4-2.mp3"
+  },
+  {
+   "path": "heavy/manifest.json",
+   "size": 3856,
+   "hub_etag": "gitsha1:7bdace486ffa7c684037a026213b93d228cfa2d4",
+   "address": "sha256:21c9ce4b6b917eb02dddecf304902132299fd9376b4893d92bfeb35bb52ea0b2",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/heavy/manifest.json"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 9274907648,
+   "address": "sha256:931726c912d105c115645e6428e49fd53b5c878eff212796212dd2e9ecceadca",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/model.safetensors"
+  },
+  {
+   "path": "modeling_yue2.py",
+   "size": 32983,
+   "hub_etag": "gitsha1:9e2b9924b6e277cab5905771ac9afc068267ee8b",
+   "address": "sha256:62d2bd758c8fff1a0d64584a699343076fca9a7880db5d8e19263bc30ae79d7c",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/modeling_yue2.py"
+  },
+  {
+   "path": "paper/FTW-4.6B-v2-PAPER.html",
+   "size": 45392,
+   "hub_etag": "gitsha1:5ff43c4a62fe1337e5c194785704c1f9731ae102",
+   "address": "sha256:441efc62a5a03ed43971f3f53009dd8cdd8f8336a67cca00cf85ed2a7df08878",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/FTW-4.6B-v2-PAPER.md",
+   "size": 24915,
+   "hub_etag": "gitsha1:5fdcb4e152e7439e63d82167419ce8d87747412e",
+   "address": "sha256:2ff50b2e5b6fd9b5925a88eef42f0b0bfe44cb8326c6190424c3471b106538f8",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/FTW-4.6B-v2-PAPER.pdf",
+   "size": 204267,
+   "address": "sha256:efbf809ae437635062ffd4dda0a37437e29a53a4efb4eafb69b6cc80992ac79d",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/FTW-4.6B-v2-PAPER.pdf"
+  },
+  {
+   "path": "paper/be/FTW-4.6B-v2-PAPER.html",
+   "size": 61789,
+   "hub_etag": "gitsha1:e8fc722316e1150c81a6efc8bb3cf810bc900570",
+   "address": "sha256:66977035f4b53c7c54edbfbba5117571a2bd5b098dddac8a778570ac142073fe",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/be/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/be/FTW-4.6B-v2-PAPER.md",
+   "size": 40391,
+   "hub_etag": "gitsha1:79c3ec8d77e6de22ac3927d706a10e3e943ef003",
+   "address": "sha256:0cd6220c674492a4940da5b6a7ba40c07bb1e4eda283a24629073ea6c7364e21",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/be/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/de/FTW-4.6B-v2-PAPER.html",
+   "size": 48903,
+   "hub_etag": "gitsha1:116cab6e77f0ec22857ba9868674e7ac5e26d028",
+   "address": "sha256:987add4b8793b1a820842a703683d485bd414af9def68a2ede5f69ab4200d832",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/de/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/de/FTW-4.6B-v2-PAPER.md",
+   "size": 28213,
+   "hub_etag": "gitsha1:5ba1dec2b62d3102f48a770555cd666cc92b8eac",
+   "address": "sha256:548ea3f127634aa3b5f1da5cea3f9cc2391d97a5f5dd5a1a25ada301afd31472",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/de/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/el/FTW-4.6B-v2-PAPER.html",
+   "size": 66374,
+   "hub_etag": "gitsha1:3cd177cb6b5992d0fe3aae2be885a5f9133a946e",
+   "address": "sha256:e0f13d38ac8e5c1079a8ea2fa3303b6d677cd31725d8378a0d031651d6a587e4",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/el/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/el/FTW-4.6B-v2-PAPER.md",
+   "size": 44890,
+   "hub_etag": "gitsha1:199520ddffbf64f93b09da9056ed3f2de25cd83b",
+   "address": "sha256:c36144324eb42f63f30a1f8dfa359a8b3ef77fc3937c67991da44e37903a0343",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/el/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/es/FTW-4.6B-v2-PAPER.html",
+   "size": 49081,
+   "hub_etag": "gitsha1:d74a3ff3f8a1c19bf762e2412bf6568aa510024c",
+   "address": "sha256:f41986c1d85c052438763e8b6f00230c5a6d16febe654b3b55f40029e3c61242",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/es/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/es/FTW-4.6B-v2-PAPER.md",
+   "size": 28405,
+   "hub_etag": "gitsha1:189f75d6c9cf9ae69278e3eddfdc1efae40b285f",
+   "address": "sha256:4dd80eeedd9cf52459680a2f72ece2d6046988280a16bfb3dceb08f32695d64f",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/es/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/fr/FTW-4.6B-v2-PAPER.html",
+   "size": 50246,
+   "hub_etag": "gitsha1:227ef4c644a0093d3601b65e9a25aadbfc1155dc",
+   "address": "sha256:38fb84f9df22e6325c14e09a338bd9faf4ba6ecb294ce17021dd008235a240d1",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/fr/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/fr/FTW-4.6B-v2-PAPER.md",
+   "size": 29543,
+   "hub_etag": "gitsha1:be22882c49a55416f9fa80c63ce0625cf5744f1a",
+   "address": "sha256:2c782d1e1ab9cbd23c7b739f7b00f84b302842d4a9eb9e83a3f4d685617432fb",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/fr/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/he/FTW-4.6B-v2-PAPER.html",
+   "size": 63029,
+   "hub_etag": "gitsha1:c8309f0ab1b92dca08d9cf37df275780e1250d94",
+   "address": "sha256:3a4232191e47ea8692c96925dd0d7ae589a2e2b2264c10803fda00ab6b528e98",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/he/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/he/FTW-4.6B-v2-PAPER.md",
+   "size": 32990,
+   "hub_etag": "gitsha1:98e819ec216fc3e10aad3394b1df69e14de77720",
+   "address": "sha256:764e23ff73c63243a47b2b0c55a1381cff2c169dd3e4831a613b6b029fa7b5aa",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/he/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/it/FTW-4.6B-v2-PAPER.html",
+   "size": 48728,
+   "hub_etag": "gitsha1:34d5b41190066d5b88515954fff4845b791770b1",
+   "address": "sha256:ea878ea6eabf3925e2781555aae956f6c67815fa56a846a2416702f405ab43bd",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/it/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/it/FTW-4.6B-v2-PAPER.md",
+   "size": 28107,
+   "hub_etag": "gitsha1:777b8a4c2f1171c5a657d593a6df1a945bd069be",
+   "address": "sha256:1a3e65a3002b13487bf1a5891b47c52f3b04a632bb8648258390abc9a066726b",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/it/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/ja/FTW-4.6B-v2-PAPER.html",
+   "size": 55014,
+   "hub_etag": "gitsha1:de5c922fbf848564bf75e3c88f500c7b05d80bf1",
+   "address": "sha256:2546dbf19948dbdeaa4c78e2bc9e9b9de48e4bdffff12f27a807200f79604bec",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/ja/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/ja/FTW-4.6B-v2-PAPER.md",
+   "size": 34243,
+   "hub_etag": "gitsha1:fa16023a262c33648add5322ed0c051db7fa9e1d",
+   "address": "sha256:48f97c73f4e404fa71475cb701fae02a0a9b97ab856791658ab8495487b2ff01",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/ja/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/pt/FTW-4.6B-v2-PAPER.html",
+   "size": 47951,
+   "hub_etag": "gitsha1:8519a6168c36259b7b9c335d256aae054562983a",
+   "address": "sha256:16db939f942a62f4510560d486ea921650f3a85ae4ddb55902adf301c96979ef",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/pt/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/pt/FTW-4.6B-v2-PAPER.md",
+   "size": 27359,
+   "hub_etag": "gitsha1:3ebbeadc960e4dbcf5e147118e3f49e5c2170a3f",
+   "address": "sha256:cdf7b9e07a28e34c755ca73ea5b6062f1674f3b809b88f519f9b60df242d17f4",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/pt/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/ru/FTW-4.6B-v2-PAPER.html",
+   "size": 62469,
+   "hub_etag": "gitsha1:4feff8ecfb068c8c30680dbc2ee11298e70bd9da",
+   "address": "sha256:0be36042f84102b961f4bb0cd39ee2aef9c2353f110ca8228809544f7b3ebe0f",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/ru/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/ru/FTW-4.6B-v2-PAPER.md",
+   "size": 41001,
+   "hub_etag": "gitsha1:a6d413acd2d38ebab041fa63e771925a2507b191",
+   "address": "sha256:092967fe1560adbc1956bc7e60a3753a262088a41e3e4dc0f22fd205e0320085",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/ru/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/uk/FTW-4.6B-v2-PAPER.html",
+   "size": 61192,
+   "hub_etag": "gitsha1:8f771708ed79c89fd3a89b0572c3711ea02f7fd0",
+   "address": "sha256:09d77f902e4206b768204c4617db1a1bfffffe4e789d68d91a66b1ce4875d32f",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/uk/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/uk/FTW-4.6B-v2-PAPER.md",
+   "size": 39847,
+   "hub_etag": "gitsha1:e786e5023bc00a97d82e8e410ad9d2cebf4981c7",
+   "address": "sha256:4c5c3620eb05721b7d5fdfe322468fb640f44fad7799ef10795338c54cd275c8",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/uk/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "paper/zh/FTW-4.6B-v2-PAPER.html",
+   "size": 45947,
+   "hub_etag": "gitsha1:cdfe91799f4429eca669de826fbef0f2d47f8647",
+   "address": "sha256:96e3592b8d5f30e116e8938f9c62439868404fceaa58d387a427b5fbb1f4e759",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/zh/FTW-4.6B-v2-PAPER.html"
+  },
+  {
+   "path": "paper/zh/FTW-4.6B-v2-PAPER.md",
+   "size": 25444,
+   "hub_etag": "gitsha1:638159004f9b6771c6f63af74487b2172ce6ebbf",
+   "address": "sha256:417e10e4bb3ad8bdf4e9d14fa4b7831502a66895a44f5560d6e459d0d94de9c2",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/paper/zh/FTW-4.6B-v2-PAPER.md"
+  },
+  {
+   "path": "patches/README.md",
+   "size": 1998,
+   "hub_etag": "gitsha1:74d664bf10d3a4124f6ea8eb8a5718ae04ec3138",
+   "address": "sha256:c2208405142b41ae6c62652725e50632e10ef7e72120cc54ee8506b724046d20",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/patches/README.md"
+  },
+  {
+   "path": "patches/dual-guidance/README.md",
+   "size": 3675,
+   "hub_etag": "gitsha1:9f5f26b542fee59deb8552a7d9f390092f590422",
+   "address": "sha256:74d77c455f342511868963bf7e93531503d2d6c98c9ee41c6fa5a51c8ab6b83c",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/patches/dual-guidance/README.md"
+  },
+  {
+   "path": "patches/dual-guidance/yue2.cpp-dual-guidance.patch",
+   "size": 9898,
+   "hub_etag": "gitsha1:f335bed1dee3e4638ba78f933c863114243faf70",
+   "address": "sha256:e4975eddb3c2616b6ad36413a9444434a8b1f97281aafcb177087e2bbd29db16",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/patches/dual-guidance/yue2.cpp-dual-guidance.patch"
+  },
+  {
+   "path": "patches/kv-sized-to-song/README.md",
+   "size": 5899,
+   "hub_etag": "gitsha1:9858b73cb74dac83a450f3302e82c1d302fdb34e",
+   "address": "sha256:99c8c83d8a9d2795fbbd83bc25c75842e99b95daeb46ad411eac05c4d8eb5c5e",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/patches/kv-sized-to-song/README.md"
+  },
+  {
+   "path": "patches/kv-sized-to-song/yue2.cpp-kv-sized-to-song.after-dual-guidance.patch",
+   "size": 15673,
+   "hub_etag": "gitsha1:dee49d971b71d2b095933c15effc6d12e09bdcdd",
+   "address": "sha256:fa2d27ae0c63ba8e4d9b65e64b689a24d3203e41d70485c162f71c226504d32c",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/patches/kv-sized-to-song/yue2.cpp-kv-sized-to-song.after-dual-guidance.patch"
+  },
+  {
+   "path": "patches/kv-sized-to-song/yue2.cpp-kv-sized-to-song.patch",
+   "size": 15577,
+   "hub_etag": "gitsha1:244969cdd9e9698ea285aa0f9d335c4e8776228c",
+   "address": "sha256:8e53e254323d99d9d33ffdb9f453b60aea31df20a2a9efc09e4f7c351a2800fd",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/patches/kv-sized-to-song/yue2.cpp-kv-sized-to-song.patch"
+  },
+  {
+   "path": "promo/01-1.mp3",
+   "size": 7599405,
+   "address": "sha256:1994a7314f5fc02407b7611b770aedade248d736ff2d3a7f66f282a09c17b18c",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/01-1.mp3"
+  },
+  {
+   "path": "promo/01-2.mp3",
+   "size": 5706285,
+   "address": "sha256:b563953e79eea71e85b3100471b31fde8d0fa370d5fd15f17b436ec14cb4e0f8",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/01-2.mp3"
+  },
+  {
+   "path": "promo/02-1.mp3",
+   "size": 7445805,
+   "address": "sha256:292b4930fc700829bfbdaac36388884ed1834e919433675e060335c37ed6855a",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/02-1.mp3"
+  },
+  {
+   "path": "promo/02-2.mp3",
+   "size": 8166765,
+   "address": "sha256:e481158642c0a45cb4845af53bacb42fe68ac0a8865e05a3d01bdba6f8537315",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/02-2.mp3"
+  },
+  {
+   "path": "promo/03-1.mp3",
+   "size": 6601005,
+   "address": "sha256:5a5afcbd08c9f9e2ef21fe24ada28cd98668733a7565c14bec2b536bdedabf48",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/03-1.mp3"
+  },
+  {
+   "path": "promo/03-2.mp3",
+   "size": 8224365,
+   "address": "sha256:bbf450737e41b12fe0e0ca8b62ccc7fb26bf900a060545971dd9cbbb20c51aaa",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/03-2.mp3"
+  },
+  {
+   "path": "promo/04-1.mp3",
+   "size": 8464365,
+   "address": "sha256:f3651d374e1089e62fad37d4247e81f5fca0f3a85e922769e84431c9dec9717c",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/04-1.mp3"
+  },
+  {
+   "path": "promo/04-2.mp3",
+   "size": 8843565,
+   "address": "sha256:7784aab3654bad2dd05614850e2e530a27cc637070f8e4c8632a5146f70979a0",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/04-2.mp3"
+  },
+  {
+   "path": "promo/05-1.mp3",
+   "size": 9149805,
+   "address": "sha256:75ea08bcde0847583b7b84edd7933ac8d108bde6d607e3369a23232e0f993d29",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/05-1.mp3"
+  },
+  {
+   "path": "promo/05-2.mp3",
+   "size": 8257005,
+   "address": "sha256:e35d74a35b038ae7858a7c7038aa6359fd846cd5a649afcf34341b0eadcef9b6",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/05-2.mp3"
+  },
+  {
+   "path": "promo/06-1.mp3",
+   "size": 6606765,
+   "address": "sha256:ed7be460c48d0af9d73522a49706ec7a83319d81949c998d970d620d4125361a",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/06-1.mp3"
+  },
+  {
+   "path": "promo/06-2.mp3",
+   "size": 6311085,
+   "address": "sha256:9031df361c7dbe9ce5f38202cc8a6a0ee54d9f4744dcb88c47d37d36dc5b4d1b",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/06-2.mp3"
+  },
+  {
+   "path": "promo/07-1.mp3",
+   "size": 9783405,
+   "address": "sha256:51a8705f12a81842a53d63e43a04c6a89e7c8602bed364e4dc6e1d46bd1a91f4",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/07-1.mp3"
+  },
+  {
+   "path": "promo/07-2.mp3",
+   "size": 9637485,
+   "address": "sha256:8a17e3ce6b37f3b1949bd7458425ee55fa43434c893aaebe1be26257912137bf",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/07-2.mp3"
+  },
+  {
+   "path": "promo/08-1.mp3",
+   "size": 7031085,
+   "address": "sha256:463184fa45216c3c2d0dfc06a4ee9fe73f6450e1b2a43f2b4ff7b291e4620562",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/08-1.mp3"
+  },
+  {
+   "path": "promo/08-2.mp3",
+   "size": 5703405,
+   "address": "sha256:4157b6415a8904841b51eeaf2c589c7b391469c4af57fdd7206364df0dca9d30",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/08-2.mp3"
+  },
+  {
+   "path": "promo/09-1.mp3",
+   "size": 8506605,
+   "address": "sha256:cab1c0cd714a01a3cb3c10f1344b3d40de1b9be74b6d29e2ed3742eb5c07bfbe",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/09-1.mp3"
+  },
+  {
+   "path": "promo/09-2.mp3",
+   "size": 8965485,
+   "address": "sha256:84c86fcbbf979d032fc172e89bc312b60d862f31b54511a16ae7c1d479f1c505",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/09-2.mp3"
+  },
+  {
+   "path": "promo/10-1.mp3",
+   "size": 8459565,
+   "address": "sha256:706a15b7ecd627da30e841088d2180b4475988e281d1af369f2027aea0da1747",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/10-1.mp3"
+  },
+  {
+   "path": "promo/10-2.mp3",
+   "size": 6994605,
+   "address": "sha256:7e2349f76a08e84787d3d2413c47927d7db15850aa89adcd92be20d406287ba1",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/10-2.mp3"
+  },
+  {
+   "path": "promo/11-1.mp3",
+   "size": 7393005,
+   "address": "sha256:23230b4c6a85e673bf1597ed1cfc789f032273b78a2d4fd75ecec62cdc85f8a2",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/11-1.mp3"
+  },
+  {
+   "path": "promo/11-2.mp3",
+   "size": 7753005,
+   "address": "sha256:3e803f01b8163caba72242e0cf209648d61451695b80bac3743e877aeccf9caa",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/11-2.mp3"
+  },
+  {
+   "path": "promo/12-1.mp3",
+   "size": 7882605,
+   "address": "sha256:b626fd98fcfcdf8c7dbccbb4b5cb0537ec849429d2c2711491c9c3894f9e6519",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/12-1.mp3"
+  },
+  {
+   "path": "promo/12-2.mp3",
+   "size": 10799085,
+   "address": "sha256:4c008b65adf74ef63bba0bb13a506e684249fc62d28e88dfe2a1cefe15f35a97",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/12-2.mp3"
+  },
+  {
+   "path": "promo/manifest.json",
+   "size": 13332,
+   "hub_etag": "gitsha1:0a5631c041fe1ca41bee4a029280749d0f4cd899",
+   "address": "sha256:697bacfa3f73ae32253784451160ee0311adacff961f16ff1d526dd18953a150",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/promo/manifest.json"
+  },
+  {
+   "path": "qwen.tiktoken",
+   "size": 2561218,
+   "hub_etag": "gitsha1:9b9b0e0416d84d7c88333eb261c77e5fe2d7f7be",
+   "address": "sha256:b2b1b8dfb5cc5f024bafc373121c6aba3f66f9a5a0269e243470a1de16a33186",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/qwen.tiktoken"
+  },
+  {
+   "path": "ring/01-1.mp3",
+   "size": 6738285,
+   "address": "sha256:df1801a745e6f038a48f4d4376f40cc88a883118b8047d2931be846e26b5bbb7",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/01-1.mp3"
+  },
+  {
+   "path": "ring/01-2.mp3",
+   "size": 6601965,
+   "address": "sha256:1a5a3042b8870595fc334fb56ac5533dbe16c5c782887d071654181be52d2830",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/01-2.mp3"
+  },
+  {
+   "path": "ring/02-1.mp3",
+   "size": 6241005,
+   "address": "sha256:37462d5b292d4efd2e5b5ac44719c172cc07c54aa71839add3c08df1596bdeb8",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/02-1.mp3"
+  },
+  {
+   "path": "ring/02-2.mp3",
+   "size": 7664685,
+   "address": "sha256:7a00e20f6646e1d4b9886fcdf28244de5e266d02422b78ac22ca5e4f512f1164",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/02-2.mp3"
+  },
+  {
+   "path": "ring/03-1.mp3",
+   "size": 5679405,
+   "address": "sha256:dfab7e0188c692f04d1e329e03b1fef1c9d786069180a9c6c36394b7b7786eb9",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/03-1.mp3"
+  },
+  {
+   "path": "ring/03-2.mp3",
+   "size": 5763885,
+   "address": "sha256:dcccd5752c43d4a7bce2a63d2d8f94700c8335dd1cf533e8275119bd2817824c",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/03-2.mp3"
+  },
+  {
+   "path": "ring/05-1.mp3",
+   "size": 5262765,
+   "address": "sha256:751d07cf16804136311a7d461ee71b75eb22ae6d2e4a293c874320dbe1c820e1",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/05-1.mp3"
+  },
+  {
+   "path": "ring/05-2.mp3",
+   "size": 4989165,
+   "address": "sha256:39f0ef1c4705842ae679a1711a56c3a2f8da5715c3fa3827cdb200b53dd9cc31",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/05-2.mp3"
+  },
+  {
+   "path": "ring/07-1.mp3",
+   "size": 6784365,
+   "address": "sha256:5982b1a358d7a3245d93b2c934db9e431e05fa9f772320f60a26a1a52371fbd3",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/07-1.mp3"
+  },
+  {
+   "path": "ring/07-2.mp3",
+   "size": 7391085,
+   "address": "sha256:680f0db43b11a9af23626d2dcd4321af6923bbfda6592d993c6a38c59e65856d",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/07-2.mp3"
+  },
+  {
+   "path": "ring/08-1.mp3",
+   "size": 7285485,
+   "address": "sha256:15bb0f321162f7edc85a2fea58d01a3ec73cc79ba2b4b5b49011bd94d6323441",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/08-1.mp3"
+  },
+  {
+   "path": "ring/08-2.mp3",
+   "size": 5115885,
+   "address": "sha256:062d3d8969a2e0faef1850b71c82b15975c3667757501ee3461a2620da818022",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/08-2.mp3"
+  },
+  {
+   "path": "ring/09-1.mp3",
+   "size": 3839085,
+   "address": "sha256:c2f5d15be1550aaefc29c22c85105319c9a4c08a6830014ed918f07037970182",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/09-1.mp3"
+  },
+  {
+   "path": "ring/09-2.mp3",
+   "size": 3347565,
+   "address": "sha256:e9950b81b1a8ca38355b452dbec91327726c1b95e5c72fb64d457da0cc03c9f5",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/09-2.mp3"
+  },
+  {
+   "path": "ring/10-1.mp3",
+   "size": 6198765,
+   "address": "sha256:5ac12766af1729547665d9555b7fee4391d463e418db3a78b6944b4bc62c7378",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/10-1.mp3"
+  },
+  {
+   "path": "ring/10-2.mp3",
+   "size": 8425005,
+   "address": "sha256:d5529f11dd4cef7fa9b1ab9f03038a949969e327fe02466c43f14c3de28f8060",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/10-2.mp3"
+  },
+  {
+   "path": "ring/11-1.mp3",
+   "size": 3664365,
+   "address": "sha256:33be91705050b0af575d358a69ec383d3e60da068392c9b285f4e383fa2b763f",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/11-1.mp3"
+  },
+  {
+   "path": "ring/11-2.mp3",
+   "size": 3747885,
+   "address": "sha256:03e7cbd427d0046c1c9c429a0cf4a2310fcf26167315954f74b25b8d282ff964",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/11-2.mp3"
+  },
+  {
+   "path": "ring/13-1.mp3",
+   "size": 8514285,
+   "address": "sha256:c04723dbf165387d5d32cb491a0d7e4dd7b11a0d722287f5d845b4228b552d13",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/13-1.mp3"
+  },
+  {
+   "path": "ring/13-2.mp3",
+   "size": 5528685,
+   "address": "sha256:37feef53fb155a47698d4e462ec198ad1c19cfe2ff9a1f00557beb978bc056b0",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/13-2.mp3"
+  },
+  {
+   "path": "ring/15-1.mp3",
+   "size": 5341485,
+   "address": "sha256:067d475cfe1d4b2c12b9643d9bfda780180b07670dc1cb7f92718a1e45df17f0",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/15-1.mp3"
+  },
+  {
+   "path": "ring/15-2.mp3",
+   "size": 5386605,
+   "address": "sha256:ff89ade38ec5ab2a0d17bf2de6ceadea82bee7bbd049d2ace826367397a167b6",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/15-2.mp3"
+  },
+  {
+   "path": "ring/17-1.mp3",
+   "size": 4693485,
+   "address": "sha256:2a044af5ed45c58b475fb17fec58fc2d012affb19a3ad0cf3b0f0cd2b456d6cc",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/17-1.mp3"
+  },
+  {
+   "path": "ring/17-2.mp3",
+   "size": 5368365,
+   "address": "sha256:4a6483e984240bc1d6bf11d288b4460aed8d73c478c1396740c5b4831c835780",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/17-2.mp3"
+  },
+  {
+   "path": "ring/18-1.mp3",
+   "size": 8437485,
+   "address": "sha256:04206a12d05d2dfab02df5e49f62ae89b21d8f3df337082b3fac9c9b9a1808ad",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/18-1.mp3"
+  },
+  {
+   "path": "ring/18-2.mp3",
+   "size": 7153965,
+   "address": "sha256:a5ebbb1f463a93415b95c67356e290bf9adbf390801194fb92dfea191b653884",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/18-2.mp3"
+  },
+  {
+   "path": "ring/19-1.mp3",
+   "size": 5958765,
+   "address": "sha256:52871ef2bc1062c99ed5ec3455d560f6918dac30b8645523a4e7df8ac53ce27f",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/19-1.mp3"
+  },
+  {
+   "path": "ring/19-2.mp3",
+   "size": 4033965,
+   "address": "sha256:92def3131a53c4e89babb166334cdbadf7121e68612ca3231e26ae833d86efd6",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/19-2.mp3"
+  },
+  {
+   "path": "ring/20-1.mp3",
+   "size": 4964205,
+   "address": "sha256:63b26961bec09fe80cc5181bfc1f86455fa19f7b76da447b1365fbec27b691be",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/20-1.mp3"
+  },
+  {
+   "path": "ring/20-2.mp3",
+   "size": 4868205,
+   "address": "sha256:9fce0e13ad740b70dd4bc072dd4b81886833af4ba49379b120acf74ab0a519e7",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/20-2.mp3"
+  },
+  {
+   "path": "ring/21-1.mp3",
+   "size": 4587885,
+   "address": "sha256:be57028ef20e881c14fa112f5f0c619918742471f6c1ca247d561cf4bc700738",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/21-1.mp3"
+  },
+  {
+   "path": "ring/21-2.mp3",
+   "size": 3822765,
+   "address": "sha256:b2a3930e0429154ad847bc5d612d185d5de1d8ce1ee86f988ae2509eee41fc3e",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/21-2.mp3"
+  },
+  {
+   "path": "ring/22-1.mp3",
+   "size": 3774765,
+   "address": "sha256:e744a9a17130cc86b62e1478e797a2e914af55163dbd0bbeee2f318dcb9a3200",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/22-1.mp3"
+  },
+  {
+   "path": "ring/22-2.mp3",
+   "size": 3997485,
+   "address": "sha256:e56ecc02bcf55375596911dec28de744f9a699f4a32eed19b549a53e90d07aa2",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/22-2.mp3"
+  },
+  {
+   "path": "ring/23-1.mp3",
+   "size": 3649005,
+   "address": "sha256:aa686e703d0afef7ceee46d0272b52c0ce14f2776c613c15ff82d1319c388105",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/23-1.mp3"
+  },
+  {
+   "path": "ring/23-2.mp3",
+   "size": 6069165,
+   "address": "sha256:d87ee40d24474c38563337a32f56e578892adc92febe7e79f10e62385bac1a92",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/23-2.mp3"
+  },
+  {
+   "path": "ring/24-1.mp3",
+   "size": 6827565,
+   "address": "sha256:321ffef59055a8f941940d7a498490f5aada128b3572850cb507905671dde7f7",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/24-1.mp3"
+  },
+  {
+   "path": "ring/24-2.mp3",
+   "size": 7749165,
+   "address": "sha256:6ff26424ae2804a2ae1400ea15062d69fd764b0be40107393860e610d8c7c5c0",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/24-2.mp3"
+  },
+  {
+   "path": "ring/25-1.mp3",
+   "size": 7168365,
+   "address": "sha256:8c2f6c3051d49e1f60b18a084c804565ef5d0eac8eabfcaeb6ece2f6e727c126",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/25-1.mp3"
+  },
+  {
+   "path": "ring/25-2.mp3",
+   "size": 7515885,
+   "address": "sha256:74cea7fcacec4a7a83da7727fb755799015395f5759e21bae361144a302dabab",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/25-2.mp3"
+  },
+  {
+   "path": "ring/26-1.mp3",
+   "size": 5855085,
+   "address": "sha256:cb28ebae2310db497a6338ca097d77bfbbe83cd75cc77177efdd6082b4ee5044",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/26-1.mp3"
+  },
+  {
+   "path": "ring/26-2.mp3",
+   "size": 6088365,
+   "address": "sha256:eb5817110441cb5b0e9a857b1ab2a7cdb328e9478014eeaad6f367064d566394",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/26-2.mp3"
+  },
+  {
+   "path": "ring/27-1.mp3",
+   "size": 5521005,
+   "address": "sha256:a2aa5a1d1efcf917aeaba4dade565eef78e8d5ef8caa7316c773dbc5a1b1c1e2",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/27-1.mp3"
+  },
+  {
+   "path": "ring/27-2.mp3",
+   "size": 8785965,
+   "address": "sha256:c1c32748baa4a1a76a3dee0b46e10f6f855e2ed0cf24d0d511bca7866767ff30",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/27-2.mp3"
+  },
+  {
+   "path": "ring/30-1.mp3",
+   "size": 5680365,
+   "address": "sha256:e0e2518154b13b6d74454d68f2e38a05acecd80747676295084f10c0e60004c3",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/30-1.mp3"
+  },
+  {
+   "path": "ring/30-2.mp3",
+   "size": 4890285,
+   "address": "sha256:9b71df7b7b9037b713f8afb53d28037652505d7210fa32fa47a8782836f31c7a",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/30-2.mp3"
+  },
+  {
+   "path": "ring/31-1.mp3",
+   "size": 4845165,
+   "address": "sha256:2962fe4930461f6bcca54bd3085da90c356a3acc55cf1d621d75022689f9cf64",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/31-1.mp3"
+  },
+  {
+   "path": "ring/31-2.mp3",
+   "size": 4739565,
+   "address": "sha256:6cc6397a0a6c20f161663b6d94cfe084e0914cfde4a4f464113f136f65d5a5a7",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/31-2.mp3"
+  },
+  {
+   "path": "ring/34-1.mp3",
+   "size": 6764205,
+   "address": "sha256:784598f30ab00e2ff32837185aab1bcd5469e2297d58e3b6a7044fe954e22144",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/34-1.mp3"
+  },
+  {
+   "path": "ring/34-2.mp3",
+   "size": 5588205,
+   "address": "sha256:7d6086d4241f6d069b15a0c09ef095a248aabef84f472ae01389989af6f63c22",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/34-2.mp3"
+  },
+  {
+   "path": "ring/35-1.mp3",
+   "size": 7199085,
+   "address": "sha256:b016ffec6deab56b1e03c93335fb8c2dc256a5ba2aebadea58ffb8f7dbfc8f13",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/35-1.mp3"
+  },
+  {
+   "path": "ring/35-2.mp3",
+   "size": 7837485,
+   "address": "sha256:1e4c3a937bef10491c3253ae03be60d78947ab20a26d117ea31fbc94827826c7",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/35-2.mp3"
+  },
+  {
+   "path": "ring/36-1.mp3",
+   "size": 7441965,
+   "address": "sha256:d964fe683d7bffa6e05b5ceb88ffe51ef184a2eea5134c5fda2ca68b8397b323",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/36-1.mp3"
+  },
+  {
+   "path": "ring/36-2.mp3",
+   "size": 5977005,
+   "address": "sha256:96621381e62cc4e1bee2b7b5aabf8b07b27c640c0ba7f48f1d8a070e68483edd",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/36-2.mp3"
+  },
+  {
+   "path": "ring/37-1.mp3",
+   "size": 4426605,
+   "address": "sha256:54493a15874f5f79af03330b247d8e241419b5e65cb1c13cde720198039e9261",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/37-1.mp3"
+  },
+  {
+   "path": "ring/37-2.mp3",
+   "size": 3589485,
+   "address": "sha256:f393c2937d35be8e302524a06b060fc4366567b0d53c0a66a236762b72608bcf",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/37-2.mp3"
+  },
+  {
+   "path": "ring/38-1.mp3",
+   "size": 7297005,
+   "address": "sha256:278436aa4919c9574f27b398d55181b3552520b1ae265d874c05e32116172d3d",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/38-1.mp3"
+  },
+  {
+   "path": "ring/38-2.mp3",
+   "size": 8123565,
+   "address": "sha256:0e6eec4ec0ec777bfa4dff15a86c4482057ce25f32d7e68e4360d49a5bc013d7",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/38-2.mp3"
+  },
+  {
+   "path": "ring/39-1.mp3",
+   "size": 6959085,
+   "address": "sha256:0a6c2352ed375b172d8683ac99a3e330253bbf807bf0341bff85ae310cd48f35",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/39-1.mp3"
+  },
+  {
+   "path": "ring/39-2.mp3",
+   "size": 7037805,
+   "address": "sha256:e7156a8b251e99ef273f5ea0af2adcb96638d27f3a2be6772d1d21183f05c0ea",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/39-2.mp3"
+  },
+  {
+   "path": "ring/40-1.mp3",
+   "size": 7834605,
+   "address": "sha256:5a59de2325df77a45dc11062205f092a29fe42fc6371045e0293fe837e4d9efe",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/40-1.mp3"
+  },
+  {
+   "path": "ring/40-2.mp3",
+   "size": 7995885,
+   "address": "sha256:6dae879786954143793460568dd26f5a3b91c2991e927b6db3b1d0ec41bcaf03",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/40-2.mp3"
+  },
+  {
+   "path": "ring/41-1.mp3",
+   "size": 3272685,
+   "address": "sha256:5901329d7f3e536ae8dca87b85805e583c68404de2db99f141f7f223433056e9",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/41-1.mp3"
+  },
+  {
+   "path": "ring/41-2.mp3",
+   "size": 4541805,
+   "address": "sha256:9242cb31aa5e5110508eead9d18d9db74ec8f0ce27e8578fb8d62004384c09a1",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/41-2.mp3"
+  },
+  {
+   "path": "ring/42-1.mp3",
+   "size": 4064685,
+   "address": "sha256:9a4f7fc91da6190c70f816fd9afba289ca76bf06c2a5c35e83edfb209d0901f4",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/42-1.mp3"
+  },
+  {
+   "path": "ring/42-2.mp3",
+   "size": 4280685,
+   "address": "sha256:9713db09f7db83adec7f01f542a2a1b801e2d079ace53f44c4d8803b164a85c2",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/42-2.mp3"
+  },
+  {
+   "path": "ring/43-1.mp3",
+   "size": 8427885,
+   "address": "sha256:08596b35ac6e5aad17c564fec401b486a1f116e8587d2b25ab5a8261c4e00c11",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/43-1.mp3"
+  },
+  {
+   "path": "ring/43-2.mp3",
+   "size": 8661165,
+   "address": "sha256:3afa8260c0b86fd7ed2c4f6c1134bb5832adc2fd3123d881fe78d7fb0ff0ffdb",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/43-2.mp3"
+  },
+  {
+   "path": "ring/44-1.mp3",
+   "size": 7114605,
+   "address": "sha256:fb16a2f1de0b2b72e7448a24bcb09e275c1e359d2c5dce37c9a79e76e4e7044b",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/44-1.mp3"
+  },
+  {
+   "path": "ring/44-2.mp3",
+   "size": 6968685,
+   "address": "sha256:6bd3bb308728c9e8a6828e8f63b07c54d96009a9d28eb2672a0451b6472310b2",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/44-2.mp3"
+  },
+  {
+   "path": "ring/45-1.mp3",
+   "size": 2929005,
+   "address": "sha256:6a10bdd3204f6344b4a5345101a8aacfc996d02700fc12f5a53f6dbb55bf6338",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/45-1.mp3"
+  },
+  {
+   "path": "ring/45-2.mp3",
+   "size": 3706605,
+   "address": "sha256:e078901f97eebc00dee55e2cb371658efb005639992dabcffc48886b649f526c",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/45-2.mp3"
+  },
+  {
+   "path": "ring/46-1.mp3",
+   "size": 6644205,
+   "address": "sha256:7c6ee182aa20f2b026f37a45c3121845496371ec8ac88f78c95cfc144b3ac705",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/46-1.mp3"
+  },
+  {
+   "path": "ring/46-2.mp3",
+   "size": 4801965,
+   "address": "sha256:49ffada8b9136e4611a7ea45fc6e0dcf8f70269772b39117fd31d19ca342e3a2",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/46-2.mp3"
+  },
+  {
+   "path": "ring/47-1.mp3",
+   "size": 9572205,
+   "address": "sha256:9ed69c99726177d35cd6711f51e813906729fd7ec72aea5d2e2e5474f63a7ba0",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/47-1.mp3"
+  },
+  {
+   "path": "ring/47-2.mp3",
+   "size": 7413165,
+   "address": "sha256:bd91d2158826b35cc83af2a1577d11ee73e3a56626cab7bb1b2e234b5de65aa9",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/47-2.mp3"
+  },
+  {
+   "path": "ring/48-1.mp3",
+   "size": 6183405,
+   "address": "sha256:4061f920597bf64d5fbb552ce5bdc9a1045207baa9a444fe256d7222ec14c024",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/48-1.mp3"
+  },
+  {
+   "path": "ring/48-2.mp3",
+   "size": 8619885,
+   "address": "sha256:7f5196033148664947ade3029bef4e944fa1a8dfec261a37cf8b55a3e3870477",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/48-2.mp3"
+  },
+  {
+   "path": "ring/49-1.mp3",
+   "size": 6730605,
+   "address": "sha256:257220cd18a0b4c8b8bbc6dfef1a79334367e0ea4aac1e51fca3bc812aeb437a",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/49-1.mp3"
+  },
+  {
+   "path": "ring/49-2.mp3",
+   "size": 6269805,
+   "address": "sha256:1898d03d60d01bc06b5963b18e9e01b94f906b0ba3b100a3b4363167d2168f4f",
+   "weights": true,
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/49-2.mp3"
+  },
+  {
+   "path": "ring/manifest.json",
+   "size": 38471,
+   "hub_etag": "gitsha1:18a116b80eebbd5a68b0a2ccb05fa134e75351ca",
+   "address": "sha256:36657584f259e4147347740bfb881509c8608bebdcd91513d62abeb818a7d67d",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/ring/manifest.json"
+  },
+  {
+   "path": "weights_manifest.json",
+   "size": 178,
+   "hub_etag": "gitsha1:7905c7ab13bcf6e6f1d5f2ac1f4b10a389c76536",
+   "address": "sha256:5e16f5968d331752028adadbab23799a4c43e7adf1d8868c66802f543a5bb428",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/weights_manifest.json"
+  },
+  {
+   "path": "yue2_generation_config.json",
+   "size": 466,
+   "hub_etag": "gitsha1:f8214009f5bb5425319e4519b12e4853ad72acf3",
+   "address": "sha256:203830cebde6e3644eb291925362990d198e66c3b6006cd11f1aaa21904bcc61",
+   "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2/resolve/8b214e887baea2065c23f24a48de8e5f467c7a37/yue2_generation_config.json"
+  }
+ ]
+}

@@ -4,7 +4,7 @@
   "revision": "8a79528770af2ed5cb6d3b9ac1248d370429f272",
   "manifest": "blake3:b9613bc03738af03f147b023b680884a61fa918d85c0a2f73c7a4a4405590777",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/cloud0day3/antalia-mini",
     "readme": "file:README.md@sha256:7f03d9cb619c8f7315589ff5df0f79d91e54b6706764563eb9452e60019e7394",
@@ -67,24 +67,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 60,
+      "value": 61,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 38853,
+      "value": 43404,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 2,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 2,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
@@ -103,11 +105,11 @@
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 4,
       "top": [
         "EmreAkgul/turkish-tts-arena",
-        "cloud0day3/antalia-mini",
-        "kodnuke/youtube-bot"
+        "turkishai/blog",
+        "cloud0day3/antalia-mini"
       ]
     },
     "source": "api:spaces"

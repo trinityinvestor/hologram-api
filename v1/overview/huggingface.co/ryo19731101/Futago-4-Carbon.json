@@ -1,0 +1,85 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ryo19731101/Futago-4-Carbon",
+  "revision": "cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b",
+  "manifest": "blake3:adc46a3889bf8077bb295b50ff95c280e89b971c875d965ed3d4c25971258b12",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ryo19731101/Futago-4-Carbon",
+    "readme": "file:README.md@sha256:a89cf54ec42c7ab95709d2b982aad4f6431d735d7c91e21d22ae8bbc663b31f0",
+    "config": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa"
+  },
+  "summary": {
+    "value": "Futago-4-Carbon is a Futago model by ryo19731101, released Dec 2026.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Futago",
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#model_type"
+    },
+    "architecture_id": {
+      "value": "futago",
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#max_position_embeddings"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 47,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 128,
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 8192,
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 262144,
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#max_position_embeddings"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#num_experts_per_tok"
+    },
+    "quantization": {
+      "value": "fp8",
+      "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#quantization_config"
+    }
+  }
+}

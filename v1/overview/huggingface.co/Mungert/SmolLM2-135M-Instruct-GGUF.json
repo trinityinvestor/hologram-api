@@ -1,0 +1,116 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Mungert/SmolLM2-135M-Instruct-GGUF",
+  "revision": "980b4318b34b2f20e60c89d8f8a98283ec83cbd6",
+  "manifest": "blake3:c274b89a7dba920c156f41156942d8947a30a99c25b67caaf881e43df996fd1e",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Mungert/SmolLM2-135M-Instruct-GGUF",
+    "readme": "file:README.md@sha256:14e3d31be42fb3c8c8a60ca4b939fd66b5d57fabd4b0180c8337606ea8171b0a"
+  },
+  "summary": {
+    "value": "Selecting the correct model format depends on your hardware capabilities and memory constraints.",
+    "source": "file:README.md@sha256:14e3d31be42fb3c8c8a60ca4b939fd66b5d57fabd4b0180c8337606ea8171b0a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 134515008,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Llama",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "llama",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 8192,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "HuggingFaceTB/SmolLM2-135M"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-06-09",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-09-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 5903,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2502.02737",
+        "title": "SmolLM2: When Smol Goes Big -- Data-Centric Training of a Small Language Model",
+        "first_author": "Loubna Ben Allal",
+        "authors": 22,
+        "year": "2025"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

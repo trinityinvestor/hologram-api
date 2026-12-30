@@ -1,0 +1,76 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "zelusmeetai/Gemma4-12B-QAT-HauhauCS-Q4_0-GGUF",
+  "revision": "1d8e23cfc50a648469efbd5d1cebf075b6f42f60",
+  "manifest": "blake3:7d17c66c52f2bf694dce5ce36b83c4916d4d073463b73c412ff6a07fdfc65e6f",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/zelusmeetai/Gemma4-12B-QAT-HauhauCS-Q4_0-GGUF",
+    "readme": "file:README.md@sha256:b6a176eb640e2f81e4a306e89ac817e73a896c66e4a335085151da6b241f258f"
+  },
+  "summary": {
+    "value": "llama.cpp's Qualcomm Hexagon (NPU) backend and our GPU self-test need Q40 block weights, and the published GGUFs mix in other types, so this file keeps every block weight in Q40.",
+    "source": "file:README.md@sha256:b6a176eb640e2f81e4a306e89ac817e73a896c66e4a335085151da6b241f258f"
+  },
+  "glance": {
+    "parameters": {
+      "value": 11907350576,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "gemma",
+        "name": "Gemma Terms",
+        "commercial": "conditions",
+        "note": "Prohibited use policy applies"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-18",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 897,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

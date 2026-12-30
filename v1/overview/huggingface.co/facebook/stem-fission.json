@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "facebook/stem-fission",
-  "revision": "ae009a93ae9a4eeecc05568b55ce9f13056ca335",
-  "manifest": "blake3:2336344b088a9ae5ead15edb4c887d4d5ce8b7f82783244df9402d16b72df7b2",
+  "revision": "42d524af9997186360cc6a5dcc227c6100ac178a",
+  "manifest": "blake3:95fa24866950eb612fa459a8fe6deccd23d65effcd544e11b730589c95db5c00",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/facebook/stem-fission",
-    "readme": "file:README.md@sha256:e27391fba9a3f9a3e0cda98704eaa046a002232684f36ca08bd22a3ba4d7a769"
+    "readme": "file:README.md@sha256:783bb640abade1eca3ff7c5f3c2c83ad0af30b1ca2582d3c0a63517d88402f7d"
   },
   "summary": {
     "value": "Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments.",
-    "source": "file:README.md@sha256:e27391fba9a3f9a3e0cda98704eaa046a002232684f36ca08bd22a3ba4d7a769"
+    "source": "file:README.md@sha256:783bb640abade1eca3ff7c5f3c2c83ad0af30b1ca2582d3c0a63517d88402f7d"
   },
   "glance": {
     "task": {
@@ -30,6 +30,10 @@
       ],
       "source": "derived:pipeline_tag"
     },
+    "library": {
+      "value": "stem-fission",
+      "source": "api:library_name"
+    },
     "license": {
       "value": {
         "id": "mit",
@@ -44,11 +48,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-26",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 89,
+      "value": 207,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -59,13 +63,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Quantized": 3,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "quantized": 3,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -84,9 +90,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 3,
       "top": [
-        "hugging-apps/stem-fission"
+        "hugging-apps/stem-fission",
+        "VIDraft/AI-Model-Market",
+        "mrfakename/stem-fission"
       ]
     },
     "source": "api:spaces"

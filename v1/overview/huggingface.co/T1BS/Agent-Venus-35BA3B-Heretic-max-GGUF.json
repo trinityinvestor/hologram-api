@@ -1,0 +1,103 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "T1BS/Agent-Venus-35BA3B-Heretic-max-GGUF",
+  "revision": "f8b2a94e42aabc018aa68fa9591530c019c5aa77",
+  "manifest": "blake3:e1b3fa749070c436ddb695cde0017d4e22c72f68b9a5f5e1cd4cdca58f6ce877",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/T1BS/Agent-Venus-35BA3B-Heretic-max-GGUF",
+    "readme": "file:README.md@sha256:6d2d05c1fdc29a7f6459309c536220ffd998d0826061b319f42268cbf6f5a993"
+  },
+  "summary": {
+    "value": "1. One command, nothing else to download — llama.cpp fetches the quant and the vision projector, offloads to the GPU, enables the embedded chat / tool / thinking templates, vision included, and serves a web UI on http://127.0.0.1:8080:",
+    "source": "file:README.md@sha256:6d2d05c1fdc29a7f6459309c536220ffd998d0826061b319f42268cbf6f5a993"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 55518065792,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "fr",
+        "es",
+        "de"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Agent-Venus-35BA3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 19889,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

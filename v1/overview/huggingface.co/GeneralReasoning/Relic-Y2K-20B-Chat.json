@@ -4,7 +4,7 @@
   "revision": "1a4170aab71bb16ebc1455c1d95ab3f3d8293e44",
   "manifest": "blake3:991b88a010d3e86f12a221677567c0dce97b82d33ea23de18b60efc1ce3d0814",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/GeneralReasoning/Relic-Y2K-20B-Chat",
     "readme": "file:README.md@sha256:57a1eba665b2e5ce93a42ab078e2bcc93f005d35849a01b6cd6e381cdeb346b0",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 392,
+      "value": 633,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2119,
+      "value": 6334,
       "source": "api:downloadsAllTime"
     }
   },
@@ -129,16 +129,16 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 17,
-        "Fine tuned": 2
+        "Quantized": 22,
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 17,
-        "finetune": 2
+        "quantized": 22,
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }
@@ -155,9 +155,10 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "VIDraft/AI-Model-Market",
+        "vivek24290/odds-from-1999",
         "ML-Intern-lab/relic-y2k-chat"
       ]
     },

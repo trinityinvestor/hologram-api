@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "inclusionAI/LLaDA3.0-Live",
-  "revision": "a6f6eff27417e24a8f90dd04bc9e58ec5f2a55e5",
-  "manifest": "blake3:bd45c748a8a92244e0ed4005a1f75a12c452aa366d9dfeefd9b243dcea3905a9",
+  "revision": "b7a2ee167b7ef057a8708a5daf357c5baaa76d3f",
+  "manifest": "blake3:40b6d215dfe5cf59a765a762e7ff47a7bb540d6229e7611fd26b806356990b06",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Live",
-    "readme": "file:README.md@sha256:8bcc76e55ba25f3c58fc5068a7b96611748fe90413c58e52cb755c051d81e4ac",
+    "readme": "file:README.md@sha256:8fa3b5b2a1944a56832aa7e66ec2b892f9704d68653bad3e5b523d69b37f9c3b",
     "config": "file:config.json@sha256:20cd6f2e622a0769e2fd2191ba2564e3a9e984ae3a8d11967dfadf506b57c297"
   },
   "summary": {
     "value": "LLaDA3.0-Live is an open-source, full-duplex speech-to-speech model for Chinese and English. It listens while it speaks, so it can keep talking through a brief “mm-hmm” or pause when you interrupt.",
-    "source": "file:README.md@sha256:8bcc76e55ba25f3c58fc5068a7b96611748fe90413c58e52cb755c051d81e4ac"
+    "source": "file:README.md@sha256:8fa3b5b2a1944a56832aa7e66ec2b892f9704d68653bad3e5b523d69b37f9c3b"
   },
   "glance": {
     "task": {
@@ -35,6 +35,15 @@
       "value": "transformers",
       "source": "api:library_name"
     },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
     "languages": {
       "value": [
         "zh",
@@ -51,12 +60,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 24,
+      "value": 142,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {
@@ -79,8 +102,9 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "VIDraft/AI-Model-Market",
         "hugging-apps/llada3-live"
       ]
     },

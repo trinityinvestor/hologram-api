@@ -1,8 +1,8 @@
 {
   "name": "lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
-  "manifest": "blake3:858979c87bd19e724261e704c82197ecafe572918d279943838b6ef721a79772",
-  "revision": "7509daa471d116370e36fba9e0c210eee6979a28",
-  "checked": "2026-12-29",
+  "manifest": "blake3:52ac52c87349e259c9c01a4d3fa4c0c60e15c394e92aafae8ec8d15c5ce4aad1",
+  "revision": "2da3b1df755588d5f171b904fb5ff9aec8903631",
+  "checked": "2026-12-30",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,16 +21,12 @@
       "page": "https://modelscope.cn/models/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
       "resolve": "https://modelscope.cn/models/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct/resolve/master/",
       "files": 21,
-      "identical": 15,
+      "identical": 19,
       "weights": 4,
       "weights_identical": 4,
       "missing": [
         ".gitattributes",
-        "README.md",
-        "README_CN.md",
-        "codec_video_processing_llava_onevision2_5.py",
-        "generation_config.json",
-        "processing_llava_onevision2_5.py"
+        "modeling_llava_onevision2_5.py"
       ]
     }
   ]

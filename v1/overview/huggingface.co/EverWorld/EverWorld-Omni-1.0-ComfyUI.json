@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
-  "revision": "c31979245877d29ce1ed3277d5f78e90b5dd1a07",
-  "manifest": "blake3:c091423b408b11ccaddcdf291c5726e01e28ba6d1bcce76841c40bf55100d24f",
+  "revision": "f1b819818f32c6b07a639896976a9ad6823c246b",
+  "manifest": "blake3:9bfa6db00b75e0cf9d09433bc5986bd1aec0905e5a81f24832c49f10885128a7",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/EverWorld/EverWorld-Omni-1.0-ComfyUI",
-    "readme": "file:README.md@sha256:5d162ed6b562eb6ea61ed2e156470f41b3a88859f05239a8ba26f246a9d3b5fa"
+    "readme": "file:README.md@sha256:7a3dfe8eb6058ab64baff4d1d660d0c255c147d120ca47e6aceb97207e3f45e2"
   },
   "summary": {
-    "value": "v1.0.1 Creator Patch · Standalone Compose2VA JSON + 19.68 GiB AdaLN-Pruned 6-Step Turbo Weights (-12.02 GiB).",
-    "source": "file:README.md@sha256:5d162ed6b562eb6ea61ed2e156470f41b3a88859f05239a8ba26f246a9d3b5fa"
+    "value": "v1.0.1 Creator Patch · Standalone Compose2VA JSON + 19.68 GiB AdaLN-Pruned Turbo & Base Weights (-12.02 GiB).",
+    "source": "file:README.md@sha256:7a3dfe8eb6058ab64baff4d1d660d0c255c147d120ca47e6aceb97207e3f45e2"
   },
   "glance": {
     "task": {
@@ -43,22 +43,37 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 47,
+      "value": 122,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 82506,
+      "value": 101796,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "VIDraft/AI-Model-Market",
         "EverWorld/EverWorld-Omni-1.0-Evaluation-Explorer"
       ]
     },

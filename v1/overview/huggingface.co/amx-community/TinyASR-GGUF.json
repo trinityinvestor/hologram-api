@@ -1,0 +1,116 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "amx-community/TinyASR-GGUF",
+  "revision": "56a6230b4e486b5cd00caff028644a8051bc3992",
+  "manifest": "blake3:b6896d8200578558b88e92476654256a5bf10d70cc5d38fa31328a3d16d69846",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/amx-community/TinyASR-GGUF",
+    "readme": "file:README.md@sha256:47ddf4a2869ece4bf858068df168ceafa4b18327948e7bbd3418ad2913893212"
+  },
+  "summary": {
+    "value": "The 12 Zipformer2 packs of TelegramMessenger/TinyASR converted to GGUF for audio.cpp, family tinyasr: offline speech recognition with punctuation, 63M parameters and 39 to 55 MB in Q40 for each pack of 1 to 4 languages.",
+    "source": "file:README.md@sha256:47ddf4a2869ece4bf858068df168ceafa4b18327948e7bbd3418ad2913893212"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 72769469,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Audiocpp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "audiocpp",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "audio.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "gpl-3.0",
+        "name": "GPL 3.0",
+        "commercial": "yes",
+        "note": "Copyleft"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ar",
+        "az",
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fa",
+        "fr",
+        "hi",
+        "id",
+        "it",
+        "km",
+        "mr",
+        "ms",
+        "pl",
+        "pt",
+        "ru",
+        "sk",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "TelegramMessenger/TinyASR"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6181,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "uezo/maid-k2-3481-tiny-voca",
+  "revision": "87afe045b02750fa9777017bde74c116b662bf03",
+  "manifest": "blake3:b409bb6ed4e2f2d757fcdae34356d10731864ac6befa9f9e433195990c9023cf",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/uezo/maid-k2-3481-tiny-voca",
+    "readme": "file:README.md@sha256:53b557a66084bc7d32d7f2ad0aefeb58c0af5dddf29df079967c1f796ee8def6"
+  },
+  "summary": {
+    "value": "US English and Mandarin speech, starting at 4.18 MB. K2-3481 is a synthetic voice designed from a text description.",
+    "source": "file:README.md@sha256:53b557a66084bc7d32d7f2ad0aefeb58c0af5dddf29df079967c1f796ee8def6"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "tiny-voca",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

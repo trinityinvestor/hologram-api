@@ -4,7 +4,7 @@
   "revision": "18fa6a871d88c80bc02c92cfe36e8d8eaf98bff6",
   "manifest": "blake3:cb82f0403993585dd5e51a737abe9ab039a26114da9b1ef3f5b7a18c494882da",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/kandinskylab/Kandinsky-ImageSR-2.0-Flash",
     "readme": "file:README.md@sha256:addbe2260e72313328ae1427bb48be3fc138f31349f8d71f6c42589176ad050b"
@@ -73,24 +73,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 24,
+      "value": 44,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 294,
+      "value": 2014,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 3
+        "Quantized": 11,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3
+        "quantized": 11,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

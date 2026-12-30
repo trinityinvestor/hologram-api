@@ -1,0 +1,168 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "vllm-sr/mobius-1-flash-INT4",
+  "revision": "b80dd0a0c4114d877f6028a2162efae7212431e5",
+  "manifest": "blake3:bdeffae474ab282ffe344b77fdb9364b568a5ca0c1f0657840209bc1cf56d02b",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/vllm-sr/mobius-1-flash-INT4",
+    "readme": "file:README.md@sha256:9c5716846b570426a0426ff65f148f2e65db2ded58dfb9524663d1407733a4e7",
+    "config": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2"
+  },
+  "summary": {
+    "value": "On an AMD GPU, PyTorch's ROCm build goes first: pip install torch --index-url https://download.pytorch.org/whl/rocm7.2.",
+    "source": "file:README.md@sha256:9c5716846b570426a0426ff65f148f2e65db2ded58dfb9524663d1407733a4e7"
+  },
+  "glance": {
+    "task": {
+      "value": "Zero shot classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 7936684544,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#max_position_embeddings"
+    },
+    "precision": {
+      "value": "INT32 87%, BF16 13%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "vllm-sr/mobius-1-flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 248,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "compressed-tensors",
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:bc6289554e33ee5d707a0f2b80d01298d809edf0cfbcf700bbc001da96bf60e2#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "vllm-sr/mobius-1-flash"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

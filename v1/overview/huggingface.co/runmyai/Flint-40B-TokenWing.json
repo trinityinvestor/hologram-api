@@ -4,7 +4,7 @@
   "revision": "4a58b9611cd10a164f8087853eb8a8c78103af1a",
   "manifest": "blake3:14c627a2d9b25e3e53f0f73bdded9d6025b44477fd68f90f3fab8559674e5e26",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/runmyai/Flint-40B-TokenWing",
     "readme": "file:README.md@sha256:8c6efde334b8865d62f34db951933b212458bfd3b10cfa47de7e3564b298e978"
@@ -14,6 +14,22 @@
     "source": "file:README.md@sha256:8c6efde334b8865d62f34db951933b212458bfd3b10cfa47de7e3564b298e978"
   },
   "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "parameters": {
       "value": 39785287456,
       "source": "api:gguf.total"
@@ -57,7 +73,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-20",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
@@ -65,7 +81,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 102421,
+      "value": 104444,
       "source": "api:downloadsAllTime"
     }
   }

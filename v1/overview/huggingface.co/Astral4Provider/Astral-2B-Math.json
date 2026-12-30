@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Astral4Provider/Astral-2B-Math",
-  "revision": "765a13e39e7a296c3095eeca49f9d15e18ccbad8",
-  "manifest": "blake3:74520349e45c2624786876b89fbdfe04994386bc9c0559ff37adbd13784fac69",
+  "revision": "7d579bf3297af175a6123db44bc4cb3ed4666fa2",
+  "manifest": "blake3:54c52fdb34a97f4c1eac9aa6eaa97e0f54b64539caa77890653a319e005f51b5",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/Astral4Provider/Astral-2B-Math",
-    "readme": "file:README.md@sha256:e0972391ae941ed47d1fb9e628bf9383b5cef35be72a078fcdc00438e0ebf86a",
+    "readme": "file:README.md@sha256:462d36999b2d8e15a68c0056b0bbd9dea4b3e371d56fca3faf320ec513099708",
     "config": "file:config.json@sha256:2857a75c156bc8387fe018a8e30cb1347385a7c25f88a77597344d6c93332003"
   },
   "summary": {
-    "value": "I got tired of standard instruct models overthinking every single prompt. You ask the base Qwen model \"what is 8x8\" and it writes a 200-token essay debating the nature of multiplication before giving you 64.",
-    "source": "file:README.md@sha256:e0972391ae941ed47d1fb9e628bf9383b5cef35be72a078fcdc00438e0ebf86a"
+    "value": "Astral-2B-Math is an experimental fine-tune of Qwen3.5-2B designed to reduce reasoning overhead on straightforward queries. Standard instruction models frequently expend excessive tokens deliberating over trivial prompts; this release investigates whether cross-lingual reasoning can curb unnecessary verbosity.",
+    "source": "file:README.md@sha256:462d36999b2d8e15a68c0056b0bbd9dea4b3e371d56fca3faf320ec513099708"
   },
   "glance": {
     "parameters": {
@@ -65,7 +65,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-15",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
@@ -73,7 +73,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1601,
+      "value": 1635,
       "source": "api:downloadsAllTime"
     }
   },

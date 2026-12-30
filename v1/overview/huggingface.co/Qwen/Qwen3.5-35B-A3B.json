@@ -4,7 +4,7 @@
   "revision": "2508b2437e382c605eb0fc52b83f5545960f6b4a",
   "manifest": "blake3:48181d06f4abff54d75710ed99369240273a106d54adbbc9cf7284ebc342c386",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.5-35B-A3B",
     "readme": "file:README.md@sha256:a26f6904a39f7203b3a1f2abd9d9c33520f0ace7ca8499edc2368b43f2ef1a40",
@@ -95,11 +95,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1571,
+      "value": 1569,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 22869186,
+      "value": 22965632,
       "source": "api:downloadsAllTime"
     }
   },
@@ -359,21 +359,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 51,
+        "Adapter": 52,
         "Merged": 9,
-        "Quantized": 320,
+        "Quantized": 322,
         "drafter": 2,
-        "Fine tuned": 227
+        "Fine tuned": 230
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 51,
+        "adapter": 52,
         "merge": 9,
-        "quantized": 320,
+        "quantized": 322,
         "drafter": 2,
-        "finetune": 227
+        "finetune": 230
       },
       "source": "api:childrenModelCount"
     }
@@ -405,11 +405,11 @@
   },
   "spaces": {
     "value": {
-      "count": 99,
+      "count": 100,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "embedl/hfviewer",
-        "quaedra/best-local-llm-for-your-gpu"
+        "quaedra/best-local-llm-for-your-gpu",
+        "grid123456/omni-hub-api"
       ]
     },
     "source": "api:spaces"

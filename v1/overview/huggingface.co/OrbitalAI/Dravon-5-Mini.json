@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OrbitalAI/Dravon-5-Mini",
+  "revision": "af4c25f10dea26a3c899a6b6a09158ef22df89d4",
+  "manifest": "blake3:20a0a19986d4fc1c78dcbd719e1d57d74130db75cc0b7b1084f1a6789fe8a5e0",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OrbitalAI/Dravon-5-Mini",
+    "readme": "file:README.md@sha256:a5d85bcaedaa9491fda44b9eea431c3328cb2d00eed61cb8336285e2c6d0108e"
+  },
+  "summary": {
+    "value": "Dravon 5 Mini is a high-efficiency reasoning and agentic language model developed by Orbital, built on the MiniCPM5-15B-A2.5B architecture.",
+    "source": "file:README.md@sha256:a5d85bcaedaa9491fda44b9eea431c3328cb2d00eed61cb8336285e2c6d0108e"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 15002556640,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "MiniCPM 5 MoE",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "minicpm5_moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 524288,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "openbmb/MiniCPM5-15B-A2.5B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 36,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

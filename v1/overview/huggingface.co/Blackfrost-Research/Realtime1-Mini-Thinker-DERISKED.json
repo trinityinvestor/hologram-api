@@ -1,0 +1,158 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED",
+  "revision": "504b002ca815e454fd05fdde9ef76296b1897d0d",
+  "manifest": "blake3:4c4d949ab2cd094d7f03c099fc14a4a49ceaa5266668516214d95668eb49f7d1",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED",
+    "readme": "file:README.md@sha256:9b018d1bb3d01058c5b46bfd17ec321119a22dc462db1b8f8bbb75fb28301b20",
+    "config": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026"
+  },
+  "summary": {
+    "value": "Built with Fish Audio — Training-Free Multimodal Curvature-Weighted Domain Weight Modification (DWM · Zero SFT / Zero LoRA) Research Release of fishaudio/realtime1-mini-thinker (35B-A3B Speech-In, Text/Tool-Call-Out Reasoning Model · Native BF16 · 525/525 audioencoder. &amp; 785/785 mtp.",
+    "source": "file:README.md@sha256:9b018d1bb3d01058c5b46bfd17ec321119a22dc462db1b8f8bbb75fb28301b20"
+  },
+  "glance": {
+    "task": {
+      "value": "Audio language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 36169431552,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Fish Omni",
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#model_type"
+    },
+    "architecture_id": {
+      "value": "fish_omni",
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "sglang",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "fishaudio/realtime1-mini-thinker"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 94,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 252288,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026#tie_word_embeddings"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/realtime1-mini-thinker-derisked"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

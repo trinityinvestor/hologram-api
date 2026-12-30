@@ -1,0 +1,64 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "chleba/breadchonk-nano-95b",
+  "revision": "bbe7bc50d6e9aac240df4ea5ff87ad73dd676598",
+  "manifest": "blake3:adee6b2c950e7740cb622d1fe801a7d54c86a9331177497cbff1f54236c043b8",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/chleba/breadchonk-nano-95b",
+    "readme": "file:README.md@sha256:27510cc6d5846dba09a90b07cdb30a687ecac802acbfb5d9e170a574d6e43935"
+  },
+  "summary": {
+    "value": "Standalone, bitwise-verified merged weights of breadchonk-nano-95b (v5.0) — post-trained from 100% untouched Base mistralai/NemoChonk-Nano-95B-A7B-Preview (mistrallarge5, 95B total / 7B active, 32 GDP + 8 Global DSA Sparse MQA, 512 MXFP4 Shortcut Latent MoE experts, 30-layer Pixtral Vision ViT, native MTP-3…",
+    "source": "file:README.md@sha256:27510cc6d5846dba09a90b07cdb30a687ecac802acbfb5d9e170a574d6e43935"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 23,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 209,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

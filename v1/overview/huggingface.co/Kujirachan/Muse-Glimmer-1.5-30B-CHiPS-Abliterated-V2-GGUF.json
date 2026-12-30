@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
-  "revision": "0532e26fb0501158e169d49399fcfebd42934c3b",
-  "manifest": "blake3:aeae80a6d8813b1012eb283bf8bdd2836f1bbceab55e0a647019622eae1dcdb2",
+  "revision": "9c0bbd09f5a4d2d5baca2af7220283a78ba0f01f",
+  "manifest": "blake3:ad8f91ff1f089d4cea1eb1321a8eaea4e05a12f54c06f8b6c2863bf72e44cc8b",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
-    "readme": "file:README.md@sha256:8a26d65c24aa7f2e684ef70785789e85dc4f185eb1ece5d9f264e0d85812a72f"
+    "readme": "file:README.md@sha256:b24d0b01b9a7c9232e349769a59cd62e1b164ac159020d25d8c658a8969af56f"
   },
   "summary": {
     "value": "This is an independent community edit of Muse-Glimmer-1.5-30B. It preserves the quantization layout of the source Unsloth GGUFs.",
-    "source": "file:README.md@sha256:8a26d65c24aa7f2e684ef70785789e85dc4f185eb1ece5d9f264e0d85812a72f"
+    "source": "file:README.md@sha256:b24d0b01b9a7c9232e349769a59cd62e1b164ac159020d25d8c658a8969af56f"
   },
   "glance": {
     "task": {
@@ -81,11 +81,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 125,
+      "value": 206,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 14663,
+      "value": 117377,
       "source": "api:downloadsAllTime"
     }
   },
@@ -93,6 +93,7 @@
     "children": {
       "value": {
         "Adapter": 1,
+        "Quantized": 1,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
@@ -100,6 +101,7 @@
     "children_raw": {
       "value": {
         "adapter": 1,
+        "quantized": 1,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -107,8 +109,9 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "VIDraft/AI-Model-Market",
         "mmd18/heresy-chat"
       ]
     },

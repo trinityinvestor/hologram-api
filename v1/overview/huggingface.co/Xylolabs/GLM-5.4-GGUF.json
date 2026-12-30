@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/GLM-5.4-GGUF",
-  "revision": "77f2c06921c5169a4d32045f133207843bcdd475",
-  "manifest": "blake3:7bba960e53e8901ca1f50c1c98632c5f1d0d7623122dce80c08de29384dfa373",
+  "revision": "aeb8e8a235b69339fb6ec9fbc97537c5191e3f5a",
+  "manifest": "blake3:de69a5bc371414b65dc9ecd0814290c83b3e139e96ac507fd4eaf111276c2184",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/GLM-5.4-GGUF",
-    "readme": "file:README.md@sha256:97fb9b09b7618638a4ac4ec3d78f66852f23bd8e2a657d78f8c8ba25f21dabda"
+    "readme": "file:README.md@sha256:2dc627de639ad8cafa8944ccc7e81c25141aa2c27ef23e25bed6ec4f896678b4"
   },
   "summary": {
-    "value": "Z.ai's GLM-5.4 for llama.cpp, text only, in five sizes from 183.8 to 427.6 GB. The Q4KM is 17.2 GB smaller than the other public one, and its KL divergence is 41 to 53% lower on the four texts below.",
-    "source": "file:README.md@sha256:97fb9b09b7618638a4ac4ec3d78f66852f23bd8e2a657d78f8c8ba25f21dabda"
+    "value": "GGUF text-only weights of zai-org/GLM-5.4-BF16 (a546af7b525aac32187222e5fcff6a67ed960a08) for llama.cpp, in four sizes from 183.8 to 427.6 GB.",
+    "source": "file:README.md@sha256:2dc627de639ad8cafa8944ccc7e81c25141aa2c27ef23e25bed6ec4f896678b4"
   },
   "glance": {
     "task": {
@@ -82,7 +82,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
@@ -90,7 +90,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 40666,
+      "value": 66979,
       "source": "api:downloadsAllTime"
     }
   },

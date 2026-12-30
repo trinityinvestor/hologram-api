@@ -1,0 +1,156 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Ash-Eriga/Muse-Glimmer-1.5-30B-Thinkingless",
+  "revision": "325052c22982f6ac596b5b642ebf0f70e5bbbc28",
+  "manifest": "blake3:6be53fc699df255452d2b368c9860c0e3c33ffb923da9168ab3c2408a82898cf",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Ash-Eriga/Muse-Glimmer-1.5-30B-Thinkingless",
+    "readme": "file:README.md@sha256:f6b61d160a7ff73297a3d09e75cf4cb767e53f40d91fee9c712f293b0c6c329f",
+    "config": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e"
+  },
+  "summary": {
+    "value": "A faster drop-in build of meta-models/Muse-Glimmer-1.5-30B with zero training. Standalone adapters are in adapters/.",
+    "source": "file:README.md@sha256:f6b61d160a7ff73297a3d09e75cf4cb767e53f40d91fee9c712f293b0c6c329f"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 29776626688,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#model_type"
+    },
+    "architecture_id": {
+      "value": "muse_glimmer",
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "meta-models/Muse-Glimmer-1.5-30B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 20,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 52,
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 6656,
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 202048,
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "muse_glimmer_vision",
+      "source": "file:config.json@sha256:31b40c168a3f00c9ad4c4c480733b3329a11223fdd50b95d286350b3098cb30e#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

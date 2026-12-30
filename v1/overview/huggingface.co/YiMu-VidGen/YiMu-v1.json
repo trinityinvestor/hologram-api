@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "YiMu-VidGen/YiMu-v1",
+  "revision": "a6e0ee9a199b30ef882b147f08fcef2696c7c632",
+  "manifest": "blake3:d09c6c5a6f69532a68a27a651b44021eb589dee68f70ec39506b98723235f1d0",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/YiMu-VidGen/YiMu-v1",
+    "readme": "file:README.md@sha256:d0bb85b5284e6a737164cff21503de4f9eb18a1f19031aec56c1546cc16e7219"
+  },
+  "summary": {
+    "value": "YiMu v1 generates synchronized speech and video from a reference image, a voice sample, and a sequence of text instructions. You can direct what the avatar says, when it pauses, how it moves and interacts with objects, and how the scene changes over time.",
+    "source": "file:README.md@sha256:d0bb85b5284e6a737164cff21503de4f9eb18a1f19031aec56c1546cc16e7219"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "MiniMaxAI/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 51,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "providers": {
+      "value": [
+        {
+          "provider": "wavespeed",
+          "status": "live",
+          "task": "image-to-video"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.45409",
+        "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+        "first_author": "Yanghao Wang",
+        "authors": 20,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/yimu-v1-avatar"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

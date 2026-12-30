@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "xiaobaiyuan666/DeepSeek-V4.1-Flash-1214-Uncensored-GGUF-IQ1_M",
+  "revision": "b1a7608c70fa9ddd89e58f188aca739b31f781ae",
+  "manifest": "blake3:9e041943afcdef67cfc630fe33819fad1b70420fc56036e6991bc6c85d5ea8f8",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/xiaobaiyuan666/DeepSeek-V4.1-Flash-1214-Uncensored-GGUF-IQ1_M",
+    "readme": "file:README.md@sha256:35c11fbd8c1deb4f431ddec2051debeac5b8d3b65597bc0853ff1ef8a4c72aeb"
+  },
+  "summary": {
+    "value": "251.70 GB · 234.41 GiB · 性能报告 / Report · 逐轮数据 / Samples · SHA256SUMS",
+    "source": "file:README.md@sha256:35c11fbd8c1deb4f431ddec2051debeac5b8d3b65597bc0853ff1ef8a4c72aeb"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 748494643824,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 41",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek41",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 398,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

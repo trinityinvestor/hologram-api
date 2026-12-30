@@ -4,7 +4,7 @@
   "revision": "8472618112abcbd45acbcdc58436aff4233c23f7",
   "manifest": "blake3:3e7d57ce8d8e91bd19d9696b91871f59d0518f92b5a3894ee05714a8f23b1491",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen3.5-397B-A17B",
     "readme": "file:README.md@sha256:bda4b24e975f65ac677985306ddbad33362e65064637660654c8bb7dea7edf50",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1582,
+      "value": 1581,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6821456,
+      "value": 6843194,
       "source": "api:downloadsAllTime"
     }
   },
@@ -532,7 +532,7 @@
       "value": {
         "Adapter": 18,
         "Merged": 3,
-        "Quantized": 91,
+        "Quantized": 95,
         "drafter": 3,
         "Fine tuned": 48
       },
@@ -542,7 +542,7 @@
       "value": {
         "adapter": 18,
         "merge": 3,
-        "quantized": 91,
+        "quantized": 95,
         "drafter": 3,
         "finetune": 48
       },
@@ -580,7 +580,7 @@
       "top": [
         "pliny-the-prompter/obliteratus",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "OpenEvals/every-leaderboards"
+        "quantid/huggingface-official-benchmark-leaderboards"
       ]
     },
     "source": "api:spaces"

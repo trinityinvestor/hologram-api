@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "SkyIsNotGreen/Facet-Qwen4-35B-A4B",
-  "revision": "3f009ac4064945f11d2a092fc4a4957faf61ea0c",
-  "manifest": "blake3:6c65b969e1fde72e12e3e1fa7b33554ed5068102950c2ae777e0130275d51334",
+  "revision": "09898658792c9fc8c1acee335ff9c0dd216c8df1",
+  "manifest": "blake3:d5302d5fa66a377941af1499d4d8c80f36dc075764f0d140e6f2e0139fa0e2c5",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/SkyIsNotGreen/Facet-Qwen4-35B-A4B",
-    "readme": "file:README.md@sha256:91842c558b7ca6220572e3e34575e2c0a26b2859255583fd17b6ab6010fa08f7"
+    "readme": "file:README.md@sha256:030ed771b8d0a1384edf3bc7cfa4733d4c02f7eb2a644a0dfb0369a9dffb3d4e"
   },
   "summary": {
-    "value": "A full Qwen4-35B-A3B MoE for Strata (recommended) and llama.cpp/Loom (backup): per-group IQ2/IQ3 expert quantization, a Q6K body, the official MTP head, the full PLE n-gram table as a separate host shard, and the full F16 vision tower as a separate projector.",
-    "source": "file:README.md@sha256:91842c558b7ca6220572e3e34575e2c0a26b2859255583fd17b6ab6010fa08f7"
+    "value": "A full Qwen4-35B-A3B MoE for Strata (recommended) and llama.cpp/Loom (backup): per-group IQ2/IQ3 expert quantization, a Q6K body, the official MTP head (Q4K in quality, Q80 in small), the full PLE n-gram table as a separate host shard, and the full F16 vision tower as a separate projector.",
+    "source": "file:README.md@sha256:030ed771b8d0a1384edf3bc7cfa4733d4c02f7eb2a644a0dfb0369a9dffb3d4e"
   },
   "glance": {
     "task": {
@@ -84,7 +84,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
@@ -92,7 +92,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7053,
+      "value": 8557,
       "source": "api:downloadsAllTime"
     }
   }

@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
-  "revision": "7509daa471d116370e36fba9e0c210eee6979a28",
-  "manifest": "blake3:858979c87bd19e724261e704c82197ecafe572918d279943838b6ef721a79772",
+  "revision": "2da3b1df755588d5f171b904fb5ff9aec8903631",
+  "manifest": "blake3:52ac52c87349e259c9c01a4d3fa4c0c60e15c394e92aafae8ec8d15c5ce4aad1",
   "addressed": true,
-  "generated": "2026-12-27",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
-    "readme": "file:README.md@sha256:a08cd774bef8375cba61b4c2cdfda017133952bc5a5ab45b6f2916f5cfdfc355",
+    "readme": "file:README.md@sha256:8088d3eae4ebfd32321b045d7a5f60c324ea30ded578dbac2ebfbd3b6d651df4",
     "config": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec"
   },
   "summary": {
-    "value": "LLaVA-OneVision-2.5-4B-Instruct is a 4B vision-language model for single-image, multi-image and video input. Beyond the usual offline tasks, it is trained for streaming video: frames arrive one at a time, and at every step the model decides whether to stay silent or speak.",
-    "source": "file:README.md@sha256:a08cd774bef8375cba61b4c2cdfda017133952bc5a5ab45b6f2916f5cfdfc355"
+    "value": "LLaVA-OneVision-2.5-4B-Instruct (OV2.5-4B) is a 4B multimodal model that unifies offline and streaming video understanding with shared weights. It supports single-image, multi-image, and video inputs, enabling full-frame-rate streaming at up to 30 FPS through codec-based tokenization. ## Highlights",
+    "source": "file:README.md@sha256:8088d3eae4ebfd32321b045d7a5f60c324ea30ded578dbac2ebfbd3b6d651df4"
   },
   "glance": {
     "task": {
@@ -74,15 +74,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 24,
+      "value": 27,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2797,
+      "value": 3431,
       "source": "api:downloadsAllTime"
     }
   },

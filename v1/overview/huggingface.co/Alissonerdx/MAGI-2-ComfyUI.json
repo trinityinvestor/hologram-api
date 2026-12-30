@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Alissonerdx/MAGI-2-ComfyUI",
-  "revision": "e7b47efc7554cde378346795306601d3967f3820",
-  "manifest": "blake3:c8bc19d73c28a1a453a9a6fb845dc5881ace10ae7f76ceed9c1d9a4a0469ca66",
+  "revision": "4b040a26a7762fc4d7c85a7a4a4c6acc29c9d71b",
+  "manifest": "blake3:2965d786c7aa371654355a4ec620e467c2562e38c866437fe3602851f0cbb2b5",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/Alissonerdx/MAGI-2-ComfyUI",
-    "readme": "file:README.md@sha256:d94d1292d83403ff93345bea19c254934d92237ef1ae01e25f920247e86dd9d4"
+    "readme": "file:README.md@sha256:803b80fa333dfe9668e781c1f636229f5551e2b7ae5e9e141846f7a2f6431676"
   },
   "summary": {
-    "value": "ComfyUI-compatible W4A8 int (asymw4a8int8 + ConvRot group 256) quantizations of sand-ai/MAGI-2 (482B MoE audio-video diffusion transformer) and its Qwen/Qwen3.5-27B text encoder — quantized with LatentFlow and designed to run on consumer PCs with ≤ 32 GB VRAM (8–12 GB / 16 GB / 24 GB / 32 GB GPUs).",
-    "source": "file:README.md@sha256:d94d1292d83403ff93345bea19c254934d92237ef1ae01e25f920247e86dd9d4"
+    "value": "Sand.ai's 482B MAGI-2 makes video with sound. These smaller versions run on a home PC with an NVIDIA card of 12 GB or more.",
+    "source": "file:README.md@sha256:803b80fa333dfe9668e781c1f636229f5551e2b7ae5e9e141846f7a2f6431676"
   },
   "glance": {
     "task": {
@@ -51,16 +51,27 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-29",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 70,
+      "value": 154,
       "source": "api:likes"
     },
     "downloads_all_time": {
       "value": 0,
       "source": "api:downloadsAllTime"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 5,
+      "top": [
+        "hugging-apps/magi-2-zerogpu-2bit",
+        "VIDraft/AI-Model-Market",
+        "hugging-apps/magi-2-zerogpu"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

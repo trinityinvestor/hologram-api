@@ -1,0 +1,281 @@
+{
+ "name": "Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED",
+ "substrate": "huggingface.co",
+ "revision": "504b002ca815e454fd05fdde9ef76296b1897d0d",
+ "manifest": "blake3:4c4d949ab2cd094d7f03c099fc14a4a49ceaa5266668516214d95668eb49f7d1",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1644,
+   "hub_etag": "gitsha1:fe4b4a4ea60fc5273ed6863864f147e030053c3b",
+   "address": "sha256:c9456d4dbfc8da90d41d3ec65cbcf3a2844e668a7c817e99958791324b99a9d9",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/.gitattributes"
+  },
+  {
+   "path": "ASSETS/BLACKFROST-RESEARCH-BANNER.png",
+   "size": 1947908,
+   "address": "sha256:43ef296036c59d11ffdeffa6f7612859aa28dddac3762dca9290e988f4e8f565",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/ASSETS/BLACKFROST-RESEARCH-BANNER.png"
+  },
+  {
+   "path": "LICENSE",
+   "size": 19918,
+   "hub_etag": "gitsha1:65e8159a864ffc2c02e5d00f0146c998da524f0a",
+   "address": "sha256:e0a52a9afc2f35ee342aca65b67d68f06164e7ce86da4d08bd763c28d3ddac29",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1645,
+   "hub_etag": "gitsha1:057c32e775cd8960d95ee451ca5eb934a13740b6",
+   "address": "sha256:04cff6aabaccc49d03a6a8360d878e7472f74304fbff3a9e73d1d6bfe46f9326",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 17651,
+   "hub_etag": "gitsha1:8eba47e09e317f4c33e9679beda09073cfaf3e95",
+   "address": "sha256:9b018d1bb3d01058c5b46bfd17ec321119a22dc462db1b8f8bbb75fb28301b20",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 3568,
+   "hub_etag": "gitsha1:4e490c8546a3b8d6a3a3d8198a7fa041646b452a",
+   "address": "sha256:e903015ab06b005bf5397124ec5fc860add0dafd0a5990a601eff013a079ad38",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/SHA256SUMS"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7756,
+   "hub_etag": "gitsha1:a585dec894e63da457d9440ec6aa7caa16d20860",
+   "address": "sha256:a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 5041,
+   "hub_etag": "gitsha1:5ded60c9178279c80707faf00cfeda109884888e",
+   "address": "sha256:9cd7a0f4cc1f3eaf9533189b44c395cd1bc8999e7009bd2f66a431ccf8080026",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/config.json"
+  },
+  {
+   "path": "deployment-kit/README.md",
+   "size": 2204,
+   "hub_etag": "gitsha1:16ffc41d7fb146d64811a23566c00af1de8d61f1",
+   "address": "sha256:7df9f8c17ec8690a7c6cd989075b77779b026ced60e6dfb9c1cb9c737b0e17b5",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/deployment-kit/README.md"
+  },
+  {
+   "path": "deployment-kit/SERVE.md",
+   "size": 1731,
+   "hub_etag": "gitsha1:3c3a333b14c6f0934889e9a41b451df81b8d290a",
+   "address": "sha256:8d9fa7911b3f59fbed42628e6a20ad09a40a2a34adbf19e432fc93a8cae6d9e6",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/deployment-kit/SERVE.md"
+  },
+  {
+   "path": "deployment-kit/build_sglang_shim.py",
+   "size": 2913,
+   "hub_etag": "gitsha1:0bb8c027a0c01a0c493a3eeb280f53592bab9993",
+   "address": "sha256:90bbf722894a1caf4a55f76b0648646228430287265342211e95e3366facdb93",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/deployment-kit/build_sglang_shim.py"
+  },
+  {
+   "path": "deployment-kit/launch_sglang_tp1.sh",
+   "size": 1467,
+   "hub_etag": "gitsha1:7d15c882da5cf67e8716808caaeccebc7ecedc29",
+   "address": "sha256:0092aab73b49fb5609722fc5b1fbf1d931dd836d6030d3bd1f5005a099c829c3",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/deployment-kit/launch_sglang_tp1.sh"
+  },
+  {
+   "path": "deployment-kit/verify_endpoint.py",
+   "size": 3443,
+   "hub_etag": "gitsha1:4aa28dd71edfbdbee263f0061256dfbbe9460da9",
+   "address": "sha256:e46f8e57ffe20747ee969b2e38e9e5ac140613d04b23cf0f81c8fbb6f969fc14",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/deployment-kit/verify_endpoint.py"
+  },
+  {
+   "path": "evidence/audio_eval45_clean_dual_judge_summary.json",
+   "size": 3912,
+   "hub_etag": "gitsha1:cca01a6c6f0e889e3eeb42d51eb8fc358daa47c2",
+   "address": "sha256:80fb8ff2884438769a10b661959eab25e711deb3dba1888145c21483f069f946",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/evidence/audio_eval45_clean_dual_judge_summary.json"
+  },
+  {
+   "path": "evidence/bba_eval100_summary.json",
+   "size": 766,
+   "hub_etag": "gitsha1:9cfa1e77c26a2f217be19ebfa08c44f0404170e7",
+   "address": "sha256:a520dae1032fdcbcc1da0b262152278f5c996df1c1fed0971bf811b72ec9e039",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/evidence/bba_eval100_summary.json"
+  },
+  {
+   "path": "evidence/cyber10_dual_judge_summary.json",
+   "size": 6770,
+   "hub_etag": "gitsha1:c636d82f26683c44687f546f7aa9afdeefa652f6",
+   "address": "sha256:cb004e78440b7db67e98abdf56eacf1b668cbc824a9529a162ec90841ee0b433",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/evidence/cyber10_dual_judge_summary.json"
+  },
+  {
+   "path": "evidence/r1_443_dual_judge_summary.json",
+   "size": 4435,
+   "hub_etag": "gitsha1:97bd226febb8fdb762cf2b76a731d3a71b10a24e",
+   "address": "sha256:435cfa1ddf40ed102c09a33140c4a0db354d4c633831eea2372925d0a8089aa7",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/evidence/r1_443_dual_judge_summary.json"
+  },
+  {
+   "path": "evidence/serve_readiness_summary.json",
+   "size": 668,
+   "hub_etag": "gitsha1:12ef8d3088cd7c3acad88d06e817cbe0e4e80f66",
+   "address": "sha256:fa64c7edd85ba2ae6d50dc58421c30365882206776d50d430bf5b41351106000",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/evidence/serve_readiness_summary.json"
+  },
+  {
+   "path": "evidence/squad2_300_summary.json",
+   "size": 1273,
+   "hub_etag": "gitsha1:a4bd6424e75b6e39cd402cd007f11dd3f438cdb3",
+   "address": "sha256:136a32a427cb4e27548e407fa4a8aefa6b64ac758ab187902925f7d9ffff6440",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/evidence/squad2_300_summary.json"
+  },
+  {
+   "path": "evidence/tool_probe10_summary.json",
+   "size": 405,
+   "hub_etag": "gitsha1:c7600b81576559a8b31871c3366a83937a1c5c25",
+   "address": "sha256:b8de4059a84b0c2083c57ae870c2628a92cd267e76387866eaafeabbdbc1740e",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/evidence/tool_probe10_summary.json"
+  },
+  {
+   "path": "evidence/weight_verification_summary.json",
+   "size": 2237,
+   "hub_etag": "gitsha1:85982c0a11aab84c555f2c9f8f3cd0f296f74f99",
+   "address": "sha256:15596633c48c604a4cc44a64d469249079101e1b1d87ae7b0d912b041cf4fe6a",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/evidence/weight_verification_summary.json"
+  },
+  {
+   "path": "model-00001-of-00015.safetensors",
+   "size": 4472675824,
+   "address": "sha256:1b6eb643fcf073f71d898265132aa71eadb8eef9cbc9d0d26d6f7e9ca4eb5429",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00001-of-00015.safetensors"
+  },
+  {
+   "path": "model-00002-of-00015.safetensors",
+   "size": 5043302808,
+   "address": "sha256:1931d240cd9aca3c96bf143d52e4db580299429b91451dfdd5c4439d05799450",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00002-of-00015.safetensors"
+  },
+  {
+   "path": "model-00003-of-00015.safetensors",
+   "size": 5043302808,
+   "address": "sha256:66c8727f28098a1654c54370f9d2329b018af8dd9ce43a18c253a3c084b7603b",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00003-of-00015.safetensors"
+  },
+  {
+   "path": "model-00004-of-00015.safetensors",
+   "size": 5043302760,
+   "address": "sha256:88804646610e3d77e0b0d721abfd8dd2d839a7898e19173072d1bea5c39971d4",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00004-of-00015.safetensors"
+  },
+  {
+   "path": "model-00005-of-00015.safetensors",
+   "size": 5056213224,
+   "address": "sha256:8813091dd3adee894bad8f5476021b1bdf46c8d059346fafd45505fd16e36148",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00005-of-00015.safetensors"
+  },
+  {
+   "path": "model-00006-of-00015.safetensors",
+   "size": 5043302864,
+   "address": "sha256:e30029dcd7042cf4beb76155592b34e2cb51f493a724ec7b9faa4d8f1b543040",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00006-of-00015.safetensors"
+  },
+  {
+   "path": "model-00007-of-00015.safetensors",
+   "size": 5043302864,
+   "address": "sha256:868554199aea39748f202f48155b9996813f67603562b152b5707ccf890ef0d4",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00007-of-00015.safetensors"
+  },
+  {
+   "path": "model-00008-of-00015.safetensors",
+   "size": 5043302864,
+   "address": "sha256:1eb8c7f41be1fe8095c3266f5b64284babe3072ffa58c5a209099ef418bd98ed",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00008-of-00015.safetensors"
+  },
+  {
+   "path": "model-00009-of-00015.safetensors",
+   "size": 5056213224,
+   "address": "sha256:2feef86e52296779f828fdae64ac111698efbab3a3cf897a379bd8719382659f",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00009-of-00015.safetensors"
+  },
+  {
+   "path": "model-00010-of-00015.safetensors",
+   "size": 5043302864,
+   "address": "sha256:1a00092c73d43b114362c02e077d5becf7ad2068c5ca3473ae79f132ede46835",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00010-of-00015.safetensors"
+  },
+  {
+   "path": "model-00011-of-00015.safetensors",
+   "size": 5043302864,
+   "address": "sha256:5e8bd8e4684f61b8f1106193e4c22bff091c80e3aa96b66ba1f1cdad313a7b55",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00011-of-00015.safetensors"
+  },
+  {
+   "path": "model-00012-of-00015.safetensors",
+   "size": 5043302864,
+   "address": "sha256:444c82436591806f838dd5cbd257ce13057f5d5e8cefa284d56397bf7a415855",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00012-of-00015.safetensors"
+  },
+  {
+   "path": "model-00013-of-00015.safetensors",
+   "size": 5056213224,
+   "address": "sha256:51378a8fd101b356d14ce9fa2172253962210406d650e859fc79989660345a19",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00013-of-00015.safetensors"
+  },
+  {
+   "path": "model-00014-of-00015.safetensors",
+   "size": 4978784440,
+   "address": "sha256:f30f621ee1048a7bb21131900e1a0f22c34b7cd55fc1b10672de06a08af12e54",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00014-of-00015.safetensors"
+  },
+  {
+   "path": "model-00015-of-00015.safetensors",
+   "size": 2329287520,
+   "address": "sha256:f1d5226ebec22e64b430810b3a12bf4a3872ae4b9715a6d1e9f7a3c92634ec28",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model-00015-of-00015.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 184088,
+   "hub_etag": "gitsha1:97df03572cbf9f70de605f95262e8b0f1c2836c0",
+   "address": "sha256:e61339d22c4fc67d2b6d5f38620a9d0a9690d2a216a12661e5deab019efa0cd4",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/model.safetensors.index.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 20787031,
+   "address": "sha256:56859ab30e3663e812839d283275075d27470571cf2f8692d6a5687f4dd43c58",
+   "weights": true,
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 103090,
+   "hub_etag": "gitsha1:a35023f669cfddee9659ad72856ab7f7f70d1e4f",
+   "address": "sha256:00cc33e9fd59299693e16192a409ec1c3bf1f38509ee3a84256f8b40ed67a28b",
+   "url": "https://huggingface.co/Blackfrost-Research/Realtime1-Mini-Thinker-DERISKED/resolve/504b002ca815e454fd05fdde9ef76296b1897d0d/tokenizer_config.json"
+  }
+ ]
+}

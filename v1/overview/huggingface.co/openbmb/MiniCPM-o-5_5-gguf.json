@@ -1,0 +1,131 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "openbmb/MiniCPM-o-5_5-gguf",
+  "revision": "002d2dcc2976b2a8619b6ee9d8fd6e9898a9557b",
+  "manifest": "blake3:7e8975c0f3858495e6dd84ff6a6cf0a8cf765e69d21aa5c059b5a441506e2e3d",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/openbmb/MiniCPM-o-5_5-gguf",
+    "readme": "file:README.md@sha256:e6577794c0aa0641644c437f37893bffeda8ae691a2f38b3de7afd75ea0a1106"
+  },
+  "summary": {
+    "value": "MiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model. Built on a 35B-A3B MoE architecture, it extends real-time full-duplex interaction from conversation to autonomous tool use, continuously processing live video and audio streams while concurrently speaking, reasoning, and executing actions.",
+    "source": "file:README.md@sha256:e6577794c0aa0641644c437f37893bffeda8ae691a2f38b3de7afd75ea0a1106"
+  },
+  "glance": {
+    "task": {
+      "value": "Any to any",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 16288936576,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen35moe",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "openbmb/MiniCPM-o-5_5"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 93,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2604.27393",
+        "title": "MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction",
+        "first_author": "Junbo Cui",
+        "authors": 36,
+        "year": "2026"
+      },
+      {
+        "id": "2509.18154",
+        "title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and Training Recipe",
+        "first_author": "Tianyu Yu",
+        "authors": 34,
+        "year": "2025"
+      },
+      {
+        "id": "2408.01800",
+        "title": "MiniCPM-V: A GPT-4V Level MLLM on Your Phone",
+        "first_author": "Yuan Yao",
+        "authors": 23,
+        "year": "2024"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

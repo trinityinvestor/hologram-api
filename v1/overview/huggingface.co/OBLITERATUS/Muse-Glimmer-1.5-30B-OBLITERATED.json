@@ -4,7 +4,7 @@
   "revision": "6c732bc158e2bbc2f1beb2a450114edc2eaec3a0",
   "manifest": "blake3:9bb0dad24ed34cbcc816fb30ef8d8f4e4c9b8290b4413eee2cfbe75009532e7d",
   "addressed": true,
-  "generated": "2026-12-22",
+  "generated": "2026-12-30",
   "provenance": {
     "api": "https://huggingface.co/api/models/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED",
     "readme": "file:README.md@sha256:c0b7e4ba7f2ec531171df464582186f2d30a964cf51eb083b3370a5188c5fb66",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 59,
+      "value": 95,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 23457,
+      "value": 109036,
       "source": "api:downloadsAllTime"
     }
   },
@@ -132,13 +132,13 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 3
+        "Quantized": 8
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3
+        "quantized": 8
       },
       "source": "api:childrenModelCount"
     }
@@ -152,5 +152,14 @@
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "dxb1/muse-glimmer-obliterated-demo"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

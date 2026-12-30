@@ -1,0 +1,1268 @@
+{
+ "name": "uezo/maid-k2-3481-tiny-voca",
+ "substrate": "huggingface.co",
+ "revision": "87afe045b02750fa9777017bde74c116b662bf03",
+ "manifest": "blake3:b409bb6ed4e2f2d757fcdae34356d10731864ac6befa9f9e433195990c9023cf",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 230,
+   "hub_etag": "gitsha1:fcf35dd58a18c992da765d759a2be05189e24dcb",
+   "address": "sha256:ccfc994f8fec3fd2b59a5ab9c96c92f87d7cab822b2c2d5d2b5bc3b0a5c27f28",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1572,
+   "hub_etag": "gitsha1:afe5098a45eec450cdf9933340e2cb592f4287c4",
+   "address": "sha256:3fbfdd6e973f4d19da6bd79ca6466ec2901a1fee861ee6e02fb7d5866fd3debb",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 12317,
+   "hub_etag": "gitsha1:7da0ad7e832c04971d17f55d0c0651250ea5e4d1",
+   "address": "sha256:53b557a66084bc7d32d7f2ad0aefeb58c0af5dddf29df079967c1f796ee8def6",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 17009,
+   "hub_etag": "gitsha1:12141cc147759b26dc9ebda6b0670002a9cc1707",
+   "address": "sha256:5a6d10de2fb6e9662bcd9408205d86c1d7141faad6a1a9c640f19f7e7631e92c",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/SHA256SUMS"
+  },
+  {
+   "path": "assets/icon.webp",
+   "size": 198926,
+   "address": "sha256:371dccf154782c229f3e87b74a1e56b6d65c602c35fe5b3c0e7308487e0cadb4",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/assets/icon.webp"
+  },
+  {
+   "path": "en/en.pt",
+   "size": 18208255,
+   "address": "sha256:4b0497b1bf803d0099ab3745af1f1f5daf3aee7cd370f4db8c6dc93a7e4f60a7",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/en.pt"
+  },
+  {
+   "path": "en/onnx/config.json",
+   "size": 1330,
+   "hub_etag": "gitsha1:49d39e4533919cddd5ec7798b1895482ea2a93c9",
+   "address": "sha256:7fe0b68387a8fd1f5c99de69ddd19c074005a87579d20eb97aff499676527e61",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/onnx/config.json"
+  },
+  {
+   "path": "en/onnx/fp32.onnx",
+   "size": 18772584,
+   "address": "sha256:9c8c393d0f07df6b4727004570c673ea0a14780ece42a5c35f3a2f10c5753c69",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/onnx/fp32.onnx"
+  },
+  {
+   "path": "en/onnx/int4.onnx",
+   "size": 4181770,
+   "address": "sha256:1a8fe5d96ec7ca7d4e587cfc52e2805448a5477886dffd2686e58cf6d849e273",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/onnx/int4.onnx"
+  },
+  {
+   "path": "en/onnx/int8.onnx",
+   "size": 6344458,
+   "address": "sha256:ce8aa1589b3d0eeec63a26a1c43b670d5ac47f1e4dbf29145793beffbee8c4ca",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/onnx/int8.onnx"
+  },
+  {
+   "path": "en/phonemizer/LICENSE.cmudict",
+   "size": 1754,
+   "hub_etag": "gitsha1:81a0ae8ec00962d2ccce9f93c1dcb17d3cb57abb",
+   "address": "sha256:bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/phonemizer/LICENSE.cmudict"
+  },
+  {
+   "path": "en/phonemizer/LICENSE.homograph-data",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/phonemizer/LICENSE.homograph-data"
+  },
+  {
+   "path": "en/phonemizer/align.json",
+   "size": 29729,
+   "hub_etag": "gitsha1:4941a5309210141c147a85879d7deec0ee75fc13",
+   "address": "sha256:864763dbd558a864950266b2c30627f1cad203e75062ee842ee63c653e823b75",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/phonemizer/align.json"
+  },
+  {
+   "path": "en/phonemizer/g2p.json",
+   "size": 834,
+   "hub_etag": "gitsha1:f1e7091ec5ca04792ad74244967f9958681811fc",
+   "address": "sha256:c518fd839ea0109c0b2b4f778c17506bf0d7653557b8b8c97a4c8dd9883d4432",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/phonemizer/g2p.json"
+  },
+  {
+   "path": "en/phonemizer/g2p.npz",
+   "size": 1840104,
+   "address": "sha256:eb3fd519ff00e72d850928d2fccb968adc36134bca2f3bda09de7e794c2ed01b",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/phonemizer/g2p.npz"
+  },
+  {
+   "path": "en/phonemizer/homographs.json",
+   "size": 51956,
+   "hub_etag": "gitsha1:d0256964d85f70ace2cb2410747b5e0881d30497",
+   "address": "sha256:9c3a96fcdf79fa27d1b3686dc6a507c37e4f754966928608ee9ddb617ba39192",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/phonemizer/homographs.json"
+  },
+  {
+   "path": "en/phonemizer/lexicon.json",
+   "size": 245,
+   "hub_etag": "gitsha1:a2f4e6e860705908bea9aebde74b7f1391e5a6cb",
+   "address": "sha256:4d67c1f94b86405a5b8766fb13b8cd92a1371204767dd709582a337e8e0ab334",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/phonemizer/lexicon.json"
+  },
+  {
+   "path": "en/phonemizer/lexicon.tsv",
+   "size": 3454357,
+   "hub_etag": "gitsha1:7d74d35e416140428fcab093aa37a43b0279548d",
+   "address": "sha256:3fc930345c6b3cabc533981c4b212fa309eec83913fcdbd42919338270d64b06",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/phonemizer/lexicon.tsv"
+  },
+  {
+   "path": "en/phonemizer/sources.json",
+   "size": 213,
+   "hub_etag": "gitsha1:7b07edcf81748c9a7659f70b1427ef9d4faff767",
+   "address": "sha256:f4c54924d30a5bc0bc1e3d7b058adb924484b3fab8541bc8d8bcecfb028fdbad",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/phonemizer/sources.json"
+  },
+  {
+   "path": "en/runtime/tiny_voca/__init__.py",
+   "size": 305,
+   "hub_etag": "gitsha1:a0c1d48ac47e02dd8632163bf9825a202be57a1e",
+   "address": "sha256:7d0d830a53e4ff979211c3b51fb285b6510f735278b143ee8d770de65303aa77",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/runtime/tiny_voca/__init__.py"
+  },
+  {
+   "path": "en/runtime/tiny_voca/config.py",
+   "size": 4229,
+   "hub_etag": "gitsha1:735fe4e5b07fcd30ad5e82a3177202be95aea22e",
+   "address": "sha256:73fdcc8ff49db3507d51c1f26bb60f0ae89fc1fbc51985de9ddbbf30b219d5c1",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/runtime/tiny_voca/config.py"
+  },
+  {
+   "path": "en/runtime/tiny_voca/infer.py",
+   "size": 10213,
+   "hub_etag": "gitsha1:b0b7bc4159c05cab0daaa5287f3d3071773b9f18",
+   "address": "sha256:f622a6f983fdf2d3eabb42b83444234f166a8f27b4822bdc5d0a2f3b8ee7a656",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/runtime/tiny_voca/infer.py"
+  },
+  {
+   "path": "en/runtime/tiny_voca/model.py",
+   "size": 21816,
+   "hub_etag": "gitsha1:fd399844c86ae434469e2be46169544d390395a0",
+   "address": "sha256:414457253aec58ca506e88314ace78dd98a510a7177d6ef21fd3e800ec18c65a",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/runtime/tiny_voca/model.py"
+  },
+  {
+   "path": "en/runtime/tiny_voca/text.py",
+   "size": 12034,
+   "hub_etag": "gitsha1:a1f448452c3b5c88861d00ba955332bf7c7f0083",
+   "address": "sha256:35ad34556dd13804f9c4593418a9ae17c078d818a208fedfd4bb1e46f9d27571",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/en/runtime/tiny_voca/text.py"
+  },
+  {
+   "path": "examples/speak.py",
+   "size": 4627,
+   "hub_etag": "gitsha1:0f0eb4c4b8b8a36c2248d37a378d909bcba709c4",
+   "address": "sha256:b24540015760a0e99ff6228429d1de14218965ddccd7606e67415f2ed469c772",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/examples/speak.py"
+  },
+  {
+   "path": "examples/speak_torch.py",
+   "size": 1762,
+   "hub_etag": "gitsha1:c28a547f4b40f2b41e7776b6203a67405a516ef9",
+   "address": "sha256:53851a20f2e0eb1ff57c8322f8450cad21ea689f95eea7c64d643066cbfa0d75",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/examples/speak_torch.py"
+  },
+  {
+   "path": "licenses/CedPane/LICENSE",
+   "size": 1210,
+   "hub_etag": "gitsha1:cf1ab25da0349f84a3fdd40032f0ce99db813b8b",
+   "address": "sha256:88d9b4eb60579c191ec391ca04c16130572d7eedc4a86daa58bf28c6e14c9bcd",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/licenses/CedPane/LICENSE"
+  },
+  {
+   "path": "licenses/CedPane/REVISION",
+   "size": 597,
+   "hub_etag": "gitsha1:f6fc8cc79da80ca07b811facbb1f0be7ae524d3b",
+   "address": "sha256:66f8a118b52d6e7725ee6dcdbc42bb7734a307091dd307313271d1fc25c5943f",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/licenses/CedPane/REVISION"
+  },
+  {
+   "path": "licenses/K2-NOTICE",
+   "size": 1326,
+   "hub_etag": "gitsha1:0ab4b9c5bc4997fc6f23f5d09a74582b8f8b1fcf",
+   "address": "sha256:4299006b5904b59ac2d798581af2fcdb1cddac0767fd0dfd4de27d589e84deac",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/licenses/K2-NOTICE"
+  },
+  {
+   "path": "licenses/cmu_arctic.txt",
+   "size": 893,
+   "hub_etag": "gitsha1:d9d00ee1fb2c78bbd3e1b161344254d44980955e",
+   "address": "sha256:bfa771420e5ae579cd4acdfd6e70f57e89aa05978665c843c72896fcde77aa5c",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/licenses/cmu_arctic.txt"
+  },
+  {
+   "path": "licenses/dizione.txt",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/licenses/dizione.txt"
+  },
+  {
+   "path": "licenses/pypinyin.txt",
+   "size": 1105,
+   "hub_etag": "gitsha1:aa0e0467bd6cbee8f6a0e1380da4f9e98e00f3d7",
+   "address": "sha256:1e6c90014b4912815c296ee64bb6f6280af47e6d4c5d80e86232dfc5defe764c",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/licenses/pypinyin.txt"
+  },
+  {
+   "path": "licenses/tiny-voca-en.txt",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/licenses/tiny-voca-en.txt"
+  },
+  {
+   "path": "licenses/tiny-voca-zh.txt",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/licenses/tiny-voca-zh.txt"
+  },
+  {
+   "path": "manifest.json",
+   "size": 2408,
+   "hub_etag": "gitsha1:23b1666d90293e4af42b7423efc5c8a8b8e28a90",
+   "address": "sha256:b7e07360282bb7b2f32893c7ce03937aaac155257e2bb31514e06c52ceef4aaa",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/manifest.json"
+  },
+  {
+   "path": "requirements-torch.txt",
+   "size": 44,
+   "hub_etag": "gitsha1:42e3fc53a0a2b96e98f6ab85ee67de8b7f703db2",
+   "address": "sha256:1601b7c5fe6a27955674dcd109c90fa86a37dd3b55923bf3689947668d510406",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/requirements-torch.txt"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 33,
+   "hub_etag": "gitsha1:d4440f80282f005b13cebdfc54b0bbe170b02f0a",
+   "address": "sha256:11587b55142bd146fc2e7ffc8732b0b1e850d4cfcc3c4769c19851e19fc2226c",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/requirements.txt"
+  },
+  {
+   "path": "runtime/dizione/__init__.py",
+   "size": 2503,
+   "hub_etag": "gitsha1:04344808967c9b352d4f4188aa8a4a303a7a38aa",
+   "address": "sha256:24217fbe139a40de36a7cbb73dafb771559c87194c9ce9098e8e65b9d7f4a4f3",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/__init__.py"
+  },
+  {
+   "path": "runtime/dizione/__main__.py",
+   "size": 1756,
+   "hub_etag": "gitsha1:5772ab8f5538970d6c8b10ff2a1015c1541e1941",
+   "address": "sha256:7283fe453b4d25042748b617a0b5f436d2965dac1f2cddc2d1d6c859fff5a3b1",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/__main__.py"
+  },
+  {
+   "path": "runtime/dizione/align.py",
+   "size": 6351,
+   "hub_etag": "gitsha1:e140350ed583b4c3e33ea80348994df33c7bcf6b",
+   "address": "sha256:9c14ba39de859f8008df6138dbd8cbed50f254043ddadfd4ebfef1dd3ca9b794",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/align.py"
+  },
+  {
+   "path": "runtime/dizione/convert.py",
+   "size": 19987,
+   "hub_etag": "gitsha1:b3e08747834f8f88c6c2109d0dfe65718ed4c0d4",
+   "address": "sha256:a88320f514615ec5e790983ddd800f9de6849af096fa36d0b4c962122d986405",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/convert.py"
+  },
+  {
+   "path": "runtime/dizione/data/abbreviations.txt",
+   "size": 3265,
+   "hub_etag": "gitsha1:63a283070735697a4572cbfdff46671e156c8cf4",
+   "address": "sha256:89064821a56c06aa38756642b9774b561edc53399b433f2b2dbc07156c6df2f7",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/abbreviations.txt"
+  },
+  {
+   "path": "runtime/dizione/data/chat.txt",
+   "size": 2504,
+   "hub_etag": "gitsha1:09bc12dfdf820f2b64f8549e8fd5d8adc595fcbd",
+   "address": "sha256:6b8e80ffca0c15917aff103d5805a0a62b43d7e3fbce5a7c9a4ca0b707eec1ce",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/chat.txt"
+  },
+  {
+   "path": "runtime/dizione/data/endings.txt",
+   "size": 2657,
+   "hub_etag": "gitsha1:070a4bedf4f6a77379f35e6497ebd3eb051801af",
+   "address": "sha256:ce4ab4798e96b6adec09d3bd5d1d0413976460cb8d02092377d67bd18f34d9c3",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/endings.txt"
+  },
+  {
+   "path": "runtime/dizione/data/exceptions.txt",
+   "size": 8151,
+   "hub_etag": "gitsha1:ce4683e79f218d5f65e98cb0b804d95050ab8df1",
+   "address": "sha256:978f6687c0c919b59ef391f29d64d2f82ef43d37150ef4b5a88a6c9394c1fcbd",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/exceptions.txt"
+  },
+  {
+   "path": "runtime/dizione/data/function_words.txt",
+   "size": 5845,
+   "hub_etag": "gitsha1:f0625c697c7f1b62e5f13d44fe832762bd093b46",
+   "address": "sha256:d74956771ca5dcd8247b2eb9c2ceadcf525ad3e6df621361071a3e1ee6f9e148",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/function_words.txt"
+  },
+  {
+   "path": "runtime/dizione/data/homograph_fixes.txt",
+   "size": 2880,
+   "hub_etag": "gitsha1:11e85151274dcd33090d4f90bfe87d2d90384192",
+   "address": "sha256:fcaa38ab846ed3f9122c90a027b770e59f37d46581295acb2a797f33e7e5e504",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/homograph_fixes.txt"
+  },
+  {
+   "path": "runtime/dizione/data/homograph_rules.txt",
+   "size": 2710,
+   "hub_etag": "gitsha1:3b4d14c111f2a4ee4d071ba15cc05cbac200cd7e",
+   "address": "sha256:7971282ac2f3ed80934881f4c9f9a2348b2f1e7634df6947cb5f1847a87782ec",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/homograph_rules.txt"
+  },
+  {
+   "path": "runtime/dizione/data/letters.txt",
+   "size": 406,
+   "hub_etag": "gitsha1:beee46a01f16045ccfd0cddd0836f4d79b87e433",
+   "address": "sha256:1cb533378c70c437b952b3938df48f5e94e18187bf612f4881b339ccf5b06882",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/letters.txt"
+  },
+  {
+   "path": "runtime/dizione/data/phrases.txt",
+   "size": 2506,
+   "hub_etag": "gitsha1:d9d6cb37dfb92f01ea179edec82a771a18fbb872",
+   "address": "sha256:9cd5e6b2ed62cfe838738aae88287a163055ae09493a56568ccdd9daab9183bd",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/phrases.txt"
+  },
+  {
+   "path": "runtime/dizione/data/units.txt",
+   "size": 3342,
+   "hub_etag": "gitsha1:3b3f7e7438f46f3ad9bc31380c344345cf40a5c8",
+   "address": "sha256:b1ebe3d00c9da9579e9d6dcef6cd6a843505c82f1553fa7ec111a740b7a06e5a",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/data/units.txt"
+  },
+  {
+   "path": "runtime/dizione/engine.py",
+   "size": 14094,
+   "hub_etag": "gitsha1:a2086e3133a52ad1bc6755b3c4ff07286357535b",
+   "address": "sha256:19934b30b8a2ad4f9d0c74df2fb9b74ff3c295d9e41a8d429ada3d99fd9c2a97",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/engine.py"
+  },
+  {
+   "path": "runtime/dizione/g2p.py",
+   "size": 4096,
+   "hub_etag": "gitsha1:7b4972a37aee71510b312257b7835f4eace33d03",
+   "address": "sha256:7eae21ddbb9722f45e68f514eeaf6720cec9b7b230b9215b2dd05b84a80ea79a",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/g2p.py"
+  },
+  {
+   "path": "runtime/dizione/homographs.py",
+   "size": 9701,
+   "hub_etag": "gitsha1:2c763ea6b841e1e1267ef6ad52871a87446026c2",
+   "address": "sha256:3d194cedfaab6351e7f70690b22fe46ca30d29edac56ce0c07b0b19cf6eee2b9",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/homographs.py"
+  },
+  {
+   "path": "runtime/dizione/morphology.py",
+   "size": 9886,
+   "hub_etag": "gitsha1:5dfa2c4da4a59f2567f5475b519fa04cd963ac46",
+   "address": "sha256:20dd237575001b85e9740f16d4acd59dbd77cd28f784bf149a6836fc663a3dfb",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/morphology.py"
+  },
+  {
+   "path": "runtime/dizione/normalize.py",
+   "size": 78117,
+   "hub_etag": "gitsha1:ab9383c18960c4869229d5460665c7078619f915",
+   "address": "sha256:e08cace2700af81ac6b06a5aa7b45b9072cf5b10d2cb4fbd071585e963612a30",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/normalize.py"
+  },
+  {
+   "path": "runtime/dizione/sentence.py",
+   "size": 4895,
+   "hub_etag": "gitsha1:542df31cb4b34a884f17b3453464485814cd4f68",
+   "address": "sha256:e2f973a67d7d681d6fc88a28d3337687b095da297dbfa2fcd7f0f1c2e131876b",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/sentence.py"
+  },
+  {
+   "path": "runtime/dizione/symbols.py",
+   "size": 2810,
+   "hub_etag": "gitsha1:9acb29e22bf6ad45c7a35ae211bec382cca69895",
+   "address": "sha256:e66f42fc7f14f7971151abd28b1c1c4c080e2697552a934ee445afd91e8ee879",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/symbols.py"
+  },
+  {
+   "path": "runtime/dizione/tables.py",
+   "size": 4439,
+   "hub_etag": "gitsha1:9bb4ad2011b3af7a5bfde2cc5fb08012b7c47ee0",
+   "address": "sha256:3ea77dd4ce7eb1c11af4ea59befff912c64ab0810c44048acd2f7ac4638ec567",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/dizione/tables.py"
+  },
+  {
+   "path": "runtime/k2_en.py",
+   "size": 14486,
+   "hub_etag": "gitsha1:c9ecd237fe6c3026142872f00cd5761bffbb8462",
+   "address": "sha256:4e19c5cd5333f73fd593d6575c956fd568c32f607f51a6a0e51be047de946517",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/k2_en.py"
+  },
+  {
+   "path": "runtime/k2_zh.py",
+   "size": 18987,
+   "hub_etag": "gitsha1:8d85fc9b05d2d5880499e270c74b11cb9b61215a",
+   "address": "sha256:6ead73dc4de62d4584fcad0765eab853ec12107ad6e0597c8a34a5a75a36c4cd",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/k2_zh.py"
+  },
+  {
+   "path": "runtime/pypinyin/__init__.py",
+   "size": 1654,
+   "hub_etag": "gitsha1:6d770b182b84cfcffd0f6a0272c92e0bcd2e1176",
+   "address": "sha256:d76b62b3b5b0b1a8f6f2f834e4c795d6580d9f3d2a9d4243524098217e528160",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/__init__.py"
+  },
+  {
+   "path": "runtime/pypinyin/__init__.pyi",
+   "size": 1527,
+   "hub_etag": "gitsha1:da84eab1d0bf85bab5f4c00461310117f1b3f776",
+   "address": "sha256:06a56de3de53f7a4072bc91476d7a51bb104365caae1088166e12ef52660e22f",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/__init__.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/__main__.py",
+   "size": 118,
+   "hub_etag": "gitsha1:39b2e0ddf302635f9c020b2d10af3d1ae74b8446",
+   "address": "sha256:1c0708354996d4606d94c6e2073986d22ac803518b888fc76ddf2d4c4337b402",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/__main__.py"
+  },
+  {
+   "path": "runtime/pypinyin/__pyinstaller/__init__.py",
+   "size": 193,
+   "hub_etag": "gitsha1:6c5320a1cd5290d983bb15cb0dd50a903cf20ed6",
+   "address": "sha256:4339bfcc5b805f0714bb40c0a6c63ca1b1ae637e841fb3889b2ed19ddff482a2",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/__pyinstaller/__init__.py"
+  },
+  {
+   "path": "runtime/pypinyin/__pyinstaller/__init__.pyi",
+   "size": 71,
+   "hub_etag": "gitsha1:a74d06ba2d981c6a13b42bb97849156c047230fd",
+   "address": "sha256:a33a6d28782c0f082725acb0ff07ab99f1457b7f9bc196e69789bee54bf48ed0",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/__pyinstaller/__init__.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/__pyinstaller/hook-pypinyin.py",
+   "size": 280,
+   "hub_etag": "gitsha1:3f9dae6be31fc682b06358ca263929e8dabe4cbd",
+   "address": "sha256:94717e478968c3eafd153851004874f6eea056d9428f5b248b4a15c91d68712b",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/__pyinstaller/hook-pypinyin.py"
+  },
+  {
+   "path": "runtime/pypinyin/compat.py",
+   "size": 631,
+   "hub_etag": "gitsha1:82fc5277ac5a312753464ad0ca17b2d4fb81648f",
+   "address": "sha256:a3365385089e50f7fc2116fbd9151e0414eead666be50f5364d44602f50daa06",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/compat.py"
+  },
+  {
+   "path": "runtime/pypinyin/compat.pyi",
+   "size": 280,
+   "hub_etag": "gitsha1:f2585eb34e0ee17c8df05c07b7c9851d09e3be4f",
+   "address": "sha256:902c4e0d8db56cc0a556cdb54d7156c4171f5ec63dc5b2a8052c7a6e9b7abb9c",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/compat.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/constants.py",
+   "size": 4918,
+   "hub_etag": "gitsha1:f8ce7329fc105083cc81804be99ac1ed10c8f0cf",
+   "address": "sha256:2b19c791decc7ffbef1b24fc469f492f2db060c2dcb43bcfa5828afb78ccac62",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/constants.py"
+  },
+  {
+   "path": "runtime/pypinyin/constants.pyi",
+   "size": 1611,
+   "hub_etag": "gitsha1:145e7c71b2e02184c19837272d6802e097fda292",
+   "address": "sha256:0adee30aedb402284a2489fb46795ec29f355f59442956d3eb0503fee5b5b2eb",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/constants.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/__init__.py"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/_tone_rule.py",
+   "size": 143,
+   "hub_etag": "gitsha1:5e00fac995c00076dea38b62814896f578a625fa",
+   "address": "sha256:e0ffda1e6b5421ce4056d6c420122b88234a2c5e0263b4da5af469f9b8aecb23",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/_tone_rule.py"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/_tone_rule.pyi",
+   "size": 128,
+   "hub_etag": "gitsha1:73a23bbf558dff31bd943d178f313afe71f2f8a7",
+   "address": "sha256:87811c1174522d1bf55f4bc07dc772c7c648cdf0e1cecb9b1f2da5e8bdb73f99",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/_tone_rule.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/mmseg.py",
+   "size": 167,
+   "hub_etag": "gitsha1:52f0c899170a2e9cbb5f1e61abad8c9df7cae190",
+   "address": "sha256:38ab4c8035a145daf306cd440661f7d06c9c4e7da4e7b8ff1159540342085da2",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/mmseg.py"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/mmseg.pyi",
+   "size": 591,
+   "hub_etag": "gitsha1:19f1dc766c98e1605b7c9c4857f5b9fd15137741",
+   "address": "sha256:950bd91176567aad3744c006ebf85e8b7bd77432944944feaccc4ee5ea77c801",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/mmseg.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/neutral_tone.py",
+   "size": 2267,
+   "hub_etag": "gitsha1:3f0864a65acba9c9c5cdf682c20bb9b5d2a7a4af",
+   "address": "sha256:1244b5e3b9c06588429c543e0589934a69ec15b42aec6b67f6edbb33d6c3f411",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/neutral_tone.py"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/neutral_tone.pyi",
+   "size": 518,
+   "hub_etag": "gitsha1:774407edb8eff8fa0f780e5f8c4d3300f2351d42",
+   "address": "sha256:c6ba84075db7e4e1c265a5ca575aaeda41f434ca75d26fec05d8418eae077aa4",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/neutral_tone.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/tone_convert.py",
+   "size": 565,
+   "hub_etag": "gitsha1:00777fb35032c1e12f0f520ada34befd3c7822e6",
+   "address": "sha256:3688a246d8698c3953c97778cbeaefea66399c7850a06003a96594c95e91ccec",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/tone_convert.py"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/tone_convert.pyi",
+   "size": 1814,
+   "hub_etag": "gitsha1:38afff42c0019fb8e697c454498db7fe53329e21",
+   "address": "sha256:d1571a418396476cb26fff8a8f69711abf63b5233ddfce392c2fbcf3aec031e4",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/tone_convert.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/tone_sandhi.py",
+   "size": 7077,
+   "hub_etag": "gitsha1:b4d190ea3a5cccffb30a0d01fa43283cda88eb3a",
+   "address": "sha256:33bd5350484ff00b9c3f4e6d73942b53de8e99ab307ab9ebe678e839d6c717c2",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/tone_sandhi.py"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/tone_sandhi.pyi",
+   "size": 594,
+   "hub_etag": "gitsha1:62ba52bb43855d03b2dbd65baf9812a65bc66265",
+   "address": "sha256:d2f5295c8d56cfe6abc0974f9f102fc307205ef41024e2859eb483dc7413f66a",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/tone_sandhi.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/uv.py",
+   "size": 1334,
+   "hub_etag": "gitsha1:8863cad03d8f824bd0b076eb84331eb721fc6e6b",
+   "address": "sha256:db18fe994d67f19ccb2a627aa53adcf8d36881a4a777e2b561a199157009f083",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/uv.py"
+  },
+  {
+   "path": "runtime/pypinyin/contrib/uv.pyi",
+   "size": 389,
+   "hub_etag": "gitsha1:446e02491453c6eeb2020d1ebffee71921f61b62",
+   "address": "sha256:e93e29c1806572f54d5c9bef1b95c4e96ebded24e4e5b828449f1ba80a43424b",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/contrib/uv.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/converter.py",
+   "size": 15228,
+   "hub_etag": "gitsha1:8c8bc524aaa8241966fa1acefa25ded13860bb8d",
+   "address": "sha256:1bbd6c9b63d033a1c05f929b94ac7002a0e4c6d226e48bdbe074250fa4a15e44",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/converter.py"
+  },
+  {
+   "path": "runtime/pypinyin/converter.pyi",
+   "size": 5635,
+   "hub_etag": "gitsha1:cccbadee73c979f4e79014eb24b9d8b023200ba7",
+   "address": "sha256:40cd983513a797b2d06b4b1f605e6d9e2498f86f2aacda2b78feef26c45988a6",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/converter.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/core.py",
+   "size": 16000,
+   "hub_etag": "gitsha1:8c83e4bf26391f929ccf62e25e29f73c3bbc3711",
+   "address": "sha256:1575e91eaabf14421447916c0a892acaa64fb86949d4e6494ea9cd3b4661a0e4",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/core.py"
+  },
+  {
+   "path": "runtime/pypinyin/core.pyi",
+   "size": 3400,
+   "hub_etag": "gitsha1:aefda56a4af4c19ac31ab7f7e35d7bab8d8a72f9",
+   "address": "sha256:1bcef54c36ff2f4ffaf8dbc336769d7e5e7bcd8a6c4e1a3120e396f33a7e5e38",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/core.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/exceptions.py",
+   "size": 396,
+   "hub_etag": "gitsha1:f2e4e7a724a6cfc582604b9784a96f55d2d840e9",
+   "address": "sha256:baa77b9396728d76ae4975edd8ef524a4a9e02adf228ce0d7ab371e19b6aa75c",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/exceptions.py"
+  },
+  {
+   "path": "runtime/pypinyin/exceptions.pyi",
+   "size": 228,
+   "hub_etag": "gitsha1:f9f1650755fe5cd56cbaa0a675718cf6a948c546",
+   "address": "sha256:0a2355fef53cd7216a512fe483234bd6857614117f5ba56bde1b457bd886ce0f",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/exceptions.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/phonetic_symbol.py",
+   "size": 874,
+   "hub_etag": "gitsha1:1517c648a20a882ccae0b3f43e0731a5af23f1eb",
+   "address": "sha256:4072121012dabf2d35442d8ee4e75044624545aedb6e4adc4bada592b97f1b9a",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/phonetic_symbol.py"
+  },
+  {
+   "path": "runtime/pypinyin/phonetic_symbol.pyi",
+   "size": 136,
+   "hub_etag": "gitsha1:70d100e0f79f2fb5355dec5c0cb5c7d0c31379a4",
+   "address": "sha256:a9a31a1c97d3da011415c98eb3f1b3d52056731f63ddd6d1f9f6373d6054428f",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/phonetic_symbol.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/phrases_dict.json",
+   "size": 2545585,
+   "hub_etag": "gitsha1:680241af4e23f0385d559f2f136a043dcd787a58",
+   "address": "sha256:a45ff140a6b631ca9c82127b280a2f414e0aba6bb2824a0e9d1e77fff359c665",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/phrases_dict.json"
+  },
+  {
+   "path": "runtime/pypinyin/phrases_dict.py",
+   "size": 421,
+   "hub_etag": "gitsha1:c4bab7b7c6dae29aceefbfc03a7d3577ca32f37a",
+   "address": "sha256:3f6f39bbca68d8d1676ea463cd4620b934b03160cc5042fb9d9007b8f3a80b9e",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/phrases_dict.py"
+  },
+  {
+   "path": "runtime/pypinyin/phrases_dict.pyi",
+   "size": 94,
+   "hub_etag": "gitsha1:bdcaf1677ba135f14cff63265e002d7990b17f57",
+   "address": "sha256:9a9e68169fb350ccc1a616df9a943e8a70e565daf07b1e813ffc66dbcd865f10",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/phrases_dict.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/pinyin_dict.json",
+   "size": 788780,
+   "hub_etag": "gitsha1:6e5ced3bb40c166d66a64600af14ca80dc832ca5",
+   "address": "sha256:5f294c01e6c6c0a1c8e329c79335a3f8e0b27d06bf1de7a99244b765892d1e5b",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/pinyin_dict.json"
+  },
+  {
+   "path": "runtime/pypinyin/pinyin_dict.py",
+   "size": 517,
+   "hub_etag": "gitsha1:9a8882f10f1671f2ecaba94cdf19fd1599828079",
+   "address": "sha256:245c1f70509432b289cde1f938157cd5ff1372d1d083b577d5fab72b4dfcda08",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/pinyin_dict.py"
+  },
+  {
+   "path": "runtime/pypinyin/pinyin_dict.pyi",
+   "size": 74,
+   "hub_etag": "gitsha1:49d97240cc49141a32bb16a1717894b5c1173580",
+   "address": "sha256:905ab44cb10c290b940314fd53a64bdfa55a74ca5a2746d36c8b071423ec4d84",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/pinyin_dict.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/py.typed",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/py.typed"
+  },
+  {
+   "path": "runtime/pypinyin/runner.py",
+   "size": 4598,
+   "hub_etag": "gitsha1:208903feac7d85ae7d80ceb5fd2c725aaf24d283",
+   "address": "sha256:9c1e65c34300391daf7f9d67d62b6b8b5cfc92fcd53baf8f3c0806268e1f4452",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/runner.py"
+  },
+  {
+   "path": "runtime/pypinyin/runner.pyi",
+   "size": 241,
+   "hub_etag": "gitsha1:121d9f9317dedf16fa800eeabc83d3cef84af298",
+   "address": "sha256:7a8102359fe134a9a855b431002b081581dafbd18601e83c2324aee35429ba31",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/runner.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/seg/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/seg/__init__.py"
+  },
+  {
+   "path": "runtime/pypinyin/seg/mmseg.py",
+   "size": 4567,
+   "hub_etag": "gitsha1:883fc88d762a875d74ca2f2bc0aae01080e727d0",
+   "address": "sha256:d6062526432a4bf199b7058cdc3cb95068624df93d1fb9982168f68b6322d56f",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/seg/mmseg.py"
+  },
+  {
+   "path": "runtime/pypinyin/seg/mmseg.pyi",
+   "size": 833,
+   "hub_etag": "gitsha1:a7ab41898a7f379377faf035725b62b76ecc28b5",
+   "address": "sha256:08b980a5cd4781342ff6ccc94b03a9de78d9a0bb1d19111205fde5ff63ddda9f",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/seg/mmseg.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/seg/simpleseg.py",
+   "size": 1885,
+   "hub_etag": "gitsha1:9569544db8406d4dfc07f769e74b786b77534661",
+   "address": "sha256:875419d7ca6d8654cd185a3ef6ade1723ed667be3d98c30776fbed5789acedca",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/seg/simpleseg.py"
+  },
+  {
+   "path": "runtime/pypinyin/seg/simpleseg.pyi",
+   "size": 186,
+   "hub_etag": "gitsha1:eead8e080cd566c1404a02c77fff40450d97bea5",
+   "address": "sha256:b010392b5091587199697e4c7aecabf1f0555886b0d31e1e0aa154251048a1e2",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/seg/simpleseg.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/standard.py",
+   "size": 4406,
+   "hub_etag": "gitsha1:4dfe41f9d741a5ef0621eb2c301d1c8e92226495",
+   "address": "sha256:ab115f304d0c54a086fa4dc42460cec6c9dbe1ae2ec81f6db2fd15988f424213",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/standard.py"
+  },
+  {
+   "path": "runtime/pypinyin/standard.pyi",
+   "size": 306,
+   "hub_etag": "gitsha1:5ffdd084ecf63bb1f2477a7922d67bef6153bef7",
+   "address": "sha256:2cf2e8b9c4e3c631be8a93a21e5bfc7f2331fc088bba5e5fe3eca5e919e58a97",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/standard.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/__init__.py",
+   "size": 2102,
+   "hub_etag": "gitsha1:66a8b439439c772565db1fa23e7cc3ea6a9ef3fd",
+   "address": "sha256:188ff8bd75d2208eefd879a784796499cc4e5a4e63021568b69347f93691c990",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/__init__.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/__init__.pyi",
+   "size": 619,
+   "hub_etag": "gitsha1:337d152efab792855fe1cc2eab27bdc5ccedaee2",
+   "address": "sha256:b330d646e91a2529341477d08835fcf0296cb118012065d2a3fea127e58bdde3",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/__init__.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/_constants.py",
+   "size": 1532,
+   "hub_etag": "gitsha1:59033c2bec0579addaee24b3b502d3e43b1d4651",
+   "address": "sha256:0e925a829e8884f61ea06a5d53c9a12984ed84ecb2a12d26fccb749eb11b9d03",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/_constants.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/_constants.pyi",
+   "size": 421,
+   "hub_etag": "gitsha1:731e43ab81cf54b99557f2a34fa2c6bb32ad2951",
+   "address": "sha256:9472e930e49f7f11d99332a1cd1c7868560873637e780ce0ba2fc2c98199ec54",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/_constants.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/_tone_convert.py",
+   "size": 19866,
+   "hub_etag": "gitsha1:cea0b837ecf078afedd6e4481890df8348af0d20",
+   "address": "sha256:c31261e3ab6ed74159ef5b9edaae8d5493b51b83671b79287710b4a217000c88",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/_tone_convert.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/_tone_convert.pyi",
+   "size": 1813,
+   "hub_etag": "gitsha1:5a1e7de78dd40efc6d1d2bfe4fd799eef43ce2dd",
+   "address": "sha256:9fcdd8fa11bfc8d89f45126af4c1b256292fa47a34bef72434d0faa0c88caccb",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/_tone_convert.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/_tone_rule.py",
+   "size": 1755,
+   "hub_etag": "gitsha1:660c7b747f7326db4186fb9daadf00331de7e1ea",
+   "address": "sha256:41ee1148cfbbc76c7de057e33f4856c13f1be3e651c98c3099b2e782f59f7faa",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/_tone_rule.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/_tone_rule.pyi",
+   "size": 128,
+   "hub_etag": "gitsha1:73a23bbf558dff31bd943d178f313afe71f2f8a7",
+   "address": "sha256:87811c1174522d1bf55f4bc07dc772c7c648cdf0e1cecb9b1f2da5e8bdb73f99",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/_tone_rule.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/_utils.py",
+   "size": 2558,
+   "hub_etag": "gitsha1:7156f279fb8e158fe008b3eb39f34df05541fdd1",
+   "address": "sha256:581c7dc5dd4cadaf9dba136a1c29f1310fd1396df13a6aed89039370bf177600",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/_utils.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/_utils.pyi",
+   "size": 304,
+   "hub_etag": "gitsha1:7daa9f83989b2c106dc587ee235feb6dbfb55b1d",
+   "address": "sha256:31a403bfdfce468468f69f91e4de864c056f60cf41cdd61c3125ccddc38871f5",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/_utils.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/bopomofo.py",
+   "size": 2383,
+   "hub_etag": "gitsha1:ceaf151c6828d652d4a7272a6da2072b63948f95",
+   "address": "sha256:92f96377cacf8a2d8503803eedeee7ef3db4fe73817998434fd53a1bdb97bcaa",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/bopomofo.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/bopomofo.pyi",
+   "size": 435,
+   "hub_etag": "gitsha1:3bfd22f2998a8c091bda6608aec49b549d8a70c5",
+   "address": "sha256:4c1db946064dbeb449b1762ce474ac857c4665bd0506a80ee7621cb67356d8b4",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/bopomofo.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/braille_mainland.py",
+   "size": 3125,
+   "hub_etag": "gitsha1:e174ac307310617313e73a41e908cde4787c4693",
+   "address": "sha256:6795856841a5afd5b0245b38ab730fcfc19070911d3b6130aadf911d1a077810",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/braille_mainland.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/braille_mainland.pyi",
+   "size": 543,
+   "hub_etag": "gitsha1:f8989893c92ec6d85d8c815b6825d24e23ba7e31",
+   "address": "sha256:e99870e87f3800b445d54985cf1e6a94c0cc962f6e5c55453dec779e52d22953",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/braille_mainland.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/cyrillic.py",
+   "size": 2445,
+   "hub_etag": "gitsha1:97f927da596276a469470d0b9ffd4584a2d740d7",
+   "address": "sha256:fcb979838e6ce99bbcadb3dc7a5d1a5a55ddb39419efe6c8a3668f79d8ca495b",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/cyrillic.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/cyrillic.pyi",
+   "size": 440,
+   "hub_etag": "gitsha1:047316beefee200e14e01cb755c95239f1853d41",
+   "address": "sha256:274a62c6ccf516987ece866ecef63dffef21df001a29561402a653bb29eea873",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/cyrillic.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/finals.py",
+   "size": 1246,
+   "hub_etag": "gitsha1:fc5e08e38115d6042254e03b8e115a053b6816dc",
+   "address": "sha256:b7823d46e6a00eb9c361c84f8d92ac405b32b60a63caa03ea00551f10da29679",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/finals.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/finals.pyi",
+   "size": 389,
+   "hub_etag": "gitsha1:12fbe15f391a3241617b2aa8770b67303b1cfdaf",
+   "address": "sha256:4c9bc2f394c1ead14c1e2258c24284be646e729bdc47238b9843886813c476cf",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/finals.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/gwoyeu.py",
+   "size": 2573,
+   "hub_etag": "gitsha1:85b58691c2dd5fd46a968b27efad660adab18c65",
+   "address": "sha256:37db64b421c0953c9768bdc1deefa5d9908301a83cb7081eef0372c7c831a27f",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/gwoyeu.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/gwoyeu.pyi",
+   "size": 283,
+   "hub_etag": "gitsha1:5374c38311091821699f911b34289c0d38a47a3d",
+   "address": "sha256:8458b786b538abb43b7940322b8cef0eb2ea3f85e2e9086272f0ab0f988a0099",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/gwoyeu.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/initials.py",
+   "size": 352,
+   "hub_etag": "gitsha1:e2d63153c83ff8d3d84dffbef2013a67ade89610",
+   "address": "sha256:cdecc3cd259af6407151b232c9e4c6317fc3902e1d457c365d1e036ec6adc2b9",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/initials.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/initials.pyi",
+   "size": 85,
+   "hub_etag": "gitsha1:018aeb658369ba366009d95ffd5ff9c01880cbd1",
+   "address": "sha256:cb651ddce746db9310d459995e3d48436f1d6a7118168e5ba290adbe8649ea4c",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/initials.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/others.py",
+   "size": 712,
+   "hub_etag": "gitsha1:bbe8409b237221558b89d2e2128c5b2e3f932850",
+   "address": "sha256:f413219c53e07c37b6da816b36a24c0a2ac811045571a110fd3e2d43bea1114f",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/others.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/others.pyi",
+   "size": 244,
+   "hub_etag": "gitsha1:812710457807a2695ccc5a8eb7e2f728cb48a3e9",
+   "address": "sha256:6d859c922defbfc2d818e6958ea38390dff4b37a7fee42312681226dfa9c7ac2",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/others.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/tone.py",
+   "size": 917,
+   "hub_etag": "gitsha1:f230a40b8318b9d31c0ef2a5831113820bdbce05",
+   "address": "sha256:ef352422c8497465ff7c84c1099f444c7aeada7178def00e3191819f4c13a154",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/tone.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/tone.pyi",
+   "size": 297,
+   "hub_etag": "gitsha1:6bc8c5080a546aaed3f9dd145109992871a5e300",
+   "address": "sha256:f2bd7d5bce89bb754bd26a2937f257acacb017596f087e48a091ef9757a2a6ef",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/tone.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/style/wadegiles.py",
+   "size": 12194,
+   "hub_etag": "gitsha1:cd64571c317b6b138d5cb926899ec855e0c3c361",
+   "address": "sha256:a033cd299e39d94b0bb794261257837a4253488c56d291bc70f3f8db382bc182",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/wadegiles.py"
+  },
+  {
+   "path": "runtime/pypinyin/style/wadegiles.pyi",
+   "size": 292,
+   "hub_etag": "gitsha1:1d26fc6d13f1a2108abe91210caecf949cb421b6",
+   "address": "sha256:1fd9462ac7d34e2a310f3552a2fa86f2a5f4260c6c6d631a3c624f12eab9f7e6",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/style/wadegiles.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/tools/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/tools/__init__.py"
+  },
+  {
+   "path": "runtime/pypinyin/tools/toneconvert.py",
+   "size": 2417,
+   "hub_etag": "gitsha1:66bb1d8d878aed055974a2a53096de7876d1dcf5",
+   "address": "sha256:18379b99c67a62f39b79342aa44e1d6330efe89706b237007d1e525f4821d330",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/tools/toneconvert.py"
+  },
+  {
+   "path": "runtime/pypinyin/tools/toneconvert.pyi",
+   "size": 430,
+   "hub_etag": "gitsha1:8c80f306a5dae48bc346cabd208624d1c50c9cea",
+   "address": "sha256:c388473a0d9f3b9e1d76c2f52ac355f99d459f10d213edcb886f9205f7531535",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/tools/toneconvert.pyi"
+  },
+  {
+   "path": "runtime/pypinyin/utils.py",
+   "size": 856,
+   "hub_etag": "gitsha1:a3e3f3048329b7db9947d9797aa15386144ef8e9",
+   "address": "sha256:b40f891f2c0a24194b55dac75c324181facfd241771255e401c4e4dc12a676f5",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/utils.py"
+  },
+  {
+   "path": "runtime/pypinyin/utils.pyi",
+   "size": 241,
+   "hub_etag": "gitsha1:a6b2efc4ffef9500468f6c97acb10a29794ca6cf",
+   "address": "sha256:9bfc99a2375aaaf810c8632efec3152974b15e4781559b8fffc768d0c6d93b14",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/runtime/pypinyin/utils.pyi"
+  },
+  {
+   "path": "samples/en/00-fp32.wav",
+   "size": 594476,
+   "address": "sha256:11601ed0f788f85201b39471fe68a30c21fa4c854a0d860f326b4ec45ae14534",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/en/00-fp32.wav"
+  },
+  {
+   "path": "samples/en/00-int4.wav",
+   "size": 604716,
+   "address": "sha256:b59a101727dcdb23fadf31061d6460bcb701848bc5847646655bd92346fff685",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/en/00-int4.wav"
+  },
+  {
+   "path": "samples/en/00-int8.wav",
+   "size": 606764,
+   "address": "sha256:64845291d5791af6d5d11d4d4bcd62446014ee20a2357c3598dc1c31761a64a7",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/en/00-int8.wav"
+  },
+  {
+   "path": "samples/en/01-int4.wav",
+   "size": 525868,
+   "address": "sha256:487104b3956cc765123ea7a62560e82d3db229ea8a614aa6c561d7d05175ab76",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/en/01-int4.wav"
+  },
+  {
+   "path": "samples/en/02-int4.wav",
+   "size": 437292,
+   "address": "sha256:8fa2846634ab87f2973759e4f37e75a6c4d9bdf4486175ec447d973f9908891b",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/en/02-int4.wav"
+  },
+  {
+   "path": "samples/en/03-int4.wav",
+   "size": 458284,
+   "address": "sha256:3f9e490fe85df7421d538be64f6c7dd74ae3d9f78bd9fc3b8299cba3d9725443",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/en/03-int4.wav"
+  },
+  {
+   "path": "samples/texts.json",
+   "size": 1558,
+   "hub_etag": "gitsha1:393b15109918d5ca205d32974fc1ff3f0dbcc22f",
+   "address": "sha256:110d638e7c746b904acdea4cc2ac59183b596e6f2058a6c9b354cd4e6da54140",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/texts.json"
+  },
+  {
+   "path": "samples/zh/00-fp32.wav",
+   "size": 585772,
+   "address": "sha256:27b3da2e5cdb65e074235ed168e43585609212b556609dfcc00b99fdcae20871",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/zh/00-fp32.wav"
+  },
+  {
+   "path": "samples/zh/00-int4.wav",
+   "size": 587308,
+   "address": "sha256:58b809211696e923c425f82f2a5230f97a05bdb80f2462a1531099906f11a63c",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/zh/00-int4.wav"
+  },
+  {
+   "path": "samples/zh/00-int8.wav",
+   "size": 585772,
+   "address": "sha256:0984cbdcef628a4dfcdced17b43bbaa99d9dcbd8eb9f3326daa447188cf3e595",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/zh/00-int8.wav"
+  },
+  {
+   "path": "samples/zh/01-int4.wav",
+   "size": 520236,
+   "address": "sha256:f86fc6041a2d6aec6f11f6a586d3c62ff73b3d619a819f6ab62025538bdf157b",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/zh/01-int4.wav"
+  },
+  {
+   "path": "samples/zh/02-int4.wav",
+   "size": 454188,
+   "address": "sha256:ea1979fcfc9122c8520783efc1bb2a13caa1a4099d895c11c05663d75e1021dd",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/zh/02-int4.wav"
+  },
+  {
+   "path": "samples/zh/03-int4.wav",
+   "size": 463916,
+   "address": "sha256:62aa17f70005e45f778aafedd2ba565ad041bd999f604348461ae0712fdb722d",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/zh/03-int4.wav"
+  },
+  {
+   "path": "samples/zh/04-int4.wav",
+   "size": 291884,
+   "address": "sha256:e06d426744d5e26bc89ba55351ab61904f438f78af09f795111bf06a1e56dcc8",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/samples/zh/04-int4.wav"
+  },
+  {
+   "path": "training/README.md",
+   "size": 3765,
+   "hub_etag": "gitsha1:6bef5c09d6d334ecc104076ab95ba9dd3a595d2d",
+   "address": "sha256:d1c91506f0ded7858faecd594e66d90541dca98c284bb6d92944de9c601147c1",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/training/README.md"
+  },
+  {
+   "path": "training/en/test.jsonl",
+   "size": 25588,
+   "hub_etag": "gitsha1:f372bc75a2b2c2ab94288ac001d48003825cd4a0",
+   "address": "sha256:5afb44ea98d7dad0a6e0bd0877cc94ba1066380a3c51ceddff0162f328922211",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/training/en/test.jsonl"
+  },
+  {
+   "path": "training/en/train.jsonl",
+   "size": 1559443,
+   "hub_etag": "gitsha1:fc549c8790946f8d46d73fb875af65442bbce83f",
+   "address": "sha256:6a248bcef21a020c65049a4d25c956ff536053920d524358aa6e74a4662834fa",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/training/en/train.jsonl"
+  },
+  {
+   "path": "training/en/validation.jsonl",
+   "size": 22807,
+   "hub_etag": "gitsha1:7ca3fdbeb47b6b966da7d75c16cd9a4cecba292b",
+   "address": "sha256:0acc18e2c125928ae0187be5e4f7857d1c00869c1f19a5cb734b23163513b344",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/training/en/validation.jsonl"
+  },
+  {
+   "path": "training/model.json",
+   "size": 8555,
+   "hub_etag": "gitsha1:713901f569753712cc7d68b434f4e6205571512a",
+   "address": "sha256:b682a1018f22c0072edb9be3726b3792427b4720f6163832488494ab0572f29c",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/training/model.json"
+  },
+  {
+   "path": "training/zh/test.jsonl",
+   "size": 31920,
+   "hub_etag": "gitsha1:05bd7252159a8c086278179ba1b7d6f54ff6efb3",
+   "address": "sha256:c2b66a8fde41f2e9c19b631c232520764349db92b73e8167f6d4b34457691213",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/training/zh/test.jsonl"
+  },
+  {
+   "path": "training/zh/train.jsonl",
+   "size": 1511485,
+   "hub_etag": "gitsha1:1339a14e76253f1c92e87c2447f0d46334636259",
+   "address": "sha256:a8b6cee55ee2e3ca4cd4ae86aeef7165a1deed6575ac1a1bef3db43aefa19a79",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/training/zh/train.jsonl"
+  },
+  {
+   "path": "training/zh/validation.jsonl",
+   "size": 29194,
+   "hub_etag": "gitsha1:1b415848dbaee73f332fa603c713bdb0b9886c16",
+   "address": "sha256:485a700679e81972d1ea6d27d18ff6f2b6a16e2322f32465efcb8e8972aa0d59",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/training/zh/validation.jsonl"
+  },
+  {
+   "path": "zh/mandarin/__init__.py",
+   "size": 3879,
+   "hub_etag": "gitsha1:7701e4f275f62854c7fbde3ef726b88f9456c909",
+   "address": "sha256:4ef41ba9d2c8160dab89d089b8fe077bab94768b7d1936e4c4163ad3defa8a31",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/mandarin/__init__.py"
+  },
+  {
+   "path": "zh/mandarin/names.tsv",
+   "size": 1218326,
+   "hub_etag": "gitsha1:8692e177e9610e3afa4d320e3666475b8d84f35c",
+   "address": "sha256:5f52cb7f7a61895a3361a4f5410f75faf3537bccf95d778738fe2da11a9f01a0",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/mandarin/names.tsv"
+  },
+  {
+   "path": "zh/mandarin/pinyin.tsv",
+   "size": 292,
+   "hub_etag": "gitsha1:27d7cf95ec4156069faf8b099b3c5eaf6f0b2ccb",
+   "address": "sha256:85c8f918110688d626df660a314bc289b81db174264c39a44886bdcdcd2f3a0b",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/mandarin/pinyin.tsv"
+  },
+  {
+   "path": "zh/mandarin/readings.tsv",
+   "size": 1545,
+   "hub_etag": "gitsha1:737dc47a774af037534a72cfead8e427f66d0890",
+   "address": "sha256:bf7576b382b50453a432db89c67aa36c8072894b6f350d67f6f691e3a35fbca6",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/mandarin/readings.tsv"
+  },
+  {
+   "path": "zh/mandarin/zh_words.py",
+   "size": 4090,
+   "hub_etag": "gitsha1:f8ba2605ba67f6c6b4303cb9a651de2238015e75",
+   "address": "sha256:c8273e6464ad42d7ef0f8db768592bbf4e283e1ab963cf3015abecf1d7085ef0",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/mandarin/zh_words.py"
+  },
+  {
+   "path": "zh/onnx/config.json",
+   "size": 2940,
+   "hub_etag": "gitsha1:d768207ee457a2381176bbda6385fb5cdbb7dabb",
+   "address": "sha256:1d853d8580522bef53a5617b7e82c50dc4cc014816de4e8ac8504fba6e274d41",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/onnx/config.json"
+  },
+  {
+   "path": "zh/onnx/fp32.onnx",
+   "size": 18892753,
+   "address": "sha256:a18e88d7793f1b7b22a5622f1b54829c617a49e03209822941e0fcd768a4bcc2",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/onnx/fp32.onnx"
+  },
+  {
+   "path": "zh/onnx/int4.onnx",
+   "size": 4301939,
+   "address": "sha256:2108970f841e2d30ce454702fafecade16bc786fb0414b562d7f3dc62b174cbe",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/onnx/int4.onnx"
+  },
+  {
+   "path": "zh/onnx/int8.onnx",
+   "size": 6464627,
+   "address": "sha256:4868a9ce2cf99ff218a9d7b68a918b01a5e50ea742d2cc445560e5689669f1ef",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/onnx/int8.onnx"
+  },
+  {
+   "path": "zh/runtime/tiny_voca/__init__.py",
+   "size": 580,
+   "hub_etag": "gitsha1:fafa757c64cc62167274777571d6a841e87a2b34",
+   "address": "sha256:ea8e14863e097ae50278be6dabbdf37e45f844bf8b386b4c1ac9d511bab02833",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/runtime/tiny_voca/__init__.py"
+  },
+  {
+   "path": "zh/runtime/tiny_voca/config.py",
+   "size": 4376,
+   "hub_etag": "gitsha1:3ea92e7e2b297368f5c2d6b2ec50bf6ff3ec5cba",
+   "address": "sha256:3af5e918b1c54ff679f0f2ebdef87fc56d69d00db331558847df9ba790cdee5c",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/runtime/tiny_voca/config.py"
+  },
+  {
+   "path": "zh/runtime/tiny_voca/infer.py",
+   "size": 11492,
+   "hub_etag": "gitsha1:8e6a12c84546f8aa6fb15907f8c236d01b638d31",
+   "address": "sha256:a834b69440f3ff31c6ed74140f977c79357122e6d360fa9df73e4585311def6e",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/runtime/tiny_voca/infer.py"
+  },
+  {
+   "path": "zh/runtime/tiny_voca/model.py",
+   "size": 22036,
+   "hub_etag": "gitsha1:383e66acac095c41e653fbf1650c89235e84a119",
+   "address": "sha256:27a3bd02c6c5045a2799f78f4052a4453d088eef86cb5a6d52022e5bfda0e7f4",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/runtime/tiny_voca/model.py"
+  },
+  {
+   "path": "zh/runtime/tiny_voca/text.py",
+   "size": 1139,
+   "hub_etag": "gitsha1:e511e1ed0a330c0cc0e7585eef220ade970d1b37",
+   "address": "sha256:0b9090e45201c6affb42285d7c327d1546c85057c52ce2a816b2db1bb9d2b45f",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/runtime/tiny_voca/text.py"
+  },
+  {
+   "path": "zh/runtime/tiny_voca/zh_text.py",
+   "size": 15688,
+   "hub_etag": "gitsha1:53d55f818badb140e88342f0039ff4c6c7dc4cbd",
+   "address": "sha256:a45ad5e6916c54065e41096fa9ea19c914d74f3f3762cdd1ca78f50fd1edaffa",
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/runtime/tiny_voca/zh_text.py"
+  },
+  {
+   "path": "zh/zh.pt",
+   "size": 18322047,
+   "address": "sha256:c8278ffaf600c9d936689c25359db5e65bef18fec2e72786a038eef198705cc4",
+   "weights": true,
+   "url": "https://huggingface.co/uezo/maid-k2-3481-tiny-voca/resolve/87afe045b02750fa9777017bde74c116b662bf03/zh/zh.pt"
+  }
+ ]
+}

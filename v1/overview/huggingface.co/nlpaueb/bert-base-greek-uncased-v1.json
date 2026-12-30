@@ -1,0 +1,154 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nlpaueb/bert-base-greek-uncased-v1",
+  "revision": "ec2b8f88dd215b5246f2f850413d5bff90d7540d",
+  "manifest": "blake3:073b23e44b180ba57bbf18c7e5ee704b8a0fe49032405232cf48f2e00212de1f",
+  "addressed": true,
+  "generated": "2026-12-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nlpaueb/bert-base-greek-uncased-v1",
+    "readme": "file:README.md@sha256:0b9e57119a27892e856a37cc37dc2eb37ebb3abdc6c2f07baa7d619f4dee2eca",
+    "config": "file:config.json@sha256:353b6d53156c20db9aba0ad734185655ac15b711792e25d2b03cee5989999d38"
+  },
+  "summary": {
+    "value": "\\ You can still have access to the original TensorFlow checkpoints from this Google Drive folder.",
+    "source": "file:README.md@sha256:0b9e57119a27892e856a37cc37dc2eb37ebb3abdc6c2f07baa7d619f4dee2eca"
+  },
+  "glance": {
+    "task": {
+      "value": "Fill mask",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "BERT",
+      "source": "file:config.json@sha256:353b6d53156c20db9aba0ad734185655ac15b711792e25d2b03cee5989999d38#model_type"
+    },
+    "architecture_id": {
+      "value": "bert",
+      "source": "file:config.json@sha256:353b6d53156c20db9aba0ad734185655ac15b711792e25d2b03cee5989999d38#model_type"
+    },
+    "context": {
+      "value": 512,
+      "source": "file:config.json@sha256:353b6d53156c20db9aba0ad734185655ac15b711792e25d2b03cee5989999d38#max_position_embeddings"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "el"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2022-03-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2022-03-02",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 39,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2838445,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 12,
+      "source": "file:config.json@sha256:353b6d53156c20db9aba0ad734185655ac15b711792e25d2b03cee5989999d38#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:353b6d53156c20db9aba0ad734185655ac15b711792e25d2b03cee5989999d38#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:353b6d53156c20db9aba0ad734185655ac15b711792e25d2b03cee5989999d38#num_attention_heads"
+    },
+    "vocab": {
+      "value": 35000,
+      "source": "file:config.json@sha256:353b6d53156c20db9aba0ad734185655ac15b711792e25d2b03cee5989999d38#vocab_size"
+    },
+    "context": {
+      "value": 512,
+      "source": "file:config.json@sha256:353b6d53156c20db9aba0ad734185655ac15b711792e25d2b03cee5989999d38#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 20
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 20
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForPreTraining",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "fill-mask"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2008.12014",
+        "title": "GREEK-BERT: The Greeks visiting Sesame Street",
+        "first_author": "John Koutsikakis",
+        "authors": 4,
+        "year": "2020"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 7,
+      "top": [
+        "eetn/Hellenic_AI_Society",
+        "Kleo/Sarcasm",
+        "lt12200028/sarcasm_detection_gr"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
