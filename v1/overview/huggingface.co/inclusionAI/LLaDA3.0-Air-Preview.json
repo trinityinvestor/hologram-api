@@ -1,0 +1,155 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "inclusionAI/LLaDA3.0-Air-Preview",
+  "revision": "153b6250295304060e8cd0087d092165ed7e0101",
+  "manifest": "blake3:64cb6513199770408518d5608930f21fd93958ce4d2c84c877720db17d41a3a0",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Air-Preview",
+    "readme": "file:README.md@sha256:ddf19c77f9792aa87213d28ed391a2ba2f859312b29eb69879601ff2060baf6f",
+    "config": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5"
+  },
+  "summary": {
+    "value": "LLaDA3.0-Air-Preview is a vision-language model with over 100 billion parameters. Its self-speculative decoding (Self-Spec) uses block diffusion (BD) to draft tokens in parallel and a single autoregressive (AR) pass to verify them.",
+    "source": "file:README.md@sha256:ddf19c77f9792aa87213d28ed391a2ba2f859312b29eb69879601ff2060baf6f"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 124868107953,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Llada3 MoE VL",
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#model_type"
+    },
+    "architecture_id": {
+      "value": "llada3_moe_vl",
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "inclusionAI/Ling-3.2-air"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 40,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 42,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 157184,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#max_position_embeddings"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 6000000,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_moe_vit",
+      "source": "file:config.json@sha256:ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5#vision_config"
+    }
+  }
+}

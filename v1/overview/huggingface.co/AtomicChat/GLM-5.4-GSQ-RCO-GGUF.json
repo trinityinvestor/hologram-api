@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/GLM-5.4-GSQ-RCO-GGUF",
-  "revision": "96ebf5c33ea6e22919b36773fefa67a6899b7df6",
-  "manifest": "blake3:7792be93101bf97d41431a21f23cdb830d02f6b964ad4a21a3382cb0868aac47",
+  "revision": "133bf83a6de53cf410ba13eab4dd86322381d176",
+  "manifest": "blake3:9978c2e72c9d59bb5629c9237af6ceeacab6392c6b60fe4a0f073e99b8d17077",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/GLM-5.4-GSQ-RCO-GGUF",
     "readme": "file:README.md@sha256:477ae1c0100b22ead04680af204418999affae2c24f10e80bbbf2a187444ecf7"
@@ -75,15 +75,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 30,
+      "value": 33,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 14551,
       "source": "api:downloadsAllTime"
     }
   },
@@ -100,5 +100,14 @@
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VVaez/Mo-Vaez-AtomicChat-GGUF"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

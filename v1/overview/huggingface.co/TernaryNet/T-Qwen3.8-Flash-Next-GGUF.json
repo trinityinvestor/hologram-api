@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "TernaryNet/T-Qwen3.8-Flash-Next-GGUF",
+  "revision": "77097fe98ec758939dd688e42dad2e0eb3c84957",
+  "manifest": "blake3:712949ac6832a150e3dced448a8510abee5e101e46e423e7b345b65a9086c149",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/TernaryNet/T-Qwen3.8-Flash-Next-GGUF",
+    "readme": "file:README.md@sha256:0b26f02c52159173e3ed79b9dc0d239a38eb60326eeb452e792e44f05405c5f1"
+  },
+  "summary": {
+    "value": "Qwen3.8-Flash-Next by the Qwen team, compressed for llama.cpp to 2.41 bits per weight: 37.81 GB of core weights, 96 % of them three- or five-level, plus the model's 28.8 GB n-gram table, which can stay in system RAM. It runs on a single 48 GB GPU at the model's full 262,144-token context.",
+    "source": "file:README.md@sha256:0b26f02c52159173e3ed79b9dc0d239a38eb60326eeb452e792e44f05405c5f1"
+  },
+  "glance": {
+    "parameters": {
+      "value": 125743752064,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen3.8-Flash-Next"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-13",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 14799,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

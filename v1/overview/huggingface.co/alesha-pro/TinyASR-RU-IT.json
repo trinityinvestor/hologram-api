@@ -1,0 +1,80 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "alesha-pro/TinyASR-RU-IT",
+  "revision": "c3d8df9b27118436ae9df41742723c4b245c2f48",
+  "manifest": "blake3:7306721ececb63398aeb5d04d53af05de74744ccc785e2cdd1d103802b7a5b97",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/alesha-pro/TinyASR-RU-IT",
+    "readme": "file:README.md@sha256:959d2037a3453ae8f80ac401f83b1c7539a2975607c62799424c5b540d5243e7"
+  },
+  "summary": {
+    "value": "TinyASR-RU-IT is a 31.8 MiB drop-in INT4 replacement for the en-ru-uk.tzf.gz model of TelegramMessenger/TinyASR, fine-tuned with native quantization-aware training (QAT) for conversational Russian and Russian-English tech/IT code-switching, while improving English and Ukrainian as well.",
+    "source": "file:README.md@sha256:959d2037a3453ae8f80ac401f83b1c7539a2975607c62799424c5b540d5243e7"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "tinyasr",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ru",
+        "en",
+        "uk"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "TelegramMessenger/TinyASR"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,26 +1,27 @@
 {
   "format": "hologram.overview/v1",
   "name": "zai-org/GLM-5.4-FP8",
-  "revision": "8821d1de13c36c09d7eb89c3b5c95dc6d24599cd",
-  "manifest": "blake3:9b0924f0d27a8be55a6e65c9095adf8e5a47107195f249d6d0dc2adb60e07662",
+  "revision": "71be587564e3239426c8e2aa674a4aae3b70006b",
+  "manifest": "blake3:7fcdc79d5e0486be3803d60445f3f7d81fee9326461111b6dcbeaca497d9fdd0",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/zai-org/GLM-5.4-FP8",
-    "readme": "file:README.md@sha256:b498150013eca08b8e03701fb526bc5a5331e9066440137544b6cdcabc86e64f",
+    "readme": "file:README.md@sha256:3226652bfec0e5a077d6d0e2bbbb86780a53f3b36877bd63861e8de6b7a0961c",
     "config": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf"
   },
   "summary": {
     "value": "GLM-5.4 is our first flagship model built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models.",
-    "source": "file:README.md@sha256:b498150013eca08b8e03701fb526bc5a5331e9066440137544b6cdcabc86e64f"
+    "source": "file:README.md@sha256:3226652bfec0e5a077d6d0e2bbbb86780a53f3b36877bd63861e8de6b7a0961c"
   },
   "glance": {
     "task": {
-      "value": "Text generation",
+      "value": "Vision language",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
+        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -86,15 +87,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 18,
+      "value": 30,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 449,
+      "value": 11625,
       "source": "api:downloadsAllTime"
     }
   },
@@ -144,6 +145,20 @@
       "source": "file:config.json@sha256:af41d4d512a951c941b9dd6230c7844dffa6cce7f710723446037774723243cf#vision_config"
     }
   },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
   "run": {
     "auto_model": {
       "value": "AutoModelForSeq2SeqLM",
@@ -161,5 +176,14 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hirundo-io/activationguard"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
-  "revision": "9ec7eff2ded6ad0ed4b62ed43c0de63f1065e07b",
-  "manifest": "blake3:2ba7b17953e364b33bffe45e76b4ca7de9762f80e03b329cd50cd32093feb841",
+  "revision": "cb1a4903d8c0146e722c40bfbaf04032c15842ba",
+  "manifest": "blake3:c0606cc7e09b91e7d2c3d5a4db08fbded49ae74a249634c55c7907a3dfd190ea",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/oracomputing/Qwen4-35B-A3B-Ora-GGUF",
-    "readme": "file:README.md@sha256:092d23c5192baf4257d8cc2c3945513e32d25dcb093f898f5eb48b5e7691ec9d"
+    "readme": "file:README.md@sha256:98b55ffbc7ead20ae10bf21a60d08baaea17a4875366abcc71836e5299598c4e"
   },
   "summary": {
-    "value": "Size is the first GGUF file of each model: the model weights (35.9B parameters). For the original model it is the same weights in BF16.",
-    "source": "file:README.md@sha256:092d23c5192baf4257d8cc2c3945513e32d25dcb093f898f5eb48b5e7691ec9d"
+    "value": "First file size is the quantized model weights (35.9B parameters). Both checkpoints share the same second file, Unsloth's 11.52 GB IQ4NL n-gram table (looked up once per token).",
+    "source": "file:README.md@sha256:98b55ffbc7ead20ae10bf21a60d08baaea17a4875366abcc71836e5299598c4e"
   },
   "glance": {
     "task": {
@@ -78,15 +78,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-09",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 306,
+      "value": 323,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 208488,
+      "value": 237661,
       "source": "api:downloadsAllTime"
     }
   },

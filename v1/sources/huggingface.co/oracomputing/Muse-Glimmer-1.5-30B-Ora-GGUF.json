@@ -1,8 +1,8 @@
 {
   "name": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
-  "manifest": "blake3:c164b0a5e6b6b654011f6f5e84d29d3c12285382916cd29947d51ad72dc34acc",
-  "revision": "a3a81973fb4231246bbf498d35529167044295cf",
-  "checked": "2026-12-29",
+  "manifest": "blake3:ebdb503741af5f4625bbed320658bb6b8e0d66bb7bf5bdb155841e0448785548",
+  "revision": "ef68f5eebebdc59b9495118b108a08707a2865d2",
+  "checked": "2026-12-31",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,15 @@
       "page": "https://modelscope.cn/models/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "resolve": "https://modelscope.cn/models/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF/resolve/master/",
       "files": 10,
-      "identical": 9,
+      "identical": 5,
       "weights": 5,
-      "weights_identical": 5,
+      "weights_identical": 3,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "Muse-Glimmer-1.5-30B-Ora-3.1bpw.gguf",
+        "NOTICE",
+        "README.md",
+        "assets/benchmark_scores_and_delta.png"
       ]
     }
   ]

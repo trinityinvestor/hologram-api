@@ -4,7 +4,7 @@
   "revision": "910b6e20c9764098ef08b708df2e2be98a3c8394",
   "manifest": "blake3:6182321038755f646b7bb1da4d50ef41fcdcdbe440c3a307d28c6870768dc9ef",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
     "readme": "file:README.md@sha256:9eba83ae956784885453319c1babe538cc7d1b8afaa5632f1bdb2876bd06e171"
@@ -82,28 +82,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 272,
+      "value": 771,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 38854,
+      "value": 1775737,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
-        "Quantized": 3,
-        "Fine tuned": 4
+        "Adapter": 3,
+        "Quantized": 10,
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
-        "quantized": 3,
-        "finetune": 4
+        "adapter": 3,
+        "quantized": 10,
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
@@ -129,9 +129,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 3,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Rights4AI/AI-Model-Market",
+        "dev72372672/muse-glimmer-which-quant-fits"
       ]
     },
     "source": "api:spaces"

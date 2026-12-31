@@ -1,0 +1,66 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Mamad8/MAGI-2-experts-1-2-4-bit",
+  "revision": "0a5f83eb31ea4a8ac06aff92d7aec9d7d384ea66",
+  "manifest": "blake3:a806c645588923c2e1fe1e5c9f9827bbe22fb61cf839abf3eaa0450523651c07",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Mamad8/MAGI-2-experts-1-2-4-bit",
+    "readme": "file:README.md@sha256:06c27e66686cab011b79281cf03557b162e0b92290ed3883fb3c186871173ccd"
+  },
+  "summary": {
+    "value": "Unofficial modification based on the MAGI model by Sand.ai: MAGI-2, quantized from the 16-bit originals for one card with 24 GB in a PC with 32 GB of RAM.",
+    "source": "file:README.md@sha256:06c27e66686cab011b79281cf03557b162e0b92290ed3883fb3c186871173ccd"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "sand-ai/MAGI-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

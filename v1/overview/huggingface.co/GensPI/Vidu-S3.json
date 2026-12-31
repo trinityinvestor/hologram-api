@@ -4,7 +4,7 @@
   "revision": "fd025a9e40248dda5895e269b1ae20167b8a5887",
   "manifest": "blake3:bec105aabbc4e61ff0fe88ae6ab1ad2b9c6142ceb767d42ae9e7dc900940f540",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/GensPI/Vidu-S3",
     "readme": "file:README.md@sha256:8c4581cc853d959781ed9135f461a86659d646d8e233da541aaf4bf307236b88"
@@ -50,26 +50,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 837,
+      "value": 842,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 10624,
+      "value": 12534,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 2,
-        "Fine tuned": 4
+        "Quantized": 3,
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2,
-        "finetune": 4
+        "quantized": 3,
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
@@ -102,11 +102,11 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 7,
       "top": [
         "hugging-apps/vidu-s3-avatar",
         "Zhu-FaceOnLive/Vidu-S3-Avatar",
-        "townbox/vidu-s3-mini"
+        "abdulrafaykhalid001/Talking-Avatar-Gen"
       ]
     },
     "source": "api:spaces"

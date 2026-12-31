@@ -1,19 +1,36 @@
 {
   "format": "hologram.overview/v1",
   "name": "nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF",
-  "revision": "1070c38b9c933ea80e0f166cbf85aa2fa1b89516",
-  "manifest": "blake3:b79a23082efade2add8fb91bdabcb24ee8fea9c0d976c9059869a70886f9f78d",
+  "revision": "bfcff3a598f1d765942a05621d3f341aac90d245",
+  "manifest": "blake3:3409eacee0d3c63381d495f726e2f73f787051d1d7d4318e718c3e5c5963d21e",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF",
-    "readme": "file:README.md@sha256:03207a80d9716e3c8e659a0c81533952f13ea2ec59ac26857f3dda9ce4ffef0f"
+    "readme": "file:README.md@sha256:7f73083adb225234a94853732098db6c0d4e99febe6b9141089dc17d2bfe246b"
   },
   "summary": {
-    "value": "Cite NAGI v3 · Research paper · VCQ Standalone Paper · BibTeX",
-    "source": "file:README.md@sha256:03207a80d9716e3c8e659a0c81533952f13ea2ec59ac26857f3dda9ce4ffef0f"
+    "value": "INIT Labs · Cite NAGI v3 · Research paper · VCQ Standalone Paper · BibTeX",
+    "source": "file:README.md@sha256:7f73083adb225234a94853732098db6c0d4e99febe6b9141089dc17d2bfe246b"
   },
   "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "parameters": {
       "value": 27854794240,
       "source": "api:gguf.total"
@@ -34,10 +51,16 @@
       "value": "GGUF",
       "source": "api:safetensors|gguf"
     },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
     "license": {
       "value": {
-        "id": "other",
-        "name": "other"
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
       },
       "source": "api:cardData.license"
     },
@@ -55,15 +78,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 22,
+      "value": 33,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 17517,
+      "value": 24945,
       "source": "api:downloadsAllTime"
     }
   }

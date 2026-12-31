@@ -1,0 +1,624 @@
+{
+ "name": "Rowan3D/H3Depth",
+ "substrate": "huggingface.co",
+ "revision": "67b44bff7805798773fde5c8f48c9bd044ab29b4",
+ "manifest": "blake3:ac0d54d20e77b3449e3aae5cdad0046a12add712aa2c401a222f25a346fe0f8c",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 2257,
+   "hub_etag": "gitsha1:25af839c2a0acf7a6c812c50bdc002671f38c25a",
+   "address": "sha256:4af2a98a640295d55502e1c937bf72023cfa3a896c3dfe0c0801da6f944482c9",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/.gitattributes"
+  },
+  {
+   "path": "ATTRIBUTION_objaverse_d10.md",
+   "size": 99881,
+   "hub_etag": "gitsha1:8bf83dbd1bcf7af8de341d4def9e2ec1441cc165",
+   "address": "sha256:1ee9d997cfa8507f125681682e37382c1214b1bf6c66c40da82f562ed806b824",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/ATTRIBUTION_objaverse_d10.md"
+  },
+  {
+   "path": "H3Depth.app.json",
+   "size": 3645,
+   "hub_etag": "gitsha1:5a272599dd0ae11b860c500a099ba959d6202689",
+   "address": "sha256:ed6e9ac1ccc0aedbb7b37f331f142d3721257c9a5ee84ab42af64ad8a786b024",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/H3Depth.app.json"
+  },
+  {
+   "path": "H3Depth_D10_ComfyUI.zip",
+   "size": 1432417119,
+   "address": "sha256:33a94acb629a5bb1e350eea85cea1a673c0ead2473293b248f3308cb619e3658",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/H3Depth_D10_ComfyUI.zip"
+  },
+  {
+   "path": "H3Depth_nodes_only.json",
+   "size": 10308,
+   "hub_etag": "gitsha1:32620ce3cd0ead96f0a965d026f9a0b70514eca4",
+   "address": "sha256:3ece7fe891fbd7bfe22e15871cc88051f66f05512031c8faefc6c7bce674de09",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/H3Depth_nodes_only.json"
+  },
+  {
+   "path": "H3Depth_nodes_only.zip",
+   "size": 652652,
+   "address": "sha256:5e5952208ed41f1fa50043eb9b06a36c7711eea46152a04191786de2f4f9e721",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/H3Depth_nodes_only.zip"
+  },
+  {
+   "path": "LICENSE",
+   "size": 17604,
+   "hub_etag": "gitsha1:c389b45855337ccec8ddeb389f4fe902abcd0b19",
+   "address": "sha256:59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 757,
+   "hub_etag": "gitsha1:229195b26c158c11c9c780645770546211013b2d",
+   "address": "sha256:634871000824c8ab89a31e3cb4f40a5f18b78108f900c622855a8b9ddfd5cacb",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 16876,
+   "hub_etag": "gitsha1:c5f4c457dbc26f2476de01676efce48d46764a28",
+   "address": "sha256:137793d9e9d5dc72c44ab1bb6ccc0c0a7cef5d3440a36df95c801db208c80073",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/README.md"
+  },
+  {
+   "path": "TRAINING_DATA.md",
+   "size": 3505,
+   "hub_etag": "gitsha1:0d67594fdea0ffd3d0a069b0abcc6078b5bc9d7a",
+   "address": "sha256:c1aa68089249840d633f47ed4ae3a4f88946e7d08e6c4206c92423c7b6cfb3f1",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/TRAINING_DATA.md"
+  },
+  {
+   "path": "assets/action.mp4",
+   "size": 3437324,
+   "address": "sha256:a67db395c3b83345897e8b6984c89b65a035bfe4cc1b3197ea9d0074ce17b53f",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/action.mp4"
+  },
+  {
+   "path": "assets/anime.mp4",
+   "size": 6510664,
+   "address": "sha256:18288872e01e9e993909ad5d637f48c54c89879f6761900230537b83a1131bcf",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/anime.mp4"
+  },
+  {
+   "path": "assets/app_3d.jpg",
+   "size": 347866,
+   "address": "sha256:b19d16d92a7a83fd77b6b3bb4e0ae3a67c6532f15b745077932ba6d45d4531b2",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/app_3d.jpg"
+  },
+  {
+   "path": "assets/app_depth.jpg",
+   "size": 346472,
+   "address": "sha256:480fd46317a5e7dcea41bce9adfe54cb42175e73ccedc06e38cff9b699e8335d",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/app_depth.jpg"
+  },
+  {
+   "path": "assets/app_saved.jpg",
+   "size": 230678,
+   "address": "sha256:a9a0be7bf7a6522d54bde7e739abd42a0a9032739750482b4b843d6715623540",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/app_saved.jpg"
+  },
+  {
+   "path": "assets/hands.mp4",
+   "size": 3164354,
+   "address": "sha256:1cf445947f8f8000b31a6d3b16a287be3c8955ae1ed7b8c6405d9db61b057c74",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/hands.mp4"
+  },
+  {
+   "path": "assets/leaves.mp4",
+   "size": 3132920,
+   "address": "sha256:ae08a23606da8b88b36a8790117db8071d4d25647abffe61ab3dabf79218d5ec",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/leaves.mp4"
+  },
+  {
+   "path": "assets/particles.mp4",
+   "size": 2330915,
+   "address": "sha256:3759c74b378b9db71fb524143ce8a5f22c1b5d626780007c7590ee1438f6a4b2",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/particles.mp4"
+  },
+  {
+   "path": "assets/person_hair.mp4",
+   "size": 2923516,
+   "address": "sha256:fab597df906929230df5e78f24d91b26e1bed8b0e1f250264d6e61bc4d24b992",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/person_hair.mp4"
+  },
+  {
+   "path": "assets/smoke_sparks.mp4",
+   "size": 4795813,
+   "address": "sha256:6a83fc4f19d8e2ee830ecae24d237789f38a4a2ec3281f3d9cd4ea80dfb21ad6",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/smoke_sparks.mp4"
+  },
+  {
+   "path": "assets/sparks_3d_crosseyed.mp4",
+   "size": 2507415,
+   "address": "sha256:60fa47de4257729c175085c400309e8c29126a26bc7c4d7223a1508eb5b90dfb",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/sparks_3d_crosseyed.mp4"
+  },
+  {
+   "path": "assets/thumbnail.jpg",
+   "size": 54679,
+   "hub_etag": "gitsha1:c50395d555ede27e953bcc13e53cf33dbae1f67e",
+   "address": "sha256:8f3ab68d258418490ca8d4b52ca3b8a243b117214fa3e393ae0376587d16770e",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/thumbnail.jpg"
+  },
+  {
+   "path": "assets/water.mp4",
+   "size": 8088604,
+   "address": "sha256:ad030671d58f6405c8b1ad39790b62d74867d6d01c7c7eb2dd5c27e15bf2a08e",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/assets/water.mp4"
+  },
+  {
+   "path": "auto3d/LICENSE_OpenCLIP.txt",
+   "size": 1229,
+   "hub_etag": "gitsha1:5bfbf6c09daad743dbf9a98d303c0402e4099a27",
+   "address": "sha256:4a5b4f13ea4792a8211a69f32d2b460b6d520e57cd23c6301e707c76a6e97a55",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/auto3d/LICENSE_OpenCLIP.txt"
+  },
+  {
+   "path": "auto3d/clip_vitb32_laion400m_visual_fp16.pth",
+   "size": 175751379,
+   "address": "sha256:8bb97880d5bf5c24dc8dc1c0db787e73c4544be45784cf06972ba81face27eeb",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/auto3d/clip_vitb32_laion400m_visual_fp16.pth"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/LICENSE",
+   "size": 35823,
+   "hub_etag": "gitsha1:3877ae0a7ff6f94ac222fd704e112723db776114",
+   "address": "sha256:230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/LICENSE"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/__init__.py",
+   "size": 3787,
+   "hub_etag": "gitsha1:913f30abcb0e22b461504e0f024a49582566bf2d",
+   "address": "sha256:536de207a2bdf158ed3bf86c6d58445c579045e3c4f4fdbe3b213f94817d7a3b",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/__init__.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/app_node.py",
+   "size": 32948,
+   "hub_etag": "gitsha1:74ad107dbf639717fc3a11c4c33cab2be92a5e7a",
+   "address": "sha256:142486dde72d4560536c3e95e0374c3b794f1100648b31ed11b8b4c1aa562fd5",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/app_node.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/app_routes.py",
+   "size": 23435,
+   "hub_etag": "gitsha1:c32dcd3add42f101b2100075cb87f0dbfd256721",
+   "address": "sha256:b4075e2e5ff860b413de20269c15874d094fc24c787734a166f0205feae4a783",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/app_routes.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/auto3d.py",
+   "size": 17331,
+   "hub_etag": "gitsha1:966e51b395dc3b602a89d888a072a6b09347ccf0",
+   "address": "sha256:c246e290259aa4d907c9a69296e0884c739f28347e229643b5d944a36a64433e",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/auto3d.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/auto3d_data/LICENSE.U-2-Net",
+   "size": 11564,
+   "hub_etag": "gitsha1:3917207e119acd7d1f12c8b47bee7eae145a037c",
+   "address": "sha256:38ecba5c5dc218ca07f5d9a81bc325afa1ac9d93134ec78a83e16dad69e6a064",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/auto3d_data/LICENSE.U-2-Net"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/auto3d_data/autodiv_prompts.pt",
+   "size": 15397,
+   "address": "sha256:6ec68aaf5bd2970c0103633d31dc8fe49322e844204b0cfd25a77facf2525667",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/auto3d_data/autodiv_prompts.pt"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/auto3d_data/u2netp.py",
+   "size": 13007,
+   "hub_etag": "gitsha1:dcd9d6f2497dd0ab603887665b68a75e3fae030d",
+   "address": "sha256:5dc56c8252571f728ee1d28a9f440f06d0040ca21d8f7b5b4ba840e032bddf86",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/auto3d_data/u2netp.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/cond_cache/h3_cond_02e8e740796e7871.pt",
+   "size": 370949,
+   "address": "sha256:cd8d85ce8b59927d3f539d528014114e52398d97c1e3e34e0482b702cfac7ae1",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/cond_cache/h3_cond_02e8e740796e7871.pt"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/depth_head.py",
+   "size": 7824,
+   "hub_etag": "gitsha1:de4d4bd298e069c9c9d17c9bb01f63cb0e0cd88b",
+   "address": "sha256:490939ed3daa2290d175257cd88ae3deccb1450ae85b0bb9ac5feb20e626450c",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/depth_head.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/downloads.py",
+   "size": 11004,
+   "hub_etag": "gitsha1:c327cc30cc25dbc1e7b168fe2f245fd02b77b226",
+   "address": "sha256:c88004ba23ab7f00f4fdcbacabfcb65db9437ff3f12fe05286beedc3739d012e",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/downloads.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/example_workflows/H3Depth.app.json",
+   "size": 3645,
+   "hub_etag": "gitsha1:5a272599dd0ae11b860c500a099ba959d6202689",
+   "address": "sha256:ed6e9ac1ccc0aedbb7b37f331f142d3721257c9a5ee84ab42af64ad8a786b024",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/example_workflows/H3Depth.app.json"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/example_workflows/H3Depth_nodes_only.json",
+   "size": 10308,
+   "hub_etag": "gitsha1:32620ce3cd0ead96f0a965d026f9a0b70514eca4",
+   "address": "sha256:3ece7fe891fbd7bfe22e15871cc88051f66f05512031c8faefc6c7bce674de09",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/example_workflows/H3Depth_nodes_only.json"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/export3d.py",
+   "size": 21823,
+   "hub_etag": "gitsha1:1d65614487dbbaa1ea37d2fa6284e1ae83046fe8",
+   "address": "sha256:aae47ef431cc698247e81ce59a13ec15dd28f88de71ffc2bfd31e48ba71f2188",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/export3d.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/fast_decoder.py",
+   "size": 2716,
+   "hub_etag": "gitsha1:fac2dfe58fdaf703809a1fa47439d38ba3dd617f",
+   "address": "sha256:a1f4be9f922a26920ad21552fc950803b39532cd1964b283bb9b66f7048cc989",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/fast_decoder.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/fast_head.py",
+   "size": 3282,
+   "hub_etag": "gitsha1:4ad239b4b8c6cf6ae31ac41157c55cd77acb8fb5",
+   "address": "sha256:033d406b1a93d785a04f97bf620fefca9955902d0df5ebdd375992d68a861653",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/fast_head.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/head_2x.py",
+   "size": 6671,
+   "hub_etag": "gitsha1:00eaf350e199c732df7664c50af014acce5b8326",
+   "address": "sha256:db6fec3c81552e18c8c048b6308db83679be1ad217462f34af9a95cdebb02db1",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/head_2x.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/head_c.py",
+   "size": 8293,
+   "hub_etag": "gitsha1:a26ad1a590da0d759b2b95bc75a3f52bcc5bb55d",
+   "address": "sha256:91e142d79771d2854a17ffe5693b3c8b343f7daae6424ad90fa33e0ae30a95d2",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/head_c.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/images.py",
+   "size": 11337,
+   "hub_etag": "gitsha1:6b57162738dd48d642b59e6445253c375bdbb730",
+   "address": "sha256:e8c580238ced5e7983934ed8fe710ecae46eb4fb0e7555ee1fb74811c2872435",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/images.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/long_video.py",
+   "size": 40893,
+   "hub_etag": "gitsha1:bca35bb76d302e1ddeda009a8d6bd199352e6516",
+   "address": "sha256:e02631e44e5d1138f9b13fcecea56c508ab836b1d062f6d602d70377e584ec5d",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/long_video.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/nodes_video.py",
+   "size": 42766,
+   "hub_etag": "gitsha1:d477e5b095a76ea372c6c7b12ad5fe2504cb2e79",
+   "address": "sha256:046d371638aff5b5bef5b4bcf23ed596df6405eb3a649c5c1d56593ab5921263",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/nodes_video.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/owl3d.ps1",
+   "size": 8755,
+   "hub_etag": "gitsha1:4c39f285c8fd9d803215b2678a4af1722333ebb6",
+   "address": "sha256:87b653b7f05f92f0a735cdf8890d752754355208b0871d83328c832fcc73d086",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/owl3d.ps1"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/requirements.txt",
+   "size": 79,
+   "hub_etag": "gitsha1:9c4847dafd0d958d258df2e7df241df2f91441c0",
+   "address": "sha256:15a5ed436610983fe658b74e7c3eb97d58595671e7cd5205adaa23829fb5fdda",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/requirements.txt"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/rowan3d/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/rowan3d/__init__.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/rowan3d/dibr.py",
+   "size": 6214,
+   "hub_etag": "gitsha1:49ac7171d6cc48c88bfed09d9da17e2eb645e85f",
+   "address": "sha256:7dbb7755f14b5e3b4b60c5a17fb2cd7db55804dcc28ccb60e1d25559e3d64900",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/rowan3d/dibr.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/rowan3d/edges.py",
+   "size": 3597,
+   "hub_etag": "gitsha1:7cb28a76e38c4cc0982857f8cc6ff4e4ec16d614",
+   "address": "sha256:962dc23c6cfe5ab5881799206dd8dd10dd8655d601620a0711b55f11c3e087e2",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/rowan3d/edges.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/rowan_inpaint.py",
+   "size": 12742,
+   "hub_etag": "gitsha1:3c00fb91ae2c989a471d1ca6660f81ea33270872",
+   "address": "sha256:f8f8d3985a32339cf49efbbd2369c772cea8bbe43cf1339eaec6e6edd67758ba",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/rowan_inpaint.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/safety.py",
+   "size": 5659,
+   "hub_etag": "gitsha1:b5e4bf8092b9c49c91ee4a3bbf1c79535654686c",
+   "address": "sha256:a4aaf7e3386d1f1cbcbc472976a5da687b2f68adad5415cc80d3e5b0d2802cd2",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/safety.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/shift3d.py",
+   "size": 11569,
+   "hub_etag": "gitsha1:d888d794462238cc667c981f842d2cb37a14ce1c",
+   "address": "sha256:248a4ecf121378951918ad2fbd2fd1a5b1e3913fb5643421b14a006ecea88f43",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/shift3d.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/stats.py",
+   "size": 5140,
+   "hub_etag": "gitsha1:1dd2d73bb5e507fd356a521b1eea3bdd1be71fe8",
+   "address": "sha256:44d44f9f2e925849500d42b1e135520cb234eb91743b022869d632134b06943b",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/stats.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/LICENSE.nunif",
+   "size": 1126,
+   "hub_etag": "gitsha1:ee926330521923ac115010ff74070a8a61339fce",
+   "address": "sha256:21bf88eccb2579f71cf386b24e234b56d7cd80cf49c128289dd822998a10bd6e",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/LICENSE.nunif"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/README.txt",
+   "size": 270,
+   "hub_etag": "gitsha1:a9b3f94e85fb3486197143b440d5e55b952af6ac",
+   "address": "sha256:f932c417976014989afdcfd1e3f3fb90216af805e2fb2112afb87873e421154d",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/README.txt"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/__init__.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/iw3/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/iw3/__init__.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/iw3/dilation.py",
+   "size": 5555,
+   "hub_etag": "gitsha1:536d785c76766f3f9dee2661565779ee0df391a9",
+   "address": "sha256:a96d577fb6b50a3700058eeec1874e350893258df42d4982a0838245c6b09e18",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/iw3/dilation.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nt_iw3/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nt_iw3/__init__.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nt_iw3/models/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nt_iw3/models/__init__.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nt_iw3/models/inpaint_v2.py",
+   "size": 13839,
+   "hub_etag": "gitsha1:98b10eeaaaec531cd85a8e1cf84165949ebab5e9",
+   "address": "sha256:3bb24a45511309f4c0ca7325b820db804b28cfa051259f9b108e4011750e7d65",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nt_iw3/models/inpaint_v2.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nt_iw3/models/video_inpaint_v2.py",
+   "size": 18476,
+   "hub_etag": "gitsha1:b6ea5cadf285e8080454aad05c01bf0c19205713",
+   "address": "sha256:7ca71aedb4295d720ed3c4788c1e4efb9442cb561e0bd414682115b009addf13",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nt_iw3/models/video_inpaint_v2.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/__init__.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/models/__init__.py",
+   "size": 400,
+   "hub_etag": "gitsha1:b6f325fed727ac885a7de3a1d43712e713fdcffa",
+   "address": "sha256:7859e765e901dadc50872021110450c54eab2325b1dd202d4be30c778009edf8",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/models/__init__.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/models/model.py",
+   "size": 4341,
+   "hub_etag": "gitsha1:870d3e4ce461d0aaf7d82bbac60b59c7aa2801c2",
+   "address": "sha256:1fdb78837b8aeb5e12ed8726d5da6f3809dcde7d5c8a14435e8c435d1bb6e104",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/models/model.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/__init__.py",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/__init__.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/attention.py",
+   "size": 38425,
+   "hub_etag": "gitsha1:b1040cf68fb5ae5321de36c977448afe8975f2ba",
+   "address": "sha256:58de251dad29a5175bdd8c37bc87c328076c3e49cf6e6390b01f9e2d00c37c7c",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/attention.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/attention_bias.py",
+   "size": 10238,
+   "hub_etag": "gitsha1:ca10408dd32e53ccc8dd4482511d2315dc5b1511",
+   "address": "sha256:f9778841c92cb65f9f5dece7740d55fe97d475abc33ae7cb5feaadf4a27c8b5c",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/attention_bias.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/compile_wrapper.py",
+   "size": 666,
+   "hub_etag": "gitsha1:81d2ff3e457713c420b554369ee53d7d981d4f41",
+   "address": "sha256:8ed0d2540994b9f8f3967eca86fdbd9ddcc3c59843ce8c985eb6a2c906a3ae99",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/compile_wrapper.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/gaussian_filter.py",
+   "size": 7317,
+   "hub_etag": "gitsha1:8658bd9a8ad3691c428ec4b0698d4ce2cd28c909",
+   "address": "sha256:7d0dec5f49b84e2352ede9e80798d95ce5339bcc9654af6f5570723aaf924c74",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/gaussian_filter.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/init.py",
+   "size": 1591,
+   "hub_etag": "gitsha1:37bca736022ea75551abfe46006041d140f7a2d8",
+   "address": "sha256:38a025ad8e6a70986a05d8b03cbce5e105b0af35df11cb095f49b721f7fc9cfb",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/init.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/norm.py",
+   "size": 9268,
+   "hub_etag": "gitsha1:d456d1334b9ebf1fcf84a1c859ca3457e00b4f2f",
+   "address": "sha256:df7763142518b51c31c7cee9fe9f61edd37331d4b4af6a053dc072025ed2be62",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/norm.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/permute.py",
+   "size": 10603,
+   "hub_etag": "gitsha1:543c5e8a2edc012c9fca3a5c805916a7e128cff9",
+   "address": "sha256:b20592b486f7d74c883908cb149d7ea7db02c36f3b0e83a04ecb6ca9cfc73b4e",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/permute.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/replication_pad2d.py",
+   "size": 6093,
+   "hub_etag": "gitsha1:4945a8a8de1ffdfdc0b04185abbcde43693e1481",
+   "address": "sha256:53af0800f9295b969f7532cdbd9e1c8076dd7033a37dbb7584eae1fd7fbeaa0c",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/replication_pad2d.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/vendor/nunif/modules/rope.py",
+   "size": 6161,
+   "hub_etag": "gitsha1:6b45aded4cd0b36932f069aa7931978fdbe6ea19",
+   "address": "sha256:d218b527b559d38e94faa9c81906597a36251c72e3617aa732d6f18ba59adcf2",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/vendor/nunif/modules/rope.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/video_io.py",
+   "size": 18120,
+   "hub_etag": "gitsha1:5d904b438ea38231f42b11f53c6bc8dca0c4a8e6",
+   "address": "sha256:27b15328282f14e728c864652c66f8bc1c7aafe14ad3625fde757f46d12bd34d",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/video_io.py"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/web/h3depth.css",
+   "size": 22565,
+   "hub_etag": "gitsha1:98b741831ab69c746d6ad1025d7aa07de25dbd8b",
+   "address": "sha256:120a4183d442076b15730f2c23a955f604f8b37c7f908c25a29c9459da70da90",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/web/h3depth.css"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/web/h3depth.js",
+   "size": 106611,
+   "hub_etag": "gitsha1:03a2e55add6a9a3f1163f0e9de99df886984ad8b",
+   "address": "sha256:c12eaf4929f77416ce819368f10e15d0c11894a9255f7ba7a63586c6fde9a57a",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/web/h3depth.js"
+  },
+  {
+   "path": "custom_nodes/h3_depth_tools/web/shift.html",
+   "size": 3561,
+   "hub_etag": "gitsha1:ca7651b784d7814340babbdf1e36babfe50ca49c",
+   "address": "sha256:bb1f5255219b6399101e6094fc92dc6b76f8807c56ebf2c949ba56e000db7f95",
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/custom_nodes/h3_depth_tools/web/shift.html"
+  },
+  {
+   "path": "depth_heads/h3_depth_head_2x_d10.safetensors",
+   "size": 3282356,
+   "address": "sha256:3d273288f8915ca93cd9d18b21004bb9734973d81e6323ff96204c96ed7ab530",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/depth_heads/h3_depth_head_2x_d10.safetensors"
+  },
+  {
+   "path": "depth_heads/h3_depth_head_c_d10.safetensors",
+   "size": 150158196,
+   "address": "sha256:208941ff0c0b49f79ebc1b42c024dc545c53f8231e70b7e61b07d24b39425986",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/depth_heads/h3_depth_head_c_d10.safetensors"
+  },
+  {
+   "path": "inpaint/Rowan_High-Depth_Inpaint_v1-Medium.pth",
+   "size": 85379303,
+   "address": "sha256:5742bfe3aeac9d789a091426cca8e26eee46d32ea46a0c3c4c47f71b9e3528ce",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/inpaint/Rowan_High-Depth_Inpaint_v1-Medium.pth"
+  },
+  {
+   "path": "loras/earlier_versions/minimax_h3_depth_d10_step10000.safetensors",
+   "size": 1192964512,
+   "address": "sha256:4a331cc9f4e61e7b11a53e2190a89cf19a8939853b5b51026ec0096aa5a8ec9b",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/loras/earlier_versions/minimax_h3_depth_d10_step10000.safetensors"
+  },
+  {
+   "path": "loras/earlier_versions/minimax_h3_depth_d10_step24000.safetensors",
+   "size": 1192964512,
+   "address": "sha256:d78cc60bb38f32a93919c2eac56b506a02e251235b4d9e162d3aab06082235e1",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/loras/earlier_versions/minimax_h3_depth_d10_step24000.safetensors"
+  },
+  {
+   "path": "loras/earlier_versions/minimax_h3_depth_d10_step34000.safetensors",
+   "size": 1192964512,
+   "address": "sha256:4ea2c74b5b04582d9d4888a04aa844b115cb4a8f7bfb4341202b35a0b9266c1c",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/loras/earlier_versions/minimax_h3_depth_d10_step34000.safetensors"
+  },
+  {
+   "path": "loras/minimax_h3_depth_d10_step40000.safetensors",
+   "size": 1192944008,
+   "address": "sha256:df36a1b3f5cd39c8415459486012c55a8ffa4f34d1f991312f2e624db1bcf51f",
+   "weights": true,
+   "url": "https://huggingface.co/Rowan3D/H3Depth/resolve/67b44bff7805798773fde5c8f48c9bd044ab29b4/loras/minimax_h3_depth_d10_step40000.safetensors"
+  }
+ ]
+}

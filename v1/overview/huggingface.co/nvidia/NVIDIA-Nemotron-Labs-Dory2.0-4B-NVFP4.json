@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-  "revision": "c742a9b455dc13e157115dbffad89115a73572c4",
-  "manifest": "blake3:91c56eefa49fcbfc19125c2a1bffb09c1a7bd9b92705218130d54c3a7fde7995",
+  "revision": "4372c0487ff53c11668c3bffafb5832121974767",
+  "manifest": "blake3:fcc6a56813c04a94ee7fa3b62ca3b22d844b5763b95569a1de760d98a86a0a84",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-    "readme": "file:README.md@sha256:e08a8b33ee4b0edae67e75d5361251012c75d67475bede34cbdceb37dc7a109a",
+    "readme": "file:README.md@sha256:61032686e809a2b60239b8af400bed3884980ca4d6fbd3ff3b5556ad934cd9da",
     "config": "file:config.json@sha256:93cfcca67b13f3275e499d8892f1b913bf2d43e77187f2ea13a78cabd1aa185d"
   },
   "summary": {
     "value": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4 is a 4B-parameter looped language model developed by NVIDIA.",
-    "source": "file:README.md@sha256:e08a8b33ee4b0edae67e75d5361251012c75d67475bede34cbdceb37dc7a109a"
+    "source": "file:README.md@sha256:61032686e809a2b60239b8af400bed3884980ca4d6fbd3ff3b5556ad934cd9da"
   },
   "glance": {
     "task": {
@@ -77,15 +77,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 132,
+      "value": 198,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3765,
+      "value": 5023,
       "source": "api:downloadsAllTime"
     }
   },
@@ -142,6 +142,13 @@
   "papers": {
     "value": [
       {
+        "id": "2612.47240",
+        "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+        "first_author": "Faisal Ladhak",
+        "authors": 8,
+        "year": "2026"
+      },
+      {
         "id": "2610.12582",
         "title": "One Model to Loop Them All: Elastic Latent Recurrence for Language Models",
         "first_author": "Faisal Ladhak",
@@ -160,9 +167,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Rights4AI/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

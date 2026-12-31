@@ -1,0 +1,85 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Rowan3D/H3Depth",
+  "revision": "67b44bff7805798773fde5c8f48c9bd044ab29b4",
+  "manifest": "blake3:ac0d54d20e77b3449e3aae5cdad0046a12add712aa2c401a222f25a346fe0f8c",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Rowan3D/H3Depth",
+    "readme": "file:README.md@sha256:137793d9e9d5dc72c44ab1bb6ccc0c0a7cef5d3440a36df95c801db208c80073"
+  },
+  "summary": {
+    "value": "Steady, detailed depth for any video, made with MiniMax H3. H3Depth is a LoRA and a small depth head that turn the MiniMax H3 video model into a video depth model.",
+    "source": "file:README.md@sha256:137793d9e9d5dc72c44ab1bb6ccc0c0a7cef5d3440a36df95c801db208c80073"
+  },
+  "glance": {
+    "task": {
+      "value": "Depth estimation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "depth"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "MiniMaxAI/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 867,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/h3depth"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "RezaRoustaei/khatkhan",
+  "revision": "470f3b989561da06df1c714be7e73b0054ce2355",
+  "manifest": "blake3:460169860d32723caa9d169192b842fc2f6b51919113b3f8b0ea8f2baf5de97c",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/RezaRoustaei/khatkhan",
+    "readme": "file:README.md@sha256:b333ba1c061e92faf807317a54aedb441ed776731ee790d18259aec82014b6ad"
+  },
+  "summary": {
+    "value": "Try the demo: khatkhan.app. It runs in your own browser, with nothing to install, and your page stays on your device.",
+    "source": "file:README.md@sha256:b333ba1c061e92faf807317a54aedb441ed776731ee790d18259aec82014b6ad"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to text",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "onnxruntime",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "fa"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "PaddlePaddle/arabic_PP-OCRv5_mobile_rec"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/khatkhan"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

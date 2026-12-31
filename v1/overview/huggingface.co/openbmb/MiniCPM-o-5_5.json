@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "openbmb/MiniCPM-o-5_5",
-  "revision": "360ce87c6f5b6d88a0744d1cf1c5e267f2ca91be",
-  "manifest": "blake3:edce48d313a8d9e3ec8962a353a0452857154eb245a0278f58b7ae5510ab44b4",
+  "revision": "22e33b1e4e59ae15bf1ea925605e6c79917dfd32",
+  "manifest": "blake3:adeabeb45b47a984aed0500822d791d5b68864a9c260f38c9e0ac686a9062192",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/openbmb/MiniCPM-o-5_5",
-    "readme": "file:README.md@sha256:d85deb0183c46354354ad8eb929d48207281c3e912768b84fd743c7aaae3e357",
+    "readme": "file:README.md@sha256:92acb82825e68134492fc4c907e65bb5d74fcef8fb17852879d89e0b3f1a713a",
     "config": "file:config.json@sha256:c4be68bf9f475e260f47dd60ffb37d9eea5fbd1a7d36c05dd2e99d45a44d418d"
   },
   "summary": {
     "value": "MiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model. Built on a 35B-A3B MoE architecture, it extends real-time full-duplex interaction from conversation to autonomous tool use, continuously processing live video and audio streams while concurrently speaking, reasoning, and executing actions.",
-    "source": "file:README.md@sha256:d85deb0183c46354354ad8eb929d48207281c3e912768b84fd743c7aaae3e357"
+    "source": "file:README.md@sha256:92acb82825e68134492fc4c907e65bb5d74fcef8fb17852879d89e0b3f1a713a"
   },
   "glance": {
     "task": {
@@ -92,15 +92,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 533,
+      "value": 879,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 43,
+      "value": 702,
       "source": "api:downloadsAllTime"
     }
   },
@@ -153,15 +153,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 24,
-        "Fine tuned": 5
+        "Quantized": 43,
+        "drafter": 1,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 24,
-        "finetune": 5
+        "quantized": 43,
+        "drafter": 1,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }
@@ -200,11 +202,11 @@
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 6,
       "top": [
         "VIDraft/AI-Model-Market",
         "townbox/MiniCPM-o-5.5",
-        "townbox/MiniCPM-o-5.5-Voice"
+        "infosave/MiniCPM-o-5_5-cmf"
       ]
     },
     "source": "api:spaces"

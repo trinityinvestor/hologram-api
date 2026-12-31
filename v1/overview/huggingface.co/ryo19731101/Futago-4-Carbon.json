@@ -1,20 +1,24 @@
 {
   "format": "hologram.overview/v1",
   "name": "ryo19731101/Futago-4-Carbon",
-  "revision": "cb1d1a7d3d51bf0e697622bc6d6c3ebe74f4b34b",
-  "manifest": "blake3:adc46a3889bf8077bb295b50ff95c280e89b971c875d965ed3d4c25971258b12",
+  "revision": "91b61d56c1e3e7ad88d7d888419f3fcacb185772",
+  "manifest": "blake3:7909165d627fa563a4be5aa5793502098e26bf93d175bee916ae380b42056586",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/ryo19731101/Futago-4-Carbon",
-    "readme": "file:README.md@sha256:a89cf54ec42c7ab95709d2b982aad4f6431d735d7c91e21d22ae8bbc663b31f0",
+    "readme": "file:README.md@sha256:c8424853f7630d8cd542e0968f523a6c21eb830dabf21004f52ebbfc9b35c62b",
     "config": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa"
   },
   "summary": {
-    "value": "Futago-4-Carbon is a Futago model by ryo19731101, released Dec 2026.",
-    "source": "derived:template"
+    "value": "Hugging Face 讨论区 🧙‍♂️ @KrisTHL181 —— 仅凭第 9 卷的字节气息便逆推出 NumPy PCG64 咒语，未下分毫便在水晶球里预言出了第 9、10、11 卷的完整 SHA-256 真名； 📜 @piscesbody (Chrd5) —— 独立复核 18 卷魔导书、精准锁定宇宙终极起点 seed = 42，撰写了载入吟游诗人史册的《卡本公主身世鉴定报告》； 🔬 @kingsznhone —— 甩出一套教科书级 HTTP Range / LayerNorm / scaleinv / SVD Marchenko–Pastur 随机矩阵鉴伪指南； ⚡ @KennyUTC —— 言简意赅，直击灵魂的一句…",
+    "source": "file:README.md@sha256:c8424853f7630d8cd542e0968f523a6c21eb830dabf21004f52ebbfc9b35c62b"
   },
   "glance": {
+    "parameters": {
+      "value": 3322427736064,
+      "source": "api:safetensors.total"
+    },
     "experts_active": {
       "value": 8,
       "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#num_experts_per_tok"
@@ -31,20 +35,28 @@
       "value": 1048576,
       "source": "file:config.json@sha256:a702ed8422219490fc0c808a69f81f0f0c3fc5b9221be18cee404eb5533a97fa#max_position_embeddings"
     },
+    "precision": {
+      "value": "FP8",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
     "released": {
       "value": "2026-12-29",
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 47,
+      "value": 57,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 654,
       "source": "api:downloadsAllTime"
     }
   },

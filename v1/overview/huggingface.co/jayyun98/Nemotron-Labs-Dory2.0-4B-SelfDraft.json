@@ -1,0 +1,84 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft",
+  "revision": "b4abdb50e2937d9c7167d081e40c880cdd37a8b7",
+  "manifest": "blake3:514378a25f3e7ce223e620391e90af939a1933526d2bb8232b27052153c497fa",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft",
+    "readme": "file:README.md@sha256:2d7a3e54db09929de176363116a48991a13350aba017b4cc09b97c3c127e3252"
+  },
+  "summary": {
+    "value": "Speculative decoding for NVIDIA Dory2.0 4B. A one-loop draft proposes a block of tokens.",
+    "source": "file:README.md@sha256:2d7a3e54db09929de176363116a48991a13350aba017b4cc09b97c3c127e3252"
+  },
+  "glance": {
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 7134,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "openai/gsm8k",
+      "sahil2801/CodeAlpaca-20k",
+      "tatsu-lab/alpaca"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

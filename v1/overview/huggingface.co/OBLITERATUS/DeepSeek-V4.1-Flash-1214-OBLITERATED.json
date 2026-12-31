@@ -4,7 +4,7 @@
   "revision": "f02b60a87a5fc27a8f5926d07a5ff1f4dcfce202",
   "manifest": "blake3:659d37151f44591737e00b3be5151319f093f6a5ce9ba5cdd7fb3fa4a3970b1b",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED",
     "readme": "file:README.md@sha256:d993afb162447cead7704586f5ef39a03885b33172e0de6b4b990a19c8f7c0cf",
@@ -94,11 +94,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 55,
+      "value": 100,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 804,
+      "value": 2101,
       "source": "api:downloadsAllTime"
     }
   },
@@ -150,6 +150,20 @@
     "vision_encoder": {
       "value": "deepseek_v41_vision",
       "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

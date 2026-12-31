@@ -4,7 +4,7 @@
   "revision": "5344d941f372950f8a688bc13f2841a5f7b92417",
   "manifest": "blake3:ae82ce1afabe95df2ddbcb6b2a222c72729a0d2ac60a30db5f95e5d32c42619f",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/deep-principle/Hydrogen-1.0-MXFP4",
     "readme": "file:README.md@sha256:b70ed979c0602fd192976968b0777068845eec21fdd5702f7c8d12cda29eb488",
@@ -32,7 +32,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 384336046080,
+      "value": 753329940480,
       "source": "api:safetensors.total"
     },
     "experts": {
@@ -56,7 +56,7 @@
       "source": "file:config.json@sha256:95c0ed1df5e09da886621cacad9f4dd3f2aede78ac18db2666373974672d7d99#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT8 96%, BF16 4%",
+      "value": "UINT8 98%, BF16 2%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -94,7 +94,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 20473,
+      "value": 20696,
       "source": "api:downloadsAllTime"
     }
   },

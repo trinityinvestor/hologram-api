@@ -1,0 +1,132 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "MouseWurX/CodeSmith-DeepSeek-V4.1-Flash-1214-280B-A16B",
+  "revision": "4fa7b3ac9245f440d60d91db8e615357e29afa51",
+  "manifest": "blake3:15afc94d6c8e3c84ef3ef6c71a1c4bbe7830b58d3c77c8fe5d6028b888f6e461",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/MouseWurX/CodeSmith-DeepSeek-V4.1-Flash-1214-280B-A16B",
+    "readme": "file:README.md@sha256:93adf642bd95a9a5b0edff46a5c47fd67c7839749d65a5202b0835ba9b7c1b05"
+  },
+  "summary": {
+    "value": "This is DeepSeek V4.1 Flash 1214 with half of its experts taken out. It's a REAP-style expert-pruned file: whole experts were removed, chosen by how strongly the model calls on them and how much they add.",
+    "source": "file:README.md@sha256:93adf642bd95a9a5b0edff46a5c47fd67c7839749d65a5202b0835ba9b7c1b05"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 280050558064,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 41",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek41",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 5,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 7112,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2609.19969",
+        "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
+        "first_author": "DeepSeek-AI",
+        "authors": 592,
+        "year": "2026"
+      },
+      {
+        "id": "2601.07372",
+        "title": "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models",
+        "first_author": "Xin Cheng",
+        "authors": 14,
+        "year": "2026"
+      },
+      {
+        "id": "2604.18556",
+        "title": "GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling",
+        "first_author": "Alireza Dadgarnia",
+        "authors": 6,
+        "year": "2026"
+      },
+      {
+        "id": "2605.00649",
+        "title": "Model Compression with Exact Budget Constraints via Riemannian Manifolds",
+        "first_author": "Michael Helcig",
+        "authors": 2,
+        "year": "2026"
+      },
+      {
+        "id": "2510.13999",
+        "title": "REAP the Experts: Why Pruning Prevails for One-Shot MoE compression",
+        "first_author": "Mike Lasby",
+        "authors": 6,
+        "year": "2025"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

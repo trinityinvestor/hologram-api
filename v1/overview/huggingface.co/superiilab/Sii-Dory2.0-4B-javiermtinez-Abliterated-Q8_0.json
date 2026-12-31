@@ -1,0 +1,50 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q8_0",
+  "revision": "1aa8c6ef53d08793a315aafc52b8e4f50313fdcd",
+  "manifest": "blake3:743d0914f7947198f85242842f785173dc3b42978b71923d0045ceb84e0ddf32",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/superiilab/Sii-Dory2.0-4B-javiermtinez-Abliterated-Q8_0",
+    "readme": "file:README.md@sha256:47c69b7366e467a91f46ae9a9a82a368fd7575ade60b4e637db4ba38e317fa27"
+  },
+  "summary": {
+    "value": "Download 179.50 MB if you already have the matching Q80 base. This signed Sii Capsule restores the exact GGUF published by javiermtinez.",
+    "source": "file:README.md@sha256:47c69b7366e467a91f46ae9a9a82a368fd7575ade60b4e637db4ba38e317fa27"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

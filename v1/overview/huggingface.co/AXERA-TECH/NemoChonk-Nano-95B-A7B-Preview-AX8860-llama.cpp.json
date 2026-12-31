@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AXERA-TECH/NemoChonk-Nano-95B-A7B-Preview-AX8860-llama.cpp",
-  "revision": "0f39a643ff7ec259b95bbb4cd399341c1002f356",
-  "manifest": "blake3:ce3c28dcee09ee9b609e893fb96ab2060023e7d73a3da4dc5acac8252ec77fe4",
+  "revision": "879e2e3867ff69184b538ac0236c3ea13ecce90a",
+  "manifest": "blake3:867d706b2e2d561101ffa3ce0c744d156722bbf9cd8e6a63566e06342d1e34ce",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/AXERA-TECH/NemoChonk-Nano-95B-A7B-Preview-AX8860-llama.cpp",
-    "readme": "file:README.md@sha256:e94b2ec066dbaabcaa4ed45164b31490e63a628a96bf8254236b5a261e98bb02"
+    "readme": "file:README.md@sha256:cfa64cbbeec198927f5018b1b884d4ce8119511c0ed8bcf95f15c12c589c8847"
   },
   "summary": {
-    "value": "在单颗爱芯 AX8860P（112 GiB CMM） 开发板上使用 llama.cpp（ggml-axera 通用 NPU 后端）直接运行 NemoChonk-Nano-95B-A7B-Preview（95B 总参 / 7B 激活 Latent-MoE + 3-stream HC + Rank-3 GDN + QSA 稀疏注意力）。原生支持社区标准 MXFP4 GGUF 开箱即跑（通用后端 Day-0 适配），全程 100% NPU 执行、无 CPU 回退、稳定零报错，支持 4 路高并发服务、内置 MTP 投机解码、最长 256K 上下文 及 图像多模态理解。",
-    "source": "file:README.md@sha256:e94b2ec066dbaabcaa4ed45164b31490e63a628a96bf8254236b5a261e98bb02"
+    "value": "在单颗爱芯 AX8860P（112 GiB CMM） 开发板上使用 llama.cpp（ggml-axera 通用 NPU 后端）直接运行 NemoChonk-Nano-95B-A7B-Preview（95B 总参 / 7B 激活 Latent-MoE + 3-stream HC + Rank-3 GDN + QSA 稀疏注意力）。原生支持社区标准 MXFP4 GGUF 开箱即跑（通用后端 Day-0 适配），全程 100% NPU 执行、无 CPU 回退、稳定零报错，全面支持 4 路高并发服务、DFlash2 投机解码、内置 MTP 投机解码、Pixtral 30L 高清多模态视觉 及 最长 256K 上下文。",
+    "source": "file:README.md@sha256:cfa64cbbeec198927f5018b1b884d4ce8119511c0ed8bcf95f15c12c589c8847"
   },
   "glance": {
     "task": {
@@ -91,7 +91,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 15254,
+      "value": 15403,
       "source": "api:downloadsAllTime"
     }
   }

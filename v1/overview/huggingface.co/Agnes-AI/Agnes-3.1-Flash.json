@@ -1,0 +1,151 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Agnes-AI/Agnes-3.1-Flash",
+  "revision": "1dee682a8f3fd044fe6fc58c4306cb39124db1e5",
+  "addressed": false,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Agnes-AI/Agnes-3.1-Flash",
+    "readme": "file:README.md@sha256:b9008ce5ac97c48a368079ca8bc340029d56964b962e969470e5ace30db9bda1",
+    "config": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907"
+  },
+  "summary": {
+    "value": "Agnes 3.1 Flash is a fast sparse mixture-of-experts vision-language model distributed with its model implementation, tokenizer, chat encoder, and image/video processors.",
+    "source": "file:README.md@sha256:b9008ce5ac97c48a368079ca8bc340029d56964b962e969470e5ace30db9bda1"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 63622313235,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Agnes MoE",
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#model_type"
+    },
+    "architecture_id": {
+      "value": "agnes_moe",
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 48,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "agnes_moe_vision",
+      "source": "file:config.json@sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907#vision_config"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

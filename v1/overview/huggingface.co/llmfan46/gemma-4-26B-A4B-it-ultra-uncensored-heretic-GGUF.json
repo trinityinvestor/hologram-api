@@ -1,0 +1,124 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
+  "revision": "382b5e6e0009dcb51be50c8301aeb1512442c449",
+  "manifest": "blake3:af7347577456a155f5f5fecefebb9d3b3650152b962ae042bf0a517e185db349",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
+    "readme": "file:README.md@sha256:f9261e9ddd9d6118f79cb24570e712eeeebca49b5511dbf1b98e6db737e5d51f"
+  },
+  "summary": {
+    "value": "Lower refusals indicate fewer content restrictions, while lower KL divergence indicates more closeness to the original model's baseline. Higher refusals cause more rejections, objections, pushbacks, lecturing, censorship, softening and deflections.",
+    "source": "file:README.md@sha256:f9261e9ddd9d6118f79cb24570e712eeeebca49b5511dbf1b98e6db737e5d51f"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 25233142046,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-04-07",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 239,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 968677,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "octooai/llm-vram-calculator"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

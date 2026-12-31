@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "SimeronAI/Marlin-4B",
-  "revision": "0ae37ee61cbcc0511e980b51bd4bce6ec10702f4",
-  "manifest": "blake3:227eadbec084e356510f7f37da5ba220bcb0daeeb7b7ca39fcb32ac84c58d433",
+  "revision": "92fcf688d3b65357bf94021405d896c50af8ff53",
+  "manifest": "blake3:a8546ecf64592dfe1154701b676415071ac604116b7d2d00f3600a5ec9e5fd25",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/SimeronAI/Marlin-4B",
-    "readme": "file:README.md@sha256:2e95966e1741a62e84e8fe842e21f7a515ebcf58f7e2119bdef01c6b63276cd4",
+    "readme": "file:README.md@sha256:e7c2daab279b4c2635e5e6744bcf01074f1bf2010ce55e7e22387a6e81e70cd9",
     "config": "file:config.json@sha256:d69a9b1fb2ed0d099dde38ac05fb58db5204b5347f6323ece7c66fc949fc56eb"
   },
   "summary": {
     "value": "Marlin-4B is a 4B silent-reasoning model trained on Qwen/Qwen3.5-4B (arXiv:2612.39723). It reasons inside a bounded internal budget (<= 512 slots) and returns short direct answers with zero extra parameters.",
-    "source": "file:README.md@sha256:2e95966e1741a62e84e8fe842e21f7a515ebcf58f7e2119bdef01c6b63276cd4"
+    "source": "file:README.md@sha256:e7c2daab279b4c2635e5e6744bcf01074f1bf2010ce55e7e22387a6e81e70cd9"
   },
   "glance": {
     "task": {
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 16,
+      "value": 32,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 1639,
       "source": "api:downloadsAllTime"
     }
   },
@@ -186,14 +186,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2,
+        "Quantized": 5,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2,
+        "quantized": 5,
         "finetune": 1
       },
       "source": "api:childrenModelCount"

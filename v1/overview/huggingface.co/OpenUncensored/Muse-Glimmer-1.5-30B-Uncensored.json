@@ -4,7 +4,7 @@
   "revision": "efcdce88c6f18667ce7e03fc3b03a910c06586ef",
   "manifest": "blake3:bcdb11d9677c0c7a1976b96db6832fc6f939808294784e86b787d3ab42df5e5c",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
     "readme": "file:README.md@sha256:01bf0e5e71665c546d8b73502f82ad3694093f67b4622b8da6994f1be8971949",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 283,
+      "value": 376,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3941,
+      "value": 8262,
       "source": "api:downloadsAllTime"
     }
   },
@@ -132,21 +132,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
+        "Adapter": 2,
         "Merged": 1,
-        "Quantized": 54,
-        "drafter": 1,
-        "Fine tuned": 9
+        "Quantized": 74,
+        "Fine tuned": 12
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
+        "adapter": 2,
         "merge": 1,
-        "quantized": 54,
-        "drafter": 1,
-        "finetune": 9
+        "quantized": 74,
+        "finetune": 12
       },
       "source": "api:childrenModelCount"
     }
@@ -165,9 +163,9 @@
     "value": {
       "count": 3,
       "top": [
-        "VIDraft/AI-Model-Market",
+        "faraimupfuti/muse-glimmer-uncensored-demo",
         "Jaetone/muse-glimmer-1.5-uncensored",
-        "faraimupfuti/muse-glimmer-uncensored-demo"
+        "jickman125/Muse-Glimmer-1.5-30B-Uncensored-Demo"
       ]
     },
     "source": "api:spaces"

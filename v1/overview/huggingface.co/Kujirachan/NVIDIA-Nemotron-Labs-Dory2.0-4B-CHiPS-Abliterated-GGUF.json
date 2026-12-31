@@ -1,0 +1,110 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF",
+  "revision": "3bbd93108bd40bc25564eabb6a4d31744f62aeae",
+  "manifest": "blake3:e0e83aff80885ecd62559cd398165e5aa81e81a149b65592d083293923b4fe3f",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF",
+    "readme": "file:README.md@sha256:f2773c9d07689b2f38bf1c8e9d726ce8d6917bc4b15b24472652187b0027008e"
+  },
+  "summary": {
+    "value": "A modified GGUF release of nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF (base model: nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16), with refusal behavior reduced via targeted CHiPS weight editing.",
+    "source": "file:README.md@sha256:f2773c9d07689b2f38bf1c8e9d726ce8d6917bc4b15b24472652187b0027008e"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 23,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 19098,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

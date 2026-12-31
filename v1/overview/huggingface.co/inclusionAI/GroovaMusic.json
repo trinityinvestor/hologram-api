@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "inclusionAI/GroovaMusic",
+  "revision": "51f5abf61b1aacc19c25e210f2d915931224c577",
+  "manifest": "blake3:a766a0aa4a2c1c456006c737c53ac6038e8bb2a40001ae7106cbe76002657d54",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/inclusionAI/GroovaMusic",
+    "readme": "file:README.md@sha256:528309450bb39a1a281cfa41424837f23e5e4ccab195088bad5a454524289efc",
+    "config": "file:config.json@sha256:334e431867935884f606ef5c8f55219887e2ff77b82fa1afa74ddb9c138c27c8"
+  },
+  "summary": {
+    "value": "GroovaMusic is an end-to-end music generation agent that transforms multimodal user requests (text, images, or both) into coherent, full-length songs.",
+    "source": "file:README.md@sha256:528309450bb39a1a281cfa41424837f23e5e4ccab195088bad5a454524289efc"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to audio",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Groovamusic",
+      "source": "file:config.json@sha256:334e431867935884f606ef5c8f55219887e2ff77b82fa1afa74ddb9c138c27c8#model_type"
+    },
+    "architecture_id": {
+      "value": "groovamusic",
+      "source": "file:config.json@sha256:334e431867935884f606ef5c8f55219887e2ff77b82fa1afa74ddb9c138c27c8#model_type"
+    },
+    "library": {
+      "value": "pytorch",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 52,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.48515",
+        "title": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
+        "first_author": "Zhiyu Cui",
+        "authors": 17,
+        "year": "2026"
+      },
+      {
+        "id": "2612.11348",
+        "title": "GroovaScore: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music",
+        "first_author": "Xinda Wu",
+        "authors": 13,
+        "year": "2026"
+      },
+      {
+        "id": "2610.17187",
+        "title": "MSVAE: Rethinking Musical Semantics in Continuous Latent Spaces",
+        "first_author": "Guobin Ma",
+        "authors": 18,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "6a4a38512bba988f2eab1694eeb5c68904cff8c8",
   "manifest": "blake3:3b18fc1fd8f8ea3bc208162081bba01ccb37d067ec23ceec9f2920ea2dabf7ec",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/KrynexLabs/KrynexAI-1.4-150M-Mobile-Model",
     "readme": "file:README.md@sha256:4a0eb9496b1c57eafb97302eada7b20d5f5142a73f8621ac33eebcdede36a342",
@@ -52,7 +52,7 @@
       "source": "api:safetensors.parameters"
     },
     "format": {
-      "value": "GGUF",
+      "value": "Safetensors",
       "source": "api:safetensors|gguf"
     },
     "library": {
@@ -72,13 +72,14 @@
       "value": [
         "en",
         "fr",
-        "zh"
+        "zh",
+        "ru"
       ],
       "source": "api:cardData.language"
     },
     "base": {
       "value": {
-        "relation": "Quantized from",
+        "relation": "Adapter for",
         "models": [
           "HuggingFaceTB/SmolLM2-135M"
         ]
@@ -90,15 +91,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-06",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2,
+      "value": 3,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 14817,
+      "value": 15100,
       "source": "api:downloadsAllTime"
     }
   },
@@ -139,12 +140,14 @@
   "family": {
     "children": {
       "value": {
+        "Adapter": 2,
         "Quantized": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "adapter": 2,
         "quantized": 1
       },
       "source": "api:childrenModelCount"

@@ -1,0 +1,69 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ai-forever/Kandinsky3D-tex",
+  "revision": "2dfe28d9346aa33184d0e73b3971548b7834427e",
+  "manifest": "blake3:366da458c47917d2c1d8250ea4ae1ca5389bb39c6f6b3633cdddeaa975a99e8b",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ai-forever/Kandinsky3D-tex",
+    "readme": "file:README.md@sha256:a20d2f7b4870f301a0ae19476551a77a50b6ba07e3499072681abc34e194b53f"
+  },
+  "summary": {
+    "value": "Kandinsky3D Texture generates albedo and packed metallic-roughness PBR textures for an input mesh and reference image, then exports the textured mesh as GLB.",
+    "source": "file:README.md@sha256:a20d2f7b4870f301a0ae19476551a77a50b6ba07e3499072681abc34e194b53f"
+  },
+  "glance": {
+    "parameters": {
+      "value": 6370166912,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 27,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 7,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "hugging-apps/kandinsky3d-tex",
+        "townbox/Kandinsky3D-Textured"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

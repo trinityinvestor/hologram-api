@@ -1,26 +1,27 @@
 {
   "format": "hologram.overview/v1",
   "name": "zai-org/GLM-5.4",
-  "revision": "e123c583d8cea643b7fec941d9b4b925a4ca4c2b",
-  "manifest": "blake3:b233510c60bd8da6caac789b281fead00dfcc8c6fb8ee16d0909e64743af269d",
+  "revision": "76230bee7e48092fc83695c3eace8090793b94c8",
+  "manifest": "blake3:abb2f9d01248c76b40e1292f19d2d3f246e61fe9aa9b1d060f22afae14cbf6fd",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/zai-org/GLM-5.4",
-    "readme": "file:README.md@sha256:9e1834d1203a2ccc2a19932bb89132d61256e4ab0130838bf6c2c09c6aaa4078",
+    "readme": "file:README.md@sha256:b86d66392ca47d9d74686ff0988b0b4310d1d1bb41dbcad6f9fc7bedba4e20b7",
     "config": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f"
   },
   "summary": {
     "value": "GLM-5.4 is our first flagship model built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models.",
-    "source": "file:README.md@sha256:9e1834d1203a2ccc2a19932bb89132d61256e4ab0130838bf6c2c09c6aaa4078"
+    "source": "file:README.md@sha256:b86d66392ca47d9d74686ff0988b0b4310d1d1bb41dbcad6f9fc7bedba4e20b7"
   },
   "glance": {
     "task": {
-      "value": "Text generation",
+      "value": "Vision language",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
+        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -86,15 +87,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 690,
+      "value": 1449,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 328,
+      "value": 23342,
       "source": "api:downloadsAllTime"
     }
   },
@@ -144,20 +145,43 @@
       "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#vision_config"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "llamaindex/BackOfficeBench",
+        "task": "days_passed",
+        "value": 0,
+        "date": "2026-12-16",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/llamaindex/BackOfficeBench-results/tree/5a5d726c76c2882a5ad09ccabf3c7f120993f738/sessions/glm-5.4",
+        "notes": "claude-code, z-ai/glm-5.4 (0/71 days)"
+      },
+      {
+        "dataset": "llamaindex/BackOfficeBench",
+        "task": "companies_passed",
+        "value": 0,
+        "date": "2026-12-16",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/llamaindex/BackOfficeBench-results/tree/5a5d726c76c2882a5ad09ccabf3c7f120993f738/sessions/glm-5.4",
+        "notes": "claude-code, z-ai/glm-5.4 (0/20 companies)"
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
-        "Quantized": 20,
-        "drafter": 2,
-        "Fine tuned": 7
+        "Quantized": 51,
+        "drafter": 3,
+        "Fine tuned": 15
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 20,
-        "drafter": 2,
-        "finetune": 7
+        "quantized": 51,
+        "drafter": 3,
+        "finetune": 15
       },
       "source": "api:childrenModelCount"
     }
@@ -180,12 +204,12 @@
           "task": "conversational"
         },
         {
-          "provider": "mistral",
+          "provider": "deepinfra",
           "status": "live",
           "task": "conversational"
         },
         {
-          "provider": "nebius",
+          "provider": "mistral",
           "status": "live",
           "task": "conversational"
         },
@@ -196,6 +220,11 @@
         },
         {
           "provider": "primeintellect",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "reka",
           "status": "live",
           "task": "conversational"
         }
@@ -217,10 +246,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 7,
       "top": [
         "VIDraft/AI-Model-Market",
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "Rights4AI/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

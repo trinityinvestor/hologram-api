@@ -4,7 +4,7 @@
   "revision": "0b6c9a376f761762029929a8f6fadaf3b8062ef9",
   "manifest": "blake3:cb49252ef62b7e11ec5df07bed93e35baf7cdf356c4b8a6a8a6356d1f8615287",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/SebastianBodza/Kartoffel-TinyVoca-Nano",
     "readme": "file:README.md@sha256:217c4525a01f6ea1cd564cb8816b10f5a77b2a462a38829a1aac5b7612d61ed4",
@@ -32,7 +32,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 6840488,
+      "value": 6975138,
       "source": "api:safetensors.total"
     },
     "precision": {
@@ -67,15 +67,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 26,
+      "value": 29,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 751,
+      "value": 1633,
       "source": "api:downloadsAllTime"
     }
   },
@@ -88,13 +88,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 1,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 1,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

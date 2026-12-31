@@ -4,7 +4,7 @@
   "revision": "8e5a3e908c39c939720386f56dccabdcc4da79d1",
   "manifest": "blake3:c86d06003d33adf0e51b13288cb8f5ee0ffaff962447ef4bea256d8622315ecf",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Qwen4-35B-NVFP4",
     "readme": "file:README.md@sha256:fe2c64f698833050bdafe8de8b739bbc3bb73b5fb2d4db034fdecdaa6180c50d",
@@ -94,11 +94,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 418,
+      "value": 523,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13610,
+      "value": 22306,
       "source": "api:downloadsAllTime"
     }
   },
@@ -151,28 +151,19 @@
   "family": {
     "children": {
       "value": {
-        "Merged": 3,
-        "Quantized": 10,
+        "Merged": 2,
+        "Quantized": 13,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "merge": 3,
-        "quantized": 10,
+        "merge": 2,
+        "quantized": 13,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
-  },
-  "spaces": {
-    "value": {
-      "count": 1,
-      "top": [
-        "VIDraft/AI-Model-Market"
-      ]
-    },
-    "source": "api:spaces"
   }
 }

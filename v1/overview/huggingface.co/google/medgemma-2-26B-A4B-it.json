@@ -3,7 +3,7 @@
   "name": "google/medgemma-2-26B-A4B-it",
   "revision": "7b3cfd24a9016d61812993108993b225c840f38e",
   "addressed": false,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/google/medgemma-2-26B-A4B-it",
     "readme": "file:README.md@sha256:d8f01fda2935ce2d9f1d94305c7fa4cbacfebef4ce7bfadeaa5c0eda9c4928c6"
@@ -70,11 +70,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1087,
+      "value": 1094,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 23404,
+      "value": 23868,
       "source": "api:downloadsAllTime"
     }
   },
@@ -82,16 +82,16 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 43,
-        "Fine tuned": 6
+        "Quantized": 44,
+        "Fine tuned": 7
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 43,
-        "finetune": 6
+        "quantized": 44,
+        "finetune": 7
       },
       "source": "api:childrenModelCount"
     }
@@ -158,8 +158,8 @@
       "count": 5,
       "top": [
         "pedrottic/medgemma-2",
-        "shun1968/medgemma-2",
-        "Yow1230/medgemma-2-26B-A4B-demo"
+        "Yow1230/medgemma-2-26B-A4B-demo",
+        "sanyamkatyal/medgemma2-26b-radiology-vision-audit-writeup"
       ]
     },
     "source": "api:spaces"

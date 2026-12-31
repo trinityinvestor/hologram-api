@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/LFM3-1.7B-Uncensored-GGUF",
-  "revision": "3ad712542eb9de349dbd28f2739b69c925cdec7d",
-  "manifest": "blake3:7a11c00795c8289751b5eb46f410a26cc4ac39335faf4dd9ed414639e700c5e3",
+  "revision": "0878f84970b7dcdb78c6ddf6866c8333d48a7c5a",
+  "manifest": "blake3:6bce2bdf68e154f1354616c67eaa594d9ee5aa006fa251b99b41f150e880701a",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/LFM3-1.7B-Uncensored-GGUF",
     "readme": "file:README.md@sha256:1540b11cf218cc51ee7769bfb885a69da67eb507c00e7040d5945582275c651c"
@@ -83,29 +83,29 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-10-28",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 424,
+      "value": 435,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 574402,
+      "value": 780761,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 2,
+        "Quantized": 3,
         "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2,
+        "quantized": 3,
         "finetune": 2
       },
       "source": "api:childrenModelCount"
@@ -115,8 +115,8 @@
     "value": {
       "count": 2,
       "top": [
-        "packyyy/ltx-uncensored-studio",
-        "MaxLex/lfm3-backend"
+        "MaxLex/lfm3-backend",
+        "packyyy/ltx-uncensored-studio"
       ]
     },
     "source": "api:spaces"

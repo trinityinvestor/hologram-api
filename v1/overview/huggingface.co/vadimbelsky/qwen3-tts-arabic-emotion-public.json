@@ -1,0 +1,94 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "vadimbelsky/qwen3-tts-arabic-emotion-public",
+  "revision": "0940b1791e5b99e104e7d6091a42787b58dad71b",
+  "manifest": "blake3:36e52f388a9431741cd6929940dbcd0451423397fb239b82db9385efdb58b944",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/vadimbelsky/qwen3-tts-arabic-emotion-public",
+    "readme": "file:README.md@sha256:4151a71927ea881ce1755da33a7a31bbfbb51f935c4989fdd04af2bf24bc34f8",
+    "config": "file:config.json@sha256:50338bc3093819b862d696693f00e350304f3f61a567723baa2995aae3e0981e"
+  },
+  "summary": {
+    "value": "Arabic and English text-to-speech based on Qwen3-TTS 1.7B, with emotion, dialect and number-reading controls.",
+    "source": "file:README.md@sha256:4151a71927ea881ce1755da33a7a31bbfbb51f935c4989fdd04af2bf24bc34f8"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1928677440,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3 TTS",
+      "source": "file:config.json@sha256:50338bc3093819b862d696693f00e350304f3f61a567723baa2995aae3e0981e#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_tts",
+      "source": "file:config.json@sha256:50338bc3093819b862d696693f00e350304f3f61a567723baa2995aae3e0981e#model_type"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ar",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 165,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

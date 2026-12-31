@@ -1,0 +1,204 @@
+{
+ "name": "unifiedenergy11/PhaseQwen4-35B-A3B",
+ "substrate": "huggingface.co",
+ "revision": "63985933088002965c1bb5b0cf8d973c14611d3f",
+ "manifest": "blake3:e53c7c7e1a4777c635aa5a2fed8b8d1b98f819398bdfb9a59b21858124a6822e",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 2223,
+   "hub_etag": "gitsha1:06b3c7b9f0fc83ce7ca95d496d1cbf66324c2bce",
+   "address": "sha256:f3fa6d7768474ac12bbef5c2e7f9affae6bf958a0b5b461ecad5c38a564e2fc4",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11536,
+   "hub_etag": "gitsha1:f71f14c1e3d4d52f737d9cd47fded6d61e77156e",
+   "address": "sha256:b1659a7c3a52cf2de3aed783038646d989cd4b7084df921305f8afda7e10f8d2",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/LICENSE"
+  },
+  {
+   "path": "MANIFEST_SHA256.json",
+   "size": 3655,
+   "hub_etag": "gitsha1:221f7ad9ad070dd2866ba8ab89a86aac28c040b6",
+   "address": "sha256:7cd6c67037fb990857caaada0ac6b88454b52d32255371d32c4cf946569f820d",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/MANIFEST_SHA256.json"
+  },
+  {
+   "path": "README.md",
+   "size": 20639,
+   "hub_etag": "gitsha1:2c61a936124ac370bdebffea09ad37da0cf11b52",
+   "address": "sha256:6b238fcff1c3b0ece26f607a41735dbf8627351e98d52047ce06de5c42dc4a90",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/README.md"
+  },
+  {
+   "path": "adapters/PhaseLoRA-Qwen4-35B-E8.gguf",
+   "size": 13768288,
+   "address": "sha256:22d608794b8c84e2f1e9a6ab54d469a084da0d8541e906e93e391de44feaf385",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/adapters/PhaseLoRA-Qwen4-35B-E8.gguf"
+  },
+  {
+   "path": "adapters/PhaseQwen4-35B-QO-Swarm-Specialist.gguf",
+   "size": 10488896,
+   "address": "sha256:7be400ee162470316153aac22b002837fb33709d6b18d8184cda611086eca3cc",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/adapters/PhaseQwen4-35B-QO-Swarm-Specialist.gguf"
+  },
+  {
+   "path": "assets/phase_qwen4_banner.svg",
+   "size": 5855,
+   "hub_etag": "gitsha1:f6f4f136e49669a8c20bc302b5c6a62c7f7d331a",
+   "address": "sha256:f1bd26521cd0abebe98230c8a59407d3ea92ac2e5d35922aba10f5ed4eab3ac5",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/assets/phase_qwen4_banner.svg"
+  },
+  {
+   "path": "assets/phase_qwen4_cover.png",
+   "size": 968211,
+   "address": "sha256:b1d3b4db718538ea661422680f9fe6ea4a04a9422fd77081e49172a6e6da1070",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/assets/phase_qwen4_cover.png"
+  },
+  {
+   "path": "assets/phase_qwen4_proof_card.svg",
+   "size": 9983,
+   "hub_etag": "gitsha1:12c295a14996debb157ca25fe4514426dcddd5fc",
+   "address": "sha256:ba31b086984f98cd0c69e37386833fc56e8cb29dd99751d25199edbf11144f39",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/assets/phase_qwen4_proof_card.svg"
+  },
+  {
+   "path": "gguf/PhaseQwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+   "size": 10948032,
+   "address": "sha256:3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/gguf/PhaseQwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf"
+  },
+  {
+   "path": "gguf/PhaseQwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+   "size": 27989660224,
+   "address": "sha256:5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/gguf/PhaseQwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf"
+  },
+  {
+   "path": "gguf/PhaseQwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+   "size": 4897230240,
+   "address": "sha256:1edb24d0a117c0a8ce833915d3d6cc2efbf28677024fd08220d6f46b9748a7a3",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/gguf/PhaseQwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf"
+  },
+  {
+   "path": "gguf/phase_qwen4_vmean_noleak.bin",
+   "size": 20608,
+   "address": "sha256:0881ead4eea07ad5fff42c32b33b337ec170740a3f96f7d53d696fc69d01a76d",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/gguf/phase_qwen4_vmean_noleak.bin"
+  },
+  {
+   "path": "llamacpp/phaseattn_llamacpp_vulkan_v10_1579b0254.patch",
+   "size": 223513,
+   "hub_etag": "gitsha1:5f73b42eb6f794b2dae2fb5839316829d6439af1",
+   "address": "sha256:c16e8ea9827e403d480089b23a99095cc1bd3ea52e2d9fbe34e3981a83dd409c",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/llamacpp/phaseattn_llamacpp_vulkan_v10_1579b0254.patch"
+  },
+  {
+   "path": "llamacpp/phaseattn_llamacpp_vulkan_v5_1579b0254.patch",
+   "size": 95195,
+   "hub_etag": "gitsha1:cf7af0d4054debb85759b8878b1e2a787600041d",
+   "address": "sha256:fef4a03bcc96225c641c1b7c0715100e0f47978aac53d5da4c03fd72f199a3fd",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/llamacpp/phaseattn_llamacpp_vulkan_v5_1579b0254.patch"
+  },
+  {
+   "path": "llamacpp/phaseattn_llamacpp_vulkan_v6_1579b0254.patch",
+   "size": 144825,
+   "hub_etag": "gitsha1:efb95dbd9818a2c5a7ff448a4dad573eb815e557",
+   "address": "sha256:a5daadd996e98090177bf10eec5a8c0a0acac6f5e58fad8088bc60804e0a6325",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/llamacpp/phaseattn_llamacpp_vulkan_v6_1579b0254.patch"
+  },
+  {
+   "path": "llamacpp/phaseattn_llamacpp_vulkan_v8_1579b0254.patch",
+   "size": 190184,
+   "hub_etag": "gitsha1:7f0dfa92e6a2a280e600802f331cf8467525949d",
+   "address": "sha256:8c4f620bd4db90bcc2f6feed37c3c402bde4a076a7ca6196b683d8bed16eab13",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/llamacpp/phaseattn_llamacpp_vulkan_v8_1579b0254.patch"
+  },
+  {
+   "path": "llamacpp/phaseattn_llamacpp_vulkan_v9_1579b0254.patch",
+   "size": 216076,
+   "hub_etag": "gitsha1:b5d03e58ac030df7ffd7bd2c3f7391df964ea9c0",
+   "address": "sha256:f388c07e74598222cf98290defc551d21f03c15c1743a35b6ee40fb7c471aaf0",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/llamacpp/phaseattn_llamacpp_vulkan_v9_1579b0254.patch"
+  },
+  {
+   "path": "paper/phase_memory_physics_whitepaper.pdf",
+   "size": 590930,
+   "address": "sha256:ed5752defbffb1b4eb22d586d783e1492e656281d2a488b2503c5143302a2d53",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/paper/phase_memory_physics_whitepaper.pdf"
+  },
+  {
+   "path": "paper/phaseattn_paper.pdf",
+   "size": 321375,
+   "address": "sha256:c8cf774a5fea660c91143627aa9dd70a9c853e1f5145247af85513c71d95f0c6",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/paper/phaseattn_paper.pdf"
+  },
+  {
+   "path": "paper/physics_of_intelligence_monograph.pdf",
+   "size": 688446,
+   "address": "sha256:31ab1fac6f944ce0ab563b2387e64903a7734420708d0afc76bd373ba48c6fd7",
+   "weights": true,
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/paper/physics_of_intelligence_monograph.pdf"
+  },
+  {
+   "path": "receipts/phase_qwen4_35b_master_receipt.json",
+   "size": 11746,
+   "hub_etag": "gitsha1:9f6d3ce56fd9ed0dcfa415ed6bfcd189572471b6",
+   "address": "sha256:9472197a45bd2cbc6acf0389e96a00c91e2fa6af419e4a3c0bdb51cb549952a3",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/receipts/phase_qwen4_35b_master_receipt.json"
+  },
+  {
+   "path": "receipts/phaseattn_v10_intelligence_physics_receipt.json",
+   "size": 33717,
+   "hub_etag": "gitsha1:4736d5e16c42c415f89b205c96e94eb9ca63427b",
+   "address": "sha256:f70c2d94d8fc64fba5230c609abf16963c53657e1cc1fc0026d9baa0f1e78f01",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/receipts/phaseattn_v10_intelligence_physics_receipt.json"
+  },
+  {
+   "path": "receipts/phaseattn_v6_biphasic_receipt.json",
+   "size": 20785,
+   "hub_etag": "gitsha1:8f9cabadeedf4e19aa433f2d1050468d0d1ae7de",
+   "address": "sha256:1907f54b2623f1bfdb9241b92e8a01d06d62e4c454d66cc64b3f5958a88b3319",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/receipts/phaseattn_v6_biphasic_receipt.json"
+  },
+  {
+   "path": "receipts/phaseattn_v8_memory_physics_receipt.json",
+   "size": 16960,
+   "hub_etag": "gitsha1:eab36b241a1b2384d2f47551b826b2bd97d1ef24",
+   "address": "sha256:b55cbd9aec406f5e97c5cb125b13eb481693bf21eb84b4bdbba64328042b0611",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/receipts/phaseattn_v8_memory_physics_receipt.json"
+  },
+  {
+   "path": "receipts/phaseattn_v9_fractal_thermodynamics_receipt.json",
+   "size": 26454,
+   "hub_etag": "gitsha1:5da32cc9e4c1f6b60ffbdb477d412dc9184aa7bb",
+   "address": "sha256:5ef33441330827d125aae70abe3ee18ad74747072aac13a6704822a952861229",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/receipts/phaseattn_v9_fractal_thermodynamics_receipt.json"
+  },
+  {
+   "path": "scripts/run_phase_qwen4_swarm_demo.py",
+   "size": 12189,
+   "hub_etag": "gitsha1:73b5f85e239054e462708b7adac807825f5f8803",
+   "address": "sha256:57ac7bf116f8db3f1c190b36a83329fc8951065440ec02a0251a1acb73d5d1f3",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/scripts/run_phase_qwen4_swarm_demo.py"
+  },
+  {
+   "path": "scripts/run_phase_qwen4_swarm_v5_demo.py",
+   "size": 16029,
+   "hub_etag": "gitsha1:9f6311fe1c52e05bd9d5562cfd3db17782c0265b",
+   "address": "sha256:f01a2ca716d8713cfb19a6cf7d28c00eba00c42ef5bec1306c384b6f5da04268",
+   "url": "https://huggingface.co/unifiedenergy11/PhaseQwen4-35B-A3B/resolve/63985933088002965c1bb5b0cf8d973c14611d3f/scripts/run_phase_qwen4_swarm_v5_demo.py"
+  }
+ ]
+}

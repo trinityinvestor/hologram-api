@@ -4,7 +4,7 @@
   "revision": "d1a5d0d183a72483152c37ebdb88d4a015a3c8ea",
   "manifest": "blake3:24c99a85168edaaa1636beb4d77e3e58d71941fa2ec111f01700db585b08f63c",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/stelterlab/Qwen3-30B-A3B-Instruct-2507-AWQ",
     "readme": "file:README.md@sha256:7c34f05c848e400dd80089ba03714ffa5060c8c67981a04d7451d320a47f3531",
@@ -32,7 +32,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 30765730176,
+      "value": 30532122624,
       "source": "api:safetensors.total"
     },
     "experts": {
@@ -56,7 +56,7 @@
       "source": "file:config.json@sha256:c42f089d72d18608da1f1b98df75dedce2c2203eff8bb0d6154e0ad474e592f2#max_position_embeddings"
     },
     "precision": {
-      "value": "INT32 97%, BF16 3%",
+      "value": "INT32 98%, BF16 2%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -94,11 +94,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1,
+      "value": 2,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1015488,
+      "value": 1141840,
       "source": "api:downloadsAllTime"
     }
   },

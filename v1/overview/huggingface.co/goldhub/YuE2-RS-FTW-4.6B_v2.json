@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "goldhub/YuE2-RS-FTW-4.6B_v2",
-  "revision": "8b214e887baea2065c23f24a48de8e5f467c7a37",
-  "manifest": "blake3:f251a00417031d1fa013cb8704cb3be871ab6698a8dfddff551a4213ce73411b",
+  "revision": "fbf90f1407ee9bb7f3e7edba363e60789d5ca6d4",
+  "manifest": "blake3:ccdfa6c14ec2920ada690960b379d29c32f5f938d4e2f263d43db1ba13a15e55",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/goldhub/YuE2-RS-FTW-4.6B_v2",
-    "readme": "file:README.md@sha256:eb9c29c58198198c418be46739642ebb517798ed0c8038921d42769cd691b3bc",
+    "readme": "file:README.md@sha256:44aa0b75681d17a024999f0a08f02625265d3a965f659326fac88271673bf152",
     "config": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716"
   },
   "summary": {
     "value": "v2 · 13 December 2026. The same 38-layer, 4.64 B-parameter model as v1, trained further and chosen by ear: the finalist of our training run P2.2 v2 (10 December 2026), picked over the first twenty songs of the Ring.",
-    "source": "file:README.md@sha256:eb9c29c58198198c418be46739642ebb517798ed0c8038921d42769cd691b3bc"
+    "source": "file:README.md@sha256:44aa0b75681d17a024999f0a08f02625265d3a965f659326fac88271673bf152"
   },
   "glance": {
     "task": {
@@ -92,15 +92,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 50,
+      "value": 52,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 44695,
+      "value": 47739,
       "source": "api:downloadsAllTime"
     }
   },
@@ -156,9 +156,9 @@
     "value": {
       "count": 3,
       "top": [
+        "goldhub/YuE2-RS-FTW-4.6B-Studio",
         "goldhub/YuE2-RS-FTW-4.6B-Ring",
-        "eustlb/text-to-audio-models-on-the-hub",
-        "goldhub/YuE2-RS-FTW-4.6B-Studio"
+        "eustlb/text-to-audio-models-on-the-hub"
       ]
     },
     "source": "api:spaces"

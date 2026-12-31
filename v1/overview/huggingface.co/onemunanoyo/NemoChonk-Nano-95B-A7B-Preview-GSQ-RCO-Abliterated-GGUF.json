@@ -1,19 +1,36 @@
 {
   "format": "hologram.overview/v1",
   "name": "onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-Abliterated-GGUF",
-  "revision": "f6d28f636d99bdaee525b3d2db8a912429a8679d",
-  "manifest": "blake3:090514c793a28ef3b17668a0ae8bba80ead5083d142ff94baeed46edd8d9dc10",
+  "revision": "e0b671c4f011d2fc3aaf4a0037fb1c9ed7a5619b",
+  "manifest": "blake3:d050a43a87d4e51a5d32018c5d6ebcbf93eb190c6831ff1f2a4941598757d720",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-Abliterated-GGUF",
-    "readme": "file:README.md@sha256:18a852f8cf442ca8cca8ea7e2f24b5d9a734300a1ba8e977ce739e2c7238448f"
+    "readme": "file:README.md@sha256:8cd84fed670a9247a204e5df9f38ed139f60a99c34d1aafc963658ea82243a1b"
   },
   "summary": {
-    "value": "Abliteration weight edits transferred onto the five GSQ-RCO GGUF quantizations (IQ3S through IQ2XXS) of NemoChonk-Nano-95B-A7B-Preview while preserving original quantization scales, headers, and unedited tensors.",
-    "source": "file:README.md@sha256:18a852f8cf442ca8cca8ea7e2f24b5d9a734300a1ba8e977ce739e2c7238448f"
+    "value": "Abliterated GSQ-RCO GGUF builds (IQ3S through IQ2XXS) of NemoChonk-Nano-95B-A7B-Preview, with the weight edits transferred onto the ISTA-DASLab GSQ-RCO quantizations.",
+    "source": "file:README.md@sha256:8cd84fed670a9247a204e5df9f38ed139f60a99c34d1aafc963658ea82243a1b"
   },
   "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "parameters": {
       "value": 95192439439,
       "source": "api:gguf.total"
@@ -55,15 +72,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-25",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 3,
+      "value": 6,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 41784,
       "source": "api:downloadsAllTime"
     }
   }

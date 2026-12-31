@@ -1,0 +1,74 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ai-forever/Kandinsky3D-geo",
+  "revision": "a01e741b3367179a23bef6a338518fc059aca212",
+  "manifest": "blake3:b78552481d77adddced11af7fa2c675efe729c5419e93f6d38fb179a19a4ac0f",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ai-forever/Kandinsky3D-geo",
+    "readme": "file:README.md@sha256:7fbcbb8ff599205535d3ad3582edca925f4fd9658eee359154b6eb5a848cb569"
+  },
+  "summary": {
+    "value": "Kandinsky3D-geo is a two-stage image-to-3D latent diffusion model that combines global shape generation on a body-centered cubic (BCC) lattice with adaptive surface-aligned refinement, leveraging 3D RoPE and sparse volumetric decoding at 1024³ resolution to capture intricate geometric details, thin structures, and…",
+    "source": "file:README.md@sha256:7fbcbb8ff599205535d3ad3582edca925f4fd9658eee359154b6eb5a848cb569"
+  },
+  "glance": {
+    "task": {
+      "value": "image-to-3d",
+      "source": "api:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4354699136,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 56,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 8,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 3,
+      "top": [
+        "hugging-apps/kandinsky3d-geo",
+        "DenisKochetov/tracksota",
+        "townbox/Kandinsky3D-Textured"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

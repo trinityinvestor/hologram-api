@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Xylolabs/Hy4.1-flash-GGUF",
-  "revision": "a6c8843e642d7bc6eed50547017b3f2f765efe94",
-  "manifest": "blake3:ec4b38cf7e4dd0ef07f24cbe302a283e003e42fe92748ee4ad826c88705e7c6f",
+  "revision": "62f72c050a85c4cd9dd9973756fe94ae702bb51f",
+  "manifest": "blake3:7a85cab25349a13467a28d3af5e59591b3b2da7b3aed85ae3b209a84f0009397",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/Xylolabs/Hy4.1-flash-GGUF",
-    "readme": "file:README.md@sha256:de2ba0f6aeae962431507b617db40fe6d0ad5b96c2e58fe30d9e1fdbba8bdeec"
+    "readme": "file:README.md@sha256:3dedcab119d53d6d13919e94ea3f4366e53ed98053d30a01257356a50afa0ff5"
   },
   "summary": {
-    "value": "KL divergence from BF16, lower is better. Top-1 is how often both pick the same token.",
-    "source": "file:README.md@sha256:de2ba0f6aeae962431507b617db40fe6d0ad5b96c2e58fe30d9e1fdbba8bdeec"
+    "value": "KL from BF16; Top-1 is token agreement. Chart sizes exclude the n-gram table.",
+    "source": "file:README.md@sha256:3dedcab119d53d6d13919e94ea3f4366e53ed98053d30a01257356a50afa0ff5"
   },
   "glance": {
     "task": {
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 17,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 239295,
+      "value": 255869,
       "source": "api:downloadsAllTime"
     }
   },

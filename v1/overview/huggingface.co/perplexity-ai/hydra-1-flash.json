@@ -4,7 +4,7 @@
   "revision": "02cce39a617fd3aff4d5dfe307e9d51d48fb88de",
   "manifest": "blake3:f434db07120f05155d246a6e0dcdf01a23d506facbf3c5d7ced054974a7db9bf",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/perplexity-ai/hydra-1-flash",
     "readme": "file:README.md@sha256:96e46f6110800fbd91113e6979c818e0528f75476aab1b45241d6a0c077d922a",
@@ -90,11 +90,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 320,
+      "value": 389,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1698,
+      "value": 4962,
       "source": "api:downloadsAllTime"
     }
   },
@@ -147,14 +147,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 17,
+        "Quantized": 18,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 17,
+        "quantized": 18,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -171,14 +171,5 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
-  },
-  "spaces": {
-    "value": {
-      "count": 1,
-      "top": [
-        "VIDraft/AI-Model-Market"
-      ]
-    },
-    "source": "api:spaces"
   }
 }

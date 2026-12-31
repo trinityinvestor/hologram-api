@@ -4,7 +4,7 @@
   "revision": "ce7f4df87d2e05262f5775f373dac4772f134041",
   "manifest": "blake3:286bfa5e4a364c7efab384854e25430cd5dd1030d3a63024d4d1b8925f81ec81",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/MiniMaxAI/MiniMax-M3.1-Flash",
     "readme": "file:README.md@sha256:c49a7cca92321066bc20e25ce720260242dcb112baf1d09c7c213899e39d2151",
@@ -33,7 +33,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 220490854016,
+      "value": 427051937408,
       "source": "api:safetensors.total"
     },
     "experts": {
@@ -57,7 +57,7 @@
       "source": "file:config.json@sha256:df6a3668e2de5b8dc0e883e3767495ad17af7e4d69fabe9683088be015fda9ab#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT8 94%, FP8 5%, BF16 2%",
+      "value": "UINT8 97%, FP8 2%, BF16 1%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 598,
+      "value": 605,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 220341,
+      "value": 237479,
       "source": "api:downloadsAllTime"
     }
   },
@@ -439,14 +439,16 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 44,
+        "Quantized": 41,
+        "drafter": 1,
         "Fine tuned": 13
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 44,
+        "quantized": 41,
+        "drafter": 1,
         "finetune": 13
       },
       "source": "api:childrenModelCount"
@@ -477,6 +479,11 @@
           "provider": "parasail",
           "status": "live",
           "task": "conversational"
+        },
+        {
+          "provider": "together",
+          "status": "live",
+          "task": "conversational"
         }
       ],
       "source": "api:inferenceProviderMapping"
@@ -496,11 +503,11 @@
   },
   "spaces": {
     "value": {
-      "count": 34,
+      "count": 37,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "lion-ai/MedClipstral",
-        "zamal/drawman"
+        "grid123456/omni-hub-api",
+        "lion-ai/MedClipstral"
       ]
     },
     "source": "api:spaces"

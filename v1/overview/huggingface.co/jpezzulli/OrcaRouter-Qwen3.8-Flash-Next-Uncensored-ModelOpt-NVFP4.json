@@ -4,7 +4,7 @@
   "revision": "f24d2b68ff2814f24455ae86717be276619b5664",
   "manifest": "blake3:0fbecc3764a8862564b10ba0f272fdd4f202c19292e25f3aa3671d8b99751ee4",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/jpezzulli/OrcaRouter-Qwen3.8-Flash-Next-Uncensored-ModelOpt-NVFP4",
     "readme": "file:README.md@sha256:0e507dcfd122d487bd24b049f2837b947c6927bafea327ea4d59119794e592ff",
@@ -33,7 +33,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 119602003859,
+      "value": 179999981459,
       "source": "api:safetensors.total"
     },
     "experts": {
@@ -57,7 +57,7 @@
       "source": "file:config.json@sha256:a39bdf4478c9805b3c294a28df6bd7ae43b8a63f81b6a345e6e6c934b097fbaf#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT8 50%, FP8 43%, BF16 7%",
+      "value": "UINT8 67%, FP8 28%, BF16 4%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -100,11 +100,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 21,
+      "value": 22,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7917,
+      "value": 8071,
       "source": "api:downloadsAllTime"
     }
   },

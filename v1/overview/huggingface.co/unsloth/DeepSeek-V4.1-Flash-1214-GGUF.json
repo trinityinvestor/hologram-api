@@ -4,7 +4,7 @@
   "revision": "d84dcdef7b153330554f89c54070152486b12b8f",
   "manifest": "blake3:49a3e8c23530f38ee4d9885935fcde42bde601b5e01880c87601d7f03c8497f9",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
     "readme": "file:README.md@sha256:733b8571448f34750fd6d2974567af57bfaadf53b2510b847bb13c43d1c4a4c6"
@@ -78,25 +78,27 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 635,
+      "value": 936,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1849656,
+      "value": 2399480,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 3,
+        "Adapter": 1,
+        "Quantized": 6,
         "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3,
+        "adapter": 1,
+        "quantized": 6,
         "finetune": 2
       },
       "source": "api:childrenModelCount"
@@ -104,11 +106,11 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 9,
       "top": [
         "VIDraft/AI-Model-Market",
-        "ginigen-ai/edge-ai-news",
-        "rahul7star/ink"
+        "paulccg/which-gguf",
+        "Rights4AI/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

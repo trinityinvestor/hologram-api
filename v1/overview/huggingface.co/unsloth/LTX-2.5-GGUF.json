@@ -4,7 +4,7 @@
   "revision": "ac3c540c6025903784336e99b2dc179385c4c3b7",
   "manifest": "blake3:8a99bca235dc64a9d463616080daeb8feee4919399c4f31e4f80aa9c5f22cfdb",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/LTX-2.5-GGUF",
     "readme": "file:README.md@sha256:b387312c1bd9a846b59bb6a6b2042bdcf5c795aa6ef216ef094d8890589ec6d2"
@@ -89,12 +89,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 89,
+      "value": 106,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1376396,
+      "value": 1804006,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {
@@ -108,5 +122,14 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "E-Labs-AI/ai-image-video-vram-calculator"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

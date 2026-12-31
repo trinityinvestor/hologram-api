@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-  "revision": "c54007852fd390fc32b80d2174e755cc09a29484",
-  "manifest": "blake3:901f0bf230e926f852efbdc423c67e29e816a0a45474e4676f43e57da4c3187d",
+  "revision": "6bdd132240c02cf2ba0c922079eb65a6532bf627",
+  "manifest": "blake3:523afe68a0afdd2b64cc9bb07d2c2c19247b300e57d6a3424acef8027f0189e4",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-    "readme": "file:README.md@sha256:4939aa53dbc99a6ba4309fb032c9530ee009ccec6e485f354111c7d0b6bef10a"
+    "readme": "file:README.md@sha256:2949b8899a01a574fc0c8b2c12873e9487d4f06ed00961b9cbb1364f02582487"
   },
   "summary": {
     "value": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a 4B-parameter looped language model developed by NVIDIA.",
-    "source": "file:README.md@sha256:4939aa53dbc99a6ba4309fb032c9530ee009ccec6e485f354111c7d0b6bef10a"
+    "source": "file:README.md@sha256:2949b8899a01a574fc0c8b2c12873e9487d4f06ed00961b9cbb1364f02582487"
   },
   "glance": {
     "task": {
@@ -72,15 +72,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 575,
+      "value": 719,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 148800,
+      "value": 206344,
       "source": "api:downloadsAllTime"
     }
   },
@@ -88,20 +88,27 @@
     "children": {
       "value": {
         "Quantized": 7,
-        "Fine tuned": 4
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 7,
-        "finetune": 4
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
   },
   "papers": {
     "value": [
+      {
+        "id": "2612.47240",
+        "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+        "first_author": "Faisal Ladhak",
+        "authors": 8,
+        "year": "2026"
+      },
       {
         "id": "2610.12582",
         "title": "One Model to Loop Them All: Elastic Latent Recurrence for Language Models",
@@ -121,11 +128,11 @@
   },
   "spaces": {
     "value": {
-      "count": 5,
+      "count": 6,
       "top": [
         "VIDraft/AI-Model-Market",
-        "ginigen-ai/edge-ai-news",
-        "paulccg/nemotron-dory2-gguf"
+        "Rights4AI/AI-Model-Market",
+        "ginigen-ai/edge-ai-news"
       ]
     },
     "source": "api:spaces"

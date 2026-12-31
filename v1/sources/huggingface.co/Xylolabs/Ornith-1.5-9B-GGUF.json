@@ -1,16 +1,16 @@
 {
   "name": "Xylolabs/Ornith-1.5-9B-GGUF",
-  "manifest": "blake3:aeb464fa1a4432f33dc069498ae676ce43d31efbad0054ab76fd59011c9a1183",
-  "revision": "7093bc6e2969942444fd6cc5546844f2fe3c73a0",
-  "checked": "2026-12-30",
+  "manifest": "blake3:56c9567c6b8656acc94cf790b1312bee5422cc21c2660d87030846773c03edc1",
+  "revision": "a54375c76044381ea5c1061b9bfc2240eac67772",
+  "checked": "2026-12-31",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Xylolabs/Ornith-1.5-9B-GGUF",
       "page": "https://huggingface.co/Xylolabs/Ornith-1.5-9B-GGUF",
-      "files": 30,
-      "identical": 30,
+      "files": 32,
+      "identical": 32,
       "weights": 22,
       "weights_identical": 22
     },
@@ -20,12 +20,34 @@
       "repo": "Xylolabs/Ornith-1.5-9B-GGUF",
       "page": "https://modelscope.cn/models/Xylolabs/Ornith-1.5-9B-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/Ornith-1.5-9B-GGUF/resolve/master/",
-      "files": 30,
-      "identical": 29,
+      "files": 32,
+      "identical": 9,
       "weights": 22,
-      "weights_identical": 22,
+      "weights_identical": 4,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "BENCHMARKS.md",
+        "MANIFEST",
+        "Ornith-1.5-9B-IQ1_M.gguf",
+        "Ornith-1.5-9B-IQ1_S.gguf",
+        "Ornith-1.5-9B-IQ2_M.gguf",
+        "Ornith-1.5-9B-IQ2_S.gguf",
+        "Ornith-1.5-9B-IQ2_XS.gguf",
+        "Ornith-1.5-9B-IQ2_XXS.gguf",
+        "Ornith-1.5-9B-IQ3_S.gguf",
+        "Ornith-1.5-9B-IQ3_XXS.gguf",
+        "Ornith-1.5-9B-IQ4_NL.gguf",
+        "Ornith-1.5-9B-IQ4_XS.gguf",
+        "Ornith-1.5-9B-Q3_K_M.gguf",
+        "Ornith-1.5-9B-Q4_K_M.gguf",
+        "Ornith-1.5-9B-Q4_K_S.gguf",
+        "Ornith-1.5-9B-Q5_K_M.gguf",
+        "Ornith-1.5-9B-Q6_K.gguf",
+        "Ornith-1.5-9B-Q8_0.gguf",
+        "README.md",
+        "accuracy-by-size.csv",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

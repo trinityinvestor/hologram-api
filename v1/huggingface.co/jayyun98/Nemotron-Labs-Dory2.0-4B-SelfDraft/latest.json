@@ -1,0 +1,554 @@
+{
+ "name": "jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft",
+ "substrate": "huggingface.co",
+ "revision": "b4abdb50e2937d9c7167d081e40c880cdd37a8b7",
+ "manifest": "blake3:514378a25f3e7ce223e620391e90af939a1933526d2bb8232b27052153c497fa",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1682,
+   "hub_etag": "gitsha1:858d27d84e6d22eb0a56f5f288fb45db6e53094e",
+   "address": "sha256:35f39422812affc35d08e292eb747ffdde093c411d0cee6b316389710f37384d",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/.gitattributes"
+  },
+  {
+   "path": "DIRECT.md",
+   "size": 5216,
+   "hub_etag": "gitsha1:5f03960e558adebf0f7f124bd27c9d8a006bce00",
+   "address": "sha256:4d9ce17a61b7c1449ea57f2ad5d5595cf3ea2d9437089e47c53bcad403d3c762",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/DIRECT.md"
+  },
+  {
+   "path": "ENGINES.md",
+   "size": 6046,
+   "hub_etag": "gitsha1:344ba87f9c3c9bf8dba7fc856e4b4d0f677a0f11",
+   "address": "sha256:021c7c5269673ddd5a1b4f190f403ab6d8f9bb843fda6124c21c673d80867002",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/ENGINES.md"
+  },
+  {
+   "path": "LICENSE",
+   "size": 2619,
+   "hub_etag": "gitsha1:ec297ac5456384786644013ec196da33b916be97",
+   "address": "sha256:2ab44b68365473c112f5092211a38f231cb23e50de68b75a13369adbd76a74df",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/LICENSE"
+  },
+  {
+   "path": "METHOD.md",
+   "size": 3852,
+   "hub_etag": "gitsha1:96d1fcba42f851bc540b3bbea22381bb98dbe941",
+   "address": "sha256:d82df0d7e94df32e2ae37f29ab113ad3a3203eb3c7314bc6ccd2c39009980b4a",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/METHOD.md"
+  },
+  {
+   "path": "README.md",
+   "size": 8170,
+   "hub_etag": "gitsha1:8d0ad38222ec7ad1c4daabc6cf01f19c5d3ec51d",
+   "address": "sha256:2d7a3e54db09929de176363116a48991a13350aba017b4cc09b97c3c127e3252",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/README.md"
+  },
+  {
+   "path": "additional.py",
+   "size": 1350,
+   "hub_etag": "gitsha1:de8dece138d4a83f5ce30c9b100f713730228597",
+   "address": "sha256:d21be3f0267dd529e96eece97ed5a224c06badab8de78b424e999ddffb682b13",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/additional.py"
+  },
+  {
+   "path": "additional.txt",
+   "size": 1118,
+   "hub_etag": "gitsha1:aa36e361afc2568eee38965633a33a8751190c4a",
+   "address": "sha256:09065e4cc0eb160a2a9e97ffb9dc393a8efcbdc49728878fc86e8843eea76207",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/additional.txt"
+  },
+  {
+   "path": "assets/selfdraft-decoding.png",
+   "size": 1614843,
+   "address": "sha256:32ca05966559615cafbe9122750917e03a1090d71f4b39cbfd2bb9dd2c79f545",
+   "weights": true,
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/assets/selfdraft-decoding.png"
+  },
+  {
+   "path": "bench/README.md",
+   "size": 6489,
+   "hub_etag": "gitsha1:197788538384fb59e814270b864a3ec19e004b01",
+   "address": "sha256:0eecb16f5cc81275bc01222f82259b6bc8cea972e1037d7f84bc4f16a115fdeb",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/README.md"
+  },
+  {
+   "path": "bench/build.sh",
+   "size": 354,
+   "hub_etag": "gitsha1:fc6ec45f6949cd607c9a7829211e7b70b76b5e5a",
+   "address": "sha256:0a512338be326ff3f435e267c3066f49403ff527de2ff47651658b1335a427bf",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/build.sh"
+  },
+  {
+   "path": "bench/instrument.py",
+   "size": 2560,
+   "hub_etag": "gitsha1:e1429401bce4e250eb9f34c2fe972763c8b5aae8",
+   "address": "sha256:8cf9792094d6c78471748b78288708b2afeb1af470892969fe660e588a9f4839",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/instrument.py"
+  },
+  {
+   "path": "bench/prompts.json",
+   "size": 5411,
+   "hub_etag": "gitsha1:19407de2c123729e5a788163205d5fcf514d1b78",
+   "address": "sha256:c2086477147853f924eb61bb0da5264b09839bcbce5658145e13138023395c49",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/prompts.json"
+  },
+  {
+   "path": "bench/run.py",
+   "size": 3627,
+   "hub_etag": "gitsha1:87165b3bf30f97c7a0bb09da1436571d0612fdc2",
+   "address": "sha256:41404afdb7096bd51ebd07cf9020e2a03c2613e2c38a8d3a8c1a43af987b8210",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/run.py"
+  },
+  {
+   "path": "bench/serve-bench.sh",
+   "size": 1249,
+   "hub_etag": "gitsha1:3a3fb84095cc02258bb37387d7a528d6cfc64807",
+   "address": "sha256:45845851912bdce1bf4f98f8b2edddb02c6ece58140d25bbaf3028b4d8f3cd8c",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/serve-bench.sh"
+  },
+  {
+   "path": "bench/sglang-1.jsonl",
+   "size": 36717,
+   "hub_etag": "gitsha1:9fde471e5cb842d48e84f29bfeeb40ca662f448f",
+   "address": "sha256:018adfc336b929e0d5c751932a441171b7fb684cdafc17b6314fa582c62a06f3",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/sglang-1.jsonl"
+  },
+  {
+   "path": "bench/summary.json",
+   "size": 9171,
+   "hub_etag": "gitsha1:a7703198186043ecf621ddc9d74e38efa8d4d865",
+   "address": "sha256:ddb7c7b497465170d032f582785d52a62d3e6b00829e1d50390657c3a3230017",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/summary.json"
+  },
+  {
+   "path": "bench/summary.py",
+   "size": 3795,
+   "hub_etag": "gitsha1:30b771e0cab8ddc720dbbdf164e1348e8ad10c9e",
+   "address": "sha256:f94dc50ee37a71424e8f32e5dd70e3659b7f9f304c0fca22ee5d87ab5dc11949",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/summary.py"
+  },
+  {
+   "path": "bench/vllm-1.jsonl",
+   "size": 36535,
+   "hub_etag": "gitsha1:6b6caa5a9d8d0795f891b9c359a2bbb8c17c2acf",
+   "address": "sha256:2c0bfc19a365a747f28af95f35930b626d7b9b63571cd828d6f4a434c7432a7e",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/bench/vllm-1.jsonl"
+  },
+  {
+   "path": "benchmark.cpp",
+   "size": 8463,
+   "hub_etag": "gitsha1:b5d4dd7ea2ff9ea3111ae62d38520db816449895",
+   "address": "sha256:8aa819527399da58a446a241a10aba279cc7cca43403ab3e79441e77b94e3ee5",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/benchmark.cpp"
+  },
+  {
+   "path": "build-code.sh",
+   "size": 1173,
+   "hub_etag": "gitsha1:2d78bae098a94b0c09ad60ae2291250f42ad789f",
+   "address": "sha256:60a23e48c6695a520d5434aa6ec6ef88aa02773c293312e567b361dffaef3edb",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/build-code.sh"
+  },
+  {
+   "path": "build.sh",
+   "size": 1419,
+   "hub_etag": "gitsha1:f36cf196b0d6c35c79ab490705bb883f0eb4fcc4",
+   "address": "sha256:4e1104dd28880196bf0765f72cf69d6383a4cbdad92d857d5aa1cc439fd2d99e",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/build.sh"
+  },
+  {
+   "path": "calibrator.json",
+   "size": 2008,
+   "hub_etag": "gitsha1:4396699df87459f1fe079344c41e60ea4b386eeb",
+   "address": "sha256:6ef31c578a0916c1354a9d6b59ca279923221e52bf980d21e5de130f871faa64",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/calibrator.json"
+  },
+  {
+   "path": "code-bench.cpp",
+   "size": 14217,
+   "hub_etag": "gitsha1:ef350d6e09ca6c63749bb866fb9a4d6996f34235",
+   "address": "sha256:a647ab216dd054d1903829a50fb5a032a69259ef67c9c76013445c3b810f7224",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/code-bench.cpp"
+  },
+  {
+   "path": "direct.txt",
+   "size": 1448,
+   "hub_etag": "gitsha1:b7552801c887ac9c300e221df02e5b71b02da75f",
+   "address": "sha256:31c127e6f2bee6a7108f57ee4be919f7d72f146b184e34d0306a972615ff9ed9",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/direct.txt"
+  },
+  {
+   "path": "engines/bridge.cpp",
+   "size": 6784,
+   "hub_etag": "gitsha1:ef8f63e3e9c4efca7718d4076f248215c4e79593",
+   "address": "sha256:bf18f123a374eb3bb884a9c93f6f7fe46d0278f1dc165dc0078de3929d4382fa",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/bridge.cpp"
+  },
+  {
+   "path": "engines/build.sh",
+   "size": 1090,
+   "hub_etag": "gitsha1:bf788fa42636b4a267b0d40c9605426f03ec8e98",
+   "address": "sha256:868b9a6cc46ee3339ab8685f5fd157a307194bba6f75fa1ac457c120c18454ac",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/build.sh"
+  },
+  {
+   "path": "engines/check.py",
+   "size": 1864,
+   "hub_etag": "gitsha1:bef3103f50372d1985956f5909b0144df6d95071",
+   "address": "sha256:981148bbaf9c8e7f781c28f1829e28654172580ec5e8f65b748ce5dd277672d6",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/check.py"
+  },
+  {
+   "path": "engines/core.hpp",
+   "size": 3931,
+   "hub_etag": "gitsha1:ef10b9dd4a87ec3f750b36bba841646ecb8ef56d",
+   "address": "sha256:149763f7fe89a9fde633badb04a8afa180cc8a84fd9293945b9d4ac76c76a196",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/core.hpp"
+  },
+  {
+   "path": "engines/get-models.sh",
+   "size": 616,
+   "hub_etag": "gitsha1:4da92b0b79bd796fc62e3995c32e1352fdcddc86",
+   "address": "sha256:256b08f98bade9fe51fe0be43bf02aa03c1f7c22a0b1ea8e5e72a170c41aed93",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/get-models.sh"
+  },
+  {
+   "path": "engines/prepare.py",
+   "size": 2012,
+   "hub_etag": "gitsha1:5fb5f4a8e250690fc943362685c46fde943c0702",
+   "address": "sha256:0c3596f7317114fa91cf34e2776b1a7868f1ab06a041668dafe87da3edabb0c8",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/prepare.py"
+  },
+  {
+   "path": "engines/pyproject.toml",
+   "size": 303,
+   "hub_etag": "gitsha1:a85a44fbae2b747601be584626b2cf8583110f99",
+   "address": "sha256:6ae3d5b89f1bc8a311d9dffa1f1d68c66573d5640a31f0c065fcce8670bd662a",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/pyproject.toml"
+  },
+  {
+   "path": "engines/selfdraft/__init__.py",
+   "size": 256,
+   "hub_etag": "gitsha1:1841dc833236dcdbe8e63366102bf3807b805329",
+   "address": "sha256:dad0171baf9257a6f5f9ac19696d2b0099eadce4959b5b1e90206c028e317123",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/selfdraft/__init__.py"
+  },
+  {
+   "path": "engines/selfdraft/sglang_model.py",
+   "size": 796,
+   "hub_etag": "gitsha1:0ea3080963905a62cd13ebe689279895a9ceac6b",
+   "address": "sha256:40510c4f034a489b24300d432505de1a656522457549b265d52b781fc8ef0ed6",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/selfdraft/sglang_model.py"
+  },
+  {
+   "path": "engines/selfdraft/vllm_model.py",
+   "size": 1742,
+   "hub_etag": "gitsha1:19b14a8def75c14eb3e952ae5ad8de7ca75b1a59",
+   "address": "sha256:35e4909ae006a7d07fe4a3857c34fc8081756dbb91d6bb8e6d75d4c364f70932",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/selfdraft/vllm_model.py"
+  },
+  {
+   "path": "engines/selfdraft/worker.py",
+   "size": 2632,
+   "hub_etag": "gitsha1:bf9f7bae3dec0d8e1b9e81cb645f75fa40f8939f",
+   "address": "sha256:16858deeeb7e0bee4e9bb1c7f96fc02ebddd38f8fbef73fc4783ee56c3892bda",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/selfdraft/worker.py"
+  },
+  {
+   "path": "engines/serve.sh",
+   "size": 1104,
+   "hub_etag": "gitsha1:17a15366e2cb0a1602ed0fd986c0de72c329f0e3",
+   "address": "sha256:ec730a118956a56389d220a5a50c1ec2b4b604e895c668c5927e2ce89617e83b",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/serve.sh"
+  },
+  {
+   "path": "engines/validation.json",
+   "size": 1489,
+   "hub_etag": "gitsha1:aa4aab15fcd2849a879d40a0fafc098d718e5ce1",
+   "address": "sha256:1f47d84360cbda5f1307cf6374aef4725287dd130e9e67adf962a64acb42d501",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/validation.json"
+  },
+  {
+   "path": "engines/verify-cuda.patch",
+   "size": 7769,
+   "hub_etag": "gitsha1:9f1f3232e5571042ebc3d8f7c0aac1348e4d0437",
+   "address": "sha256:22b6c1d39cd4edfc0f64cfb0ff8c657740a3ad9141fcf539ce80333171b70a75",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/verify-cuda.patch"
+  },
+  {
+   "path": "engines/verify.py",
+   "size": 2589,
+   "hub_etag": "gitsha1:359800a8b7cc08f6c79ba152071d9cc0fd98cf0a",
+   "address": "sha256:d0f89636e00d40226fb8b86a87fb5b9781f62b82d0dba7ccf160b1b3524e039d",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/engines/verify.py"
+  },
+  {
+   "path": "holdout.json",
+   "size": 1308,
+   "hub_etag": "gitsha1:ba22b8770858f0ba2eebe29ba96cc54aea231d68",
+   "address": "sha256:663127599682fdadc8d4d6c6028aac4f7f989f085f57fd40c13deee54da1fa01",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/holdout.json"
+  },
+  {
+   "path": "j3.cpp",
+   "size": 9403,
+   "hub_etag": "gitsha1:c7e549e374b03610fddd475ba9ad45d1914e7cfd",
+   "address": "sha256:1a548402e7548fd72758760edbc89a79bceb5b215ee562f1f50151ef1b30d30a",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/j3.cpp"
+  },
+  {
+   "path": "k1-q40.gguf",
+   "size": 2432783072,
+   "address": "sha256:59197705b1dc6b006dc62011079c0324aa614b847e306f88b32fcb58ab3407c8",
+   "weights": true,
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/k1-q40.gguf"
+  },
+  {
+   "path": "k1-q4km.gguf",
+   "size": 2693927648,
+   "address": "sha256:d7435ce3eae3b05b642572fb53615e27df3bd66426f65c29dedc7b3f1567dafb",
+   "weights": true,
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/k1-q4km.gguf"
+  },
+  {
+   "path": "long.cpp",
+   "size": 11466,
+   "hub_etag": "gitsha1:b714d9b0647933aa34903d7cb718e65b73636a2c",
+   "address": "sha256:073b31f149440bc27c30efe819d3bcf1a245ab46e59a7cdb8360559ea6d4e6b6",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/long.cpp"
+  },
+  {
+   "path": "long_summary.py",
+   "size": 3803,
+   "hub_etag": "gitsha1:ec9e9e513b49c3bc1cb839b5340f7da98dad66ac",
+   "address": "sha256:ebd6e6628050bde4bcb6741ea1052b5103ddf3ca23e2e61113805c3b3424510f",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/long_summary.py"
+  },
+  {
+   "path": "pool-code.py",
+   "size": 1534,
+   "hub_etag": "gitsha1:a9b36f0a15fd061e325356788e7297e9d4f8ef64",
+   "address": "sha256:4e6d3c7197743a813c5906baa8e6cd22c020dd201f6583de8fc7e13d7cf16123",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/pool-code.py"
+  },
+  {
+   "path": "precompute.inc",
+   "size": 3762,
+   "hub_etag": "gitsha1:16559c00c90439f6b65bf8cd3f303c3bfaa1121d",
+   "address": "sha256:1949f524f0034248e101c89f724a06722d903a52bcaff14bd26e2bc0a71dfd32",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/precompute.inc"
+  },
+  {
+   "path": "prepare.py",
+   "size": 2207,
+   "hub_etag": "gitsha1:9270c8a494f61403ad904044db58d950ec34ac10",
+   "address": "sha256:0104f9562152208da732f23cec643737e69834b89cd192614217c2bbdc0e4b7d",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/prepare.py"
+  },
+  {
+   "path": "prepare_code.py",
+   "size": 1851,
+   "hub_etag": "gitsha1:d991982307b63b05869c0e5ff9703f39061cfebc",
+   "address": "sha256:46a2c24022d42630452d8893cdea633e9c6fea0b9c8757b426c14f5b0c028c97",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/prepare_code.py"
+  },
+  {
+   "path": "prepare_direct.py",
+   "size": 2240,
+   "hub_etag": "gitsha1:4edf5011361bd45cf2ab23fa5e1bde9198ce8a66",
+   "address": "sha256:1c5c1e3dcf5b66f52df7e19828699de6ebf5aaec988ed0ee2993bfddf44b91b2",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/prepare_direct.py"
+  },
+  {
+   "path": "prepare_long.py",
+   "size": 4112,
+   "hub_etag": "gitsha1:46fe1522bdf5988444afeb4526c29205293afbbc",
+   "address": "sha256:0b3803d41dbdadb5e8300ff880bb8cc61098c99b7a08162f09b1f02071b88d51",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/prepare_long.py"
+  },
+  {
+   "path": "quant-code.cpp",
+   "size": 1109,
+   "hub_etag": "gitsha1:1ab9d00a3c4b6ffefd0a8ce5f425110e796ae23f",
+   "address": "sha256:6424c2ecf4677f6ed5909be4305d4b64c192e2b4e1479ee88acda2a824652d0c",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/quant-code.cpp"
+  },
+  {
+   "path": "quant.cpp",
+   "size": 1118,
+   "hub_etag": "gitsha1:e180929d1a4dec3790dac97d92a488c015cfbaf0",
+   "address": "sha256:af400efa46d3472afa2b3bb2c5fe7de745a6275ee7987b0f29913a101c32d5af",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/quant.cpp"
+  },
+  {
+   "path": "recipe-j3.json",
+   "size": 804,
+   "hub_etag": "gitsha1:9587126f3223c5df1b66fde3519631566de964e0",
+   "address": "sha256:ff4d480844d7a14c52b1128df1bf979b105d32beb000a761ac8eca77d97041de",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/recipe-j3.json"
+  },
+  {
+   "path": "recipe.json",
+   "size": 759,
+   "hub_etag": "gitsha1:488123f2399973cdd4b359c35eeadd3fce3d51ad",
+   "address": "sha256:8c9bb3cc7624121afe1ed362b83aa8bd4dc8d36cc0ed7153451d12a053a26c4b",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/recipe.json"
+  },
+  {
+   "path": "results/additional.json",
+   "size": 3594,
+   "hub_etag": "gitsha1:ae349af57b73dab1dcde9b60beae373887f9e71a",
+   "address": "sha256:dc91714229015c8dc9db659c8be65cbe4264fef756858ceec360916ba6b5a1f0",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/additional.json"
+  },
+  {
+   "path": "results/additional.jsonl",
+   "size": 25524,
+   "hub_etag": "gitsha1:7b6aa17576c87c11bff465fdcdfe98d283134d24",
+   "address": "sha256:9ef05dd1895aa73a27181c3d6e2c07e7f6a9648c578212d3b2d3aa52a0e78e1e",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/additional.jsonl"
+  },
+  {
+   "path": "results/benchmark.json",
+   "size": 63137,
+   "hub_etag": "gitsha1:9f275438149b19d519bbe7927555f59abc043e22",
+   "address": "sha256:9712eba672fd539cbe768549b94c5cbac3a9c82699c32e338bc6961572472a32",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/benchmark.json"
+  },
+  {
+   "path": "results/coding.json",
+   "size": 4922,
+   "hub_etag": "gitsha1:d84b4a964db354f5dc9d3d61e058371508b434f2",
+   "address": "sha256:46fc2e2fd036964c0da940192b9c7de760abdc0afb3632bceb26b38628970b9c",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/coding.json"
+  },
+  {
+   "path": "results/coding.jsonl",
+   "size": 25738,
+   "hub_etag": "gitsha1:92f0614d48aedea2140f9be7bc4ce3ac397482d2",
+   "address": "sha256:2ace2048e0b7bbb70ddc6a05b77ba637bef60975e820b6134c2b67df07f097c2",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/coding.jsonl"
+  },
+  {
+   "path": "results/combined.json",
+   "size": 821,
+   "hub_etag": "gitsha1:a357fe7820989d614e1bd6432465e8ec2bebd0dd",
+   "address": "sha256:fefce3eaa853debea25e04a26469dbf2d7159a7e215d5fe594357a39b698daec",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/combined.json"
+  },
+  {
+   "path": "results/controls.json",
+   "size": 3196,
+   "hub_etag": "gitsha1:8be7a5e08e9e1f2de4bd88892aff4762ef03e76c",
+   "address": "sha256:d8f189ebf9bb7b4e28198fa3f1692f0ea4b881d7e2f4d9ffb82780f710adc44d",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/controls.json"
+  },
+  {
+   "path": "results/direct-repeat.json",
+   "size": 2737,
+   "hub_etag": "gitsha1:4e7a0a25da91da0eab08c318548ac132a7dfb721",
+   "address": "sha256:8db2df9b54423f53f85ec58260ca809c035fac758a5a954e7066484ba9380743",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/direct-repeat.json"
+  },
+  {
+   "path": "results/direct-repeat.jsonl",
+   "size": 13343,
+   "hub_etag": "gitsha1:ec92037b85ef3a4843adbf515846e7212aec54ec",
+   "address": "sha256:eb8116cc00893825166dd61992baa94719be176c466b1bca2bb33135d75d23a6",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/direct-repeat.jsonl"
+  },
+  {
+   "path": "results/direct.json",
+   "size": 4435,
+   "hub_etag": "gitsha1:3a762386c07c4baed54f31e3f4a7d2901f125f81",
+   "address": "sha256:1ec7d914737a67a99485a03d725a774f14674f769a35acac9c9fee94933fd49e",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/direct.json"
+  },
+  {
+   "path": "results/direct.jsonl",
+   "size": 37418,
+   "hub_etag": "gitsha1:c2dbb209cbb9d1951ec3bd46aeac3c04e4db6de9",
+   "address": "sha256:dd2308797edd1c49444e63bce3e31c07f4d22b337694be7ba4bf78b53f2c2027",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/direct.jsonl"
+  },
+  {
+   "path": "results/j3-ablation.json",
+   "size": 5763,
+   "hub_etag": "gitsha1:4689798d535483d1254a5e5e55e53cc370285d31",
+   "address": "sha256:dd791c32b9fe397ece2cdc01317ba0a6d1318217cf803ab7c7072350d1494416",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/j3-ablation.json"
+  },
+  {
+   "path": "results/j3-benchmark.json",
+   "size": 50290,
+   "hub_etag": "gitsha1:a30aa471344a548907f3c7bee0d995ee41314504",
+   "address": "sha256:4471675968d5b1b3aed93961186a61f1b3c28a6f958ac8fbe7885596cda1fac4",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/j3-benchmark.json"
+  },
+  {
+   "path": "results/j3-repeat.json",
+   "size": 16040,
+   "hub_etag": "gitsha1:f1f04be9535c32891ce054260083c2040f1b6c85",
+   "address": "sha256:eae514d36f994092f3dd0f0ae99e6af499ea2f3dccec8df4be12bd00a42dff77",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/j3-repeat.json"
+  },
+  {
+   "path": "results/long.json",
+   "size": 9747,
+   "hub_etag": "gitsha1:bb1e53b1aa5b2a7d43190d0f1f17d202febf78a9",
+   "address": "sha256:7f5c29983f93bd0387d9df176978fa90c2151ed69f587a9a0baddd3cd01ce38d",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/long.json"
+  },
+  {
+   "path": "results/long.jsonl",
+   "size": 73387,
+   "hub_etag": "gitsha1:f7d21ad6bb9e18f22244f2d923a736645345af46",
+   "address": "sha256:3dc0fadef49555756bc0696752748cb8940eb9180ed32ac77c832acb5815a755",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/long.jsonl"
+  },
+  {
+   "path": "results/repeat.json",
+   "size": 20250,
+   "hub_etag": "gitsha1:e5035b742fcf1ac01e2f86ab25addf9a478cd908",
+   "address": "sha256:7fb8b19d92bcb0e2f49534b9334dc97a48f748d74f2fbbd0383f6459b6101da7",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/repeat.json"
+  },
+  {
+   "path": "results/training.json",
+   "size": 6831,
+   "hub_etag": "gitsha1:6d065f59316d468228af06c1cf3ec26ae896a353",
+   "address": "sha256:93982296cd7c924161334a738ba4b45bc9a3cfe3b974e95f5ddd9e586697ae38",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/results/training.json"
+  },
+  {
+   "path": "score-code.py",
+   "size": 3401,
+   "hub_etag": "gitsha1:b793297a1e19047409eea8e0c28de6c191386b6a",
+   "address": "sha256:4d86a1eafbd5afc1c8daa75118753cb0287db94e11e3d703980ad5360df30df2",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/score-code.py"
+  },
+  {
+   "path": "specialize.py",
+   "size": 959,
+   "hub_etag": "gitsha1:2a67b89c2f68a4ea5b45d496c767214ab8b8e30c",
+   "address": "sha256:c22802c716c33572130ad9d920e4abaf49d1f9eaf1244c3031e06e3c202cbc2f",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/specialize.py"
+  },
+  {
+   "path": "summary.py",
+   "size": 2228,
+   "hub_etag": "gitsha1:30095ef52368dcab82ba8e976153197547cadb2e",
+   "address": "sha256:1e6bd886e91f457f69dd896de5b17e3ad2573962dc4567ea089a388d7018ea2c",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/summary.py"
+  },
+  {
+   "path": "workload.json",
+   "size": 3512,
+   "hub_etag": "gitsha1:825ae6bcde1193ba4219c21795aaa345e40649dc",
+   "address": "sha256:a9acc7f55e6cbc10c907043889d33512abcdbd355750a8c4e1f3b2ee3b94fbe1",
+   "url": "https://huggingface.co/jayyun98/Nemotron-Labs-Dory2.0-4B-SelfDraft/resolve/b4abdb50e2937d9c7167d081e40c880cdd37a8b7/workload.json"
+  }
+ ]
+}

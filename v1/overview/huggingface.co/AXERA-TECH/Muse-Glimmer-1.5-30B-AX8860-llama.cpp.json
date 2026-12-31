@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AXERA-TECH/Muse-Glimmer-1.5-30B-AX8860-llama.cpp",
-  "revision": "1484262e383fc0b4e760de86f6f001b234d71c2e",
-  "manifest": "blake3:64827d7e931a0b3b3f24ccd2f729ed6f13ecb4bb613f07ae4dadc772d89e4c80",
+  "revision": "5db123172fa338a3c3ccfdb9d8939439ff4abe80",
+  "manifest": "blake3:5608b21b57237ae9e850c8b2987433996b04b60771bd1bea850d45a8c79dc548",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/AXERA-TECH/Muse-Glimmer-1.5-30B-AX8860-llama.cpp",
-    "readme": "file:README.md@sha256:a7b3bf794df547c619f090fcb627bf7f2dbdc77cd168cc69e00d365e0bf8ec61"
+    "readme": "file:README.md@sha256:60bda1240680de77807ff11a30e19246a54b5e9fcf2c4b0df6e2aad87b4ecb63"
   },
   "summary": {
-    "value": "在爱芯 AX8860 / AX8860P 上使用 llama.cpp（ggml-axera 后端）直接运行 Muse-Glimmer-1.5-30B（社区标准 INT4-Q4K GGUF，零离线转换、支持文本 + 图像理解、最长 256K 上下文），并支持 DFlash2 无损投机解码 与 OpenAI 兼容服务。",
-    "source": "file:README.md@sha256:a7b3bf794df547c619f090fcb627bf7f2dbdc77cd168cc69e00d365e0bf8ec61"
+    "value": "在爱芯 AX8860 / AX8860P 单板上使用 llama.cpp（ggml-axera 通用 NPU 后端）直接运行 Muse-Glimmer-1.5-30B（27.85B 稠密语言主干 + 50 层 1.8B ViT-G/14 高精度视觉编码器，最长支持 256K 上下文）。原生支持社区标准 INT4-Q4K GGUF 开箱即跑（通用后端 Day-0 适配），提供纯文本与多模态视觉 OpenAI 兼容服务。",
+    "source": "file:README.md@sha256:60bda1240680de77807ff11a30e19246a54b5e9fcf2c4b0df6e2aad87b4ecb63"
   },
   "glance": {
     "task": {
@@ -76,7 +76,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
@@ -84,7 +84,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5664,
+      "value": 6768,
       "source": "api:downloadsAllTime"
     }
   }

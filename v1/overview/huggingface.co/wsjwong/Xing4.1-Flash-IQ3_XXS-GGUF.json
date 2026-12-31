@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF",
+  "revision": "68080f20a2db03bdce9a738185f806f88638ef5d",
+  "manifest": "blake3:96cf68fe27acc086bb2a31d9cae16ae2b365e2f3592e8b2319477ddb2d207cdc",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF",
+    "readme": "file:README.md@sha256:d67bc5a1aaf0b0079f93711fa82755af25c0431d337d3fdad7f7b18e65325c5d"
+  },
+  "summary": {
+    "value": "I ran all 45 layers of Xing4.1-Flash on one 32 GB RTX 5090 with 96 GB of system RAM. The 45 GGUF files total 113.15 GB.",
+    "source": "file:README.md@sha256:d67bc5a1aaf0b0079f93711fa82755af25c0431d337d3fdad7f7b18e65325c5d"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 279460924928,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 32",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek32",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "XingChen-AGI/Xing4.1-Flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

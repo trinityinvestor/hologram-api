@@ -4,7 +4,7 @@
   "revision": "3af0462972c9cc07e5ba6e0867b44f961ce95e9b",
   "manifest": "blake3:670322b4c9f14b35d6b445551d41efcd2d6faf040ba1b60998627e71e21a7db9",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Kimi-K3.1-Pro-NVFP4",
     "readme": "file:README.md@sha256:aaf069146a964d3aace732948117dabde00c26447652f43739955d024a13590d",
@@ -33,7 +33,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 1418739948288,
+      "value": 2780110363392,
       "source": "api:safetensors.total"
     },
     "experts": {
@@ -57,7 +57,7 @@
       "source": "file:config.json@sha256:6d7ff62e6a718f68b5f58e502fc1d895f9d17199a9dbfb610061b8adae28d269#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT8 96%, FP8 3%, BF16 1%",
+      "value": "UINT8 98%, FP8 2%, BF16 1%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -93,11 +93,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 42,
+      "value": 46,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 5280,
+      "value": 5898,
       "source": "api:downloadsAllTime"
     }
   },
@@ -150,13 +150,15 @@
   "family": {
     "children": {
       "value": {
-        "Merged": 10
+        "Merged": 14,
+        "Quantized": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "merge": 10
+        "merge": 14,
+        "quantized": 1
       },
       "source": "api:childrenModelCount"
     }

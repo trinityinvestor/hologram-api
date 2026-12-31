@@ -4,7 +4,7 @@
   "revision": "7dd76ade63c4ddfab6c46a54b120afe3379ca4bf",
   "manifest": "blake3:503600e753c0ee7f933e876f33f857f04f02b3259b2a58084d96738f6aa4bea4",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA",
     "readme": "file:README.md@sha256:be1534762b0eb2a3274f6107ec61a593aa1aa7dd172d2bf2ebce89d95ae06cb3"
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 33,
+      "value": 35,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 34590,
+      "value": 37743,
       "source": "api:downloadsAllTime"
     }
   },
@@ -162,13 +162,15 @@
   "family": {
     "children": {
       "value": {
-        "Merged": 5
+        "Merged": 5,
+        "Quantized": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "merge": 5
+        "merge": 5,
+        "quantized": 1
       },
       "source": "api:childrenModelCount"
     }

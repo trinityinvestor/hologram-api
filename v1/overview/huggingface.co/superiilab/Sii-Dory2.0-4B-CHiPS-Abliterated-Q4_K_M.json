@@ -1,0 +1,50 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q4_K_M",
+  "revision": "c695fc6a751a706d65778ded82edf41b17b8352f",
+  "manifest": "blake3:473639e029ee26a4f28298d0fa7c2f09f93572f7d04c32ca73c78abeb01f5400",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/superiilab/Sii-Dory2.0-4B-CHiPS-Abliterated-Q4_K_M",
+    "readme": "file:README.md@sha256:c9aeada9683d7ea979cd3c652c8c7c96478534e857d3e3030e529822f21e2dda"
+  },
+  "summary": {
+    "value": "Download 22.89 MB if you already have the matching Q4KM base. This signed Sii Capsule restores the exact GGUF published by Kujirachan.",
+    "source": "file:README.md@sha256:c9aeada9683d7ea979cd3c652c8c7c96478534e857d3e3030e529822f21e2dda"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

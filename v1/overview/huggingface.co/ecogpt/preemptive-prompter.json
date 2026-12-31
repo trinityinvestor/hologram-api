@@ -1,0 +1,60 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ecogpt/preemptive-prompter",
+  "revision": "40603c35ce3b16e89a1bc8f0e3d091fd2f6c28e6",
+  "manifest": "blake3:395817a78f7dcf706e756e77840d10d7f93aa4fd656533c23e2bb6598d810aaf",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ecogpt/preemptive-prompter",
+    "readme": "file:README.md@sha256:87e3cb6dfe0d4a62075e08ba74a22504702330d038ee8854b5519a31ddba4110"
+  },
+  "summary": {
+    "value": "How early can you start answering a question? Preemptive Prompter scores a draft as someone types.",
+    "source": "file:README.md@sha256:87e3cb6dfe0d4a62075e08ba74a22504702330d038ee8854b5519a31ddba4110"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 51,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2405.01470",
+        "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+        "first_author": "Wenting Zhao",
+        "authors": 6,
+        "year": "2024"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "allenai/WildChat-1M",
+      "allenai/WildChat-4.8M"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "a0b873f58bfa56735dbf948ca50f84178e1c7754",
   "manifest": "blake3:476f06ad7c1416cbce2b7bdcbe0839e3b528d58bc03797fa7148f47793c1bc78",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/magnitudedev/Muse-Glimmer-1.5-30B-GGUF",
     "readme": "file:README.md@sha256:a08decd03e07eab5f76b224e03ac06af02674507fb1ad3d68e613a8dcb14b171"
@@ -82,19 +82,21 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 43,
+      "value": 120,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 33322,
+      "value": 172449,
       "source": "api:downloadsAllTime"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 3,
       "top": [
-        "paulccg/which-gguf"
+        "paulccg/which-gguf",
+        "paulccg/llama-cpp-gguf-vram-calculator",
+        "dev72372672/muse-glimmer-which-quant-fits"
       ]
     },
     "source": "api:spaces"

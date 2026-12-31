@@ -4,7 +4,7 @@
   "revision": "bd02167fdf2005a19962cc15188f8496a2c87d3b",
   "manifest": "blake3:4776cfb2a9f6ca2480319a194379ae0dce8a3b0d73853f03d85bf91eed294bad",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/datalab-to/indra-ocr",
     "readme": "file:README.md@sha256:3c4940ddedbd61b948bfa2a91fa4ae95f014554cd82fda89cc7f37234ce515d0",
@@ -71,11 +71,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 536,
+      "value": 542,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 16760,
+      "value": 18512,
       "source": "api:downloadsAllTime"
     }
   },
@@ -168,14 +168,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 9,
+        "Quantized": 8,
         "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 9,
+        "quantized": 8,
         "finetune": 3
       },
       "source": "api:childrenModelCount"
@@ -183,11 +183,11 @@
   },
   "spaces": {
     "value": {
-      "count": 9,
+      "count": 10,
       "top": [
         "finebooks/bhl-ocr-leaderboard",
-        "datalab-to/indra-ocr",
-        "finanfa-tech/finanfa-ocr"
+        "hugging-apps/indra-tiny-ocr",
+        "gtm08/khmer-ocr-leaderboard"
       ]
     },
     "source": "api:spaces"

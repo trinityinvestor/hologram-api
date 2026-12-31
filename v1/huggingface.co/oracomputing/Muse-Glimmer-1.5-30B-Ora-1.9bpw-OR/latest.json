@@ -1,0 +1,197 @@
+{
+ "name": "oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR",
+ "substrate": "huggingface.co",
+ "revision": "8131e6afa60f6443c59df9e5362cd31376ba7498",
+ "manifest": "blake3:6111a657ed6a26cc535525d5380ac56c14f311cf25ac119c36dd12ff4dee8cb6",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1775,
+   "hub_etag": "gitsha1:36ff502b6014f9447076a989de8b87f78ce40885",
+   "address": "sha256:fb4b2e1791ab8ed67069e0496faf733766897ba37b0bcf346fb2a7fb8879da7f",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/.gitattributes"
+  },
+  {
+   "path": "BENCHMARKS.md",
+   "size": 10926,
+   "hub_etag": "gitsha1:8076299fbb8abbf54828b222ce814f0ac0157602",
+   "address": "sha256:fc39cd725d13ddd655361f2bd448c0da55cf7c9b22a8db90e95e3a42981220db",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/BENCHMARKS.md"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1843,
+   "hub_etag": "gitsha1:90cc3625e61be322ebe617195e441bac18d1d258",
+   "address": "sha256:31ea83a21dd44aadcebc8697159cd8272fdd24c3f40e755a20ee084b8f902ea6",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 13107,
+   "hub_etag": "gitsha1:280304a773cf6c82e974f5cd06c1cfeb7a0a336a",
+   "address": "sha256:75e86fc99a43bf1dec60cc249e4d319c42cc45f7b2aa3e73c625bf1483647dd8",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 2255,
+   "hub_etag": "gitsha1:5db121eb984a49fca33b094ecf0a242170a3df1b",
+   "address": "sha256:28ea97d7e6cabf8df0708868044d40337e9db48b99dd1da1bc1de6cd8b5ba131",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/SHA256SUMS"
+  },
+  {
+   "path": "assets/benchmark_scores_and_delta.png",
+   "size": 190263,
+   "address": "sha256:18c4b0edccaa1478ced5f52beff72fd57c6750ee0892be262d995fb9e2ee456b",
+   "weights": true,
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/assets/benchmark_scores_and_delta.png"
+  },
+  {
+   "path": "assets/ora-logo-extended-white.svg",
+   "size": 10095,
+   "hub_etag": "gitsha1:8d7dcaade48c43ad326d4283b69b945cb6398848",
+   "address": "sha256:182e0ccb1498eccd53b6b52445bab9f47a1c1ccb510b33ac8961e4d548a0e1da",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/assets/ora-logo-extended-white.svg"
+  },
+  {
+   "path": "assets/thinking_tokens_and_kl.png",
+   "size": 141492,
+   "address": "sha256:375702b6f5869e6a74961d14878310b8d4b919e17a2b4795096506ff9f00a878",
+   "weights": true,
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/assets/thinking_tokens_and_kl.png"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 226925,
+   "hub_etag": "gitsha1:129662b1426d8f7cc1aa4dffebbeb9497bce1aff",
+   "address": "sha256:5363290817c9330441c7bb691e79d06ec217f585f47b9399598ab6e04fe0f1c3",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/config.json"
+  },
+  {
+   "path": "exllamav3/LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/LICENSE"
+  },
+  {
+   "path": "exllamav3/NOTICE",
+   "size": 1843,
+   "hub_etag": "gitsha1:90cc3625e61be322ebe617195e441bac18d1d258",
+   "address": "sha256:31ea83a21dd44aadcebc8697159cd8272fdd24c3f40e755a20ee084b8f902ea6",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/NOTICE"
+  },
+  {
+   "path": "exllamav3/chat_template.jinja",
+   "size": 17034,
+   "hub_etag": "gitsha1:57cf3bfd886ecc129d2a8e529c76fb7c83942915",
+   "address": "sha256:ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/chat_template.jinja"
+  },
+  {
+   "path": "exllamav3/config.json",
+   "size": 5325,
+   "hub_etag": "gitsha1:7e1cb432075c2fb52ec01007da5805ba442d8d1b",
+   "address": "sha256:29e902a5b63cf13294e8d9ed8ec4b0940449efc29655f1b104f04d4cdce596a9",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/config.json"
+  },
+  {
+   "path": "exllamav3/generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/generation_config.json"
+  },
+  {
+   "path": "exllamav3/model.safetensors",
+   "size": 6935973076,
+   "address": "sha256:93859c2cb2c960ca020648d35b2342be2030aa1218540642cda85e0ce98808c8",
+   "weights": true,
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/model.safetensors"
+  },
+  {
+   "path": "exllamav3/processor_config.json",
+   "size": 1119,
+   "hub_etag": "gitsha1:07d1d8f85c3e7c4539bf8b4ac2f410a68aeaf48c",
+   "address": "sha256:784f0c92dc2a04ba1656d5b7f76be180d3d53a28eb20be83d1b11f8bee6849f8",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/processor_config.json"
+  },
+  {
+   "path": "exllamav3/quantization_config.json",
+   "size": 614075,
+   "hub_etag": "gitsha1:36b3e59a1b536b29d09c76a66cb62a4b183f8528",
+   "address": "sha256:463415d17a7eb54f16e78e8323cf47a39d5d887ba5bf93d5affb5c5c3cb6bd0f",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/quantization_config.json"
+  },
+  {
+   "path": "exllamav3/tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/tokenizer.json"
+  },
+  {
+   "path": "exllamav3/tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/exllamav3/tokenizer_config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 178,
+   "hub_etag": "gitsha1:6ab3d6ecf5717aa6b54ba392fdbf2b3cba78ea3f",
+   "address": "sha256:2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/generation_config.json"
+  },
+  {
+   "path": "model-00001-of-00002.safetensors",
+   "size": 5341626112,
+   "address": "sha256:80885102d029bf9363bc1039545870aa22ed569e289eff787e9895ceb56880a5",
+   "weights": true,
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/model-00001-of-00002.safetensors"
+  },
+  {
+   "path": "model-00002-of-00002.safetensors",
+   "size": 1265003464,
+   "address": "sha256:b84b4940228e6eae780d6d4a0ad7182147f22aaaef6a98db3d924d10b28326b4",
+   "weights": true,
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/model-00002-of-00002.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 186674,
+   "hub_etag": "gitsha1:239515b700e95b456a2c4959e7e5103ad65ac988",
+   "address": "sha256:7f25a74ba97cf36e5a9ec518e091250c01484bb2164f843373ff6aebc9d8d4c4",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/model.safetensors.index.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 28129897,
+   "address": "sha256:c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+   "weights": true,
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 79967,
+   "hub_etag": "gitsha1:1423a32f774322ffa8d7158c45783a7f3c2bc66a",
+   "address": "sha256:69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR/resolve/8131e6afa60f6443c59df9e5362cd31376ba7498/tokenizer_config.json"
+  }
+ ]
+}

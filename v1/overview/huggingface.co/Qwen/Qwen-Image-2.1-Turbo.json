@@ -4,7 +4,7 @@
   "revision": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
   "manifest": "blake3:09e0f8b241cf09a90801fb4f60a3e4bc92e84319d257595b5ae29a9186496179",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen-Image-2.1-Turbo",
     "readme": "file:README.md@sha256:9a262724d564444f1fd41a1a3fc1aae75bfb7873cd623abb3acd3d59f02ee4c5"
@@ -71,11 +71,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1131,
+      "value": 1148,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 97173,
+      "value": 107482,
       "source": "api:downloadsAllTime"
     }
   },
@@ -83,7 +83,7 @@
     "children": {
       "value": {
         "Adapter": 20,
-        "Quantized": 74,
+        "Quantized": 77,
         "Fine tuned": 30
       },
       "source": "api:childrenModelCount"
@@ -91,7 +91,7 @@
     "children_raw": {
       "value": {
         "adapter": 20,
-        "quantized": 74,
+        "quantized": 77,
         "finetune": 30
       },
       "source": "api:childrenModelCount"
@@ -99,11 +99,11 @@
   },
   "spaces": {
     "value": {
-      "count": 78,
+      "count": 86,
       "top": [
         "webgpu-kernels/diffusers.js",
-        "hugging-apps/qwen-qwen-image-2-1-turbo",
-        "wushuang98/Direct3D-V3"
+        "RioShiina/ImageGen",
+        "hugging-apps/qwen-qwen-image-2-1-turbo"
       ]
     },
     "source": "api:spaces"

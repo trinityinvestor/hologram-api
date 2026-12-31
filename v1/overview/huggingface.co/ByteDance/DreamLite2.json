@@ -1,0 +1,100 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ByteDance/DreamLite2",
+  "revision": "416e6f2ef2136514d7bd036157ce6c31ea2767e6",
+  "manifest": "blake3:6ad384808ec42d17cc807697762be45d9a28b7bccd14ca72a131627aa4d63a47",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ByteDance/DreamLite2",
+    "readme": "file:README.md@sha256:75d6a9981b4cf173fa94ddf800924133da5b3e8b03e19e0516e936291e59cf14"
+  },
+  "summary": {
+    "value": "DreamLite2 is a compact Diffusion Transformer (0.39B) that unifies text-to-image generation with instruction-guided single- and multi-image editing on mobile devices.",
+    "source": "file:README.md@sha256:75d6a9981b4cf173fa94ddf800924133da5b3e8b03e19e0516e936291e59cf14"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 53,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 3
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 3
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.12225",
+        "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+        "first_author": "Haoxiang Rao",
+        "authors": 13,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/bytedance-dreamlite2"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "02631ea947c2548e52b520d72a8fe63d43804bf5",
   "manifest": "blake3:ba5bf47d1fc61d54a97c2c292096a6c827373d3710cf3d7415b33560d627d0c6",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
     "readme": "file:README.md@sha256:b522d3de9a912f5577586d09a3d025325dc47ef22f3f5f48c8a25c2501be860d"
@@ -70,24 +70,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 90,
+      "value": 543,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 3334842,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Adapter": 1,
+        "Quantized": 5,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "adapter": 1,
+        "quantized": 5,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
@@ -110,5 +114,16 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 4,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "paulccg/which-gguf",
+        "Rights4AI/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

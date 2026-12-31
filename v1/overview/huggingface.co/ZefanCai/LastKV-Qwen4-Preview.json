@@ -1,0 +1,148 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ZefanCai/LastKV-Qwen4-Preview",
+  "revision": "d48c500c8eb7e7bc4a8b2279c2d87c054223d569",
+  "manifest": "blake3:bf2077d2f4d8f2876c56aee1c4a388d9ca778ca3db4b77de9883d7fa6c20569a",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ZefanCai/LastKV-Qwen4-Preview",
+    "readme": "file:README.md@sha256:8761953bdf72c0244750f2533b9588189218a89191d55cd6ef40b2a42618e982",
+    "config": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866"
+  },
+  "summary": {
+    "value": "LastKV-Qwen4-Preview is a post-training 1-layer shared global KV cache (10L -> 1L [L27]) retrofit of Qwen/Qwen4-35B-A3B.",
+    "source": "file:README.md@sha256:8761953bdf72c0244750f2533b9588189218a89191d55cd6ef40b2a42618e982"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56823261843,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Qwen 4 Exp",
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4_exp",
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "vllm",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen4_exp_vision",
+      "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#vision_config"
+    }
+  }
+}

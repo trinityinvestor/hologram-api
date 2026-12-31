@@ -1,18 +1,18 @@
 {
   "name": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
-  "manifest": "blake3:2ba7b17953e364b33bffe45e76b4ca7de9762f80e03b329cd50cd32093feb841",
-  "revision": "9ec7eff2ded6ad0ed4b62ed43c0de63f1065e07b",
-  "checked": "2026-12-29",
+  "manifest": "blake3:c0606cc7e09b91e7d2c3d5a4db08fbded49ae74a249634c55c7907a3dfd190ea",
+  "revision": "cb1a4903d8c0146e722c40bfbaf04032c15842ba",
+  "checked": "2026-12-31",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
       "page": "https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF",
-      "files": 12,
-      "identical": 12,
-      "weights": 6,
-      "weights_identical": 6
+      "files": 14,
+      "identical": 14,
+      "weights": 8,
+      "weights_identical": 8
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,19 @@
       "repo": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
       "page": "https://modelscope.cn/models/oracomputing/Qwen4-35B-A3B-Ora-GGUF",
       "resolve": "https://modelscope.cn/models/oracomputing/Qwen4-35B-A3B-Ora-GGUF/resolve/master/",
-      "files": 12,
-      "identical": 11,
-      "weights": 6,
-      "weights_identical": 6,
+      "files": 14,
+      "identical": 6,
+      "weights": 8,
+      "weights_identical": 3,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "NOTICE",
+        "Qwen4-35B-A3B-Ora-2.6bpw-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-Ora-3.5bpw-00001-of-00002.gguf",
+        "README.md",
+        "assets/agentic_coding_v2.png",
+        "assets/benchmark_scores_and_delta.png",
+        "assets/thinking_efficiency_v2.png"
       ]
     }
   ]

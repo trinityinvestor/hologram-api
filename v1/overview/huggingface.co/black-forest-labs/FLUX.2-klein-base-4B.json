@@ -4,7 +4,7 @@
   "revision": "a3b4f4849157f664bdbc776fd7453c2783562f4d",
   "manifest": "blake3:b5e41c5bf69b18ba0a28aff4822bc82c4813409c6b20c6f0cb82a253f1b1c4a2",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/black-forest-labs/FLUX.2-klein-base-4B",
     "readme": "file:README.md@sha256:728ef6804ff3f38528c24ab9e3d168d579e77d57342c30ea01310eaa70e95016"
@@ -70,28 +70,28 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 215,
+      "value": 222,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4851083,
+      "value": 4944362,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 162,
+        "Adapter": 168,
         "Quantized": 20,
-        "Fine tuned": 71
+        "Fine tuned": 72
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 162,
+        "adapter": 168,
         "quantized": 20,
-        "finetune": 71
+        "finetune": 72
       },
       "source": "api:childrenModelCount"
     }
@@ -120,11 +120,11 @@
   },
   "spaces": {
     "value": {
-      "count": 72,
+      "count": 78,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "black-forest-labs/FLUX.2-klein-4B",
-        "hugging-apps/open-vision-banana"
+        "NanoMathias/GameAsset-Tex-4B",
+        "ivenaccip/taza-van-gogh"
       ]
     },
     "source": "api:spaces"

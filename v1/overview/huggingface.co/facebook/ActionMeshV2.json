@@ -4,7 +4,7 @@
   "revision": "72506f48bfa2f7179dd31c2f8cca6eafd29d113c",
   "manifest": "blake3:6c270115d5a46f703b40625e338d50dfb4ecd28c49b20ca578b5735df3cca252",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/facebook/ActionMeshV2",
     "readme": "file:README.md@sha256:efe2acc0f07cd0b0d1f8c20bad36337bfed0053ad56e922d7dd8b0c12bbbee6d",
@@ -49,23 +49,25 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 206,
+      "value": 513,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 819,
+      "value": 3600,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Quantized": 1,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "quantized": 1,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -85,10 +87,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 6,
       "top": [
         "facebook/ActionMeshV2",
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Rights4AI/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

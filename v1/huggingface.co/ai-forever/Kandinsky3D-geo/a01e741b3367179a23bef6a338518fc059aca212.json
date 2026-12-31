@@ -1,0 +1,141 @@
+{
+ "name": "ai-forever/Kandinsky3D-geo",
+ "substrate": "huggingface.co",
+ "revision": "a01e741b3367179a23bef6a338518fc059aca212",
+ "manifest": "blake3:b78552481d77adddced11af7fa2c675efe729c5419e93f6d38fb179a19a4ac0f",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1724,
+   "hub_etag": "gitsha1:bc019358254196cbeb5c9bb99ac9b781984b9469",
+   "address": "sha256:ced776bbfd03497d915b1b3a3a5a76e11711329afd7202749e94254d85ea32be",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 7494,
+   "hub_etag": "gitsha1:2af16e6eb42d977b47b476f56f01c0c831a5698e",
+   "address": "sha256:7fbcbb8ff599205535d3ad3582edca925f4fd9658eee359154b6eb5a848cb569",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/README.md"
+  },
+  {
+   "path": "assets/Kandinsky-3D-Geometry-HF.webp",
+   "size": 317096,
+   "address": "sha256:b22eb08b54487338c67a64cecdbb9652faae8346a3bd72cd6c3181496baf9921",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/assets/Kandinsky-3D-Geometry-HF.webp"
+  },
+  {
+   "path": "assets/geometry-comparison.jpg",
+   "size": 5331422,
+   "address": "sha256:0b8ae8e572d04b372f8f36073917f89f0426f7f5ec490684e50b9dc68a9933d9",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/assets/geometry-comparison.jpg"
+  },
+  {
+   "path": "assets/geometry-pipeline.jpeg",
+   "size": 135295,
+   "address": "sha256:268b0830e20da825b79ff3ec5dc80f86fb7115fdd9061d0d961a5072062b1e27",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/assets/geometry-pipeline.jpeg"
+  },
+  {
+   "path": "assets/geometry-pipeline.png",
+   "size": 1677806,
+   "address": "sha256:58575c7a8d49c8649f4955e4664c45bc044e2adf8ffbe9d0aaa55c949e1edf6a",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/assets/geometry-pipeline.png"
+  },
+  {
+   "path": "coarse_scheduler/scheduler_config.json",
+   "size": 482,
+   "hub_etag": "gitsha1:1876155ecfc2ff4f1d03d9d51136dae67e294904",
+   "address": "sha256:5420bd572b9a520774c50d79a8bb511f73bf58e691c2a38e4763435625cea197",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/coarse_scheduler/scheduler_config.json"
+  },
+  {
+   "path": "coarse_transformer/config.json",
+   "size": 791,
+   "hub_etag": "gitsha1:f35bee2bc000a967613e7df80e800eb949463073",
+   "address": "sha256:05510e8f0387506b0ecd6cda8ca58f6708b526d2f747123157597ffe8c27d19f",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/coarse_transformer/config.json"
+  },
+  {
+   "path": "coarse_transformer/diffusion_pytorch_model.safetensors",
+   "size": 3979798144,
+   "address": "sha256:ef97198bea4fe8c4ffd0b57470310c88a29c569ebdc348d9006e83b52119005c",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/coarse_transformer/diffusion_pytorch_model.safetensors"
+  },
+  {
+   "path": "coarse_vae/config.json",
+   "size": 945,
+   "hub_etag": "gitsha1:839fa38cd8978cd56674b6258f50c2572804352f",
+   "address": "sha256:93bf1a5fb20c37e1bd8e2a886665e3a3135c473b04a0c453cb6d664f9dd70b6d",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/coarse_vae/config.json"
+  },
+  {
+   "path": "coarse_vae/diffusion_pytorch_model.safetensors",
+   "size": 989432514,
+   "address": "sha256:b0f8506bccade72fafd9e7ac67f54a42f7d66b72ef25e227c4248303f93636a9",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/coarse_vae/diffusion_pytorch_model.safetensors"
+  },
+  {
+   "path": "image_processor/preprocessor_config.json",
+   "size": 147,
+   "hub_etag": "gitsha1:bfeb64705a30196bf3df83172bdcd9cd213c54c2",
+   "address": "sha256:7e42159a180f6c828729420085e15949e5481201c3d4f4f7846619a5d43d5e6f",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/image_processor/preprocessor_config.json"
+  },
+  {
+   "path": "model_index.json",
+   "size": 826,
+   "hub_etag": "gitsha1:dff16c09bb8d39ac01dd522ef0b0320a6bab27fa",
+   "address": "sha256:6b1c6a742f1c8a7dd50a3c7e7fdcf8b6d652cd7dd04a0283c433bc89a85d5ea1",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/model_index.json"
+  },
+  {
+   "path": "postprocessing_config.json",
+   "size": 217,
+   "hub_etag": "gitsha1:339b32ded33d8486e2176eff245552e7b645d243",
+   "address": "sha256:909c81294f3dd463d9fe1d138ea8668dba8b4a490973cc05ad94bdfcbf1bc5c4",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/postprocessing_config.json"
+  },
+  {
+   "path": "scheduler/scheduler_config.json",
+   "size": 482,
+   "hub_etag": "gitsha1:1876155ecfc2ff4f1d03d9d51136dae67e294904",
+   "address": "sha256:5420bd572b9a520774c50d79a8bb511f73bf58e691c2a38e4763435625cea197",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/scheduler/scheduler_config.json"
+  },
+  {
+   "path": "transformer/config.json",
+   "size": 798,
+   "hub_etag": "gitsha1:44b612bd24c2a537b99b4e2b0728138505092285",
+   "address": "sha256:701e54da2d6bf2a78757a3bd527e8ede3014b0adad52a169bc0f6b860eff9a36",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/transformer/config.json"
+  },
+  {
+   "path": "transformer/diffusion_pytorch_model.safetensors",
+   "size": 8709468776,
+   "address": "sha256:7c47a90c1ed626ce979557eb56c55c2ea0dd83a671c24cc49a70a8c34e71d183",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/transformer/diffusion_pytorch_model.safetensors"
+  },
+  {
+   "path": "vae/config.json",
+   "size": 910,
+   "hub_etag": "gitsha1:5e084cdbf9a82cb1b498c9a0deac4d70e79d3bfc",
+   "address": "sha256:bc60753efac17fd82597fe6201d2b576955751c75e7f9873faa4180118347e17",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/vae/config.json"
+  },
+  {
+   "path": "vae/diffusion_pytorch_model.safetensors",
+   "size": 989653706,
+   "address": "sha256:32bc8fa1e87131d7fb3f941714ff7850f03b31cbdd34adb6ab512f67522d13a4",
+   "weights": true,
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo/resolve/a01e741b3367179a23bef6a338518fc059aca212/vae/diffusion_pytorch_model.safetensors"
+  }
+ ]
+}

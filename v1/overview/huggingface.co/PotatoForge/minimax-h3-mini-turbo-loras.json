@@ -1,0 +1,54 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "PotatoForge/minimax-h3-mini-turbo-loras",
+  "revision": "944a1b8404e592005b684ea2b32b2a0e58e2934c",
+  "manifest": "blake3:fbd4e17a54d725dbd29375b8102a7e70cee032784060f33a39ad7684308c3385",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/PotatoForge/minimax-h3-mini-turbo-loras",
+    "readme": "file:README.md@sha256:eeea38cf11b4acd88d83b6938507daa6aaa0e3fc829062dfad67834fbc73998f"
+  },
+  "summary": {
+    "value": "Small versions of four turbo LoRAs for MiniMax H3 (FL2VA): lightx2v, Silver Dareties and larryvrh for 4 steps, and Pika H3 Flex Turbo for 8 steps. They do the same job as the originals and take up far less space.",
+    "source": "file:README.md@sha256:eeea38cf11b4acd88d83b6938507daa6aaa0e3fc829062dfad67834fbc73998f"
+  },
+  "glance": {
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "MiniMaxAI/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 520,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

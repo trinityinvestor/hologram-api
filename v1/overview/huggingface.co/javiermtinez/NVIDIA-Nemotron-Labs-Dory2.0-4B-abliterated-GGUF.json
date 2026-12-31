@@ -1,0 +1,106 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF",
+  "revision": "fbc996281c0a52aa97324f6904eefc15e14827fb",
+  "manifest": "blake3:52cfdd2d7848c00374a9fcdd44f2efab6b312cedcdd9565936fbb14767429996",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF",
+    "readme": "file:README.md@sha256:b88e758b45e545a092576f1592dbc56fa80842468a8b77a4c43bb38f8b1861ab"
+  },
+  "summary": {
+    "value": "GGUF quantizations of javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-abliterated, converted directly from the BF16 checkpoint using NVIDIA's Dory 2.0 llama.cpp branch (shan18/llama.cpp@nemotron-academia, commit c7a2009584dce855eb7dece379010e89f1ceb521).",
+    "source": "file:README.md@sha256:b88e758b45e545a092576f1592dbc56fa80842468a8b77a4c43bb38f8b1861ab"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-abliterated"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 37,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 12700,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

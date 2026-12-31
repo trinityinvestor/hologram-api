@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
-  "revision": "583dc980699a3b981e9e07844b97bc9cf90e97c2",
-  "manifest": "blake3:47a1bdd079ae53b19183376e81d285e857c663be0f402c8a99a57312940dceef",
+  "revision": "31061f1c87ae9fb32a97f3068fe98a252910ec4d",
+  "manifest": "blake3:8010c3099f350e1a1928dd05a1c474f8ea5523810ca8c9c8c289bfdf6e93f877",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
     "readme": "file:README.md@sha256:16dbfaa5a17b74ec11080723dac6d9dec8921188d09b83a057f6e556ee89e2b6"
@@ -73,15 +73,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-14",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 77,
+      "value": 78,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1245390,
+      "value": 1266174,
       "source": "api:downloadsAllTime"
     }
   },
@@ -100,5 +100,14 @@
       },
       "source": "api:childrenModelCount"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "clinicafisio/qwen4-35b-pi-lora-braion"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

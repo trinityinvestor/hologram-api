@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "voodooquant/Eval-unsloth-Inkling-2-Mini-GGUF",
+  "revision": "7f6532ddad393f42d6e4ae9992c3339cb6a457b8",
+  "manifest": "blake3:f2bf210e02d9c8e07d83631990437cbee952e92a47d23687cfdc88c8b6bdd4f7",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/voodooquant/Eval-unsloth-Inkling-2-Mini-GGUF",
+    "readme": "file:README.md@sha256:e7d3150f9a7eb2c182be8617854a5671d4b2c448709fb63741700985f8855a06"
+  },
+  "summary": {
+    "value": "Unsloth Dynamic UD-Q4KXL and UD-IQ4XS. Published by unsloth.",
+    "source": "file:README.md@sha256:e7d3150f9a7eb2c182be8617854a5671d4b2c448709fb63741700985f8855a06"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26070390272,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/Inkling-2-Mini-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-05",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-05",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2940,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

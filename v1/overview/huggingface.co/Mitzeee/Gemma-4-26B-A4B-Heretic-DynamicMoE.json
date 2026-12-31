@@ -1,0 +1,89 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Mitzeee/Gemma-4-26B-A4B-Heretic-DynamicMoE",
+  "revision": "eb45912be0d63ffc786790b869c3aa6d8accda5a",
+  "manifest": "blake3:91c130fa443c8d0f31d2dcfc4168ba2e267c50f77e64122e79201fe9f093932f",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Mitzeee/Gemma-4-26B-A4B-Heretic-DynamicMoE",
+    "readme": "file:README.md@sha256:14096677bb6c8adcb9602304790bf1abe05396b1f0fb2e5650fa2728c5b881f2"
+  },
+  "summary": {
+    "value": "A mixed-precision dynamic MoE GGUF of gemma-4-26B-A4B-it-ultra-uncensored-heretic built for 6 GB VRAM / 16 GB RAM laptops.",
+    "source": "file:README.md@sha256:14096677bb6c8adcb9602304790bf1abe05396b1f0fb2e5650fa2728c5b881f2"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 25233142046,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "gemma",
+        "name": "Gemma Terms",
+        "commercial": "conditions",
+        "note": "Prohibited use policy applies"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1578,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

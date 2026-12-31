@@ -4,7 +4,7 @@
   "revision": "2929efe3cdd506c0a430bcfca70a9a8d805cc095",
   "manifest": "blake3:d785e2709385c7383c4e4318d1a726edfeaf33a5364f9f250ee013a0c91d055b",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/Comfy-Org/MOSS-Image",
     "readme": "file:README.md@sha256:c8e01a41149e8e07eee29cd0c4403361688e1fe48e7bf4958c10c7f1d3caff06"
@@ -45,11 +45,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 806,
+      "value": 847,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13103463,
+      "value": 15292349,
       "source": "api:downloadsAllTime"
     }
   },
@@ -57,16 +57,16 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 3,
-        "Fine tuned": 5
+        "Quantized": 4,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 3,
-        "finetune": 5
+        "quantized": 4,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }
@@ -76,8 +76,8 @@
       "count": 25,
       "top": [
         "RioShiina/ImageGen",
-        "Kanameishi/ImageGen",
-        "ItNero/ImageGen-32"
+        "0ppxnhximxr/snapref-moss-v4",
+        "Kanameishi/ImageGen"
       ]
     },
     "source": "api:spaces"

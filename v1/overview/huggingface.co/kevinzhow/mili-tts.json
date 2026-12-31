@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "kevinzhow/mili-tts",
-  "revision": "30c8a1c4edf73c162a73a7a78aefc734019a85f3",
-  "manifest": "blake3:bdecacb15e7a56a36a372a5dd89a16daab2466045d0ba82a5f86ba09104ef9d5",
+  "revision": "6d4e1f443b9e8e762a430b7d6dac861c8eda28a0",
+  "manifest": "blake3:fbddb180475b681b1b5714865fcffb8552e9cf14f97d1672c659d63f497bca67",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/kevinzhow/mili-tts",
-    "readme": "file:README.md@sha256:7f9e5fdb90c239b14380ee6bee1284a5a1d572bffd9ce9054f8aba139db07d28"
+    "readme": "file:README.md@sha256:bdc5ee214c610d0fb8f615ebfeb4b7070f81defbbc51c84611375e04d6db5de9"
   },
   "summary": {
-    "value": "Pure Apache-2.0 on-device Mandarin Chinese text-to-speech weights (zh-l1-1, 24 kHz) and neural polyphone/prosody frontend weights (mili-yomi-zh v3), wire-compatible with simulacra-inc/chibi-runtime and kevinzhow/mili-tts.",
-    "source": "file:README.md@sha256:7f9e5fdb90c239b14380ee6bee1284a5a1d572bffd9ce9054f8aba139db07d28"
+    "value": "Pure Apache-2.0 on-device Mandarin + English bilingual (zh-en-l1-1, 24 kHz, frozen trunk + 126 KiB .film.gguf voice adapters) and Mandarin (zh-l1-1) text-to-speech weights, plus neural polyphone/prosody frontend weights (mili-yomi-zh v3), wire-compatible with simulacra-inc/chibi-runtime and kevinzhow/mili-tts.",
+    "source": "file:README.md@sha256:bdc5ee214c610d0fb8f615ebfeb4b7070f81defbbc51c84611375e04d6db5de9"
   },
   "glance": {
     "task": {
@@ -31,15 +31,15 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 4537099,
+      "value": 108059,
       "source": "api:gguf.total"
     },
     "architecture": {
-      "value": "Chibi TTS",
+      "value": "Mili TTS Film V1",
       "source": "api:config.model_type"
     },
     "architecture_id": {
-      "value": "chibi-tts",
+      "value": "mili_tts_film_v1",
       "source": "api:config.model_type"
     },
     "format": {
@@ -57,7 +57,8 @@
     },
     "languages": {
       "value": [
-        "zh"
+        "zh",
+        "en"
       ],
       "source": "api:cardData.language"
     },
@@ -66,15 +67,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 31,
+      "value": 43,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 298,
+      "value": 2128,
       "source": "api:downloadsAllTime"
     }
   }

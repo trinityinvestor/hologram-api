@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-  "revision": "d0d74a2c0c902631e0865fc589d8ee4a6d52231a",
-  "manifest": "blake3:f9fd1cc95a2078a39b3658a9f74c2adf4f2a3c2bf48087dbd3bcfcb0f592226e",
+  "revision": "6d245fa6e52a44501a3ed14c4f8ea50dc11157eb",
+  "manifest": "blake3:df72b51ce7cf8ac4267cccea1af47649259e142fdf28447fbb3899a01e681f97",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-    "readme": "file:README.md@sha256:38f19b122d024d032563c5ab204ada63f580e2e416d671cc78093cf52432eb87"
+    "readme": "file:README.md@sha256:9cbeb8fd0a3d0b4603c55b48d64989091c109a668f0c01fdc54896ab2a79c7c1"
   },
   "summary": {
     "value": "Quantized builds at adapter weight 1.0, for text-to-image generation and image editing.",
-    "source": "file:README.md@sha256:38f19b122d024d032563c5ab204ada63f580e2e416d671cc78093cf52432eb87"
+    "source": "file:README.md@sha256:9cbeb8fd0a3d0b4603c55b48d64989091c109a668f0c01fdc54896ab2a79c7c1"
   },
   "glance": {
     "task": {
@@ -71,29 +71,29 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-21",
+      "value": "2026-12-30",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2528,
+      "value": 2693,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2651234,
+      "value": 2794512,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 6,
+        "Adapter": 7,
         "Quantized": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 6,
+        "adapter": 7,
         "quantized": 5
       },
       "source": "api:childrenModelCount"
@@ -101,11 +101,11 @@
   },
   "spaces": {
     "value": {
-      "count": 42,
+      "count": 45,
       "top": [
         "VIDraft/AI-Model-Market",
-        "jamaltan32/qwen-image-21-uncensored-omni",
-        "Jamesmiltonp/qwen-image-21-uncensored-omni"
+        "Rights4AI/AI-Model-Market",
+        "vega238/qwen-image-21-omni"
       ]
     },
     "source": "api:spaces"

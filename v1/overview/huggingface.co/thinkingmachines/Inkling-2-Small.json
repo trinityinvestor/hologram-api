@@ -4,7 +4,7 @@
   "revision": "885d78bfca61a7e9a498e33cfa7ad35850533b8c",
   "manifest": "blake3:56691ba28cfd15fb36140b6bb0bf3d0c1b6111e82f7e720f13c15f5d2f60442c",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Small",
     "readme": "file:README.md@sha256:1512f8d8ffe1a8622d0f487a9817e8f4c776bfb56a335fc4d6029670b5697723",
@@ -33,7 +33,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 594050672720,
+      "value": 594050641920,
       "source": "api:safetensors.total"
     },
     "experts": {
@@ -82,11 +82,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 762,
+      "value": 778,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 280708,
+      "value": 319903,
       "source": "api:downloadsAllTime"
     }
   },
@@ -392,8 +392,8 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 23,
-        "Quantized": 39,
+        "Adapter": 26,
+        "Quantized": 42,
         "drafter": 2,
         "Fine tuned": 14
       },
@@ -401,8 +401,8 @@
     },
     "children_raw": {
       "value": {
-        "adapter": 23,
-        "quantized": 39,
+        "adapter": 26,
+        "quantized": 42,
         "drafter": 2,
         "finetune": 14
       },
@@ -421,12 +421,12 @@
     "providers": {
       "value": [
         {
-          "provider": "cerebras",
+          "provider": "cloudflare",
           "status": "live",
           "task": "conversational"
         },
         {
-          "provider": "cloudflare",
+          "provider": "coreweave",
           "status": "live",
           "task": "conversational"
         },
@@ -446,17 +446,17 @@
           "task": "conversational"
         },
         {
-          "provider": "nebius",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
           "provider": "primeintellect",
           "status": "live",
           "task": "conversational"
         },
         {
           "provider": "reka",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "together",
           "status": "live",
           "task": "conversational"
         }
@@ -466,11 +466,11 @@
   },
   "spaces": {
     "value": {
-      "count": 63,
+      "count": 64,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
         "quantid/huggingface-official-benchmark-leaderboards",
-        "quantid/measurement-lab"
+        "ERazaghi/biomed-proof"
       ]
     },
     "source": "api:spaces"

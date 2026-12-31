@@ -1,0 +1,111 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mahimairaja/tinyasr.blood",
+  "revision": "7ad04d4bde15709b408cf464f949a01bde6aac96",
+  "manifest": "blake3:c1b4798356bd191919e1de10a4cf1a79d810fa85a90bbf5a1818dda8fbd92b23",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mahimairaja/tinyasr.blood",
+    "readme": "file:README.md@sha256:5294e5602b4a7e5bb2983ce081584f00d9b1d5821af5e1ee4ad2a6596b233815",
+    "config": "file:config.json@sha256:55e949b25c285b1871e9664c4cfc1dc4509a999988d79d1b9022b7637cdc450e"
+  },
+  "summary": {
+    "value": "Give it a recording, or just talk to it. It runs TinyASR's speech model on the Mac GPU, so there is no API key and no per-minute bill.",
+    "source": "file:README.md@sha256:5294e5602b4a7e5bb2983ce081584f00d9b1d5821af5e1ee4ad2a6596b233815"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 61694118,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Zipformer",
+      "source": "file:config.json@sha256:55e949b25c285b1871e9664c4cfc1dc4509a999988d79d1b9022b7637cdc450e#model_type"
+    },
+    "architecture_id": {
+      "value": "zipformer",
+      "source": "file:config.json@sha256:55e949b25c285b1871e9664c4cfc1dc4509a999988d79d1b9022b7637cdc450e#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "TelegramMessenger/TinyASR"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "vocab": {
+      "value": 4128,
+      "source": "file:config.json@sha256:55e949b25c285b1871e9664c4cfc1dc4509a999988d79d1b9022b7637cdc450e#vocab_size"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForRNNT",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

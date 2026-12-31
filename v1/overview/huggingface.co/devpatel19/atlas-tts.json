@@ -1,0 +1,84 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "devpatel19/atlas-tts",
+  "revision": "ec592d07d5832b43ffde3f768a8e1b5aa1f8a5fa",
+  "manifest": "blake3:7aebaea850ff5a85b994ca4231d9bfb0b3014f42f557d20d3bbf4a76f350ae5b",
+  "addressed": true,
+  "generated": "2026-12-31",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/devpatel19/atlas-tts",
+    "readme": "file:README.md@sha256:68bd804505dc8b30838f8afc6ba9fa788d39130c28c53cc779d9b5101d849826"
+  },
+  "summary": {
+    "value": "A small English voice that runs on one processor core, no GPU. On an M5 Pro MacBook, one core makes 2,923 seconds of speech per second.",
+    "source": "file:README.md@sha256:68bd804505dc8b30838f8afc6ba9fa788d39130c28c53cc779d9b5101d849826"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "oddadmix/tiny-voca-english"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "hugging-apps/atlas-tts-2",
+        "hugging-apps/atlas-tts"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

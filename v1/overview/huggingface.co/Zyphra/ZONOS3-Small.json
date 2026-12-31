@@ -4,7 +4,7 @@
   "revision": "39209811e793187767dc8cd633aee2314c5b44ae",
   "manifest": "blake3:7770c8fbfefa321e5ec9b42c43b2473b36e497bfedf83b9588c5bb69c4749607",
   "addressed": true,
-  "generated": "2026-12-23",
+  "generated": "2026-12-31",
   "provenance": {
     "api": "https://huggingface.co/api/models/Zyphra/ZONOS3-Small",
     "readme": "file:README.md@sha256:4abf00ae0332996c208abedff6c332163733c979ebf21a6c071c660ec5d9bfb5",
@@ -222,11 +222,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 88,
+      "value": 413,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 213,
+      "value": 157474,
       "source": "api:downloadsAllTime"
     }
   },
@@ -275,13 +275,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 4
+        "Quantized": 8,
+        "drafter": 1,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 4
+        "quantized": 8,
+        "drafter": 1,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -305,11 +309,11 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 9,
       "top": [
         "Zyphra/ZONOS3-Small",
-        "hugging-apps/zonos3-small",
-        "Mike0021/zonos3-small"
+        "VIDraft/AI-Model-Market",
+        "hugging-apps/zonos3-small"
       ]
     },
     "source": "api:spaces"
