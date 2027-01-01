@@ -1,0 +1,103 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AXERA-TECH/LFM3-1.7B-AX650-llama.cpp",
+  "revision": "67bf57d72c3df365d7d9e789f34f2baf386790b5",
+  "manifest": "blake3:55e0cca752272efd5d600f750e24f885a346d5ae9321e84794f19dbe9c111a64",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AXERA-TECH/LFM3-1.7B-AX650-llama.cpp",
+    "readme": "file:README.md@sha256:ba03e37a7f3d8552040a0079ceb7c57c772ce63774acfcbcaa6771c269763211"
+  },
+  "summary": {
+    "value": "在爱芯 AX650 / AX650N（同时支持 SoC 本地算力盒 与 AXCL PCIe 加速卡 x8664 / ARM64）上使用 llama.cpp（ggml-axera 通用 NPU 后端）直接运行 LiquidAI LFM3-1.7B（24 层混合架构：13 层 ShortConv + 6 层 Full Attention + 5 层 SWA-256）。原生支持社区标准 GGUF 开箱即跑，全程 100% NPU 执行、稳定零报错；同仓提供 AutoRound-Q41（默认主力档，SoC 15.77 tok/s / AXCL 14.37 tok/s，峰值 CMM 仅 1,505 MiB，AXCL 宿主机 VmHWM…",
+    "source": "file:README.md@sha256:ba03e37a7f3d8552040a0079ceb7c57c772ce63774acfcbcaa6771c269763211"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1728801600,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Lfm3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "lfm3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "ar",
+        "fr",
+        "de",
+        "it",
+        "ja",
+        "ko"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LiquidAI/LFM3-1.7B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1159,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

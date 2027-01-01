@@ -1,0 +1,177 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AxiomicLabs/GPT-X3.1-150M",
+  "revision": "ff951ce6c87b9e0777d68420188010460988e8a3",
+  "manifest": "blake3:ee097d65f95a6c774809d23e4298e4f5482e9b63b9c5e8f6fe214f2627ba9cd7",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AxiomicLabs/GPT-X3.1-150M",
+    "readme": "file:README.md@sha256:0c64ff3de76953e33af27697dfa0cf667fc99e132c03021748d9f2c7894ca7d8",
+    "config": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032"
+  },
+  "summary": {
+    "value": "GPT-X3.1-150M is a continued-pretraining release of AxiomicLabs/GPT-X3-150M, using the same 149M-parameter TX5 hybrid GDN2/gated GQA architecture trained with TrainWork on an additional 80B tokens of heavily processed new data (155B total compute tokens)",
+    "source": "file:README.md@sha256:0c64ff3de76953e33af27697dfa0cf667fc99e132c03021748d9f2c7894ca7d8"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 149400930,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Gptx3",
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#model_type"
+    },
+    "architecture_id": {
+      "value": "gptx3",
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#model_type"
+    },
+    "context": {
+      "value": 8192,
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "AxiomicLabs/GPT-X3-150M"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 576,
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#hidden_size"
+    },
+    "heads": {
+      "value": 9,
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 3,
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 65536,
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#vocab_size"
+    },
+    "context": {
+      "value": 8192,
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 100000.0,
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#rope_theta"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "datasets": {
+    "value": [
+      "nvidia/Nemotron-ClimbMix",
+      "openbmb/UltraData-Code",
+      "openbmb/UltraData-Math",
+      "AxiomicLabs/SFTset-SLM",
+      "IFM/TxT360-v2",
+      "nvidia/OpenMathInstruct-2"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "CriterionResearch/SLM-STRATA-LEADERBOARD"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

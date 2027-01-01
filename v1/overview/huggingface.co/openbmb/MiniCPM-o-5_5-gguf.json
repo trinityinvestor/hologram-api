@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "openbmb/MiniCPM-o-5_5-gguf",
-  "revision": "002d2dcc2976b2a8619b6ee9d8fd6e9898a9557b",
-  "manifest": "blake3:7e8975c0f3858495e6dd84ff6a6cf0a8cf765e69d21aa5c059b5a441506e2e3d",
+  "revision": "10d718abc4539883118d92889be08c662f84c3de",
+  "manifest": "blake3:ac908ceff4c01d60997cd0767f14db10348609dab10b33e9ec65213f4c4db080",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/openbmb/MiniCPM-o-5_5-gguf",
-    "readme": "file:README.md@sha256:e6577794c0aa0641644c437f37893bffeda8ae691a2f38b3de7afd75ea0a1106"
+    "readme": "file:README.md@sha256:266e6ec27bf22e6b1aae6ff4f169314c029c52a4901bcbe308b4c2048277c2c8"
   },
   "summary": {
     "value": "MiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model. Built on a 35B-A3B MoE architecture, it extends real-time full-duplex interaction from conversation to autonomous tool use, continuously processing live video and audio streams while concurrently speaking, reasoning, and executing actions.",
-    "source": "file:README.md@sha256:e6577794c0aa0641644c437f37893bffeda8ae691a2f38b3de7afd75ea0a1106"
+    "source": "file:README.md@sha256:266e6ec27bf22e6b1aae6ff4f169314c029c52a4901bcbe308b4c2048277c2c8"
   },
   "glance": {
     "task": {
@@ -81,16 +81,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 93,
+      "value": 187,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 247962,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {
@@ -121,9 +135,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 4,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Rights4AI/AI-Model-Market",
+        "ginigen-ai/edge-ai-news"
       ]
     },
     "source": "api:spaces"

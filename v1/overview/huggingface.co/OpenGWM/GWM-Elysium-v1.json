@@ -1,0 +1,97 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OpenGWM/GWM-Elysium-v1",
+  "revision": "96492c5bb3e528707d3ddf6f6cfc8af182033785",
+  "manifest": "blake3:10b227a2c69c3f3572cf6aab2109a37afce0b89858da5329eed90ddaae435ea3",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OpenGWM/GWM-Elysium-v1",
+    "readme": "file:README.md@sha256:f632c339a972bf976cd4990a43200e94d95ce3fe0a3d8417e80aa8b16df9194d",
+    "config": "file:config.json@sha256:5f94321a8737393127324afe4917a098a440951f9ad59d00af885b5887024249"
+  },
+  "summary": {
+    "value": "⛵ GWM-Elysium-v1 lets you direct a scene while it unfolds. Start with a paper boat on a dark desk.",
+    "source": "file:README.md@sha256:f632c339a972bf976cd4990a43200e94d95ce3fe0a3d8417e80aa8b16df9194d"
+  },
+  "glance": {
+    "task": {
+      "value": "image-text-to-video",
+      "source": "api:pipeline_tag"
+    },
+    "library": {
+      "value": "gwm-elysium",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "MiniMaxAI/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 14,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "run": {
+    "providers": {
+      "value": [
+        {
+          "provider": "fal-ai",
+          "status": "live",
+          "task": "image-text-to-video"
+        },
+        {
+          "provider": "wavespeed",
+          "status": "live",
+          "task": "image-text-to-video"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.45408",
+        "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+        "first_author": "Dianyi Wang",
+        "authors": 29,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/gwm-elysium-v1"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

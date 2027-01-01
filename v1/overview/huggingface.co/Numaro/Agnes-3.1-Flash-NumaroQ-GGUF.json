@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Numaro/Agnes-3.1-Flash-NumaroQ-GGUF",
+  "revision": "b4cd2d734fef55bc2473941fea6d7a5e1d81722d",
+  "manifest": "blake3:fa43336a525b679a1fa906c5ca1be3ef8b5954f436af8aeb336c681857f86346",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Numaro/Agnes-3.1-Flash-NumaroQ-GGUF",
+    "readme": "file:README.md@sha256:8500125a7ebe13182ebfcbeb2f23c5b9ea4ccf24682cfb57934144ff9e7d24cb"
+  },
+  "summary": {
+    "value": "High-accuracy 100% standard upstream llama.cpp GGUF quantizations of Agnes-AI/Agnes-3.1-Flash by Numaro — a fast sparse MoE vision-language model (42B total / 4.4B active text parameters, 20B host-RAM n-gram table, 0.9B MTP module, 0.45B vision encoder, 1M-token context, agentic coding, reasoning, and image/video…",
+    "source": "file:README.md@sha256:8500125a7ebe13182ebfcbeb2f23c5b9ea4ccf24682cfb57934144ff9e7d24cb"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 63175741952,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Agnes-AI/Agnes-3.1-Flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 4,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "name": "MATLOWAI/MOSS-Image-SFT-DeBand",
   "manifest": "blake3:6675f2199ce6dc66ef09e670ce9777cdf977e28a4e46dd62b0ece24053154dd4",
   "revision": "6d6b6179727a5c39c01082b6a4893a2d338d8f62",
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,18 @@
       "page": "https://modelscope.cn/models/MATLOWAI/MOSS-Image-SFT-DeBand",
       "resolve": "https://modelscope.cn/models/MATLOWAI/MOSS-Image-SFT-DeBand/resolve/master/",
       "files": 675,
-      "identical": 674,
+      "identical": 667,
       "weights": 314,
       "weights_identical": 314,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "research/moss_banding_fix_presets_api.json",
+        "tools/moss_image_t2i_api.json",
+        "workflows/moss_banding_fix_presets.json",
+        "workflows/moss_banding_fix_presets_api.json",
+        "workflows/moss_banding_fix_presets_rapid_moss.json",
+        "workflows/moss_banding_fix_presets_rapid_moss_api.json"
       ]
     }
   ]

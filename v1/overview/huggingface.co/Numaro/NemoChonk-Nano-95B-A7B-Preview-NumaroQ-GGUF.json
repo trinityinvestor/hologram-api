@@ -1,25 +1,26 @@
 {
   "format": "hologram.overview/v1",
   "name": "Numaro/NemoChonk-Nano-95B-A7B-Preview-NumaroQ-GGUF",
-  "revision": "7624824070098078a3e498c5246e7eaac7513b69",
-  "manifest": "blake3:1238bacd5eab681376c4b15c24d1237238870af3c26c3ecc2aab3ef2cea4c399",
+  "revision": "a37df8f6b7af3cf92e2c6e7b1b9d2742039745cb",
+  "manifest": "blake3:0f5ddf6ddc2ce689aef68e6d1ef8ff84630c740ee4c0fa10663cb71b5b77f669",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/Numaro/NemoChonk-Nano-95B-A7B-Preview-NumaroQ-GGUF",
-    "readme": "file:README.md@sha256:108e0e126d9cfe1a3d36c73c4542588ce44691b2e1cce30083bca734f18fa8fe"
+    "readme": "file:README.md@sha256:5fa55077d6990fa229657de668f631e93dfef83e85fcc009038906ce91c39d4e"
   },
   "summary": {
     "value": "High-accuracy 100% standard llama.cpp GGUF quantizations of mistralai/NemoChonk-Nano-95B-A7B-Preview by Numaro, including the official vision projector (mmproj-Q80) and MTP speculative draft model (mtp-MXFP4).",
-    "source": "file:README.md@sha256:108e0e126d9cfe1a3d36c73c4542588ce44691b2e1cce30083bca734f18fa8fe"
+    "source": "file:README.md@sha256:5fa55077d6990fa229657de668f631e93dfef83e85fcc009038906ce91c39d4e"
   },
   "glance": {
     "task": {
-      "value": "Text generation",
+      "value": "Vision language",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
+        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -71,7 +72,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
@@ -79,7 +80,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 7083,
+      "value": 8989,
       "source": "api:downloadsAllTime"
     }
   }

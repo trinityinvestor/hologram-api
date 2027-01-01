@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "leejet/FLUX.2-klein-4B-GGUF",
+  "revision": "3b1f5a9dc3abb32238b053aeb3d823c30afdacbd",
+  "manifest": "blake3:3007efc8090e2c8b11cd47301850c16ff67a1b42406b6c346bf2ce4e6f6336af",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/leejet/FLUX.2-klein-4B-GGUF",
+    "readme": "file:README.md@sha256:799c1fed644dd6b43780da277423573ac4560dde275bb5727b82763e9a2721c1"
+  },
+  "summary": {
+    "value": "The license of the quantized files follows the license of the original model: - FLUX.2-klein-4B: apache-2.0",
+    "source": "file:README.md@sha256:799c1fed644dd6b43780da277423573ac4560dde275bb5727b82763e9a2721c1"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 3875544576,
+      "source": "api:gguf.total"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "black-forest-labs/FLUX.2-klein-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-01-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-01-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 22,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 943360,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Amunrapersonal/Nusa"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

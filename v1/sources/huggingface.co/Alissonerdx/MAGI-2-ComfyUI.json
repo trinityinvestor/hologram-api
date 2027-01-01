@@ -1,18 +1,18 @@
 {
   "name": "Alissonerdx/MAGI-2-ComfyUI",
-  "manifest": "blake3:af1d8095d5e1f91098aef5dff2a1d81a175caa3052bf10ee639ec991ac87fd19",
-  "revision": "bfa42368ea1f95ad3432900b1d54d5f15e555e54",
-  "checked": "2026-12-31",
+  "manifest": "blake3:32d34e8439a1de68d007caa176aed72222a280b400c4e00aca16cf29cc68e228",
+  "revision": "ec32f7b40125ee6354f7523b5946f33499d261be",
+  "checked": "2027-01-01",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Alissonerdx/MAGI-2-ComfyUI",
       "page": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
-      "files": 535,
-      "identical": 535,
-      "weights": 506,
-      "weights_identical": 506
+      "files": 714,
+      "identical": 714,
+      "weights": 681,
+      "weights_identical": 681
     },
     {
       "kind": "modelscope.cn",
@@ -20,25 +20,18 @@
       "repo": "Alissonerdx/MAGI-2-ComfyUI",
       "page": "https://modelscope.cn/models/Alissonerdx/MAGI-2-ComfyUI",
       "resolve": "https://modelscope.cn/models/Alissonerdx/MAGI-2-ComfyUI/resolve/master/",
-      "files": 535,
-      "identical": 521,
-      "weights": 506,
-      "weights_identical": 499,
+      "files": 714,
+      "identical": 707,
+      "weights": 681,
+      "weights_identical": 676,
       "missing": [
         ".gitattributes",
-        "DISTILL_LORAS.md",
-        "MHC_CACHE.md",
         "README.md",
-        "loras/magi2_refiner_distill_1step_lora.safetensors",
-        "loras/refiner_w1t7_1step_r128/adapters.pt",
-        "magi2_refiner/LICENSE",
-        "magi2_refiner/README.md",
-        "magi2_refiner/magi2_refiner_bf16.safetensors",
-        "magi2_refiner/magi2_refiner_int8_convrot.safetensors",
-        "magi2_refiner/model-00001-of-00003.safetensors",
-        "magi2_refiner/model-00002-of-00003.safetensors",
-        "magi2_refiner/model-00003-of-00003.safetensors",
-        "magi2_refiner/model.safetensors.index.json"
+        "magi2-profiles/anime_v2.safetensors",
+        "magi2-profiles/cartoon_3d.safetensors",
+        "magi2-profiles/realism_v2.safetensors",
+        "samples/experts_profile_qtip.mp4",
+        "samples/experts_profile_r2v.mp4"
       ]
     }
   ]

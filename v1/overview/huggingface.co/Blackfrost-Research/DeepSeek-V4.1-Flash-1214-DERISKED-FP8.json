@@ -4,7 +4,7 @@
   "revision": "492de51351f7e1c579df7a09a947a4c27e98e1e3",
   "manifest": "blake3:fb8a0d11d01d0efef0da94ad4c13899d196301555ef9ff46c93fa1763a05bb6f",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8",
     "readme": "file:README.md@sha256:29b04d5d91e0c784344f240fb872f0bf3b9dcfb463a6a10df6d1697fe47572f4",
@@ -100,11 +100,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 20,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2131,
+      "value": 3052,
       "source": "api:downloadsAllTime"
     }
   },
@@ -161,15 +161,17 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1,
-        "Fine tuned": 1
+        "Adapter": 1,
+        "Quantized": 6,
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1,
-        "finetune": 1
+        "adapter": 1,
+        "quantized": 6,
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }

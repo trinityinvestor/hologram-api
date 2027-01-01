@@ -1,0 +1,103 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp",
+  "revision": "6a1fd41946d0a730c8ca638c6e8eb58a01887f8e",
+  "manifest": "blake3:5239226a64112db0452220aff214f7f8361f760af5515d37906cc81d7d3871fc",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp",
+    "readme": "file:README.md@sha256:52e274d490a90f26791351275faf7c640f91231e2e2e3ad5585276c2754636fd"
+  },
+  "summary": {
+    "value": "在爱芯 AX8860 / AX8860P 单板上使用 llama.cpp（ggml-axera 通用 NPU 后端）直接运行 LiquidAI LFM3-1.7B（lfm3 混合架构：24 层 = 13 层 ShortConv (lcache=7) + 6 层 Full Attention + 5 层 SWA-256 滑动窗口注意力，tied embedding）。原生支持社区标准 GGUF 开箱即跑（通用后端 Day-0 适配），全程 100% NPU 执行、无 CPU 回退，支持 1 / 2 / 4 核弹性调度 与 8 路高并发推理。",
+    "source": "file:README.md@sha256:52e274d490a90f26791351275faf7c640f91231e2e2e3ad5585276c2754636fd"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1728801600,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Lfm3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "lfm3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "ar",
+        "fr",
+        "de",
+        "it",
+        "ja",
+        "ko"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "LiquidAI/LFM3-1.7B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1211,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

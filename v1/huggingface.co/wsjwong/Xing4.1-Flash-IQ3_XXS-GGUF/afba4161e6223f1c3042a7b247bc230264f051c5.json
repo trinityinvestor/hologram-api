@@ -1,0 +1,386 @@
+{
+ "name": "wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "afba4161e6223f1c3042a7b247bc230264f051c5",
+ "manifest": "blake3:d66668aa14ed8da0809be2c649e4c992c506a54bf13b657ace786dab89ff06d8",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 5209,
+   "hub_etag": "gitsha1:836ba3bec261570fb9a2eaaeb04f51dd1de58415",
+   "address": "sha256:7f36cb94a0f3e48538fe1f47c367f903c6156773a97c8850f204ae5a4b86545d",
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/LICENSE"
+  },
+  {
+   "path": "NOTES.md",
+   "size": 5102,
+   "hub_etag": "gitsha1:41ebb7585efafb2d7d34a1f4d77ba289b6c3ecff",
+   "address": "sha256:827097b12a64835bd40b857560a170013db5685d868ccf1e39494bbf969cd831",
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/NOTES.md"
+  },
+  {
+   "path": "NOTICE",
+   "size": 807,
+   "hub_etag": "gitsha1:047a80b7a0b0878c023d7df1a6193a8ccac9b546",
+   "address": "sha256:3c2578ca84d0a7551e4031574614f014fde7843bc1bc1c9aa9517dab9d53d760",
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 2421,
+   "hub_etag": "gitsha1:4d1e9ca0102c4f3c391189f1e561b7d2fb381c98",
+   "address": "sha256:40968cc35dfa163ea27ddc60f70948240d639259d7f4657e404f298a95c82033",
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 5040,
+   "hub_etag": "gitsha1:d3f316405ca11e77152eb68b34efebcde52f336a",
+   "address": "sha256:35743f63b9cfe91643bb0e1bdbca54d8e5150f0c19c6388b95038eb1c879dce5",
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/SHA256SUMS"
+  },
+  {
+   "path": "USAGE.md",
+   "size": 3966,
+   "hub_etag": "gitsha1:4bf5ed2a1a4fea8eefebe133d385712a5ae80a4f",
+   "address": "sha256:12eb59399c03277db001808f7387f16684c7201e8d0cf1cc8728f7ad72145019",
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/USAGE.md"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00001-of-00045.gguf",
+   "size": 1539438144,
+   "address": "sha256:bb24c9026455da121541bcd589aea5dd5f6a9eab32a56760211183064fe77964",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00001-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00002-of-00045.gguf",
+   "size": 393324800,
+   "address": "sha256:65542c0792bcdebda5e53550d210ad1820fbbd3ece1a9a16ede1f13f05c102d4",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00002-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00003-of-00045.gguf",
+   "size": 379118528,
+   "address": "sha256:978c2b2eaaa3dbd22fcad6b32b8a15b5590f45562b7e7d2eebbde50b4bd2ade9",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00003-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00004-of-00045.gguf",
+   "size": 2635655456,
+   "address": "sha256:bdbc947a24bba65b0cbfd14d00619c6ad301fbee7cd347d1599ecad45b513407",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00004-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00005-of-00045.gguf",
+   "size": 2635655456,
+   "address": "sha256:e0da64dec7ab3be90fc0d4c4ea394df0e28092e4792b4f195318f29c7413ade1",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00005-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00006-of-00045.gguf",
+   "size": 2649861728,
+   "address": "sha256:ffa461ad629787fbe33450b3415b5220e028b15641ec50044188064289a49465",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00006-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00007-of-00045.gguf",
+   "size": 2635655456,
+   "address": "sha256:c0e9b7b65cdcdfa505a57e59e15eaab249d3a03cab615150b5cc7cadd867acc6",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00007-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00008-of-00045.gguf",
+   "size": 2635655456,
+   "address": "sha256:a5b962f522f07a915b9355c26ccc4e9dbffe20828c96bd6190137367920086b8",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00008-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00009-of-00045.gguf",
+   "size": 2635655456,
+   "address": "sha256:f4b0e0a44da9143e09903e54cc9c4cbfa8eac39644b83417d2306ed899764b9d",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00009-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00010-of-00045.gguf",
+   "size": 2649861728,
+   "address": "sha256:d849e3b85011dd890f8e7446e02e32729c7a32aba26d8e9dcc69e903f5172be0",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00010-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00011-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:827783c2d224510897857c9eb78776075329ca60502440994564cc33609f67bb",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00011-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00012-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:4abf69842352d1a7ff785f01aa443c74bd45b5b102f5e4720f012971e493fa2a",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00012-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00013-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:e89938623a5fd27d590b3bec67d93755a22a676e030eb53803d5aadd4cdd23ba",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00013-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00014-of-00045.gguf",
+   "size": 2649861760,
+   "address": "sha256:46b4d4a1ff44a80dd98893fc28dcb3fc911d8ad64bce9008067c82274c942041",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00014-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00015-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:0e4a83c4a78ed205ac87c898e01d271473127d0d0bb84eff8e26b7759613daf4",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00015-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00016-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:200c749500ecb0379ee92438b22ecbcf3a8386ec17846adba4217e07e9fc909f",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00016-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00017-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:52c056a692a67482ffc70e8f7d350cd4bd3c7b9fadacd582f91d891e4ade01c3",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00017-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00018-of-00045.gguf",
+   "size": 2649861760,
+   "address": "sha256:1717a33c300e8b1e479ac9377d34e0f671d7ff6331e6405f349f34257cf498f5",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00018-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00019-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:e01eb61df121a2b6fd687941b32a31ce45913d3290289e6b171b2eb3d2edb53b",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00019-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00020-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:a8cc81fca0638fb544571703f474142d50e13c34ea88a345fd86d4de94a179e2",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00020-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00021-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:d522503b7c9c54db8708e53ae7e69d0f2ad8b210203c162322ea48b3e11f7f53",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00021-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00022-of-00045.gguf",
+   "size": 2649861760,
+   "address": "sha256:b813744fbef20ffa3689d09829a9367cfa7708f65a12504c2fdae368fdaed94a",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00022-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00023-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:7987f115f15fa7a3084d71b61305c4983dc93ea8d7aa4869921c1497f010e1ed",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00023-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00024-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:f8fac02a8b5c47119abd7d8f1a3c157a27ddf08bce402f161b836a3a485ee521",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00024-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00025-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:63cc93144c5ca5015fc38fd6fa0651718e41ff5203f1e5c4c15cd9800c5adea3",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00025-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00026-of-00045.gguf",
+   "size": 2649861760,
+   "address": "sha256:dada7c0dd1f2134297a1938f8f720a9f78ad216591fa9b12f7ab7c7f4f299448",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00026-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00027-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:2a64faa780ee6a45a2669501c22613f2b8e771f65020ca686bead0a75d32ff37",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00027-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00028-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:1cd27e9d5fdc258995296b00fdcfca1e8dafc41d879f988278afa46a938a8cc4",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00028-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00029-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:7addfb87359e0d3f6d43a2c6f22fa56cb9f47f9d17aa2efd9a307af4b8741259",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00029-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00030-of-00045.gguf",
+   "size": 2649861760,
+   "address": "sha256:805552a7454f701ea5950d0fa623d2cc4adc8b10968bbb3b890f2b3c47c35666",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00030-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00031-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:583389a698205dd0cf52cdc33cce09a65b8599e4fd89d8d5d9148797489d7639",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00031-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00032-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:279759e49de5552620e0fcf42336779cdf4a54fd8cb4c3cc1ce9ff16c5aff4d1",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00032-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00033-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:b257522d1b19542b3197ab248db24ea4200285d14651352943f7dd311493db39",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00033-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00034-of-00045.gguf",
+   "size": 2649861760,
+   "address": "sha256:0867ecd02fb938bb5f810803a366b44efada69c6899334699c4fe07c1609e8f4",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00034-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00035-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:2f5abff2b22df320b6f441b77600f89755391893f81329d64d1fa0b06531cf7a",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00035-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00036-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:2dbea5af8a5ecd67925a9f5b975238018e1d0efff9fbe943eb313943d51dd236",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00036-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00037-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:2ccb15aee84fb379e279cf8f5e92cfa4b9dc0441a3ee30ab359711f353fd8d04",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00037-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00038-of-00045.gguf",
+   "size": 2649861760,
+   "address": "sha256:d82e189f97e615bc344aef9bbb38c21b89e8199141f48911071e11d15d1e6319",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00038-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00039-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:9f58b63dc1d53416e3f4ce3f1145b942bc1442c9ca246ce276c210af84dd68d6",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00039-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00040-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:4b78932b069542743d69f496d0a9f076545ecc470d9d5cbebe09130e49c5ab3c",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00040-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00041-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:f29b3faf8ff97acb195372e92675a1d966db98dc58cf573f6f84106ec71aeb4a",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00041-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00042-of-00045.gguf",
+   "size": 2649861760,
+   "address": "sha256:f5f9e53b04689e20354bfde7dca7310a6d44f850cc54a992b9aa5189279b279d",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00042-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00043-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:d885010193ad1273b4231360e3532bfe534e4d369a686fe8e24181c9a8381cfa",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00043-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00044-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:f3174125233b754a7c00e52a83b6857de6f617c1f9c3b7d71d1a1aad0a3a2ed8",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00044-of-00045.gguf"
+  },
+  {
+   "path": "Xing4.1-Flash-45L-IQ3_XXS-00045-of-00045.gguf",
+   "size": 2635655488,
+   "address": "sha256:bc9d4ec72b2fdcb831960b532916357b083a5991ff6b13fc44b090e745f5f08c",
+   "weights": true,
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/Xing4.1-Flash-45L-IQ3_XXS-00045-of-00045.gguf"
+  },
+  {
+   "path": "abyss-LICENSE.txt",
+   "size": 1215,
+   "hub_etag": "gitsha1:4cc7fba97f20be9cdcee36394af4a3e8fe5198be",
+   "address": "sha256:55c25d1165a0c5e594076f6b560f92127768975256539f624596096381fdf659",
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/abyss-LICENSE.txt"
+  },
+  {
+   "path": "abyss-indexshare.patch",
+   "size": 17432,
+   "hub_etag": "gitsha1:d5bc1e48d5f48487cae79948cc09d09d650fb538",
+   "address": "sha256:8c692d9948257d3e9c951a1dffb1b62edb1a05c376a394025f227a8569854a47",
+   "url": "https://huggingface.co/wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF/resolve/afba4161e6223f1c3042a7b247bc230264f051c5/abyss-indexshare.patch"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "openbmb/MiniCPM-o-5_5-VL-only-DSpark",
+  "revision": "86df39a1e03bc0263f7b971e33467251d4f23298",
+  "manifest": "blake3:ec3aa23989ed0ef22d195dc28db522378b00546d04f8ff7aed618f792efdd24e",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
+    "readme": "file:README.md@sha256:aabfc55f1f18bde0a22c7c03aa4e0e3d3cef7521dc21acce63cf40cf9f24512b",
+    "config": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66"
+  },
+  "summary": {
+    "value": "MiniCPM-o-5.5 VL-only DSpark is a DSpark draft checkpoint trained for exact pairing with the MiniCPM-o-5.5 target model and its tokenizer. Only for Text and Vision, Not for Duplex mode.",
+    "source": "file:README.md@sha256:aabfc55f1f18bde0a22c7c03aa4e0e3d3cef7521dc21acce63cf40cf9f24512b"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 389235457,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 647,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 5,
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#hidden_size"
+    },
+    "heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248168,
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:b127c38864654c27c58d42386b352d17b42e7be732bf66163e359ffd6dfe7d66#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2607.05147",
+        "title": "DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation",
+        "first_author": "Xin Cheng",
+        "authors": 33,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

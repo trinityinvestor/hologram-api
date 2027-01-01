@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "IHaBiS/MAGI-2-FITQ",
+  "revision": "fa76a47b76787df08007a27dd46b4c486b8e0b63",
+  "manifest": "blake3:b101462efec41c070d73f9376706bd868f6497b4f218f4ffa560d3e2b099b320",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/IHaBiS/MAGI-2-FITQ",
+    "readme": "file:README.md@sha256:aed3442d06d296185f28792d97734ef8c2cd92cfb6ec60f38a34e6f9f047baa3"
+  },
+  "summary": {
+    "value": "This repository provides FITQ 2.0 (sensitivity-allocated mixed precision) quantized distributions of sand-ai/MAGI-2 (482B Flagship Audio+Video Diffusion Transformer, based on MAGI), compressing the 960 GB BF16 checkpoint down to 152.26 GB (2.25bpw) and 99.17 GB (1.35bpw, strictly < 100 GB) for consumer hardware and…",
+    "source": "file:README.md@sha256:aed3442d06d296185f28792d97734ef8c2cd92cfb6ec60f38a34e6f9f047baa3"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "magi-2",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "sand-ai/MAGI-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 24,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

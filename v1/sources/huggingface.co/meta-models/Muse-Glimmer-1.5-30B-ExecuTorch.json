@@ -2,7 +2,7 @@
   "name": "meta-models/Muse-Glimmer-1.5-30B-ExecuTorch",
   "manifest": "blake3:3b176ca45c655250a2128dbd974c9dee0f9d751428757d70b3a92737d1d964a1",
   "revision": "e290bb1556dce9ffc4d90b19ee819ea3b5ad89f9",
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,24 @@
       "page": "https://modelscope.cn/models/meta-models/Muse-Glimmer-1.5-30B-ExecuTorch",
       "resolve": "https://modelscope.cn/models/meta-models/Muse-Glimmer-1.5-30B-ExecuTorch/resolve/master/",
       "files": 34,
-      "identical": 33,
+      "identical": 20,
       "weights": 17,
-      "weights_identical": 17,
+      "weights_identical": 9,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "cuda-int4-text-vision/aoti_cuda_blob.ptd",
+        "cuda-int4-text-vision/model.pte",
+        "cuda-int4-text-vision/provenance/provenance.json",
+        "cuda-int4-text/aoti_cuda_blob.ptd",
+        "cuda-int4-text/model.pte",
+        "cuda-int4-text/provenance/provenance.json",
+        "cuda-nvfp4-text-vision/aoti_cuda_blob.ptd",
+        "cuda-nvfp4-text-vision/model.pte",
+        "cuda-nvfp4-text-vision/provenance/provenance.json",
+        "cuda-nvfp4-text/aoti_cuda_blob.ptd",
+        "cuda-nvfp4-text/model.pte",
+        "cuda-nvfp4-text/provenance/provenance.json"
       ]
     }
   ]

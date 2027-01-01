@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "A3Pz0/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-MTP-basalt",
+  "revision": "87c73dcfe663f8c643fc21021961d3e5f3cfb9df",
+  "manifest": "blake3:a418d79bd93c09dc5d30e3f7e79a1efe17f57f8f0d311c038c8cbe4487286d1f",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/A3Pz0/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-MTP-basalt",
+    "readme": "file:README.md@sha256:028a324030377c6e0c4ce3bdee96b10f8d16af48d9fd58968c7f74b0823ded6a"
+  },
+  "summary": {
+    "value": "Mixed-precision GGUF quantizations of Swift Flash Next, with Swift-specific GSQ refinement and reused ISTA GSQ-RCO per-tensor allocation profiles.",
+    "source": "file:README.md@sha256:028a324030377c6e0c4ce3bdee96b10f8d16af48d9fd58968c7f74b0823ded6a"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ukisai/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2604.18556",
+        "title": "GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling",
+        "first_author": "Alireza Dadgarnia",
+        "authors": 6,
+        "year": "2026"
+      },
+      {
+        "id": "2605.00649",
+        "title": "Model Compression with Exact Budget Constraints via Riemannian Manifolds",
+        "first_author": "Michael Helcig",
+        "authors": 2,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

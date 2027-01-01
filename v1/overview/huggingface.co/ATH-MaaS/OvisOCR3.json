@@ -4,7 +4,7 @@
   "revision": "5836ee09721235682afe7229595b688e7ba750bb",
   "manifest": "blake3:bfe4b34e17ddeed3d6cfd4dbd9e6fdf1f1e1231b5486df2f03c59cdc87ace48e",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/ATH-MaaS/OvisOCR3",
     "readme": "file:README.md@sha256:43dd8104e1c78fe851f3b2954378dd8e3b6448bd2e8b02b0754611aca9a7e6b8",
@@ -87,11 +87,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 155,
+      "value": 164,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 775971,
+      "value": 781131,
       "source": "api:downloadsAllTime"
     }
   },
@@ -451,16 +451,18 @@
     "children": {
       "value": {
         "Adapter": 3,
-        "Quantized": 17,
-        "Fine tuned": 5
+        "Merged": 4,
+        "Quantized": 18,
+        "Fine tuned": 10
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 3,
-        "quantized": 17,
-        "finetune": 5
+        "merge": 4,
+        "quantized": 18,
+        "finetune": 10
       },
       "source": "api:childrenModelCount"
     }
@@ -489,11 +491,11 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 5,
       "top": [
-        "ATH-MaaS/OvisOCR3",
-        "hugging-apps/ovisocr3",
-        "multimodal-vision-ai/mvai-doctags-webgpu"
+        "homany/arabic-form-reader",
+        "Amadou98/universal-pdf-extractor-comparison",
+        "ATH-MaaS/OvisOCR3"
       ]
     },
     "source": "api:spaces"

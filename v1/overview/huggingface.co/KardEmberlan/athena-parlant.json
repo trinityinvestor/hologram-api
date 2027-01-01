@@ -1,0 +1,59 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "KardEmberlan/athena-parlant",
+  "revision": "a29c16e3909ffd8206795346c0129c72c4d06bd1",
+  "manifest": "blake3:91ec9f2e2ff320fd4c4b7611fef47ac08b47946a6ac7af026b62004265d8c23e",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/KardEmberlan/athena-parlant",
+    "readme": "file:README.md@sha256:c0513e822dceda6b8a9d275159082d88697b18ca2542538f4e00f9407e8cf54e"
+  },
+  "summary": {
+    "value": "Ce dépôt distribue le modèle de langage local de l'application ATHÉNA (gardienne personnelle Android, créée par Alexandre Morosini, à Pau — France). Il est publié pour que les testeurs d'ATHÉNA, puis ses utilisateurs, puissent obtenir le modèle depuis une source unique, identifiée et vérifiable.",
+    "source": "file:README.md@sha256:c0513e822dceda6b8a9d275159082d88697b18ca2542538f4e00f9407e8cf54e"
+  },
+  "glance": {
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "fr",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen2.5-1.5B-Instruct-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

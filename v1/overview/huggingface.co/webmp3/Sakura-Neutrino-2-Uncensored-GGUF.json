@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "webmp3/Sakura-Neutrino-2-Uncensored-GGUF",
+  "revision": "46ba28cce3d3b7e22d80f4dae3ff3cad9ace753f",
+  "manifest": "blake3:1c057a278f102049138f5fca2e807c7b74e3991ae87869b16d14ce072f1250b8",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/webmp3/Sakura-Neutrino-2-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:3f65b48abe65eca92028360853300cae4bfed72b748a25cbbc606664f637ffad"
+  },
+  "summary": {
+    "value": "A 26.4B mixture-of-experts model with thinking and image input, in a single 5.23 GB file, with far fewer refusals than the original. Independent community conversion, not an official release of Fermion Research. 中文说明",
+    "source": "file:README.md@sha256:3f65b48abe65eca92028360853300cae4bfed72b748a25cbbc606664f637ffad"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1671432432,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "de",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "FermionResearch/Neutrino-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 10795,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

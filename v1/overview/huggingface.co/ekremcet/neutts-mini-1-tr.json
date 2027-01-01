@@ -1,0 +1,106 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ekremcet/neutts-mini-1-tr",
+  "revision": "32bbeb61706d2d2d0ab96dbe48578cbb98d2df0e",
+  "manifest": "blake3:ee2b7bd6efcc40266a16eac4db1e414b42c88e3134bceb1002cad36a1b98eefd",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ekremcet/neutts-mini-1-tr",
+    "readme": "file:README.md@sha256:5de9c520a21d2586d424d33ef736f5d6f6579f504f7a977f28bc03338b6b57dd",
+    "config": "file:config.json@sha256:9a77c3cdf7cc672c161cca9559736766cfa63f3a23b081c2fc48e69f4e65fda2"
+  },
+  "summary": {
+    "value": "A Turkish fine-tune of neuphonic/neutts-mini-1 (47M total parameters: 37M minitts continuous-latent flow-matching backbone + 10M causal SEANet minidec decoder, paired with the Apache-2.0 12.5 Hz voiceenc VoiceEncoder), built for real-time CPU streaming synthesis, 20 ms-resolution word timestamps, and zero-shot…",
+    "source": "file:README.md@sha256:5de9c520a21d2586d424d33ef736f5d6f6579f504f7a977f28bc03338b6b57dd"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 37043921,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Minitts",
+      "source": "file:config.json@sha256:9a77c3cdf7cc672c161cca9559736766cfa63f3a23b081c2fc48e69f4e65fda2#model_type"
+    },
+    "architecture_id": {
+      "value": "minitts",
+      "source": "file:config.json@sha256:9a77c3cdf7cc672c161cca9559736766cfa63f3a23b081c2fc48e69f4e65fda2#model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "tr"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "neuphonic/neutts-mini-1"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1926,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "atasoglu/turkish-emotional-speech-100h",
+      "fsicoli/common_voice_22_0",
+      "cloud0day3/antalia-voice-corpus"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/neutts-mini-1-tr"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

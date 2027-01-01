@@ -3,7 +3,7 @@
   "name": "black-forest-labs/flux-3-image-klein",
   "revision": "3b767ff9b5261d71645e2ec49d87d298d955238d",
   "addressed": false,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/black-forest-labs/flux-3-image-klein",
     "readme": "file:README.md@sha256:feff00b5b7ad53e1ed51931520757df517b15ade573eaa2282ad3edb0654a14e"
@@ -67,18 +67,18 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1499,
+      "value": 1512,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 403783,
+      "value": 408931,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 13,
+        "Adapter": 14,
         "Merged": 2,
         "Quantized": 54,
         "Fine tuned": 27
@@ -87,7 +87,7 @@
     },
     "children_raw": {
       "value": {
-        "adapter": 13,
+        "adapter": 14,
         "merge": 2,
         "quantized": 54,
         "finetune": 27
@@ -113,7 +113,7 @@
       "top": [
         "webgpu-kernels/diffusers.js",
         "RioShiina/ImageGen",
-        "prithivMLmods/flux-3-image-klein-loras-fast"
+        "black-forest-labs/flux-3-image-klein"
       ]
     },
     "source": "api:spaces"

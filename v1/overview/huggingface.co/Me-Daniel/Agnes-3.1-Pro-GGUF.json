@@ -1,0 +1,98 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Me-Daniel/Agnes-3.1-Pro-GGUF",
+  "revision": "a928bf2f50abe70ee65a02e9209828c500f0fa18",
+  "manifest": "blake3:bd12ad26b8fbc1b643eb7077baacac68e6c398778046374f8004c10e2308d0ab",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Me-Daniel/Agnes-3.1-Pro-GGUF",
+    "readme": "file:README.md@sha256:b20ddcd4a8feae0342cf7595bd1f4015a6bdb11b528d2855b48386f79867ea48"
+  },
+  "summary": {
+    "value": "A 198B model, sized for machines with 96 GB of memory. It runs in normal llama.cpp, without a patch.",
+    "source": "file:README.md@sha256:b20ddcd4a8feae0342cf7595bd1f4015a6bdb11b528d2855b48386f79867ea48"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 197682708160,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1000000,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Agnes-AI/Agnes-3.1-Pro"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2027-01-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "5eb066b1af7d2dcd2c94064b6dd99bf721649419",
   "manifest": "blake3:e8a58c3bedf3786f06c1814a4cc9df4dbfa37a8d0f1e7e2537edc1d7c18659ff",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/agentionai/NemoChonk-Nano-95B-A7B-Preview-Gyro-GGUF",
     "readme": "file:README.md@sha256:bfb1ca9bad1477e9eca04b6b5138381a52969591ed4b7232c3c448e247160e51"
@@ -79,12 +79,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 18,
+      "value": 23,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 9391,
+      "value": 32290,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

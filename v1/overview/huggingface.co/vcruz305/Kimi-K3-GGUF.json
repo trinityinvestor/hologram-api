@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "vcruz305/Kimi-K3-GGUF",
+  "revision": "b17a8b4102e4bba972913a73bd2fc808417542b6",
+  "manifest": "blake3:1b545769667a7822952963c76e9fd30de7ff7216a645e945cf87294a4f4247f8",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/vcruz305/Kimi-K3-GGUF",
+    "readme": "file:README.md@sha256:9730857b1d2bdc4d7dc21bf705d99d51fc65775f4d223f387e9005f6eb977f41"
+  },
+  "summary": {
+    "value": "Kimi-K3 (2.78 T parameters) compressed to 330.2 GB IQ1S GGUF (307.49 GiB, 9 shards) — about 21% of the 1.56 TB source artifact.",
+    "source": "file:README.md@sha256:9730857b1d2bdc4d7dc21bf705d99d51fc65775f4d223f387e9005f6eb977f41"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1418112720480,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Kimi K3",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "kimi-k3",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "moonshotai/Kimi-K3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-08-05",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-09-26",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 6,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6271,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

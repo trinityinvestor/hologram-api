@@ -4,7 +4,7 @@
   "revision": "14391577db79d697cd9128bf04d0cb8ce511c2b9",
   "manifest": "blake3:3f1a747f702c80b466a0c30960a4a2bd052954f155ec9d1557a0726f8f042d4b",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/inworld/voice-isolator-v1.5",
     "readme": "file:README.md@sha256:7757b524eb5265fc75e66a54d67752f7bd8205ee88dfcfb8053c4101c1328882"
@@ -61,25 +61,25 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 30,
+      "value": 72,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1209,
+      "value": 11794,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1,
+        "Quantized": 4,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1,
+        "quantized": 4,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -87,8 +87,9 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "Nichoo5/AI-Voice-Isolator",
         "hugging-apps/voice-isolator-v1-5"
       ]
     },

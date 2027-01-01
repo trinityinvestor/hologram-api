@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
-  "revision": "ef68f5eebebdc59b9495118b108a08707a2865d2",
-  "manifest": "blake3:ebdb503741af5f4625bbed320658bb6b8e0d66bb7bf5bdb155841e0448785548",
+  "revision": "ae6a0c8f95fe18edc08afc2ffe5c304bf87ce329",
+  "manifest": "blake3:0b971f244599905131597768be4e3e17d9152be4b311060a0618eda71d918525",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
     "readme": "file:README.md@sha256:3cde6c2ac2dab0db7dd53f853f32e407fd6f5f815a3615cbf334519f10a9c1b6"
@@ -82,17 +82,31 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 359,
+      "value": 399,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 198772,
+      "value": 230707,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 4,
       "top": [
         "VIDraft/AI-Model-Market",
         "Rights4AI/AI-Model-Market",

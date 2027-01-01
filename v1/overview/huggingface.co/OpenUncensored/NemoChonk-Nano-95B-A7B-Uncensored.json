@@ -1,26 +1,25 @@
 {
   "format": "hologram.overview/v1",
   "name": "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
-  "revision": "28870e67e910b65a31057fac5b6d11a291d1cdb6",
-  "manifest": "blake3:f4caa1631f3c752debb70cc145e8f6a3bcb8090c6709c73aafc54e0f03ff3140",
+  "revision": "5d76e142d95f82a763bc73134d9d50433f36d609",
+  "manifest": "blake3:463c691019ca9bc2454502befade868d12b706cd6644c9b0c6dc0c7a679ad855",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
-    "readme": "file:README.md@sha256:836c33c4d61ded9af379e92b74857bbe29778d3c77828a85a6eba685e53142cb"
+    "readme": "file:README.md@sha256:6ebfb1e88b97873d31a7301493a94a49a46d4b4fb9c59773203a5ba391a0e7ea"
   },
   "summary": {
     "value": "mistralai/NemoChonk-Nano-95B-A7B-Preview (Mistral 5 Nano Preview: 95.2B total, 6.7B active, 1M context, text and image input, MXFP4 experts) with its refusals removed by directional ablation, on its release day.",
-    "source": "file:README.md@sha256:836c33c4d61ded9af379e92b74857bbe29778d3c77828a85a6eba685e53142cb"
+    "source": "file:README.md@sha256:6ebfb1e88b97873d31a7301493a94a49a46d4b4fb9c59773203a5ba391a0e7ea"
   },
   "glance": {
     "task": {
-      "value": "Vision language",
+      "value": "Text generation",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
-        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -69,15 +68,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 298,
+      "value": 300,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 4769,
+      "value": 5341,
       "source": "api:downloadsAllTime"
     }
   },
@@ -85,7 +84,7 @@
     "children": {
       "value": {
         "Adapter": 2,
-        "Quantized": 41,
+        "Quantized": 44,
         "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
@@ -93,7 +92,7 @@
     "children_raw": {
       "value": {
         "adapter": 2,
-        "quantized": 41,
+        "quantized": 44,
         "finetune": 5
       },
       "source": "api:childrenModelCount"

@@ -4,7 +4,7 @@
   "revision": "e3042e5f03c61d012b1574a0956bb03b16f464fc",
   "manifest": "blake3:4828b0bc73e5b329c5825a8f3265f86bbe86d017560024eb029c69c5e7db4ceb",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Ling-3.2-flash",
     "readme": "file:README.md@sha256:17f1c36d83972601bf457ba53f3ea2db2253bf3f53cc9138b28484bd5c6848c5",
@@ -61,15 +61,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 314,
+      "value": 319,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8563,
+      "value": 11301,
       "source": "api:downloadsAllTime"
     }
   },
@@ -167,7 +167,7 @@
         "Adapter": 1,
         "Quantized": 20,
         "drafter": 1,
-        "Fine tuned": 6
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
@@ -176,18 +176,18 @@
         "adapter": 1,
         "quantized": 20,
         "drafter": 1,
-        "finetune": 6
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 7,
+      "count": 8,
       "top": [
         "quantid/huggingface-official-benchmark-leaderboards",
-        "quantid/measurement-lab",
-        "valkszz/debatebot"
+        "grid123456/omni-hub-api",
+        "quantid/measurement-lab"
       ]
     },
     "source": "api:spaces"

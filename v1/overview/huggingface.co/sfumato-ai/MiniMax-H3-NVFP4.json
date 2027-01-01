@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "sfumato-ai/MiniMax-H3-NVFP4",
-  "revision": "35c176c2770d47b11598f28b639203665d6769e4",
-  "manifest": "blake3:5c4f3173ffb004f3f8940410618701a0d9f2d51476ef78fd301ddb79d77f6b61",
+  "revision": "a87ace5106d88750a5fcbcc180757f356d549301",
+  "manifest": "blake3:f9e7b8c264214e92f59f21c31d564be41b72abede3756f5431b4f4fd579341bd",
   "addressed": true,
-  "generated": "2026-12-26",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/sfumato-ai/MiniMax-H3-NVFP4",
-    "readme": "file:README.md@sha256:c1a50b9c541de44647e21b80210ccaf527587cab325a64f936a023c0d11fc1e7"
+    "readme": "file:README.md@sha256:293252035927b5e1f1eae9602d6645be3418ad2d8161071f2b7fca6dae398cbb"
   },
   "summary": {
     "value": "Pre-calibrated 12.83 GB native Blackwell NVFP4 DiT weights for official MiniMax-H3 Ref2VA, FL2VA, and MiniMax-H3-Image, built by Sfumato for tela. Uses E2M1 + UE4M3 block-16 quantization, a rank-32 BF16 SVDQuant branch, and Full-Hessian Schur-Replay GPTQ.",
-    "source": "file:README.md@sha256:c1a50b9c541de44647e21b80210ccaf527587cab325a64f936a023c0d11fc1e7"
+    "source": "file:README.md@sha256:293252035927b5e1f1eae9602d6645be3418ad2d8161071f2b7fca6dae398cbb"
   },
   "glance": {
     "task": {
@@ -55,15 +55,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 8,
+      "value": 12,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 687478,
+      "value": 889138,
       "source": "api:downloadsAllTime"
     }
   },

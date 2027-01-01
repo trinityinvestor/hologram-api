@@ -1,27 +1,26 @@
 {
   "format": "hologram.overview/v1",
   "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-  "revision": "2d1d634fd464e987ab41fbe4ce073468192d064b",
-  "manifest": "blake3:c5ab1a907aa0f78ee18458b616b914107ff28745a2fefdb5be032b8e332e5317",
+  "revision": "a31301c74b5b272067e39f13b2306bae7dbd66a2",
+  "manifest": "blake3:e9943089d19b70770711b32e2f2384fcae26939008b069f2f4d4fbaa8441cb0b",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-    "readme": "file:README.md@sha256:e3ec007afb704b0b07a79ef0fa47da38d000770fde4a6afa0fdb4090262fdab1",
+    "readme": "file:README.md@sha256:18f29b086510a055a2f98c1dc618c2d7d8c0b53eef647e4000e970262b570136",
     "config": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
   },
   "summary": {
     "value": "Live now on OpenUncensored API at 250+ tps and the cheapest price",
-    "source": "file:README.md@sha256:e3ec007afb704b0b07a79ef0fa47da38d000770fde4a6afa0fdb4090262fdab1"
+    "source": "file:README.md@sha256:18f29b086510a055a2f98c1dc618c2d7d8c0b53eef647e4000e970262b570136"
   },
   "glance": {
     "task": {
-      "value": "Vision language",
+      "value": "Text generation",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
-        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -91,15 +90,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-23",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1206,
+      "value": 1213,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13358,
+      "value": 13791,
       "source": "api:downloadsAllTime"
     }
   },
@@ -157,7 +156,7 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 22,
+        "Quantized": 24,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
@@ -165,7 +164,7 @@
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 22,
+        "quantized": 24,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -179,7 +178,7 @@
   },
   "spaces": {
     "value": {
-      "count": 9,
+      "count": 10,
       "top": [
         "VIDraft/AI-Model-Market",
         "Rights4AI/AI-Model-Market",

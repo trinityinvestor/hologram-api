@@ -1,0 +1,156 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "pewdsiepie/Ajax-9B",
+  "revision": "9a1334a670f868d8015d774ce9f326c943dd561a",
+  "manifest": "blake3:75d5abc87de9de1dcca96362f030336f98587ed3dd40b4eb7b5b1c14f89a46c7",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/pewdsiepie/Ajax-9B",
+    "readme": "file:README.md@sha256:059ee352494fa6704d87b98d7d8b4164207243ed0bdfee49c9f6050b9a62025d",
+    "config": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211"
+  },
+  "summary": {
+    "value": "A small but strong model. Ajax is a fine-tuned Qwen 3.5 9B, trained to be better at searching the web and agent tasks, specifically for and best run via Odysseus.",
+    "source": "file:README.md@sha256:059ee352494fa6704d87b98d7d8b4164207243ed0bdfee49c9f6050b9a62025d"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9409813744,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 68,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 27,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5_vision",
+      "source": "file:config.json@sha256:b1d02fb6b40aeba43105ca558b2532f31d062e0bd95bce564d9996c0a34b4211#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 7
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 7
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "da05cb3b52899179e2bb5f7efe1058fefcbae21b",
   "manifest": "blake3:96b1620569a64aaae2ab9624175ab7fafed85ac7c3e70bb9a35de7a0eb5ef147",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/lodestones/MOSS-Image-Base-8-steps-dmd",
     "readme": "file:README.md@sha256:1767a08ca5b47e8a9ca5b4efb545f483cf6288270e681b841521b5fef3d7995c"
@@ -57,21 +57,35 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 85,
+      "value": 89,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 69528,
+      "value": 77723,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Merged": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "merge": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
       "count": 8,
       "top": [
-        "hinablue/moss-image-asian-utopian",
-        "hugging-apps/moss-image-8-step-dmd-base",
-        "Tas112/moss-base"
+        "wlks12/moss-image-studio",
+        "watch1232/moss-image-studio",
+        "hinablue/moss-image-asian-utopian"
       ]
     },
     "source": "api:spaces"

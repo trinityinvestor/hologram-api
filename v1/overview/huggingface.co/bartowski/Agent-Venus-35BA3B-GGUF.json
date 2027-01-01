@@ -4,7 +4,7 @@
   "revision": "c851f85043b1b617f42638578c31ad9e7c210896",
   "manifest": "blake3:892058246d6836515ac7e291bc7ca301d7612dcb761381500e8fb45a1ae4e7e9",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/bartowski/Agent-Venus-35BA3B-GGUF",
     "readme": "file:README.md@sha256:25e757fdb32424a52e6a28ddbbd32982661312ebf1584c2c7b1e0af1c3521183"
@@ -85,12 +85,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2,
+      "value": 25,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 304568,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

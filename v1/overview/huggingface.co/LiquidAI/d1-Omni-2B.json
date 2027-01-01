@@ -4,7 +4,7 @@
   "revision": "51918b53052eacfd24062f99f13556c3c56fcf63",
   "manifest": "blake3:55e2194a7d69aaa3c0d5fe21965311f662331c101b1bb61668774dbaebf8ea72",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/LiquidAI/d1-Omni-2B",
     "readme": "file:README.md@sha256:18e02d61179175610148423c2f81aafe1976cfc047ac96ddf3b67fa2901cd616",
@@ -110,7 +110,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13793,
+      "value": 15264,
       "source": "api:downloadsAllTime"
     }
   },
@@ -164,15 +164,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 15,
-        "Fine tuned": 5
+        "Quantized": 16,
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 15,
-        "finetune": 5
+        "quantized": 16,
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
     }
@@ -199,9 +199,9 @@
     "value": {
       "count": 5,
       "top": [
+        "eustlb/audio-text-to-text-models-on-the-hub",
         "fusorlabs/liquidai-lmf3-wasm",
-        "hugging-apps/d1-omni-2b",
-        "eustlb/audio-text-to-text-models-on-the-hub"
+        "hugging-apps/d1-omni-2b"
       ]
     },
     "source": "api:spaces"

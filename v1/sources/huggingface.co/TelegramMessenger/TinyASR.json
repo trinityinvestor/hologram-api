@@ -1,16 +1,16 @@
 {
   "name": "TelegramMessenger/TinyASR",
-  "manifest": "blake3:f3e2812e90ed8661406e9600773e1d9d2bf93df99b1ba6a24e46bdf8c703b8e6",
-  "revision": "0b8ad96c026b90e3d47e20fa2b3d7b0c87a68239",
-  "checked": "2026-12-31",
+  "manifest": "blake3:08f9e7a3c32c5d378be98f451f460fd70c2e2a5acca25b3be32826f98a4bece4",
+  "revision": "e536ec4abc61625b162a37275b9bdb6b23c1cc5d",
+  "checked": "2027-01-01",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "TelegramMessenger/TinyASR",
       "page": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "files": 387,
-      "identical": 387,
+      "files": 389,
+      "identical": 389,
       "weights": 141,
       "weights_identical": 141
     },
@@ -20,12 +20,15 @@
       "repo": "TelegramMessenger/TinyASR",
       "page": "https://modelscope.cn/models/TelegramMessenger/TinyASR",
       "resolve": "https://modelscope.cn/models/TelegramMessenger/TinyASR/resolve/master/",
-      "files": 387,
-      "identical": 386,
+      "files": 389,
+      "identical": 385,
       "weights": 141,
       "weights_identical": 141,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "INTEGRATION.md",
+        "README.md",
+        "models.json"
       ]
     }
   ]

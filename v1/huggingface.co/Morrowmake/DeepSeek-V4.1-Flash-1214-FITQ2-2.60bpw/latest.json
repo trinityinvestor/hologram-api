@@ -1,0 +1,428 @@
+{
+ "name": "Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw",
+ "substrate": "huggingface.co",
+ "revision": "001526a03b8eb6309cb91e539ec62c8fa7d85e55",
+ "manifest": "blake3:2493ea99d74b2030487f3a979c2c966158bb63fe5e120a975626217aff2a2d71",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1574,
+   "hub_etag": "gitsha1:f30f26e6b68285b3357c0f691354361e892745d3",
+   "address": "sha256:c69d88b85072de9ea7acc679a7e2f8673cc71e38f0f843ca2fe7adbd201d0f55",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 1084,
+   "hub_etag": "gitsha1:d62e3bef9f054f21b7fc616365850fbf879a99ff",
+   "address": "sha256:f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 4184,
+   "hub_etag": "gitsha1:896b0ade2d50896cb6e9251946a7886bfb8509eb",
+   "address": "sha256:f31038dd8942735e658866fa850b61eaad36b56948622812aa5cfece4e4924e9",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/README.md"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 17077,
+   "hub_etag": "gitsha1:5498381d08fde2c6fcec130b64e887be3643e99d",
+   "address": "sha256:fdcec095c496ddd4f7bf5272d906814a2f59c781a9a5075feefa6eae337b9910",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 3267,
+   "hub_etag": "gitsha1:f9362bf89fd7ddce4677e25ac329b59e1bae3e04",
+   "address": "sha256:f8a825ce737b096e6030ff15ee0fa1e8ca3e31d43e5177b23a63f66b640a30c5",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/config.json"
+  },
+  {
+   "path": "fitq_manifest.json",
+   "size": 24858275,
+   "address": "sha256:686a13295c970b4d29c54fff13eb8d22da7e6668983439a51cb6ed63fec65350",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/fitq_manifest.json"
+  },
+  {
+   "path": "fitq_manifest.json.sha256",
+   "size": 85,
+   "hub_etag": "gitsha1:5f1888a5c2a3c29c8868aa61a4e3a553d132cd97",
+   "address": "sha256:5d21ea6e1cbe60a9f091234bca65e66e76cc2c6369904a681d6886ff7435557b",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/fitq_manifest.json.sha256"
+  },
+  {
+   "path": "fitq_stats.json",
+   "size": 10243615,
+   "hub_etag": "gitsha1:615765fefb2c559fc3502a348c19f3ea400ecf78",
+   "address": "sha256:a1a8b772912f6dcb58cf80632164f53b0bee65046fe0b86e71aa424336a1fd76",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/fitq_stats.json"
+  },
+  {
+   "path": "model-00001-of-00054.safetensors",
+   "size": 1017544704,
+   "address": "sha256:210e7ad1b8a7df1f84c817c46b8b4bf22008d95cdae91f63f909a5810bb259d3",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00001-of-00054.safetensors"
+  },
+  {
+   "path": "model-00002-of-00054.safetensors",
+   "size": 4294819840,
+   "address": "sha256:5a105e196433e6bd7af6c08d4ef48d884ca3a78b336416563c4d189007e7f113",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00002-of-00054.safetensors"
+  },
+  {
+   "path": "model-00003-of-00054.safetensors",
+   "size": 1454030848,
+   "address": "sha256:f805e62d6d51c264d9eb58a04156d01c884d986e9d5b1dd10eea94f0cd90dfe2",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00003-of-00054.safetensors"
+  },
+  {
+   "path": "model-00004-of-00054.safetensors",
+   "size": 4294688768,
+   "address": "sha256:49abe2ef338602a261babcd8d1d44006beb07f72744756ef58c543f4a6b0b278",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00004-of-00054.safetensors"
+  },
+  {
+   "path": "model-00005-of-00054.safetensors",
+   "size": 4293869568,
+   "address": "sha256:e7ec9ea5685b6e36e6329a252a69f4f1144e2ab4f711e3d113684c5b7b2df8a2",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00005-of-00054.safetensors"
+  },
+  {
+   "path": "model-00006-of-00054.safetensors",
+   "size": 4294574080,
+   "address": "sha256:deeb8d6d3f48ad6bb7567352e2ebb36598210dfec9f83e951d040e5435175971",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00006-of-00054.safetensors"
+  },
+  {
+   "path": "model-00007-of-00054.safetensors",
+   "size": 4293001216,
+   "address": "sha256:993052ffc2299007ce9e8f80b76256cf5f7ae5695b70e0d05670bd19c4f92bcb",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00007-of-00054.safetensors"
+  },
+  {
+   "path": "model-00008-of-00054.safetensors",
+   "size": 4287348736,
+   "address": "sha256:e0047aba814162991e652f935f48a4ba2b39281aadd779376168d11a077bbfbb",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00008-of-00054.safetensors"
+  },
+  {
+   "path": "model-00009-of-00054.safetensors",
+   "size": 4292935680,
+   "address": "sha256:e22ab1ff89a3d2a5db0c2db843126e556101b49d056d0c74b05c07300715f74a",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00009-of-00054.safetensors"
+  },
+  {
+   "path": "model-00010-of-00054.safetensors",
+   "size": 4288380928,
+   "address": "sha256:379184f652612401f2151392558b47d8883d88de27d984e316e71c981f831f28",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00010-of-00054.safetensors"
+  },
+  {
+   "path": "model-00011-of-00054.safetensors",
+   "size": 4291772416,
+   "address": "sha256:2132de629b02bb8368a71525c840d339ca376e1aace61a5ff9853c4c0828f616",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00011-of-00054.safetensors"
+  },
+  {
+   "path": "model-00012-of-00054.safetensors",
+   "size": 4295360512,
+   "address": "sha256:ed76e9f536782f10e62f5dd927d478d8f47064cf85b627d41cd1e27e56988807",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00012-of-00054.safetensors"
+  },
+  {
+   "path": "model-00013-of-00054.safetensors",
+   "size": 4294623232,
+   "address": "sha256:211794c561bf7866ed6c70e8cc79984bb099d678d00b6280b7a7abb4ff0cdcec",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00013-of-00054.safetensors"
+  },
+  {
+   "path": "model-00014-of-00054.safetensors",
+   "size": 4291444736,
+   "address": "sha256:f695f1f1f83d51c016628d2768ecd6290cdd65e000b236e779e987f5666dc94f",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00014-of-00054.safetensors"
+  },
+  {
+   "path": "model-00015-of-00054.safetensors",
+   "size": 4295000064,
+   "address": "sha256:0f2b062c2e5c5547cf6f2911b28b6a8aabb10e760ff3def9801eda0c3ce55d0c",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00015-of-00054.safetensors"
+  },
+  {
+   "path": "model-00016-of-00054.safetensors",
+   "size": 4289298432,
+   "address": "sha256:093c19eaff05f392afe7f444e1ae4274b28a248a7f4754c5807bfdedc6ccde2e",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00016-of-00054.safetensors"
+  },
+  {
+   "path": "model-00017-of-00054.safetensors",
+   "size": 4294836224,
+   "address": "sha256:e92c5825934b3172b75d16927b375bded0474a66f4dea8b75fb6bcbf037b33c1",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00017-of-00054.safetensors"
+  },
+  {
+   "path": "model-00018-of-00054.safetensors",
+   "size": 4292067328,
+   "address": "sha256:dc23dd50683560143bc88c9e4f0bdd1e232e754fa1da009f47d0b5b4f73140f5",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00018-of-00054.safetensors"
+  },
+  {
+   "path": "model-00019-of-00054.safetensors",
+   "size": 4292984832,
+   "address": "sha256:01f9376e8af0d6e6bc64623ffbc0ae84b2aeb17f76b5b3e1a7dc8bf379292ee7",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00019-of-00054.safetensors"
+  },
+  {
+   "path": "model-00020-of-00054.safetensors",
+   "size": 4293230592,
+   "address": "sha256:9aad0baeb2f4c6e89c417d93d69fc9b52cb72ecb0e4cf9cd0c5dbf42c3eb63ae",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00020-of-00054.safetensors"
+  },
+  {
+   "path": "model-00021-of-00054.safetensors",
+   "size": 4292378624,
+   "address": "sha256:f8785210ed599a32652f4f417065c8833acdeb38591943072354d03b1c1088c2",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00021-of-00054.safetensors"
+  },
+  {
+   "path": "model-00022-of-00054.safetensors",
+   "size": 4287643648,
+   "address": "sha256:08c6e55ada3f00b138b0a909b7170d22610deda49f7580c082148988f8ac7d22",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00022-of-00054.safetensors"
+  },
+  {
+   "path": "model-00023-of-00054.safetensors",
+   "size": 4294377472,
+   "address": "sha256:728dab540742c074b29290882d8b1d49f3e19b300bc9909d28ff91945064291c",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00023-of-00054.safetensors"
+  },
+  {
+   "path": "model-00024-of-00054.safetensors",
+   "size": 4289871872,
+   "address": "sha256:7b1050dcb51e5d3778c5910230dbaff9b1e9f73aad125d0ac07f7d441db948f2",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00024-of-00054.safetensors"
+  },
+  {
+   "path": "model-00025-of-00054.safetensors",
+   "size": 4292001792,
+   "address": "sha256:a548d9be4ec9500f803ed55b5545c4453e3adb7bd34578aca6fb67832134cb43",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00025-of-00054.safetensors"
+  },
+  {
+   "path": "model-00026-of-00054.safetensors",
+   "size": 4287086592,
+   "address": "sha256:a5ea89c8e717a1ef6ed92578cb165cbd400dd1df7133405f0b6e2800507db57e",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00026-of-00054.safetensors"
+  },
+  {
+   "path": "model-00027-of-00054.safetensors",
+   "size": 4288069632,
+   "address": "sha256:8744e0bad7a071606460bc437d6554335fda5add122ae9ae350442ec93d1db72",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00027-of-00054.safetensors"
+  },
+  {
+   "path": "model-00028-of-00054.safetensors",
+   "size": 4294393856,
+   "address": "sha256:80c8e1b84ca6a3a4639513be621f3543b0bc258bfb565722f44a8ce9b1778ba9",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00028-of-00054.safetensors"
+  },
+  {
+   "path": "model-00029-of-00054.safetensors",
+   "size": 4293099520,
+   "address": "sha256:6acc706375cdf4081f7094ad6a6cc88baf3b8b50e442055d94f409ae29c4141b",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00029-of-00054.safetensors"
+  },
+  {
+   "path": "model-00030-of-00054.safetensors",
+   "size": 4291051520,
+   "address": "sha256:2fbe497bcc54a3ee632888359cd76055555e19c8720603bfe17e124c0d17012e",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00030-of-00054.safetensors"
+  },
+  {
+   "path": "model-00031-of-00054.safetensors",
+   "size": 4294508544,
+   "address": "sha256:c162fcfc2d6c0829ef0527b66ac9ec13d760b7d3b02d0528d5cbb68405a43ebd",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00031-of-00054.safetensors"
+  },
+  {
+   "path": "model-00032-of-00054.safetensors",
+   "size": 4294197248,
+   "address": "sha256:03d762191ade1c121ab7585d8fdf22312da99767c918f822d9c56b2bef0feaff",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00032-of-00054.safetensors"
+  },
+  {
+   "path": "model-00033-of-00054.safetensors",
+   "size": 4289773568,
+   "address": "sha256:1c70257a4fef52a8f39892f3db62b7d22762d3b346b38ed10d62faee9ea522b1",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00033-of-00054.safetensors"
+  },
+  {
+   "path": "model-00034-of-00054.safetensors",
+   "size": 4291297280,
+   "address": "sha256:8fa6b87d9bf8ac612584e9c405edd4bc597851cd136ef06150aab9d171325e2c",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00034-of-00054.safetensors"
+  },
+  {
+   "path": "model-00035-of-00054.safetensors",
+   "size": 4291837952,
+   "address": "sha256:76bc099972c75ddbdd54e302f589eab05ce872f0a33038c9172005367bfe0f5e",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00035-of-00054.safetensors"
+  },
+  {
+   "path": "model-00036-of-00054.safetensors",
+   "size": 4289986560,
+   "address": "sha256:2cfd0bc1df43ad8a4c56c817f5e31e226ac10aa59173c6fc734dfdb0f47684e6",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00036-of-00054.safetensors"
+  },
+  {
+   "path": "model-00037-of-00054.safetensors",
+   "size": 4294868992,
+   "address": "sha256:3ce47cdaad029a145b030135c86faa08274eb53d3727eccd21e95359012517e6",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00037-of-00054.safetensors"
+  },
+  {
+   "path": "model-00038-of-00054.safetensors",
+   "size": 4291510272,
+   "address": "sha256:767fe25f2bc933fc41eecdde4979681d80bf5dc3827cdde14197e35e890335ea",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00038-of-00054.safetensors"
+  },
+  {
+   "path": "model-00039-of-00054.safetensors",
+   "size": 4293361664,
+   "address": "sha256:79ce358f87eff3073a6f5986da1982293a85a02be6ba91f56cc4c05bbb0a47c0",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00039-of-00054.safetensors"
+  },
+  {
+   "path": "model-00040-of-00054.safetensors",
+   "size": 4288724992,
+   "address": "sha256:3f8f088e017839e27cc51c8520fe745653662b804dfafcd8a3e542b08d77ce9e",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00040-of-00054.safetensors"
+  },
+  {
+   "path": "model-00041-of-00054.safetensors",
+   "size": 4290887680,
+   "address": "sha256:7bd039f0746f66cbfffcba8e00e2835ae031ecec5d0e1d76820c0c8dd9a98f75",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00041-of-00054.safetensors"
+  },
+  {
+   "path": "model-00042-of-00054.safetensors",
+   "size": 4293345280,
+   "address": "sha256:7390178f62397dfa67de57a1d033d3423c38672dcc7ec40805e563deb1d1ddf0",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00042-of-00054.safetensors"
+  },
+  {
+   "path": "model-00043-of-00054.safetensors",
+   "size": 4289282048,
+   "address": "sha256:e648b3ad3fefe7f9e32a5c6585770607784a1ff0dce8c33ff89968025fb3162f",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00043-of-00054.safetensors"
+  },
+  {
+   "path": "model-00044-of-00054.safetensors",
+   "size": 2571976704,
+   "address": "sha256:17c7be75370a0583d61c1a85b926a16d0163fe75e300a3a667a6281f5cc42f52",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00044-of-00054.safetensors"
+  },
+  {
+   "path": "model-00052-of-00054.safetensors",
+   "size": 366493696,
+   "address": "sha256:1e2000678004406c0da99b9d55024dcc50b9eb2bd1b6cc61e56d33da0aa8d253",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00052-of-00054.safetensors"
+  },
+  {
+   "path": "model-00053-of-00054.safetensors",
+   "size": 74497212416,
+   "address": "sha256:26c2c20b63a1ae92819b96f55bbd6b9ef79b3954cde25a6ccc9be6c8b6f06618",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00053-of-00054.safetensors"
+  },
+  {
+   "path": "model-00054-of-00054.safetensors",
+   "size": 74499244032,
+   "address": "sha256:e71f6219846bd2ebb1a2a57ae5e5751d0cdf79e80338d3dfa66ceec63e8ef5b0",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-00054-of-00054.safetensors"
+  },
+  {
+   "path": "model-mtp-00001-of-00002.safetensors",
+   "size": 4292608000,
+   "address": "sha256:ccec78a5e9305c7c0b0de7984fcd024ba753f37b75e51a5a9d45eb807ff3868c",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-mtp-00001-of-00002.safetensors"
+  },
+  {
+   "path": "model-mtp-00002-of-00002.safetensors",
+   "size": 2949611520,
+   "address": "sha256:ffbfda625b1cec116df4ea0ed3569bf43fc755912cedd2d709008af909b0ed04",
+   "weights": true,
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model-mtp-00002-of-00002.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 9237557,
+   "hub_etag": "gitsha1:94511fcef465a26a53df623edb9837470a7f02c5",
+   "address": "sha256:a857ee51dd6cfd4067d0cd485bf64f382265f1a9fff4e2147f9aef942411e1b7",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/model.safetensors.index.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 6367257,
+   "hub_etag": "gitsha1:6a15814dd25c934028034531da744c689f87ff21",
+   "address": "sha256:c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 801,
+   "hub_etag": "gitsha1:f3dad388a2bbfd6a8605bd02754acd86d9ca5112",
+   "address": "sha256:6ac8c8dc065ed118161d02dd532749ae3f52c243deac27872134fae2f50d8547",
+   "url": "https://huggingface.co/Morrowmake/DeepSeek-V4.1-Flash-1214-FITQ2-2.60bpw/resolve/001526a03b8eb6309cb91e539ec62c8fa7d85e55/tokenizer_config.json"
+  }
+ ]
+}

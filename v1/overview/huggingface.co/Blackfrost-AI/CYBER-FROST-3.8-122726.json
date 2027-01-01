@@ -1,0 +1,171 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Blackfrost-AI/CYBER-FROST-3.8-122726",
+  "revision": "e7359378b1f445ff7406bb6822919b278b2c7c88",
+  "manifest": "blake3:8880d586a59b1a4fcefb7cd3b232be7271eaecbca8a68bf22a2ac40a941e6342",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Blackfrost-AI/CYBER-FROST-3.8-122726",
+    "readme": "file:README.md@sha256:cc1e5c7f7b4e116aae82229f5d3dabe93c910a9d09e910d112d8a31399c9a826",
+    "config": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d"
+  },
+  "summary": {
+    "value": "Blackfrost-AI's flagship full-precision BF16 custom model for authorized security research, reverse engineering, vulnerability analysis, exploit validation, and frontier technical engineering.",
+    "source": "file:README.md@sha256:cc1e5c7f7b4e116aae82229f5d3dabe93c910a9d09e910d112d8a31399c9a826"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 179999981459,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#num_experts"
+    },
+    "experts_active": {
+      "value": 10,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Qwen 4 Exp",
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4_exp",
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.8-Flash-Next"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 234,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 48,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#hidden_size"
+    },
+    "heads": {
+      "value": 24,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#max_position_embeddings"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#num_experts"
+    },
+    "experts_active": {
+      "value": 10,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen4_exp",
+      "source": "file:config.json@sha256:e4e13344b4ebea92587970289cb7f08783c776ada81fc2d9a064d9470e04053d#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2,
+        "Fine tuned": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2,
+        "finetune": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

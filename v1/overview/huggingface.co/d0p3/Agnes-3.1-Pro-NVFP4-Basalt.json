@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "d0p3/Agnes-3.1-Pro-NVFP4-Basalt",
+  "revision": "bcb0adf0c2fe16475b340c2aa5bb8024acf0c753",
+  "addressed": false,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/d0p3/Agnes-3.1-Pro-NVFP4-Basalt",
+    "readme": "file:README.md@sha256:f52565288a9aa9f957bcd8ca9e75988fd670b3a371fe95ff169c5e103dabb76c"
+  },
+  "summary": {
+    "value": "Agnes-AI/Agnes-3.1-Pro (revision dee00f89ec79, 139 BF16 shards, 396 GB) converted into one 110 GiB .basalt file for the Basalt engine (qwen4exp backend), made to run on a single RTX 4090.",
+    "source": "file:README.md@sha256:f52565288a9aa9f957bcd8ca9e75988fd670b3a371fe95ff169c5e103dabb76c"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 58880,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Controlvector",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "controlvector",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Agnes-AI/Agnes-3.1-Pro"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
   "manifest": "blake3:887af26e459ac8bd84d3e4844dc6bc704aa4dd3fce0a4c1f3f5b02a62914d36d",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/cointegrated/rubert-tiny2",
     "readme": "file:README.md@sha256:6eec7047e9db76ee30e4c9dd542a25cf0c4f1f93a2119db56cd10f0c393fc00f",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 185,
+      "value": 187,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 21780160,
+      "value": 21957095,
       "source": "api:downloadsAllTime"
     }
   },
@@ -117,7 +117,7 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 7,
+        "Quantized": 9,
         "Fine tuned": 93
       },
       "source": "api:childrenModelCount"
@@ -125,7 +125,7 @@
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 7,
+        "quantized": 9,
         "finetune": 93
       },
       "source": "api:childrenModelCount"
@@ -156,8 +156,8 @@
       "count": 100,
       "top": [
         "mteb/leaderboard",
-        "sergeyzh/rusBEIR-lite",
-        "srchakaev/find_my_movie_hf"
+        "beggii/Altyn-index",
+        "BulatKaramov/bdd_assistant"
       ]
     },
     "source": "api:spaces"

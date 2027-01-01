@@ -1,0 +1,119 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "pewdsiepie/Ajax-9B-MLX-8bit",
+  "revision": "06f2756603e6eb3138f7938085baeefb88a55ffb",
+  "manifest": "blake3:8ce5f7a5d86fb846005faa724e1d6ec9e2e49bd4cd5a0581b6d2af041f5446e3",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/pewdsiepie/Ajax-9B-MLX-8bit",
+    "readme": "file:README.md@sha256:959e1bb57c0cfb5a41cc4a9cac7cb427f569bc22625101948e11cab4abafd36e",
+    "config": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f"
+  },
+  "summary": {
+    "value": "Made for Odysseus. We don't recommend using Ajax in other apps, because it was trained specifically for the tools in Odysseus.",
+    "source": "file:README.md@sha256:959e1bb57c0cfb5a41cc4a9cac7cb427f569bc22625101948e11cab4abafd36e"
+  },
+  "glance": {
+    "parameters": {
+      "value": 9409813744,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#max_position_embeddings"
+    },
+    "precision": {
+      "value": "UINT32 95%, BF16 5%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "mlx",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen3.5-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 22,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 8,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "8 bit",
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5_vision",
+      "source": "file:config.json@sha256:87fe8978b73975b553a2c26c280dfe0ab207ca3325581d759bf666f71934a66f#vision_config"
+    }
+  }
+}

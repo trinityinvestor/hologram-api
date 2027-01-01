@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "etemiz/DeepSeek-V4.1-Flash-1214-uncensored-GGUF",
+  "revision": "e776aa604097d54d13e75c5325ae3b4cffface3e",
+  "manifest": "blake3:2fa7f34b1e68cda180b383c3df11d04be830df5d8a39ba5e978e7fff4f68f8bf",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/etemiz/DeepSeek-V4.1-Flash-1214-uncensored-GGUF",
+    "readme": "file:README.md@sha256:1823f704e0c3c79a83fb64bcba670e3e65d0cb1729eec6fc2b985c130de535a0"
+  },
+  "summary": {
+    "value": "DeepSeek-V4.1-Flash-1214-uncensored-GGUF is a 748B DeepSeek 41 model for vision language by etemiz, released Dec 2026, under MIT.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 748494643824,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 41",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek41",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "spellbreak/DeepSeek-V4.1-Flash-1214-uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 3,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 433704,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "DevQuasar/openbmb.MiniCPM-o-5_5-VL-only-DSpark-GGUF",
+  "revision": "bbbe2fee096199df83481ec69dfc07817d025ba4",
+  "manifest": "blake3:655bbd2c77a329c8e696d57657b66934faba63015b13f5b9ac020d5252913d12",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/DevQuasar/openbmb.MiniCPM-o-5_5-VL-only-DSpark-GGUF",
+    "readme": "file:README.md@sha256:5dc761edff0f50f40b9b42787e9f39389436ab254206c7f3820a6976637c6ec5"
+  },
+  "summary": {
+    "value": "openbmb.MiniCPM-o-5_5-VL-only-DSpark-GGUF is a 389M Dflash model for text generation by DevQuasar, released Jan 2027.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 389235457,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dflash",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dflash",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "openbmb/MiniCPM-o-5_5-VL-only-DSpark"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2027-01-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "ZefanCai/LastKV-Qwen4-Preview",
-  "revision": "d48c500c8eb7e7bc4a8b2279c2d87c054223d569",
-  "manifest": "blake3:bf2077d2f4d8f2876c56aee1c4a388d9ca778ca3db4b77de9883d7fa6c20569a",
+  "revision": "5df689782af137ea79f0919e1dd082a6ef149378",
+  "manifest": "blake3:7ce59105625bbe8d5fd0e02f8ac1d42fcf5e1b465de04795e9c86d3892433104",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/ZefanCai/LastKV-Qwen4-Preview",
-    "readme": "file:README.md@sha256:8761953bdf72c0244750f2533b9588189218a89191d55cd6ef40b2a42618e982",
+    "readme": "file:README.md@sha256:a289e23f5ed385f49773ac0c77ff0ac1da9c7c6995a4c0f0c553d539bc35d8b6",
     "config": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866"
   },
   "summary": {
     "value": "LastKV-Qwen4-Preview is a post-training 1-layer shared global KV cache (10L -> 1L [L27]) retrofit of Qwen/Qwen4-35B-A3B.",
-    "source": "file:README.md@sha256:8761953bdf72c0244750f2533b9588189218a89191d55cd6ef40b2a42618e982"
+    "source": "file:README.md@sha256:a289e23f5ed385f49773ac0c77ff0ac1da9c7c6995a4c0f0c553d539bc35d8b6"
   },
   "glance": {
     "task": {
@@ -91,15 +91,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 17,
+      "value": 41,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 109,
       "source": "api:downloadsAllTime"
     }
   },
@@ -143,6 +143,20 @@
     "vision_encoder": {
       "value": "qwen4_exp_vision",
       "source": "file:config.json@sha256:a2854f1f52eb8028e4dd263016eb5f1c2ac5c8f8ddf6bc674e4ea4722dd14866#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

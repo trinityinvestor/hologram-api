@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "kingjones777/Muse-Glimmer-1.5-30B-Uncensored-ROCmFP4-GGUF",
+  "revision": "78a70005f9ad33c307289a2ed12cb57310af1c8d",
+  "manifest": "blake3:e738d35ce9b7050f0966d95683b1260c6f60c53fe7b4733b2814966e48874cde",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/kingjones777/Muse-Glimmer-1.5-30B-Uncensored-ROCmFP4-GGUF",
+    "readme": "file:README.md@sha256:70d5b3527bb2f50ced0ec10d60d6e03aecff0b110f9cea26fbc0610dfd50f48e"
+  },
+  "summary": {
+    "value": "Whose work this is. The model: Muse Glimmer 1.5 30B is Meta's, and AtomicChat took the refusals out.",
+    "source": "file:README.md@sha256:70d5b3527bb2f50ced0ec10d60d6e03aecff0b110f9cea26fbc0610dfd50f48e"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 10373,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Alissonerdx/MAGI-2-ComfyUI",
-  "revision": "bfa42368ea1f95ad3432900b1d54d5f15e555e54",
-  "manifest": "blake3:af1d8095d5e1f91098aef5dff2a1d81a175caa3052bf10ee639ec991ac87fd19",
+  "revision": "ec32f7b40125ee6354f7523b5946f33499d261be",
+  "manifest": "blake3:32d34e8439a1de68d007caa176aed72222a280b400c4e00aca16cf29cc68e228",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/Alissonerdx/MAGI-2-ComfyUI",
-    "readme": "file:README.md@sha256:7dd65c7edb339ea67a6f81c303fee580ef02a65b9ce0fca08da16f9b53348fff"
+    "readme": "file:README.md@sha256:afd1695dc01a70a6dbad57bc84eb02584aaed68d0640fa14f377de8f677de9b7"
   },
   "summary": {
     "value": "Sand.ai's 482B MAGI-2 makes video with sound. These smaller versions run on a home PC with an NVIDIA card of 12 GB or more.",
-    "source": "file:README.md@sha256:7dd65c7edb339ea67a6f81c303fee580ef02a65b9ce0fca08da16f9b53348fff"
+    "source": "file:README.md@sha256:afd1695dc01a70a6dbad57bc84eb02584aaed68d0640fa14f377de8f677de9b7"
   },
   "glance": {
     "task": {
@@ -29,6 +29,10 @@
         "video"
       ],
       "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "magi-2",
+      "source": "api:library_name"
     },
     "license": {
       "value": {
@@ -51,11 +55,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-31",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 229,
+      "value": 248,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -66,13 +70,15 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 1
+        "Adapter": 1,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1
+        "adapter": 1,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
@@ -91,7 +97,7 @@
   },
   "spaces": {
     "value": {
-      "count": 7,
+      "count": 9,
       "top": [
         "hugging-apps/magi-2-zerogpu-2bit",
         "VIDraft/AI-Model-Market",

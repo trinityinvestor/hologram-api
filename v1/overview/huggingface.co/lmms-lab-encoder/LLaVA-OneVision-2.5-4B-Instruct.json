@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
-  "revision": "2da3b1df755588d5f171b904fb5ff9aec8903631",
-  "manifest": "blake3:52ac52c87349e259c9c01a4d3fa4c0c60e15c394e92aafae8ec8d15c5ce4aad1",
+  "revision": "3f36f38f3e54f2b0fee013659ff6c72e0c6b77af",
+  "manifest": "blake3:214f29d437017abf8984152869d81db79f42f759a16cbd9cf39481a037a9e0ea",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
-    "readme": "file:README.md@sha256:8088d3eae4ebfd32321b045d7a5f60c324ea30ded578dbac2ebfbd3b6d651df4",
+    "readme": "file:README.md@sha256:b43ac74a92da2b092f12dda4117ef623cfd447dd9bb555794d8a481f794b4dbc",
     "config": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec"
   },
   "summary": {
     "value": "LLaVA-OneVision-2.5-4B-Instruct (OV2.5-4B) is a 4B multimodal model that unifies offline and streaming video understanding with shared weights. It supports single-image, multi-image, and video inputs, enabling full-frame-rate streaming at up to 30 FPS through codec-based tokenization. ## Highlights",
-    "source": "file:README.md@sha256:8088d3eae4ebfd32321b045d7a5f60c324ea30ded578dbac2ebfbd3b6d651df4"
+    "source": "file:README.md@sha256:b43ac74a92da2b092f12dda4117ef623cfd447dd9bb555794d8a481f794b4dbc"
   },
   "glance": {
     "task": {
@@ -74,15 +74,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 27,
+      "value": 29,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3431,
+      "value": 3840,
       "source": "api:downloadsAllTime"
     }
   },
@@ -123,13 +123,15 @@
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 2
+        "Quantized": 1,
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 2
+        "quantized": 1,
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }

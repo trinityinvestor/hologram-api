@@ -1,0 +1,99 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "NikolaTuring/Agnes-3.1-Pro-MI50-GGUF",
+  "revision": "4cd06324228819ea1fd5ba11a3c04d1f25ac4f62",
+  "manifest": "blake3:5cc89ab8b12d0b4ec44bb6017fe634c593bee7dba19c740a01b462afe1717c78",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/NikolaTuring/Agnes-3.1-Pro-MI50-GGUF",
+    "readme": "file:README.md@sha256:acc4b63ac1875252fcb1c3e3459f924e130cbd4cf5bca6c69cb7ae1ad524dea5"
+  },
+  "summary": {
+    "value": "Custom imatrix-calibrated multi-precision hybrid GGUF quantization + 51B host-RAM PLE n-gram shards (Q80 & Q40) + F16 Qwen3-VL Vision projector (mmproj) of Agnes-AI/Agnes-3.1-Pro (198B total: 146.5B 56-layer MoE language backbone with 8.3B active/tok + 51B PLE n-gram table + 0.45B ViT).",
+    "source": "file:README.md@sha256:acc4b63ac1875252fcb1c3e3459f924e130cbd4cf5bca6c69cb7ae1ad524dea5"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 51200245760,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1000000,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "de",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Agnes-AI/Agnes-3.1-Pro"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2027-01-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

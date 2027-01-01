@@ -1,0 +1,138 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1",
+  "revision": "78d58ddbbe5978106f3aa4708471e1bc2fe1d851",
+  "manifest": "blake3:056f408149f9ea6bb04b8559e7a9d9d9d672334d0dc6889a64589cfdabd2f8c3",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1",
+    "readme": "file:README.md@sha256:257480ed22d0af4de6d9a3027fd8f0373ec44172d799028d7e2082c9a346b8c1",
+    "config": "file:config.json@sha256:ff7c9386193faa45d68d7e52aadb13cf5c3caffedc3d4c0f614936e4fae7b30a"
+  },
+  "summary": {
+    "value": "opensearch-neural-sparse-encoding-asym-multilingual-v1 brings the asymmetric (inference-light) design of asym-v1 to many languages. A large document encoder (330M parameters) runs offline at index time and keeps the document representation of a full-size model.",
+    "source": "file:README.md@sha256:257480ed22d0af4de6d9a3027fd8f0373ec44172d799028d7e2082c9a346b8c1"
+  },
+  "glance": {
+    "task": {
+      "value": "Embeddings",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 330052980,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Milco Sparse",
+      "source": "file:config.json@sha256:ff7c9386193faa45d68d7e52aadb13cf5c3caffedc3d4c0f614936e4fae7b30a#model_type"
+    },
+    "architecture_id": {
+      "value": "milco_sparse",
+      "source": "file:config.json@sha256:ff7c9386193faa45d68d7e52aadb13cf5c3caffedc3d4c0f614936e4fae7b30a#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "sentence-transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "multilingual",
+        "ar",
+        "bn",
+        "de",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fr",
+        "hi",
+        "id",
+        "ja",
+        "ko",
+        "ru",
+        "sw",
+        "te",
+        "th",
+        "yo",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ibm-granite/granite-embedding-97m-multilingual-r2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 56,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2510.00671",
+        "title": "Milco: Learned Sparse Retrieval Across Languages via a Multilingual Connector",
+        "first_author": "Thong Nguyen",
+        "authors": 5,
+        "year": "2025"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "MTEB-BR/leaderboard"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

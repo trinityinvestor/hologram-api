@@ -1,0 +1,95 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "lightx2v/Wan2.2-Distill-Models",
+  "revision": "52699089e1dac804cbedd2400d0d2aea969577de",
+  "manifest": "blake3:eb2e34b4a640edf8a230d8a31c9286cf738549cc36f3642e882c8a8900a32c74",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/lightx2v/Wan2.2-Distill-Models",
+    "readme": "file:README.md@sha256:57c20c79f28b75a40110982dc2cd1f2da25acea34d2552ed840f1ecdf89cd088",
+    "config": "file:config.json@sha256:3aa478ffc859a60513f801b8eabd419d54b5c61fd2eeac377ce317ba818052d0"
+  },
+  "summary": {
+    "value": "LightX2V is a high-performance inference framework optimized for these models, approximately 2x faster than ComfyUI with better quantization accuracy. Highly recommended!",
+    "source": "file:README.md@sha256:57c20c79f28b75a40110982dc2cd1f2da25acea34d2552ed840f1ecdf89cd088"
+  },
+  "glance": {
+    "architecture": {
+      "value": "I2v",
+      "source": "file:config.json@sha256:3aa478ffc859a60513f801b8eabd419d54b5c61fd2eeac377ce317ba818052d0#model_type"
+    },
+    "architecture_id": {
+      "value": "i2v",
+      "source": "file:config.json@sha256:3aa478ffc859a60513f801b8eabd419d54b5c61fd2eeac377ce317ba818052d0#model_type"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Wan-AI/Wan2.2-I2V-A14B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-10-16",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-10-19",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 152,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1012990,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:3aa478ffc859a60513f801b8eabd419d54b5c61fd2eeac377ce317ba818052d0#num_layers"
+    },
+    "hidden": {
+      "value": 5120,
+      "source": "file:config.json@sha256:3aa478ffc859a60513f801b8eabd419d54b5c61fd2eeac377ce317ba818052d0#dim"
+    },
+    "heads": {
+      "value": 40,
+      "source": "file:config.json@sha256:3aa478ffc859a60513f801b8eabd419d54b5c61fd2eeac377ce317ba818052d0#num_heads"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 4,
+        "Fine tuned": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 4,
+        "finetune": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

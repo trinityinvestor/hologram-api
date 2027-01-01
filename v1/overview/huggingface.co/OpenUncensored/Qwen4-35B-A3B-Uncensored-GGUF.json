@@ -1,26 +1,25 @@
 {
   "format": "hologram.overview/v1",
   "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-  "revision": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
-  "manifest": "blake3:b9969faaa2e71b84b6b338efd426622a25a0c0104a5136ebbadea35a8aab3d16",
+  "revision": "540dfc83f0f72bc18ad3a24eaaf6965abf9a13a1",
+  "manifest": "blake3:068092c943e759ef3f64149b7aa86f9694c6eeb7187cbf2924b0bba1d6726afa",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:83bfbf2a1a80d1cde3362da9e0f85c936be68da0d7e80d6ff6d9fe1aec439079"
+    "readme": "file:README.md@sha256:7f36cd5334aa519edfb94b358e90c29ef7053b4450796da7ae65809f7f4bd08c"
   },
   "summary": {
     "value": "GGUF files of OpenUncensored/Qwen4-35B-A3B-Uncensored, Qwen/Qwen4-35B-A3B with its refusals removed, for llama.cpp. Made with the same recipe as ggml-org's Qwen4 GGUFs, file for file, so they run the same way.",
-    "source": "file:README.md@sha256:83bfbf2a1a80d1cde3362da9e0f85c936be68da0d7e80d6ff6d9fe1aec439079"
+    "source": "file:README.md@sha256:7f36cd5334aa519edfb94b358e90c29ef7053b4450796da7ae65809f7f4bd08c"
   },
   "glance": {
     "task": {
-      "value": "Vision language",
+      "value": "Text generation",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
-        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -80,15 +79,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-04",
+      "value": "2026-12-31",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 751,
+      "value": 768,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 9243974,
+      "value": 9586558,
       "source": "api:downloadsAllTime"
     }
   },
@@ -108,11 +107,11 @@
   },
   "spaces": {
     "value": {
-      "count": 6,
+      "count": 10,
       "top": [
         "VIDraft/AI-Model-Market",
-        "Meowlol99/AIcoding",
-        "joshuaswarren/local-llm-benchmark-explorer"
+        "Rights4AI/AI-Model-Market",
+        "cilaavv/ggfromai"
       ]
     },
     "source": "api:spaces"

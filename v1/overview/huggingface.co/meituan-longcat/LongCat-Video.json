@@ -4,7 +4,7 @@
   "revision": "03b55529b1d1d4045f5fbe14d65c8c6e8116b278",
   "manifest": "blake3:88b09be3c78634d7f28e635143071d389146922b54c9b849b8c3558e0d12d9fb",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/meituan-longcat/LongCat-Video",
     "readme": "file:README.md@sha256:2dc318ceb6f9de22da8e9df4df4d21969d65476de6d832fc62445bf6e3507d30",
@@ -60,11 +60,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 619,
+      "value": 621,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 37719,
+      "value": 39838,
       "source": "api:downloadsAllTime"
     }
   },
@@ -92,14 +92,16 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 15,
+        "Adapter": 1,
+        "Quantized": 16,
         "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 15,
+        "adapter": 1,
+        "quantized": 16,
         "finetune": 4
       },
       "source": "api:childrenModelCount"

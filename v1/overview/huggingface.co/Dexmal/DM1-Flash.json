@@ -1,0 +1,109 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Dexmal/DM1-Flash",
+  "revision": "9504e0202e776cf87a9fd5f4c2bf3cd263fd4eaf",
+  "manifest": "blake3:aa6d4cca3c1f10eec5be86bf52365ac0ba0a7d0feccf9cd5b50f8ae76eb38ff8",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Dexmal/DM1-Flash",
+    "readme": "file:README.md@sha256:3ee125446c5062bcbbb958b2bee556cc88c91b3f09093a80844a87f8842ee988",
+    "config": "file:config.json@sha256:c2934d9600cfdc449ca372349a1b18bdb7ba254233a1830b4ee86de76c332342"
+  },
+  "summary": {
+    "value": "DM1-Flash is a lightweight 5B-parameter robot foundation model from Dexmal that unifies reasoning and dexterous manipulation in a single policy. It learns what to do and how to move from demonstrations paired with the reasoning behind each action.",
+    "source": "file:README.md@sha256:3ee125446c5062bcbbb958b2bee556cc88c91b3f09093a80844a87f8842ee988"
+  },
+  "glance": {
+    "task": {
+      "value": "robotics",
+      "source": "api:pipeline_tag"
+    },
+    "parameters": {
+      "value": 5399509568,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Dm1 Flash",
+      "source": "file:config.json@sha256:c2934d9600cfdc449ca372349a1b18bdb7ba254233a1830b4ee86de76c332342#model_type"
+    },
+    "architecture_id": {
+      "value": "dm1_flash",
+      "source": "file:config.json@sha256:c2934d9600cfdc449ca372349a1b18bdb7ba254233a1830b4ee86de76c332342#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 420,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:c2934d9600cfdc449ca372349a1b18bdb7ba254233a1830b4ee86de76c332342#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.44337",
+        "title": "DM1-Flash: Towards Dexterous Intelligence",
+        "first_author": "Dexmal Team",
+        "authors": 1,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

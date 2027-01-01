@@ -1,0 +1,113 @@
+{
+ "name": "alesha-pro/TinyASR-RU-IT",
+ "substrate": "huggingface.co",
+ "revision": "f485418f3326d2b9c07fa233f4f529b9678b3b40",
+ "manifest": "blake3:c17173e779ffafc0f5d31f97539f2d1d419e847033105f3da1d13571aff3d362",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1519,
+   "hub_etag": "gitsha1:a6344aac8c09253b3b630fb776ae94478aa0275b",
+   "address": "sha256:11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11357,
+   "hub_etag": "gitsha1:7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+   "address": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 5539,
+   "hub_etag": "gitsha1:4f133e436533975c26c5e4eaf864e99e4648d48f",
+   "address": "sha256:397c537f792973f6b6872986dd28cb3034ecba217b2a53324bdc14d9bf1fd7db",
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/README.md"
+  },
+  {
+   "path": "en-ru-uk.tzf.gz",
+   "size": 33390946,
+   "address": "sha256:958637b6342deec87e18c991a19368440772367447c94f438f2d05c27f0515cf",
+   "weights": true,
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/en-ru-uk.tzf.gz"
+  },
+  {
+   "path": "fp32/config.json",
+   "size": 1949,
+   "hub_etag": "gitsha1:83c61c3e70843ca2a8db444aa13cf7a48937ae55",
+   "address": "sha256:cef99850fb16254d358eeab9153c60947e45a57544afb219e67d8637278f5a99",
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/config.json"
+  },
+  {
+   "path": "fp32/eou_head.dequantized.safetensors",
+   "size": 1001368,
+   "address": "sha256:63e143395b2692060ae0193fad9b903b567f83cde8f8a884d0014d7bf0b4a2ea",
+   "weights": true,
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/eou_head.dequantized.safetensors"
+  },
+  {
+   "path": "fp32/model.safetensors",
+   "size": 264887520,
+   "address": "sha256:b8da672015fd4bd29bad37360c0d8453a334867b0936cfa3cd5128d723c30345",
+   "weights": true,
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/model.safetensors"
+  },
+  {
+   "path": "fp32/tokenizer/en/tokenizer.model",
+   "size": 254279,
+   "address": "sha256:70471be1fa5bf2bc70667e7864dd06e51cbcc16f4d841ba17dcf0c14c73c6591",
+   "weights": true,
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/tokenizer/en/tokenizer.model"
+  },
+  {
+   "path": "fp32/tokenizer/en/tokenizer.vocab",
+   "size": 10926,
+   "hub_etag": "gitsha1:efb0a8dce2ac2aedf9799c257f792c31524ed398",
+   "address": "sha256:843207bc78722ead4d5ca6a7c6b20982fe22c069afffb2cb4660357319f64b1f",
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/tokenizer/en/tokenizer.vocab"
+  },
+  {
+   "path": "fp32/tokenizer/own.json",
+   "size": 106,
+   "hub_etag": "gitsha1:b3dbade42fd4e91ae0961fde90388c60b4905c1e",
+   "address": "sha256:9e95eefc3d3340e2b8b81b2e591725c7dc7633d59c430ae94116ab9911a4084e",
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/tokenizer/own.json"
+  },
+  {
+   "path": "fp32/tokenizer/ru/tokenizer.model",
+   "size": 256891,
+   "address": "sha256:377dd84b790bce44692e5e59b7188e477637ff7e07110a4cb72f6595e85cd13b",
+   "weights": true,
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/tokenizer/ru/tokenizer.model"
+  },
+  {
+   "path": "fp32/tokenizer/ru/tokenizer.vocab",
+   "size": 13538,
+   "hub_etag": "gitsha1:089d7ccba47e84784c0959c27048364b9ab257c4",
+   "address": "sha256:d2698c0133caa87a507c640b49fbf423615492c54a3e231914b83f10c51505d6",
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/tokenizer/ru/tokenizer.vocab"
+  },
+  {
+   "path": "fp32/tokenizer/uk/tokenizer.model",
+   "size": 256723,
+   "address": "sha256:97556fdab435f2255e05f2fd47bf3960443c27ba2c2857863773892672c11ed9",
+   "weights": true,
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/tokenizer/uk/tokenizer.model"
+  },
+  {
+   "path": "fp32/tokenizer/uk/tokenizer.vocab",
+   "size": 13370,
+   "hub_etag": "gitsha1:0f859ce2b79315f803bbf079004a660d49183e9a",
+   "address": "sha256:57fc3afe476dffce6dd44282de2ec41b0dbc581969bf6b83ed78ed1d4c90e82c",
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/tokenizer/uk/tokenizer.vocab"
+  },
+  {
+   "path": "fp32/tokens.json",
+   "size": 38868,
+   "hub_etag": "gitsha1:a01d9b1a72c37e16c12d2e88e9fa4415d9bd058c",
+   "address": "sha256:008f37348ae8075df2ba0ad6a0772d5a924dfe54da2c23948d9e34cc4032093d",
+   "url": "https://huggingface.co/alesha-pro/TinyASR-RU-IT/resolve/f485418f3326d2b9c07fa233f4f529b9678b3b40/fp32/tokens.json"
+  }
+ ]
+}

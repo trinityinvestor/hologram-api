@@ -1,0 +1,645 @@
+{
+ "name": "ukisai/Swift-Qwen4-35B-A3B-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "d2347f81bf5a7219307e9ea80528fe574f6c2ab1",
+ "manifest": "blake3:46c97dc02db2ece9ca510ed5b7bba6d85d51bab363952a00b608fe70431c154d",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 9417,
+   "hub_etag": "gitsha1:5efa5d9ae5875a48fd324667605d08f46f2d09fc",
+   "address": "sha256:c9dbabf3acbe88299ed15251d7fb37ed5a9c8e0d9b8200c620a1feb591bc206a",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/.gitattributes"
+  },
+  {
+   "path": "IQ2_S/Swift-Qwen4-35B-A3B-IQ2_S-00001-of-00002.gguf",
+   "size": 14020075488,
+   "address": "sha256:db810cf9580d04ed27683fe675c56eb771a469e1ece200b28391f2bb2a06aee0",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ2_S/Swift-Qwen4-35B-A3B-IQ2_S-00001-of-00002.gguf"
+  },
+  {
+   "path": "IQ2_S/Swift-Qwen4-35B-A3B-IQ2_S-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ2_S/Swift-Qwen4-35B-A3B-IQ2_S-00002-of-00002.gguf"
+  },
+  {
+   "path": "IQ2_XXS/Swift-Qwen4-35B-A3B-IQ2_XXS-00001-of-00002.gguf",
+   "size": 11876524000,
+   "address": "sha256:974eca695be98d42b9614b0d212885faa7fbc244a17bce61581764d949259d44",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ2_XXS/Swift-Qwen4-35B-A3B-IQ2_XXS-00001-of-00002.gguf"
+  },
+  {
+   "path": "IQ2_XXS/Swift-Qwen4-35B-A3B-IQ2_XXS-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ2_XXS/Swift-Qwen4-35B-A3B-IQ2_XXS-00002-of-00002.gguf"
+  },
+  {
+   "path": "IQ3_S/Swift-Qwen4-35B-A3B-IQ3_S-00001-of-00002.gguf",
+   "size": 18288934880,
+   "address": "sha256:678b8bfb6777dba3b942489403a772b7c74922f6959587727a32d71060ea54c8",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ3_S/Swift-Qwen4-35B-A3B-IQ3_S-00001-of-00002.gguf"
+  },
+  {
+   "path": "IQ3_S/Swift-Qwen4-35B-A3B-IQ3_S-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ3_S/Swift-Qwen4-35B-A3B-IQ3_S-00002-of-00002.gguf"
+  },
+  {
+   "path": "IQ3_XXS/Swift-Qwen4-35B-A3B-IQ3_XXS-00001-of-00002.gguf",
+   "size": 17214963680,
+   "address": "sha256:2cbb0c6a120f6e893e1e1f542cf1568068839faaae4f34928d56456e99e05740",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ3_XXS/Swift-Qwen4-35B-A3B-IQ3_XXS-00001-of-00002.gguf"
+  },
+  {
+   "path": "IQ3_XXS/Swift-Qwen4-35B-A3B-IQ3_XXS-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ3_XXS/Swift-Qwen4-35B-A3B-IQ3_XXS-00002-of-00002.gguf"
+  },
+  {
+   "path": "IQ4_NL/Swift-Qwen4-35B-A3B-IQ4_NL-00001-of-00002.gguf",
+   "size": 21581766624,
+   "address": "sha256:c086afa77030d89d3b90b60aa330d775e01f31aafec216f0dd72d4f513bb7dad",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ4_NL/Swift-Qwen4-35B-A3B-IQ4_NL-00001-of-00002.gguf"
+  },
+  {
+   "path": "IQ4_NL/Swift-Qwen4-35B-A3B-IQ4_NL-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ4_NL/Swift-Qwen4-35B-A3B-IQ4_NL-00002-of-00002.gguf"
+  },
+  {
+   "path": "IQ4_XS/Swift-Qwen4-35B-A3B-IQ4_XS-00001-of-00002.gguf",
+   "size": 20516282336,
+   "address": "sha256:5789d454f5edafd01ad383212d223d30ed7c6859c1525f98f8c251adb45bb2b3",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ4_XS/Swift-Qwen4-35B-A3B-IQ4_XS-00001-of-00002.gguf"
+  },
+  {
+   "path": "IQ4_XS/Swift-Qwen4-35B-A3B-IQ4_XS-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/IQ4_XS/Swift-Qwen4-35B-A3B-IQ4_XS-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q2_K_XL/Swift-Qwen4-35B-A3B-Q2_K_XL-00001-of-00002.gguf",
+   "size": 16161538016,
+   "address": "sha256:643956455b5084210e58643072411bae8c511d905be5c68b19beb6000b60ca9f",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q2_K_XL/Swift-Qwen4-35B-A3B-Q2_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q2_K_XL/Swift-Qwen4-35B-A3B-Q2_K_XL-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q2_K_XL/Swift-Qwen4-35B-A3B-Q2_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q3_K_XL/Swift-Qwen4-35B-A3B-Q3_K_XL-00001-of-00002.gguf",
+   "size": 19360743392,
+   "address": "sha256:b4a2853067e44bfda4148b6025c38e3cebbfe63da64825054d4414f8d092bcc5",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q3_K_XL/Swift-Qwen4-35B-A3B-Q3_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q3_K_XL/Swift-Qwen4-35B-A3B-Q3_K_XL-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q3_K_XL/Swift-Qwen4-35B-A3B-Q3_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q4_K_M/Swift-Qwen4-35B-A3B-Q4_K_M-00001-of-00002.gguf",
+   "size": 23664328672,
+   "address": "sha256:0ff258f1acaa79f95d713c1e2b9fdb20bbe8d149ec5928cb4d30a5882916961a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q4_K_M/Swift-Qwen4-35B-A3B-Q4_K_M-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q4_K_M/Swift-Qwen4-35B-A3B-Q4_K_M-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q4_K_M/Swift-Qwen4-35B-A3B-Q4_K_M-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q4_K_S/Swift-Qwen4-35B-A3B-Q4_K_S-00001-of-00002.gguf",
+   "size": 22655508448,
+   "address": "sha256:c9faa11481a62cc888bd97ec2684aca68dc09f4b5786f83cd2d3f4820d9139fa",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q4_K_S/Swift-Qwen4-35B-A3B-Q4_K_S-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q4_K_S/Swift-Qwen4-35B-A3B-Q4_K_S-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q4_K_S/Swift-Qwen4-35B-A3B-Q4_K_S-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q4_K_XL/Swift-Qwen4-35B-A3B-Q4_K_XL-00001-of-00002.gguf",
+   "size": 24719106016,
+   "address": "sha256:c0b1a1570b8bb9bc44d91f6b7782e509ca9dedd73da0858c1530a78b507df712",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q4_K_XL/Swift-Qwen4-35B-A3B-Q4_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q4_K_XL/Swift-Qwen4-35B-A3B-Q4_K_XL-00002-of-00002.gguf",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q4_K_XL/Swift-Qwen4-35B-A3B-Q4_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q5_K_M/Swift-Qwen4-35B-A3B-Q5_K_M-00001-of-00002.gguf",
+   "size": 27017822688,
+   "address": "sha256:63ea07fc18077a07c8fc7d778da0fbf7116a24659e9d4ef4b292134d707ce88d",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q5_K_M/Swift-Qwen4-35B-A3B-Q5_K_M-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q5_K_M/Swift-Qwen4-35B-A3B-Q5_K_M-00002-of-00002.gguf",
+   "size": 15360344256,
+   "address": "sha256:936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q5_K_M/Swift-Qwen4-35B-A3B-Q5_K_M-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q5_K_S/Swift-Qwen4-35B-A3B-Q5_K_S-00001-of-00002.gguf",
+   "size": 25898205664,
+   "address": "sha256:90778948b7108837ab734799b9033e08f59691001e51513f34fa76dcc3cead73",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q5_K_S/Swift-Qwen4-35B-A3B-Q5_K_S-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q5_K_S/Swift-Qwen4-35B-A3B-Q5_K_S-00002-of-00002.gguf",
+   "size": 15360344256,
+   "address": "sha256:936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q5_K_S/Swift-Qwen4-35B-A3B-Q5_K_S-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q5_K_XL/Swift-Qwen4-35B-A3B-Q5_K_XL-00001-of-00002.gguf",
+   "size": 27838636512,
+   "address": "sha256:11ca43e5dde00db9f9249f20ccf2215b2781161c6487a26d7352c0f9c01bd1f4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q5_K_XL/Swift-Qwen4-35B-A3B-Q5_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q5_K_XL/Swift-Qwen4-35B-A3B-Q5_K_XL-00002-of-00002.gguf",
+   "size": 15360344256,
+   "address": "sha256:936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q5_K_XL/Swift-Qwen4-35B-A3B-Q5_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q6_K/Swift-Qwen4-35B-A3B-Q6_K-00001-of-00002.gguf",
+   "size": 29186981856,
+   "address": "sha256:32849b987ce8f3062da6aeaa9205832a6e5dfa278daf059699335e65d6d0fe6a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q6_K/Swift-Qwen4-35B-A3B-Q6_K-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q6_K/Swift-Qwen4-35B-A3B-Q6_K-00002-of-00002.gguf",
+   "size": 21760487616,
+   "address": "sha256:537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q6_K/Swift-Qwen4-35B-A3B-Q6_K-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q6_K_XL/Swift-Qwen4-35B-A3B-Q6_K_XL-00001-of-00002.gguf",
+   "size": 30450999264,
+   "address": "sha256:f9b59c41bfce41578a0b5b2fcce34d2f6cd4969afc10caabd5c78e6d92c21a30",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q6_K_XL/Swift-Qwen4-35B-A3B-Q6_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q6_K_XL/Swift-Qwen4-35B-A3B-Q6_K_XL-00002-of-00002.gguf",
+   "size": 21760487616,
+   "address": "sha256:537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q6_K_XL/Swift-Qwen4-35B-A3B-Q6_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q8_0/Swift-Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf",
+   "size": 38232743904,
+   "address": "sha256:657e8f1d7e59073bb6edef638c4e0e0faf53c667aba64ffe1b3c1303037a6e30",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q8_0/Swift-Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q8_0/Swift-Qwen4-35B-A3B-Q8_0-00002-of-00002.gguf",
+   "size": 21760487616,
+   "address": "sha256:537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q8_0/Swift-Qwen4-35B-A3B-Q8_0-00002-of-00002.gguf"
+  },
+  {
+   "path": "Q8_K_XL/Swift-Qwen4-35B-A3B-Q8_K_XL-00001-of-00002.gguf",
+   "size": 40530169824,
+   "address": "sha256:675e133e7850524d1101b8dd97f560882558e2ca9a420222b350e17285845968",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q8_K_XL/Swift-Qwen4-35B-A3B-Q8_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "Q8_K_XL/Swift-Qwen4-35B-A3B-Q8_K_XL-00002-of-00002.gguf",
+   "size": 21760487616,
+   "address": "sha256:537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Q8_K_XL/Swift-Qwen4-35B-A3B-Q8_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "README.md",
+   "size": 26128,
+   "hub_etag": "gitsha1:aab86255155d5059423661fdcdf03d1bc8437bed",
+   "address": "sha256:0ac04c4a9e2e880b4fd4244afcba6fb16c4bdb246c719577b0fa6172ea2867c2",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 920,
+   "hub_etag": "gitsha1:ee7aaedd798a93fa674a2dd38cef07725186a4de",
+   "address": "sha256:8726fdb5ef160f1a6ed24bd1134ca5cb8581498a643aea5007323c6886bf5139",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/SHA256SUMS"
+  },
+  {
+   "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-IQ2_S.gguf",
+   "size": 13386391776,
+   "address": "sha256:9c7e754f32a9b53441cf6daf02163a66f30d04cbab5c5c9ffee4b224e3308ef1",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Swift-Qwen4-35B-A3B-GSQ-RCO-IQ2_S.gguf"
+  },
+  {
+   "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-IQ3_S.gguf",
+   "size": 16613949664,
+   "address": "sha256:a3e5049256829ec319faff0ac099305a731f121797f21d431438432c1f8f84fd",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Swift-Qwen4-35B-A3B-GSQ-RCO-IQ3_S.gguf"
+  },
+  {
+   "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS.gguf",
+   "size": 15537914080,
+   "address": "sha256:e56854cbd6554c091dbc830ac37ff5ea40fca84c46c50e29e0624154aa54b835",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Swift-Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS.gguf"
+  },
+  {
+   "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-Q2_K_XL.gguf",
+   "size": 14462927072,
+   "address": "sha256:f79395bdee28e4b20db5e9633aa038083fb3bd53e8994c82984a3fceaa03efea",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/Swift-Qwen4-35B-A3B-GSQ-RCO-Q2_K_XL.gguf"
+  },
+  {
+   "path": "UD-IQ1_M/Swift-Qwen4-35B-A3B-UD-IQ1_M-00001-of-00002.gguf",
+   "size": 11463892640,
+   "address": "sha256:f09250328ce72ffe956303a484309a2d60549c5b85c54bf3e8f0a8378f10910f",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ1_M/Swift-Qwen4-35B-A3B-UD-IQ1_M-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ1_M/Swift-Qwen4-35B-A3B-UD-IQ1_M-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ1_M/Swift-Qwen4-35B-A3B-UD-IQ1_M-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ1_S/Swift-Qwen4-35B-A3B-UD-IQ1_S-00001-of-00002.gguf",
+   "size": 10373897888,
+   "address": "sha256:0117b18bd52e1025afd058849787ed81e7426697169551d9f7ce9215deb545c5",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ1_S/Swift-Qwen4-35B-A3B-UD-IQ1_S-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ1_S/Swift-Qwen4-35B-A3B-UD-IQ1_S-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ1_S/Swift-Qwen4-35B-A3B-UD-IQ1_S-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ2_M/Swift-Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf",
+   "size": 15092752032,
+   "address": "sha256:19681fc836e5e64eedd87109596ca983de52156bbedeb75abc8c0cc2019ad9c4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ2_M/Swift-Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ2_M/Swift-Qwen4-35B-A3B-UD-IQ2_M-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ2_M/Swift-Qwen4-35B-A3B-UD-IQ2_M-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ2_S/Swift-Qwen4-35B-A3B-UD-IQ2_S-00001-of-00002.gguf",
+   "size": 14020091552,
+   "address": "sha256:5c1675beebea3103cf7d6a7eb35ad11633983406005e6b3b2b3255542c35f55a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ2_S/Swift-Qwen4-35B-A3B-UD-IQ2_S-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ2_S/Swift-Qwen4-35B-A3B-UD-IQ2_S-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ2_S/Swift-Qwen4-35B-A3B-UD-IQ2_S-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ2_XS/Swift-Qwen4-35B-A3B-UD-IQ2_XS-00001-of-00002.gguf",
+   "size": 12999835296,
+   "address": "sha256:94b87fddcde495285895dad1c342acdf14c319a664dd4ee50a2cee2bc6c7b31d",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ2_XS/Swift-Qwen4-35B-A3B-UD-IQ2_XS-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ2_XS/Swift-Qwen4-35B-A3B-UD-IQ2_XS-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ2_XS/Swift-Qwen4-35B-A3B-UD-IQ2_XS-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ2_XXS/Swift-Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+   "size": 12396633760,
+   "address": "sha256:c12b708167be47a7fb057a8df33aac503bb012d4672839fcee240f1016a493b7",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ2_XXS/Swift-Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ2_XXS/Swift-Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ2_XXS/Swift-Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ3_S/Swift-Qwen4-35B-A3B-UD-IQ3_S-00001-of-00002.gguf",
+   "size": 18365136544,
+   "address": "sha256:fce33c2a10507ae0fd2edbb8dc0f5f2b723cd9609ed212b7994fc80e44254f36",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ3_S/Swift-Qwen4-35B-A3B-UD-IQ3_S-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ3_S/Swift-Qwen4-35B-A3B-UD-IQ3_S-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ3_S/Swift-Qwen4-35B-A3B-UD-IQ3_S-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ3_XXS/Swift-Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf",
+   "size": 17301880480,
+   "address": "sha256:954d8ea5343d18d32653bda54d19b12c0baee4fcc481b667abcbf460a603dc4c",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ3_XXS/Swift-Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ3_XXS/Swift-Qwen4-35B-A3B-UD-IQ3_XXS-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ3_XXS/Swift-Qwen4-35B-A3B-UD-IQ3_XXS-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ4_NL/Swift-Qwen4-35B-A3B-UD-IQ4_NL-00001-of-00002.gguf",
+   "size": 21581782688,
+   "address": "sha256:0e805d17de003e55a25e0364500fcda18c9e2073cf28adc3150adbfcea82ca87",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ4_NL/Swift-Qwen4-35B-A3B-UD-IQ4_NL-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ4_NL/Swift-Qwen4-35B-A3B-UD-IQ4_NL-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ4_NL/Swift-Qwen4-35B-A3B-UD-IQ4_NL-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ4_XS/Swift-Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+   "size": 20516298400,
+   "address": "sha256:0a528db0261ea8c05935c260a08defef2e6463f8fba5141da82ae93e4b978079",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ4_XS/Swift-Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-IQ4_XS/Swift-Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-IQ4_XS/Swift-Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q2_K_XL/Swift-Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf",
+   "size": 16161554080,
+   "address": "sha256:12ac3d249218f634f62292ba7d6b4e9e089697d8ac409004c3259fcf9eb51f05",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q2_K_XL/Swift-Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q2_K_XL/Swift-Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q2_K_XL/Swift-Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q3_K_XL/Swift-Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+   "size": 19360759456,
+   "address": "sha256:d77c354343574ac14b8c37ef2abd2d6eb40af5b6d47369f164c0240fba87600f",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q3_K_XL/Swift-Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q3_K_XL/Swift-Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q3_K_XL/Swift-Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q4_K_M/Swift-Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "size": 23664344736,
+   "address": "sha256:9f67db666f92e3b70474b17a026c56303582adc4982e85d2a71b90d60e3772c2",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q4_K_M/Swift-Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q4_K_M/Swift-Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q4_K_M/Swift-Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q4_K_S/Swift-Qwen4-35B-A3B-UD-Q4_K_S-00001-of-00002.gguf",
+   "size": 22655524512,
+   "address": "sha256:39326d8b4f624d2e30327b5430ffbbae03355aca8cd2a49e6feed6c4b9e313b7",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q4_K_S/Swift-Qwen4-35B-A3B-UD-Q4_K_S-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q4_K_S/Swift-Qwen4-35B-A3B-UD-Q4_K_S-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q4_K_S/Swift-Qwen4-35B-A3B-UD-Q4_K_S-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q4_K_XL/Swift-Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+   "size": 25096568480,
+   "address": "sha256:17cdb20e8a98f3d071aaa4bdce97b47a99508c9fd93c67dc97115be3444a4758",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q4_K_XL/Swift-Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q4_K_XL/Swift-Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q4_K_XL/Swift-Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q5_K_M/Swift-Qwen4-35B-A3B-UD-Q5_K_M-00001-of-00002.gguf",
+   "size": 27017838752,
+   "address": "sha256:a622a2db2aae9d675a8603d07fb0cae41bfa8734f87cdbc219514218b43947d0",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q5_K_M/Swift-Qwen4-35B-A3B-UD-Q5_K_M-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q5_K_M/Swift-Qwen4-35B-A3B-UD-Q5_K_M-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q5_K_M/Swift-Qwen4-35B-A3B-UD-Q5_K_M-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q5_K_S/Swift-Qwen4-35B-A3B-UD-Q5_K_S-00001-of-00002.gguf",
+   "size": 25898221728,
+   "address": "sha256:cbc2df1a741f1c5666ae1e179688715174f1ad6986ae293382326903bf544d8c",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q5_K_S/Swift-Qwen4-35B-A3B-UD-Q5_K_S-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q5_K_S/Swift-Qwen4-35B-A3B-UD-Q5_K_S-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q5_K_S/Swift-Qwen4-35B-A3B-UD-Q5_K_S-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q5_K_XL/Swift-Qwen4-35B-A3B-UD-Q5_K_XL-00001-of-00002.gguf",
+   "size": 27838652576,
+   "address": "sha256:b9a5682c8e4da379cd43ce47810cfbc8efa06137df15e62dad9aab239c0ad3b7",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q5_K_XL/Swift-Qwen4-35B-A3B-UD-Q5_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q5_K_XL/Swift-Qwen4-35B-A3B-UD-Q5_K_XL-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q5_K_XL/Swift-Qwen4-35B-A3B-UD-Q5_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q6_K/Swift-Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf",
+   "size": 29186997920,
+   "address": "sha256:bf20ef4efaa8289883c691e9ce7e1b0171450830190fbbc58b2f940d5b18bc1f",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q6_K/Swift-Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q6_K/Swift-Qwen4-35B-A3B-UD-Q6_K-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q6_K/Swift-Qwen4-35B-A3B-UD-Q6_K-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q6_K_XL/Swift-Qwen4-35B-A3B-UD-Q6_K_XL-00001-of-00002.gguf",
+   "size": 30451015328,
+   "address": "sha256:37ea9bd0f0ca7dd2b4cab7e43efb49144306c5cebb6b1c809bf338ecf6bc8969",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q6_K_XL/Swift-Qwen4-35B-A3B-UD-Q6_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q6_K_XL/Swift-Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q6_K_XL/Swift-Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q8_K_XL/Swift-Qwen4-35B-A3B-UD-Q8_K_XL-00001-of-00002.gguf",
+   "size": 41651097248,
+   "address": "sha256:446e21d258401d56cd831106bceecf519e8bf7b5121969e870832998bbb2fbf7",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q8_K_XL/Swift-Qwen4-35B-A3B-UD-Q8_K_XL-00001-of-00002.gguf"
+  },
+  {
+   "path": "UD-Q8_K_XL/Swift-Qwen4-35B-A3B-UD-Q8_K_XL-00002-of-00002.gguf",
+   "size": 40960917760,
+   "address": "sha256:0ea096bbe7566d9ccedc54ced23a720eae1c65d4e175b2355cf4c3dfd3ef235a",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD-Q8_K_XL/Swift-Qwen4-35B-A3B-UD-Q8_K_XL-00002-of-00002.gguf"
+  },
+  {
+   "path": "UD35_SHA256SUMS",
+   "size": 2540,
+   "hub_etag": "gitsha1:8ff9deadec4152fa6a25b5eb13c5c5a3838b9ced",
+   "address": "sha256:ae60ab44406d247f1cc5dfa01e62eef98e6912fcce8fa974fe0d4b80229351d5",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/UD35_SHA256SUMS"
+  },
+  {
+   "path": "engram/Swift-Qwen4-35B-A3B-engram-IQ4_NL.gguf_file",
+   "size": 11520258240,
+   "address": "sha256:419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/engram/Swift-Qwen4-35B-A3B-engram-IQ4_NL.gguf_file"
+  },
+  {
+   "path": "engram/Swift-Qwen4-35B-A3B-engram-Q5_1.gguf_file",
+   "size": 15360344256,
+   "address": "sha256:936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/engram/Swift-Qwen4-35B-A3B-engram-Q5_1.gguf_file"
+  },
+  {
+   "path": "engram/Swift-Qwen4-35B-A3B-engram-Q8_0.gguf_file",
+   "size": 21760487616,
+   "address": "sha256:537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/engram/Swift-Qwen4-35B-A3B-engram-Q8_0.gguf_file"
+  },
+  {
+   "path": "engram/set_split.py",
+   "size": 350,
+   "hub_etag": "gitsha1:0c258c17e6b70b196ef56564868d0f4344d8b209",
+   "address": "sha256:eb3be9761e83ed4e32f200680b62e85c8ad5dffc654452f77a8a11b5da1a45c5",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/engram/set_split.py"
+  },
+  {
+   "path": "mmproj-BF16.gguf",
+   "size": 902822016,
+   "address": "sha256:1cc9c43b7d4eaa61d72849cd96ea6c9d3728ddaf4b021ef5cb5a0afe010e013c",
+   "weights": true,
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF/resolve/d2347f81bf5a7219307e9ea80528fe574f6c2ab1/mmproj-BF16.gguf"
+  }
+ ]
+}

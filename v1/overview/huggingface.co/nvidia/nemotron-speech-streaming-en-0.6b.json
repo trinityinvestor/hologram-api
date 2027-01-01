@@ -4,7 +4,7 @@
   "revision": "ebe59e5a817142986528bbbee5dba8db7b38ed50",
   "manifest": "blake3:7c65ab6774ae5c69a01793f64d9e3fa252521b9a44ce7ccb29dbb508a01d76e5",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/nemotron-speech-streaming-en-0.6b",
     "readme": "file:README.md@sha256:7701f4b2f1c16542c8ceb2b3a61dd144032898c17f4dc9cc1bbecda6972edec8",
@@ -71,11 +71,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 641,
+      "value": 644,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1131247,
+      "value": 1153195,
       "source": "api:downloadsAllTime"
     }
   },
@@ -150,7 +150,7 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 40,
+        "Quantized": 42,
         "Fine tuned": 21
       },
       "source": "api:childrenModelCount"
@@ -158,7 +158,7 @@
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 40,
+        "quantized": 42,
         "finetune": 21
       },
       "source": "api:childrenModelCount"
@@ -221,8 +221,8 @@
     "value": {
       "count": 16,
       "top": [
-        "treble-technologies/ffasr",
         "pollen-robotics/reachy-mini-chatbox",
+        "treble-technologies/ffasr",
         "build-small-hackathon/hackathon-advisor"
       ]
     },

@@ -1,0 +1,197 @@
+{
+ "name": "pewdsiepie/Ajax-9B-MLX-4bit",
+ "substrate": "huggingface.co",
+ "revision": "7658b6ee22dc472c60df5a4b22c12c61dd859425",
+ "manifest": "blake3:0cce83d8f99a40352cdf158acdebd2945afc0ecc04a26e443ef4552244df6787",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1570,
+   "hub_etag": "gitsha1:52373fe24473b1aa44333d318f578ae6bf04b49b",
+   "address": "sha256:34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 1354,
+   "hub_etag": "gitsha1:af2f58a9a4d5340f95c4d85e49bf1e72786d836a",
+   "address": "sha256:98228a915a047137c870c200c6115a1f2e73e3fe3e6b3c10693c57f311a2f7ae",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/README.md"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 2415,
+   "hub_etag": "gitsha1:895a516c0f0ea2ddab3fe86f46bb09f0c6494381",
+   "address": "sha256:725bb81df8ae79a2891d4473958ac3ea111643b369aa6cc9e0894d77b768bd8a",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/SHA256SUMS"
+  },
+  {
+   "path": "ajax-adapter/adapter_config.json",
+   "size": 13768,
+   "hub_etag": "gitsha1:939176317ca3322519baca48d6d7a37d90dc12fd",
+   "address": "sha256:1cce18d4ac7e294d75792fa9562c5df4bafd82880d7f2b735fa7e03145de7ca8",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/ajax-adapter/adapter_config.json"
+  },
+  {
+   "path": "ajax-adapter/adapters.safetensors",
+   "size": 346290280,
+   "address": "sha256:bb200be224e73170033825efc6b169d04c72a76c82d6a12c2093b5860495bfa7",
+   "weights": true,
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/ajax-adapter/adapters.safetensors"
+  },
+  {
+   "path": "assets/ajax-logo-dark.png",
+   "size": 14834,
+   "hub_etag": "gitsha1:1c2772c905992b17fd7b00b1fef6ac1eb4035675",
+   "address": "sha256:84f1cebbb07936621cb5f467cfa93040d7ca344c2ff8cfa7721cd5e924fee0ab",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/assets/ajax-logo-dark.png"
+  },
+  {
+   "path": "assets/ajax-logo-white.png",
+   "size": 14762,
+   "hub_etag": "gitsha1:489984f8736ddb01f3463c9afcc210576ee6448e",
+   "address": "sha256:7be654f6b217abe098e5f7a941175243ed7d2e834a32bf01db75fa3477cf2117",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/assets/ajax-logo-white.png"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7756,
+   "hub_etag": "gitsha1:a585dec894e63da457d9440ec6aa7caa16d20860",
+   "address": "sha256:a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 22511,
+   "hub_etag": "gitsha1:5780fecbcbf2bf2e541926383de5c6ed4a65cf28",
+   "address": "sha256:6821f4de937bdead510b44e05b2094d63cef91226385937e79d73f8b442f2407",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/config.json"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 116,
+   "hub_etag": "gitsha1:f0b25ab7f068b3916a0b4e942812ee859e14c813",
+   "address": "sha256:e4b598e9544d7567b3ae288efd8417e5b1646c957609b614c639163139336d12",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/generation_config.json"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 7548381096,
+   "address": "sha256:568d5a33d73efc440aa299607faac7064e6b741eadd170e8bd3bbdafbeec84ef",
+   "weights": true,
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/model.safetensors"
+  },
+  {
+   "path": "mtp.safetensors",
+   "size": 486582880,
+   "address": "sha256:c41ed69b9d21f0772737d4fb74bf48283a473ec34fb5df07afb487f35d67c28f",
+   "weights": true,
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/mtp.safetensors"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 390,
+   "hub_etag": "gitsha1:2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+   "address": "sha256:27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/preprocessor_config.json"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1020,
+   "hub_etag": "gitsha1:eed19c08379bfb11057cc11f1f3df4d381f7c786",
+   "address": "sha256:8d4f650974e77ce0993ec7eae7eaf79e628374ac750326760117a745ed811fe3",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/processor_config.json"
+  },
+  {
+   "path": "router/README.md",
+   "size": 1809,
+   "hub_etag": "gitsha1:cbdf4680161fdff7fc6ef26438b7fedc35104f2c",
+   "address": "sha256:c2fda7586601ed5862ca61b2823879255663d31d197e6dcc49d42361dd1d9b4c",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/router/README.md"
+  },
+  {
+   "path": "router/ajax-router/adapter_config.json",
+   "size": 1329,
+   "hub_etag": "gitsha1:6b7ea214ca998392bcd530a708b23400e5e98c3a",
+   "address": "sha256:b5d6026566d74c17e454ac200e6fcdda0e0927ee2567552ab57bdec15d41f567",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/router/ajax-router/adapter_config.json"
+  },
+  {
+   "path": "router/ajax-router/adapter_model.safetensors",
+   "size": 40937456,
+   "address": "sha256:693dbeadcf6b829ba03aebcd9739772ea5331c4ca8f1448597825062afc307eb",
+   "weights": true,
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/router/ajax-router/adapter_model.safetensors"
+  },
+  {
+   "path": "router/ajax-router/decision_config.json",
+   "size": 24727,
+   "hub_etag": "gitsha1:88970d4650429f4750c29d39b80f0ab6efce8b3d",
+   "address": "sha256:247400f1875765602f69b354a3a6f435bfa73ae3ac44a7e07ee04327cadfe4ba",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/router/ajax-router/decision_config.json"
+  },
+  {
+   "path": "router/ajax-router/readout.safetensors",
+   "size": 522320,
+   "address": "sha256:d599904e8d5db6ae1029ee6520c369e1f36b67b2cdc9ba89d5490a68a617f566",
+   "weights": true,
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/router/ajax-router/readout.safetensors"
+  },
+  {
+   "path": "router/ajax-think-router/adapter_config.json",
+   "size": 1329,
+   "hub_etag": "gitsha1:6bf861379b2298c3f4b6d90d96143c0fddeec9a9",
+   "address": "sha256:298c864f8a7a8529d3dc3c91aeab1286ca3b58ad2f1f792f7b103338f98b3a47",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/router/ajax-think-router/adapter_config.json"
+  },
+  {
+   "path": "router/ajax-think-router/adapter_model.safetensors",
+   "size": 40937456,
+   "address": "sha256:bf97c6089c38a16f1971a7c479196175953e1034ec288d36bd19f9938add4fe0",
+   "weights": true,
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/router/ajax-think-router/adapter_model.safetensors"
+  },
+  {
+   "path": "router/ajax-think-router/decision_config.json",
+   "size": 24713,
+   "hub_etag": "gitsha1:7f92b05186d512e68a887af5adcb403f9a7f1bc7",
+   "address": "sha256:a0407a9ab9574b313bc0d920876ac976800e03c9f74df6181ac36c66033629bb",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/router/ajax-think-router/decision_config.json"
+  },
+  {
+   "path": "router/ajax-think-router/readout.safetensors",
+   "size": 522320,
+   "address": "sha256:42678d7b657c4b0d4f207377d08fe030483092c1fbf0ce4c787c91f8192fa702",
+   "weights": true,
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/router/ajax-think-router/readout.safetensors"
+  },
+  {
+   "path": "serve_ajax.py",
+   "size": 3970,
+   "hub_etag": "gitsha1:98cc198397418e1938fd1782be1425b6b88f325b",
+   "address": "sha256:d6b519c5f11976975698e9282173a10d9262e956cafea0c10793505bf3963459",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/serve_ajax.py"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19989492,
+   "address": "sha256:6f32ce20dc35f57a7f9ad1eac03525bd7d30f9df8cea6507e958279cc3657706",
+   "weights": true,
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1294,
+   "hub_etag": "gitsha1:e8562401389274be04855cfd2d449f0b1de1a9d2",
+   "address": "sha256:ab80ef3531561704103f916215248d9fed027892a91089991eb14bfd306615ef",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/tokenizer_config.json"
+  },
+  {
+   "path": "video_preprocessor_config.json",
+   "size": 385,
+   "hub_etag": "gitsha1:3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+   "address": "sha256:7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B-MLX-4bit/resolve/7658b6ee22dc472c60df5a4b22c12c61dd859425/video_preprocessor_config.json"
+  }
+ ]
+}

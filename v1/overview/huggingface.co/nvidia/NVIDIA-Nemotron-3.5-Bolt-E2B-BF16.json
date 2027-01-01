@@ -4,7 +4,7 @@
   "revision": "a72c56a64fbff24246ca8ffb44e7e445c1d08631",
   "manifest": "blake3:b470105203ce978fef098ffa3d3f27bf73addd8717753683a5e0fc64f85e0fa7",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
     "readme": "file:README.md@sha256:89b47147434101d4257032b259c22f334d36afc6ee51aa08dcfde606b9e7773a",
@@ -123,11 +123,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 16,
+      "value": 19,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 6672,
+      "value": 8714,
       "source": "api:downloadsAllTime"
     }
   },
@@ -169,11 +169,34 @@
       "source": "file:config.json@sha256:1b28f3d2c3100f6c594754b81107428bd7b822a7f48272ca681dae9d2ec38330#audio_config"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "allenai/IFBench_test",
+        "task": "prompt_level_loose",
+        "value": 41.333333333333336,
+        "date": "2026-12-19",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/AlElG/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16-IFBench/blob/fb8012f7448e3f0ed8d0008709a1d24259a00ef1/README.md",
+        "notes": "Thinking off. 124/300 prompts. BF16, greedy decoding, native chat template. Limit of 4096 generated tokens including reasoning. Final answers scored. Model revision a72c56a64fbff24246ca8ffb44e7e445c1d08631."
+      },
+      {
+        "dataset": "allenai/IFBench_test",
+        "task": "prompt_level_loose",
+        "value": 49.333333333333336,
+        "date": "2026-12-19",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/AlElG/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16-IFBench/blob/fb8012f7448e3f0ed8d0008709a1d24259a00ef1/README.md",
+        "notes": "Thinking on. 148/300 prompts. BF16, greedy decoding, native chat template. Limit of 4096 generated tokens including reasoning. Final answers scored. Model revision a72c56a64fbff24246ca8ffb44e7e445c1d08631."
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
         "Adapter": 3,
-        "Quantized": 13,
+        "Quantized": 17,
         "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
@@ -181,7 +204,7 @@
     "children_raw": {
       "value": {
         "adapter": 3,
-        "quantized": 13,
+        "quantized": 17,
         "finetune": 4
       },
       "source": "api:childrenModelCount"
@@ -206,11 +229,10 @@
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 2,
       "top": [
         "hetanshwaghela/initials-aac-writeup",
-        "AlexonDmz/dad-jokes-llm",
-        "AlElG/small-model-benchmarks"
+        "AlexonDmz/dad-jokes-llm"
       ]
     },
     "source": "api:spaces"

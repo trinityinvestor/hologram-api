@@ -4,7 +4,7 @@
   "revision": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
   "manifest": "blake3:97485e3b994e41b80cb23303c6ff1086079190bd7aa7af805be131ea034b535e",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "readme": "file:README.md@sha256:14d7eb68ad7e524a0a10151ae0022aa77c7b35f1bf03569889edd4a3d3d70c78",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 972,
+      "value": 1470,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 14012,
+      "value": 29808,
       "source": "api:downloadsAllTime"
     }
   },
@@ -247,17 +247,19 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 97,
-        "drafter": 3,
-        "Fine tuned": 10
+        "Adapter": 1,
+        "Quantized": 125,
+        "drafter": 4,
+        "Fine tuned": 13
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 97,
-        "drafter": 3,
-        "finetune": 10
+        "adapter": 1,
+        "quantized": 125,
+        "drafter": 4,
+        "finetune": 13
       },
       "source": "api:childrenModelCount"
     }
@@ -274,11 +276,11 @@
   },
   "spaces": {
     "value": {
-      "count": 8,
+      "count": 12,
       "top": [
         "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "VIDraft/AI-Model-Market",
-        "akhaliq/Nemotron-Labs-Cascade-3-30B-A3B"
+        "runcrate/open-gpu-bench"
       ]
     },
     "source": "api:spaces"

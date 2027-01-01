@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "ecogpt/preemptive-prompter",
-  "revision": "40603c35ce3b16e89a1bc8f0e3d091fd2f6c28e6",
-  "manifest": "blake3:395817a78f7dcf706e756e77840d10d7f93aa4fd656533c23e2bb6598d810aaf",
+  "revision": "8b9858a0bf0758ad251181f411c58b573affc66a",
+  "manifest": "blake3:03decaee178bf294c5d5816a656d05845f8c06a53bc6464127354dacce4e60d4",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/ecogpt/preemptive-prompter",
-    "readme": "file:README.md@sha256:87e3cb6dfe0d4a62075e08ba74a22504702330d038ee8854b5519a31ddba4110"
+    "readme": "file:README.md@sha256:386a83b26c42f4660646747518522bb08e8b470bc49720558e99db607dd34db4"
   },
   "summary": {
     "value": "How early can you start answering a question? Preemptive Prompter scores a draft as someone types.",
-    "source": "file:README.md@sha256:87e3cb6dfe0d4a62075e08ba74a22504702330d038ee8854b5519a31ddba4110"
+    "source": "file:README.md@sha256:386a83b26c42f4660646747518522bb08e8b470bc49720558e99db607dd34db4"
   },
   "glance": {
     "license": {
@@ -26,15 +26,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-29",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 51,
+      "value": 93,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1,
+      "value": 182,
       "source": "api:downloadsAllTime"
     }
   },
@@ -53,8 +53,19 @@
   "datasets": {
     "value": [
       "allenai/WildChat-1M",
-      "allenai/WildChat-4.8M"
+      "allenai/WildChat-4.8M",
+      "AmazonScience/massive"
     ],
     "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "rafathasan/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

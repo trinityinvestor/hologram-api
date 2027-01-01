@@ -1,0 +1,512 @@
+{
+ "name": "Agnes-AI/Agnes-3.1-Flash",
+ "substrate": "huggingface.co",
+ "revision": "1dee682a8f3fd044fe6fc58c4306cb39124db1e5",
+ "manifest": "blake3:30596c7bb109f780b91cffb23b465c7e1a803aec4962c67282dc6b15012b2b59",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1593,
+   "hub_etag": "gitsha1:39fb8f4e90a24f0eeb1d408ac34bc073b74ebd63",
+   "address": "sha256:f50962d123aac1a8b6e3665eb552f6cc31134af64620ccfe408e497ab94b6e80",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "hub_etag": "gitsha1:d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "address": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/LICENSE"
+  },
+  {
+   "path": "README-tokenizer.md",
+   "size": 7298,
+   "hub_etag": "gitsha1:a26e8a44080bfb8608ed6ee9f4065ecd4cb2e937",
+   "address": "sha256:00a60ceae70907619012b3e345a54b4941ad24d265794e285fcfc071ecc65bb9",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/README-tokenizer.md"
+  },
+  {
+   "path": "README.md",
+   "size": 16495,
+   "hub_etag": "gitsha1:b55a3c9824bf19a9ff692be763cae41ef4af2bfa",
+   "address": "sha256:b9008ce5ac97c48a368079ca8bc340029d56964b962e969470e5ace30db9bda1",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/README.md"
+  },
+  {
+   "path": "README_zh.md",
+   "size": 15674,
+   "hub_etag": "gitsha1:34414637a999028b8c2c337c7457e7de4ab63c20",
+   "address": "sha256:92da620bbbecb4638f56201b20b9037723fdbdfc376c1d47f33681e36cdcc846",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/README_zh.md"
+  },
+  {
+   "path": "agnes_moe_detector.py",
+   "size": 7917,
+   "hub_etag": "gitsha1:b34048babcb7d3d271af230fc3316762d4d66d33",
+   "address": "sha256:309dc5850763ee7cc9b68ed203ad5ee45efbc852152bcf61d524a653ce4121aa",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/agnes_moe_detector.py"
+  },
+  {
+   "path": "assets/THIRD_PARTY_NOTICES.txt",
+   "size": 1207,
+   "hub_etag": "gitsha1:1bf3c6c36823d92b9daa9546aa4354db3af6e083",
+   "address": "sha256:e52b49d80e0f96cdf5e9da6f6ed2be1a1385d87af8ff04abfa2139a272ade609",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/assets/THIRD_PARTY_NOTICES.txt"
+  },
+  {
+   "path": "assets/agnes-3.1-flash_benchmarks.png",
+   "size": 726722,
+   "address": "sha256:a2a5b7756808ab73226b189077d2a2073ddacaf5197dd0d70c30fe9cdedef3d5",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/assets/agnes-3.1-flash_benchmarks.png"
+  },
+  {
+   "path": "assets/agnes-3.1-flash_benchmarks.svg",
+   "size": 157004,
+   "hub_etag": "gitsha1:2731926c4e2697b81b0b5669ef97609eb08fd939",
+   "address": "sha256:98362c9a197c49de1c62712ef3d0d344726a659c831b446ee3b787d0ffda726f",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/assets/agnes-3.1-flash_benchmarks.svg"
+  },
+  {
+   "path": "assets/agnes_logo.svg",
+   "size": 2498,
+   "hub_etag": "gitsha1:7f491157f3e10e30d2d4913e1395b1bb8c758efc",
+   "address": "sha256:aa343fcbf02d89dd7e53ed4e0b95270d6e24aac0435b93bc77fa21f0681cfa98",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/assets/agnes_logo.svg"
+  },
+  {
+   "path": "assets/benchmarks.csv",
+   "size": 548,
+   "hub_etag": "gitsha1:8fd8a1fcfb38ecdd7f9c374995907f94fe612c3d",
+   "address": "sha256:4567838dfee9c9d39b363ee2b43f1d3846596aac19952e2f2ba7df8dacd3c8c0",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/assets/benchmarks.csv"
+  },
+  {
+   "path": "assets/benchmarks.json",
+   "size": 3980,
+   "hub_etag": "gitsha1:9cbac4ecaa61758d99732498742a51ccf8e296f6",
+   "address": "sha256:72b0d0702d8891977ed42aa50d42a55dfc1912632f4a9ba584f66e0ae0b030dd",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/assets/benchmarks.json"
+  },
+  {
+   "path": "config.json",
+   "size": 5363,
+   "hub_etag": "gitsha1:c91248a9f1f39c58fb0658d6ddee22c45f262d4b",
+   "address": "sha256:b0f1a329df0eee554d0225044a22b46e7d21e6eeeed67c63d1c256aa30b68907",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/config.json"
+  },
+  {
+   "path": "configuration_agnes_moe.py",
+   "size": 18069,
+   "hub_etag": "gitsha1:be02a00a30b447e475b911d4f38786e63aa37bee",
+   "address": "sha256:f727ff3640d8817e4744f2f707e0239af6fad5627df3d839cf3cacae45251951",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/configuration_agnes_moe.py"
+  },
+  {
+   "path": "encoding_agnes_moe.py",
+   "size": 34285,
+   "hub_etag": "gitsha1:ead323cbb6bf03fe1ea14bdac6aead34157ea0f0",
+   "address": "sha256:f42b05e29a6c1ad5153113f0106a7aecdff0c29adacb59a1a1550042a5801d27",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/encoding_agnes_moe.py"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 201,
+   "hub_etag": "gitsha1:8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+   "address": "sha256:fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/generation_config.json"
+  },
+  {
+   "path": "image_processing_agnes_moe.py",
+   "size": 12080,
+   "hub_etag": "gitsha1:e7817ce3825e874c56e3f05c28da9719b26eef51",
+   "address": "sha256:77f59e6904e25f814d227a64696a7a967c003e789e6a90bf104ff399015d5d44",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/image_processing_agnes_moe.py"
+  },
+  {
+   "path": "model-00001-of-00037.safetensors",
+   "size": 3612637320,
+   "address": "sha256:fabaadff8af1baa02b62b4ce140d761c97b0380308172e60e2ea4d098d7e0794",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00001-of-00037.safetensors"
+  },
+  {
+   "path": "model-00002-of-00037.safetensors",
+   "size": 3511230416,
+   "address": "sha256:bb617659f999f9255a8d46f5f6caf53b5cc05c70f92dfe8e72970da34a2d8404",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00002-of-00037.safetensors"
+  },
+  {
+   "path": "model-00003-of-00037.safetensors",
+   "size": 4478418320,
+   "address": "sha256:9f708e4e950bce858555df52655d236b15011e3dbc95510ba025b030cbc65d25",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00003-of-00037.safetensors"
+  },
+  {
+   "path": "model-00004-of-00037.safetensors",
+   "size": 4022984576,
+   "address": "sha256:ec383ffc48187306a8408cde31d26daeffcf00e9593880ce684caa70d65098ba",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00004-of-00037.safetensors"
+  },
+  {
+   "path": "model-00005-of-00037.safetensors",
+   "size": 4478418296,
+   "address": "sha256:4d25b1075220532226721db0725a1de4d92ea75f8b85dca3bc1d0cacba647f93",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00005-of-00037.safetensors"
+  },
+  {
+   "path": "model-00006-of-00037.safetensors",
+   "size": 4022984664,
+   "address": "sha256:db542ecb86befd5a2c0551626d57078ad9599ca097a40bc7cdedb4bbaed69858",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00006-of-00037.safetensors"
+  },
+  {
+   "path": "model-00007-of-00037.safetensors",
+   "size": 4468130384,
+   "address": "sha256:418b5006e8baac04ee43aab8faf07be190380f4208c4e7886e22e82b15840e75",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00007-of-00037.safetensors"
+  },
+  {
+   "path": "model-00008-of-00037.safetensors",
+   "size": 4033272656,
+   "address": "sha256:a8413760d8fd7418493a9758f8755e6883d5be5cfbe835206c2029479eb01316",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00008-of-00037.safetensors"
+  },
+  {
+   "path": "model-00009-of-00037.safetensors",
+   "size": 4468130416,
+   "address": "sha256:243df739547e922f471aab207d0fefa12b17e20acff6c670e7d53f88725bf863",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00009-of-00037.safetensors"
+  },
+  {
+   "path": "model-00010-of-00037.safetensors",
+   "size": 4022984680,
+   "address": "sha256:1720bbe81756d682c616cb138d183887d9d368414e8081353cc37ac5bd191f13",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00010-of-00037.safetensors"
+  },
+  {
+   "path": "model-00011-of-00037.safetensors",
+   "size": 4478418400,
+   "address": "sha256:ac4bcf26b1f52a0b33a3277e2e9bf530984f233309edb47f12807872f5980b19",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00011-of-00037.safetensors"
+  },
+  {
+   "path": "model-00012-of-00037.safetensors",
+   "size": 4022984680,
+   "address": "sha256:9f8918891c8833e0061c48e6c826f70f4a16a8dec54471cc5677790f90220835",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00012-of-00037.safetensors"
+  },
+  {
+   "path": "model-00013-of-00037.safetensors",
+   "size": 4478418400,
+   "address": "sha256:a847415bc0e0751512b4d7743cee27d543e450abbd72f664e50bc3885abb6e39",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00013-of-00037.safetensors"
+  },
+  {
+   "path": "model-00014-of-00037.safetensors",
+   "size": 4022984696,
+   "address": "sha256:4a2dceff299e960e75715ee5a11e3992a8497e8e4b3c05574913ba239552fc76",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00014-of-00037.safetensors"
+  },
+  {
+   "path": "model-00015-of-00037.safetensors",
+   "size": 4468130416,
+   "address": "sha256:78f416f3ca773789abf50e9f90d1fca9245f3225225ae8270a87feca8021910e",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00015-of-00037.safetensors"
+  },
+  {
+   "path": "model-00016-of-00037.safetensors",
+   "size": 4033272656,
+   "address": "sha256:bd6cc67d9a417f69f2fd2d07f48aaa9efb3b953fa6c3584664497a753eb0ea44",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00016-of-00037.safetensors"
+  },
+  {
+   "path": "model-00017-of-00037.safetensors",
+   "size": 4915654680,
+   "address": "sha256:cbf71b22fa83d49571b9701c2edc84b8af8d51c97d0305f7d4f2570323f2322b",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00017-of-00037.safetensors"
+  },
+  {
+   "path": "model-00018-of-00037.safetensors",
+   "size": 1146728400,
+   "address": "sha256:ea619e844a226ef4fecc7e63ba5dee5c958dc2ed908fa192799c22d36c31487f",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00018-of-00037.safetensors"
+  },
+  {
+   "path": "model-00019-of-00037.safetensors",
+   "size": 1702338168,
+   "address": "sha256:7a1f96b6bdc527f11f51834b96c336424f736400ce4471b61a44f6fb714afbd6",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00019-of-00037.safetensors"
+  },
+  {
+   "path": "model-00020-of-00037.safetensors",
+   "size": 1702338168,
+   "address": "sha256:0881be22829d9b8892446ce0a2e9a2ad87a354267ee338b7c7f7854c0d441d94",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00020-of-00037.safetensors"
+  },
+  {
+   "path": "model-00021-of-00037.safetensors",
+   "size": 1702338168,
+   "address": "sha256:bf84b429194bb15e531d1100441fd3a402389d7f000a55175b19a3bbf7a74399",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00021-of-00037.safetensors"
+  },
+  {
+   "path": "model-00022-of-00037.safetensors",
+   "size": 1692050240,
+   "address": "sha256:a64bc61a464efa4d87f9d5c6d76df23973ea9ab099fe8dc9dcb454dfd64d5df8",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00022-of-00037.safetensors"
+  },
+  {
+   "path": "model-00023-of-00037.safetensors",
+   "size": 1702338168,
+   "address": "sha256:5ce2cf50c001328bf99aa360b64f60ade0ed7d7647b92075acdd485a13ffb625",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00023-of-00037.safetensors"
+  },
+  {
+   "path": "model-00024-of-00037.safetensors",
+   "size": 1702338168,
+   "address": "sha256:fced69ead1d8bbbd375ad7ec97418b8013fc0c4aca04dbb5c939439cf8def003",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00024-of-00037.safetensors"
+  },
+  {
+   "path": "model-00025-of-00037.safetensors",
+   "size": 1702338168,
+   "address": "sha256:a8857a1aa9506bc5cff37e7474d83e7fe8bfb22e79805ef77d4f5544303109b1",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00025-of-00037.safetensors"
+  },
+  {
+   "path": "model-00026-of-00037.safetensors",
+   "size": 1692050240,
+   "address": "sha256:1c091c2e1a85acbc15a7c9e08eb203179f61ff42b637c883a6dba565dd9d96dd",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00026-of-00037.safetensors"
+  },
+  {
+   "path": "model-00027-of-00037.safetensors",
+   "size": 3840087952,
+   "address": "sha256:8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00027-of-00037.safetensors"
+  },
+  {
+   "path": "model-00028-of-00037.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00028-of-00037.safetensors"
+  },
+  {
+   "path": "model-00029-of-00037.safetensors",
+   "size": 3840087968,
+   "address": "sha256:cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00029-of-00037.safetensors"
+  },
+  {
+   "path": "model-00030-of-00037.safetensors",
+   "size": 3840087968,
+   "address": "sha256:04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00030-of-00037.safetensors"
+  },
+  {
+   "path": "model-00031-of-00037.safetensors",
+   "size": 3840087968,
+   "address": "sha256:41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00031-of-00037.safetensors"
+  },
+  {
+   "path": "model-00032-of-00037.safetensors",
+   "size": 3840087968,
+   "address": "sha256:d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00032-of-00037.safetensors"
+  },
+  {
+   "path": "model-00033-of-00037.safetensors",
+   "size": 3840087968,
+   "address": "sha256:0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00033-of-00037.safetensors"
+  },
+  {
+   "path": "model-00034-of-00037.safetensors",
+   "size": 3840087968,
+   "address": "sha256:c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00034-of-00037.safetensors"
+  },
+  {
+   "path": "model-00035-of-00037.safetensors",
+   "size": 3840087976,
+   "address": "sha256:e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00035-of-00037.safetensors"
+  },
+  {
+   "path": "model-00036-of-00037.safetensors",
+   "size": 3840087976,
+   "address": "sha256:5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00036-of-00037.safetensors"
+  },
+  {
+   "path": "model-00037-of-00037.safetensors",
+   "size": 2560058664,
+   "address": "sha256:15c49a73ddea94af7d6e3b7ef0c343caddbbb25de974417b56a08634f04cbf4b",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model-00037-of-00037.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 170724,
+   "hub_etag": "gitsha1:16df42270f90e2dd52a068e8046b5181e793e086",
+   "address": "sha256:2324be9021209de81d8e28e80184622bca2306234179c78aee7534eb55ecea8d",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/model.safetensors.index.json"
+  },
+  {
+   "path": "modeling_agnes_moe.py",
+   "size": 129936,
+   "hub_etag": "gitsha1:0e9b0c31c0c4d47829eac2231d90fbb81808e12e",
+   "address": "sha256:28674f772c9c60d816b46c76f75e25acd9118f8c2cec6d85fca8a2e8a780db2b",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/modeling_agnes_moe.py"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 563,
+   "hub_etag": "gitsha1:3bc45c7e95445f064bc40174ccf982a37258a186",
+   "address": "sha256:aecac645e42d6d885d83bfff2640078b676eb256c641fa98ede9cce57bde69c7",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/preprocessor_config.json"
+  },
+  {
+   "path": "processing_agnes_moe.py",
+   "size": 31557,
+   "hub_etag": "gitsha1:58bcfb43d71d5a8eec3773410e50266e56b4bc7b",
+   "address": "sha256:1588307db2c0f0f7ec7dba4ab5a22b89bdebda7fbe8c439dbb96efdda4c53bc2",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/processing_agnes_moe.py"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 138,
+   "hub_etag": "gitsha1:dec68a8b88301590f5edae6a7fe11c62f6f1b532",
+   "address": "sha256:7e7bc32df4bf8521f19dd8a5f613098091a5d3e2a0a55b509ac77fd42dba7b4e",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/processor_config.json"
+  },
+  {
+   "path": "tiktoken.model",
+   "size": 4827458,
+   "address": "sha256:0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+   "weights": true,
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/tiktoken.model"
+  },
+  {
+   "path": "tokenization_agnes_moe.py",
+   "size": 14561,
+   "hub_etag": "gitsha1:566f7c3b99f7d09d6804f22b8b0d9933189e82a0",
+   "address": "sha256:832bd0276d3c9bfc46d0c988553d5ceaeaa53c1fc2f51db75a5ea3c622a31a21",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/tokenization_agnes_moe.py"
+  },
+  {
+   "path": "tokenizer-compat/chat_template.jinja",
+   "size": 13014,
+   "hub_etag": "gitsha1:16ac85796273a3a3e540fdbada44cfdc7e4aad1d",
+   "address": "sha256:07d4185677c19c373ef4846327a9ea9d897268af089c52ac9b4c70bb3ad0d4a8",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/tokenizer-compat/chat_template.jinja"
+  },
+  {
+   "path": "tokenizer-compat/merges.txt",
+   "size": 3600846,
+   "hub_etag": "gitsha1:082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+   "address": "sha256:c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/tokenizer-compat/merges.txt"
+  },
+  {
+   "path": "tokenizer-compat/tokenizer.json",
+   "size": 9835251,
+   "hub_etag": "gitsha1:380ebc23002c6f2378e9020dac918ecc96591334",
+   "address": "sha256:4353ab8e956f69ec55af67ed998786e4fe2980fbc613126c63ffe2e821f24cb1",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/tokenizer-compat/tokenizer.json"
+  },
+  {
+   "path": "tokenizer-compat/tokenizer_config.json",
+   "size": 10809,
+   "hub_etag": "gitsha1:aecdee2a120474898059e1ec311273ea33ff6b83",
+   "address": "sha256:69972b940a7a21a9623fa049adf442e3f0d53f9afe0f1260a8e6b4c967b0cb41",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/tokenizer-compat/tokenizer_config.json"
+  },
+  {
+   "path": "tokenizer-compat/vocab.json",
+   "size": 6970804,
+   "hub_etag": "gitsha1:c36b3f76fb349636411f482a284d25df1bf7fdd1",
+   "address": "sha256:af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/tokenizer-compat/vocab.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 9861,
+   "hub_etag": "gitsha1:611e18e14c2a67f33405b35acb5907c8b69521c3",
+   "address": "sha256:67c15955023187a31ec44f81fe75af5446a1565a365e0ded958f1a5be7dfda1c",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/tokenizer_config.json"
+  },
+  {
+   "path": "video_preprocessor_config.json",
+   "size": 562,
+   "hub_etag": "gitsha1:d3ea6f64a48de264e9c6e9aa04109f66a2357b88",
+   "address": "sha256:04193d331c4e43ee3ea2da391dca1276e268725e2530c3d558df1b71542b9019",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/video_preprocessor_config.json"
+  },
+  {
+   "path": "video_processing_agnes_moe.py",
+   "size": 17294,
+   "hub_etag": "gitsha1:576f7aa9a5c045420b2698b862f4fe32b5f5e11e",
+   "address": "sha256:b09d36d98296ba7666b572e9ee72367f2a4d9874b0db66ef37674b35fd8fadc7",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/video_processing_agnes_moe.py"
+  },
+  {
+   "path": "vllm_plugin/agnes_moe_vllm_plugin-0.1.dist-info/METADATA",
+   "size": 199,
+   "hub_etag": "gitsha1:ed416cfb27e99aa592342674780aa5d00ca89831",
+   "address": "sha256:8dbb6a2ae531be3c6ad177d4a8a4445e3a1809d242c9bbcbeff97aa2e23442a2",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/vllm_plugin/agnes_moe_vllm_plugin-0.1.dist-info/METADATA"
+  },
+  {
+   "path": "vllm_plugin/agnes_moe_vllm_plugin-0.1.dist-info/entry_points.txt",
+   "size": 66,
+   "hub_etag": "gitsha1:7e7a9f821704807fe3a0f1c5b3df4bb14f49fefe",
+   "address": "sha256:a21d5e54392eac553b1000d89e6ec67a0f02380e0a5c470b2155328e39adedbb",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/vllm_plugin/agnes_moe_vllm_plugin-0.1.dist-info/entry_points.txt"
+  },
+  {
+   "path": "vllm_plugin/agnes_moe_vllm_plugin/__init__.py",
+   "size": 4975,
+   "hub_etag": "gitsha1:84e716a1ff8352b8f60fa510fb3284b45bc6de9e",
+   "address": "sha256:3043ba727ffdfc6183e36090fa5f01483148afce6f291554e650cd0c3b3c394c",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/resolve/1dee682a8f3fd044fe6fc58c4306cb39124db1e5/vllm_plugin/agnes_moe_vllm_plugin/__init__.py"
+  }
+ ]
+}

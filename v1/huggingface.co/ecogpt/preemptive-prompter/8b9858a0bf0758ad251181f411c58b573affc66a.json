@@ -1,0 +1,596 @@
+{
+ "name": "ecogpt/preemptive-prompter",
+ "substrate": "huggingface.co",
+ "revision": "8b9858a0bf0758ad251181f411c58b573affc66a",
+ "manifest": "blake3:03decaee178bf294c5d5816a656d05845f8c06a53bc6464127354dacce4e60d4",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1566,
+   "hub_etag": "gitsha1:654d7a5d5ee103b1888ddd8b323fab609a9a1a22",
+   "address": "sha256:6640a20e410446f7b35bb1c1799d822eb16033aa82441127b387df45dffcd4b4",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 1780,
+   "hub_etag": "gitsha1:e8ae7d8681e57cf44d2a21fe923df46a8e34527a",
+   "address": "sha256:6e2c543ad13904bae194c27171baf195bef68de9c0678e32d46a22fa3bca3b39",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/LICENSE"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1569,
+   "hub_etag": "gitsha1:fad6871e4e983425d09f6264e3a5d3e0c228bcd5",
+   "address": "sha256:849b6cbb96ec59796d3bc818787e39d3e27dba42b4ff170de8b3af51f8b30197",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/NOTICE"
+  },
+  {
+   "path": "README.md",
+   "size": 15476,
+   "hub_etag": "gitsha1:71ee4dc836fdc92e6d5d64514cd013d88a3f4f07",
+   "address": "sha256:386a83b26c42f4660646747518522bb08e8b470bc49720558e99db607dd34db4",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/README.md"
+  },
+  {
+   "path": "experiments/typed-v2/params.json",
+   "size": 2953329,
+   "hub_etag": "gitsha1:4640aff1d03a298c8f4e7d59e7cb51377a451930",
+   "address": "sha256:bfb95c1ecc3ade3e9b0bf01b21502ba2febe7d813f9d98608c6401e6252782a2",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/experiments/typed-v2/params.json"
+  },
+  {
+   "path": "params.json",
+   "size": 2953651,
+   "hub_etag": "gitsha1:947caa2d8d184a7175bfda2cc4ec7c02cc93c582",
+   "address": "sha256:ad5a78554ee98dd71531af3a1ac5aca7e0f367c3e9f8aa1fd3de373c7617fddc",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/params.json"
+  },
+  {
+   "path": "playground.html",
+   "size": 36821,
+   "hub_etag": "gitsha1:0011c4a3ccf19765ac3d1a1203b5f35645f7d941",
+   "address": "sha256:bb4807c126b874d8268c2ab07de1eb8d7025b71eb36e8a907ca3007f1f37452a",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/playground.html"
+  },
+  {
+   "path": "preemptive-prompter-0.1.0.tgz",
+   "size": 16566,
+   "address": "sha256:ec8bf44fe9c2e3f30d71a3a40ce9118190976449446a1d89dfe9fd0775eb1b9f",
+   "weights": true,
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/preemptive-prompter-0.1.0.tgz"
+  },
+  {
+   "path": "preemptive-prompter-0.1.1.tgz",
+   "size": 18592,
+   "address": "sha256:cb1b8b61956f89f793ba4bf6f8a05f61915998cd4045a05566b4f79a831a132a",
+   "weights": true,
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/preemptive-prompter-0.1.1.tgz"
+  },
+  {
+   "path": "preemptive-prompter.zip",
+   "size": 410144,
+   "address": "sha256:f7230bb72e24bbe95215d83b05debcfc2b680eba6ed5e51d6e02deb739362ba3",
+   "weights": true,
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/preemptive-prompter.zip"
+  },
+  {
+   "path": "replay.png",
+   "size": 159370,
+   "address": "sha256:c0a511fcee780a32593bce88544fd6370bc78b85cc7c898b1a238a6830b0e9c2",
+   "weights": true,
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/replay.png"
+  },
+  {
+   "path": "replay.webp",
+   "size": 91516,
+   "hub_etag": "gitsha1:26bf6bf4229fe36d43935c52f94220990492b92a",
+   "address": "sha256:0e5656887a283d46a4c96f3ffcb5629fffdf74ba0abb1b7277d7b0ec175df150",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/replay.webp"
+  },
+  {
+   "path": "source/.gitignore",
+   "size": 179,
+   "hub_etag": "gitsha1:ba07662965b657528efd04e7b6d0f856bf20eafa",
+   "address": "sha256:ba43b5afa3c920b6253731502d8f9066c0d41d3da9c20d34d8ebc7b7a545eaf2",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/.gitignore"
+  },
+  {
+   "path": "source/LICENSE",
+   "size": 1780,
+   "hub_etag": "gitsha1:e8ae7d8681e57cf44d2a21fe923df46a8e34527a",
+   "address": "sha256:6e2c543ad13904bae194c27171baf195bef68de9c0678e32d46a22fa3bca3b39",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/LICENSE"
+  },
+  {
+   "path": "source/NOTICE",
+   "size": 1569,
+   "hub_etag": "gitsha1:fad6871e4e983425d09f6264e3a5d3e0c228bcd5",
+   "address": "sha256:849b6cbb96ec59796d3bc818787e39d3e27dba42b4ff170de8b3af51f8b30197",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/NOTICE"
+  },
+  {
+   "path": "source/Package.swift",
+   "size": 1125,
+   "hub_etag": "gitsha1:3c10eb6e74d143f4b6433d1e63e8440be08849f7",
+   "address": "sha256:ac1b347b8edda2bccd89fcd1b6d24f430181232bb64432bf6342c4725f9126f1",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/Package.swift"
+  },
+  {
+   "path": "source/README.md",
+   "size": 10455,
+   "hub_etag": "gitsha1:afd0979bbe2c0a157a2393611e6a6387e58c4b3e",
+   "address": "sha256:73cefb396551ed293887fcb7bcb51e3a44377352fb1520078a5625d303b8b79c",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/README.md"
+  },
+  {
+   "path": "source/demo/app.js",
+   "size": 9120,
+   "hub_etag": "gitsha1:3c06d002984254ef95c07e313e2b1940694c7852",
+   "address": "sha256:5d304bad01e17bbf020add0be83f0d39eb915a7116ddd841c380650140756011",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/demo/app.js"
+  },
+  {
+   "path": "source/demo/build.js",
+   "size": 1149,
+   "hub_etag": "gitsha1:56f52668ce7cb260bb23cec59fe7cf6df7f7db3e",
+   "address": "sha256:97fdecfec9223a79ff77a52333afcd0c638d3861749d29957c1300e652ea2ba3",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/demo/build.js"
+  },
+  {
+   "path": "source/demo/index.html",
+   "size": 3964,
+   "hub_etag": "gitsha1:58ac69416ad66be8c32afcf204d3b7d45de395f1",
+   "address": "sha256:0fd8aaaa21694c0487ceafe41b6eb9f90fc67b46f5e9fbb3fe0ccc1e8bf6f945",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/demo/index.html"
+  },
+  {
+   "path": "source/demo/style.css",
+   "size": 5647,
+   "hub_etag": "gitsha1:4b70857265e78b286de032516647066665d8daf1",
+   "address": "sha256:75ba6eceed97ed18e9ed414823860ab4dd9617bfaf0297c495e4e8cadd8519fa",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/demo/style.css"
+  },
+  {
+   "path": "source/demo/worker.js",
+   "size": 723,
+   "hub_etag": "gitsha1:73d7864b0c8264e59ca8a8271a99bc99c1825500",
+   "address": "sha256:e079dc584d0f756f440e791a4dc3306ec2d957a9399e3ddd8ac54d46ae0c0f73",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/demo/worker.js"
+  },
+  {
+   "path": "source/docs/api.md",
+   "size": 6181,
+   "hub_etag": "gitsha1:153a2f0dadfe49cbdb36618a755998b8999a9990",
+   "address": "sha256:2aa09910068274def5f696950840b5bd256e914a34eec13feca1ce187a988427",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/docs/api.md"
+  },
+  {
+   "path": "source/docs/replay.png",
+   "size": 159370,
+   "address": "sha256:c0a511fcee780a32593bce88544fd6370bc78b85cc7c898b1a238a6830b0e9c2",
+   "weights": true,
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/docs/replay.png"
+  },
+  {
+   "path": "source/docs/replay.webp",
+   "size": 91516,
+   "hub_etag": "gitsha1:26bf6bf4229fe36d43935c52f94220990492b92a",
+   "address": "sha256:0e5656887a283d46a4c96f3ffcb5629fffdf74ba0abb1b7277d7b0ec175df150",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/docs/replay.webp"
+  },
+  {
+   "path": "source/examples/compare-typed.js",
+   "size": 1547,
+   "hub_etag": "gitsha1:7f40984325ec0ffe13bb12e67ef3cd330ff998b6",
+   "address": "sha256:1c433efa0bf2bdf217f427c8ce65eee428fbe27053ed6905886fddf186037c02",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/examples/compare-typed.js"
+  },
+  {
+   "path": "source/examples/prepare.js",
+   "size": 1354,
+   "hub_etag": "gitsha1:c4604191b8490e9840d6bba6b73206b24d3f6dff",
+   "address": "sha256:76163b3b7bef4d5f2fad4dee4cbcea09650ba24da20eec7ed7c5db1475424960",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/examples/prepare.js"
+  },
+  {
+   "path": "source/examples/replay.js",
+   "size": 958,
+   "hub_etag": "gitsha1:9ccd8dcf7c797f38ea3cd676f26f19f96a731e13",
+   "address": "sha256:691c7218f4bccad7980fc7217a7b7670fd0aea6a7225dad9fe1e68e4bc1c689d",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/examples/replay.js"
+  },
+  {
+   "path": "source/index.d.ts",
+   "size": 2256,
+   "hub_etag": "gitsha1:43f9ab67d33299bfba6cca599acf40e6051a8a5e",
+   "address": "sha256:af7b5f681dc0e075e9f6e29a29bcec8cfb4b3e9e6c47f8fbb78a95dd72dcbcbb",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/index.d.ts"
+  },
+  {
+   "path": "source/index.js",
+   "size": 656,
+   "hub_etag": "gitsha1:277f5e3de1e4cfe0c037ad6d048b965f1e84e853",
+   "address": "sha256:1c182d4201e7d04e1942394c7ef033c5032eaacd043cf011c24bf25c16912b75",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/index.js"
+  },
+  {
+   "path": "source/kotlin/Demo.kt",
+   "size": 2446,
+   "hub_etag": "gitsha1:117fce7a059c479ee1d1b9b05c11e9bc8b4630e8",
+   "address": "sha256:52ec641177ac9fd9a9080156052e2f6d6940567fc409f992a0b964355a63022d",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/kotlin/Demo.kt"
+  },
+  {
+   "path": "source/kotlin/README.md",
+   "size": 2881,
+   "hub_etag": "gitsha1:ef5fd8e89df9e65dd5431869114f0c9bc75e184a",
+   "address": "sha256:dabcd4e7e29c2b25d0f45f6aca9f0c68457ad50b5bfdc462c99421e79f1a7930",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/kotlin/README.md"
+  },
+  {
+   "path": "source/kotlin/check.sh",
+   "size": 771,
+   "hub_etag": "gitsha1:03ef2b62cfcbb5b4086c566d6ca95df89a20140b",
+   "address": "sha256:4a05712e71e3e67cdf609d998d1fcf1981f9a1355e94f1737150cb54e66788f2",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/kotlin/check.sh"
+  },
+  {
+   "path": "source/kotlin/src/main/kotlin/preemptive/prompter/PreemptivePrompter.kt",
+   "size": 2707,
+   "hub_etag": "gitsha1:3ffe54eb592ab95d036087c2aa5f1a98a33328f8",
+   "address": "sha256:1f3e0857fa00717b35731b6bb3c08748e4073de8c4ed4450de3c84434fbdb029",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/kotlin/src/main/kotlin/preemptive/prompter/PreemptivePrompter.kt"
+  },
+  {
+   "path": "source/kotlin/src/main/kotlin/preemptive/prompter/TypingEvents.kt",
+   "size": 1174,
+   "hub_etag": "gitsha1:6c22250ef0f1866d1c8c4eb38beb715d4c04b224",
+   "address": "sha256:5e3e00e15924eace9c464c0542cccc7f0877d7a19db4e93031872df03f7fea2b",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/kotlin/src/main/kotlin/preemptive/prompter/TypingEvents.kt"
+  },
+  {
+   "path": "source/kotlin/src/main/kotlin/preemptive/prompter/TypingModel.kt",
+   "size": 10926,
+   "hub_etag": "gitsha1:4c97f12ed37ddcf38fc943a5f4280c007cc4e884",
+   "address": "sha256:9f5c554d93b67af995f1280169fe7b352785d45ee080e6958206db34e603d9d9",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/kotlin/src/main/kotlin/preemptive/prompter/TypingModel.kt"
+  },
+  {
+   "path": "source/kotlin/src/main/kotlin/preemptive/prompter/TypingMoment.kt",
+   "size": 13808,
+   "hub_etag": "gitsha1:9640a6e22bb33eefc948f17c0bee66e4014510af",
+   "address": "sha256:649d7af549f97c19934f45a2447c78ff766bf76a1c588752882d75ff8359ca33",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/kotlin/src/main/kotlin/preemptive/prompter/TypingMoment.kt"
+  },
+  {
+   "path": "source/kotlin/src/main/kotlin/preemptive/prompter/TypingWeights.kt",
+   "size": 3908,
+   "hub_etag": "gitsha1:5b30aaadda903ecb3a99af640c375d421551f190",
+   "address": "sha256:c08889207a6d103a4ffbc288ae0373091e3527da581bf08c35492f09950f77a7",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/kotlin/src/main/kotlin/preemptive/prompter/TypingWeights.kt"
+  },
+  {
+   "path": "source/model/README.md",
+   "size": 5235,
+   "hub_etag": "gitsha1:b428c0ce994cae342aadb231332e0176e21c2b3a",
+   "address": "sha256:336562b3a3456879cf175035be053e07f9b1b9357f7ada6d64648533464308ed",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/model/README.md"
+  },
+  {
+   "path": "source/package-lock.json",
+   "size": 14580,
+   "hub_etag": "gitsha1:672c56a48b0b6d536f7ddb03b8df98638d65837b",
+   "address": "sha256:18b36548cf57ba9ee7bbbe77b483d66910efea4eb617f2abb313ee286486a907",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/package-lock.json"
+  },
+  {
+   "path": "source/package.json",
+   "size": 783,
+   "hub_etag": "gitsha1:1c8d3dc2d475ea8b26e8b313011741a98e1fe338",
+   "address": "sha256:d5f3f2a175e049f2c8b0d8c1bff415cdb83248c092855acbca60a0d0e74dc2c4",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/package.json"
+  },
+  {
+   "path": "source/src/send-approach.js",
+   "size": 2078,
+   "hub_etag": "gitsha1:3be757acb0f4d7ae95d1568d90691dd62d26feed",
+   "address": "sha256:8a0997017c846adaba20e637d4b61d2449a6712f02341f88c165ad639b4aa657",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/src/send-approach.js"
+  },
+  {
+   "path": "source/src/session.js",
+   "size": 5705,
+   "hub_etag": "gitsha1:e3ad310da8df7ddb0f9f65fd1d1bc4b4580ab268",
+   "address": "sha256:02f778fbe97b34316784c6d9ea1ef0e50b360b65ab62b3f03b6248ee4ccbe37d",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/src/session.js"
+  },
+  {
+   "path": "source/src/typing-model.js",
+   "size": 11453,
+   "hub_etag": "gitsha1:7995f66a379248e9db2b10574596f10522c86e74",
+   "address": "sha256:dbcd66842f73411e34ac12457dbdaf89118bd83e8879171706c460ef3c721317",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/src/typing-model.js"
+  },
+  {
+   "path": "source/src/typing-moment.js",
+   "size": 10959,
+   "hub_etag": "gitsha1:b01fc7199ebec6e28770f2d6f24a346ce8d9152d",
+   "address": "sha256:8be874abf88513a0dcb3e9eb7c7e9ce496c72a8d9b8dad780325f8b7ea789008",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/src/typing-moment.js"
+  },
+  {
+   "path": "source/src/weights.js",
+   "size": 3142,
+   "hub_etag": "gitsha1:9dd580dfe8b373928844879bca01c58636e1610c",
+   "address": "sha256:e1e11f0aa646c1e3dbcfba56f040b5e16356ab27240b68e41b2c14c4b3940903",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/src/weights.js"
+  },
+  {
+   "path": "source/swift/PreemptivePrompter.swift",
+   "size": 6944,
+   "hub_etag": "gitsha1:48041d0043e3a0eddfb4fb1dfd0422c686de1ce1",
+   "address": "sha256:96070b496eef22b4ffaedc3fd7061ee21b1c2754b2e7a259468b0cca5ca62be4",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/swift/PreemptivePrompter.swift"
+  },
+  {
+   "path": "source/swift/README.md",
+   "size": 2029,
+   "hub_etag": "gitsha1:295b3072302a07c6fb388bb4c29ca14c95d82949",
+   "address": "sha256:d125d8f7d4b0d417c5d8d5a75d7f8d42022f04ea3cb6e09c7e064c90acee86e9",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/swift/README.md"
+  },
+  {
+   "path": "source/swift/Smoke.swift",
+   "size": 2422,
+   "hub_etag": "gitsha1:8c2fae2c0da4062d5898b90f5d0eb21c17812e16",
+   "address": "sha256:f7c6a3bf9d2b625fce90a507c938371a31c9700673781f32da718c30821ad4a7",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/swift/Smoke.swift"
+  },
+  {
+   "path": "source/swift/TypingModel.swift",
+   "size": 15177,
+   "hub_etag": "gitsha1:c332385239a0977ac5097101280991bac121a5a5",
+   "address": "sha256:cc3e17058d151dacd3b6e8a458cbe1be78ff49ff49a0b5b986d9500b741d6cbc",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/swift/TypingModel.swift"
+  },
+  {
+   "path": "source/swift/TypingMoment.swift",
+   "size": 16049,
+   "hub_etag": "gitsha1:321c2b2f2c777f5ce0819f25ad8b08a1b34d098c",
+   "address": "sha256:69fb7bf476b3407f0a3862db01a06f6d4702083f367163870bf6f7504ac6c67b",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/swift/TypingMoment.swift"
+  },
+  {
+   "path": "source/swift/check.sh",
+   "size": 405,
+   "hub_etag": "gitsha1:d77b3e759b72e0639bfb113dcbabfa0c46fbcbe3",
+   "address": "sha256:fdf9d542b885deaeb50a3597b6d83316247c888ccd8832a6b953bcd4ed6fb3b0",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/swift/check.sh"
+  },
+  {
+   "path": "source/test/prompter.test.js",
+   "size": 9191,
+   "hub_etag": "gitsha1:74d23f6d67ced22578aef830f69e44824a4234f1",
+   "address": "sha256:88985f0b032e29c36ce5e766117609805649e94c281ef8b16d9e131e066b050c",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/test/prompter.test.js"
+  },
+  {
+   "path": "source/training/README.md",
+   "size": 2629,
+   "hub_etag": "gitsha1:140f40879b0a4904a5d3ca4025640e7a6b9cbd8d",
+   "address": "sha256:ca5f4dbae4d4bdf765c9f0f377ea71cdccb29f659cc63d16b470e06da00cde1f",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/README.md"
+  },
+  {
+   "path": "source/training/evaluate.js",
+   "size": 1824,
+   "hub_etag": "gitsha1:b79655a132002010be3db9598c313f0a25d0aba7",
+   "address": "sha256:8d5be520a880774f183583611211a11b10fd16c5d42cb1542afb514967dccde8",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/evaluate.js"
+  },
+  {
+   "path": "source/training/examples.js",
+   "size": 7218,
+   "hub_etag": "gitsha1:14f42787f4dbfa899023df474e73d997d69e28c5",
+   "address": "sha256:f815bd82d0fb54602dd7b512938d1104edc070454ac6aa3a000b3454438122b2",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/examples.js"
+  },
+  {
+   "path": "source/training/replay/README.md",
+   "size": 11994,
+   "hub_etag": "gitsha1:b97cbc8eb9bedd863709a878f368d370028c78f5",
+   "address": "sha256:9d034f709051abbc96c9b4a47d68c4f5bbd712d33de6381ec2d08f1150a08ee6",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/README.md"
+  },
+  {
+   "path": "source/training/replay/benchmark.js",
+   "size": 1816,
+   "hub_etag": "gitsha1:846590fbf9e07ec6a0a156b6efe01832105eb800",
+   "address": "sha256:04fbbb39bd7989dd5cbadd38d28c97196212f62d02f0b9db4565f7caa84463b0",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/benchmark.js"
+  },
+  {
+   "path": "source/training/replay/budget.py",
+   "size": 1622,
+   "hub_etag": "gitsha1:d5b9d5ee4cebbd2cda371a59e9891c834baf77e5",
+   "address": "sha256:22d0ecac842c12e155b5eaad05c96d42f532838750ba19c9cbec52dd74eb7ee3",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/budget.py"
+  },
+  {
+   "path": "source/training/replay/compare.py",
+   "size": 5054,
+   "hub_etag": "gitsha1:26013086531dcf1c62929310b73446725d55253b",
+   "address": "sha256:594ca141e035ffdd75ac00a46d5564120a2aa087f268c776b8a765d1393dde37",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/compare.py"
+  },
+  {
+   "path": "source/training/replay/examples.js",
+   "size": 1586,
+   "hub_etag": "gitsha1:c2f8333334dc17eaf17a65b315d3dbdb6ca372a0",
+   "address": "sha256:acdb931097a46dec0841b8e6a6d7b39d1bbf9796834111ab31054bd780e3db1b",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/examples.js"
+  },
+  {
+   "path": "source/training/replay/extra.json",
+   "size": 20791,
+   "hub_etag": "gitsha1:77d4f7b1cb2febb42fb68d00d8a37ab40e15a3d5",
+   "address": "sha256:6681320f324377499e7d6c678c8bc421be5a1f1d0c024f0848646ec444ff3695",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/extra.json"
+  },
+  {
+   "path": "source/training/replay/extract.js",
+   "size": 2074,
+   "hub_etag": "gitsha1:ce3879c51b74ea1a41a481f7e6565d6cfa92f258",
+   "address": "sha256:9e550f59d1abbfa810071186166da2dde2f2bb34bb3797b4f8916af32e542702",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/extract.js"
+  },
+  {
+   "path": "source/training/replay/fit.py",
+   "size": 5335,
+   "hub_etag": "gitsha1:39a3dee85c8700cb4ffad3d66523c39e25b52966",
+   "address": "sha256:c303caa6773519be78d25dde502176da2d2f819fbe1f7446c77a447382ac6c2d",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/fit.py"
+  },
+  {
+   "path": "source/training/replay/limits.py",
+   "size": 1533,
+   "hub_etag": "gitsha1:9fe171eabca65f0c86b5543c442049b624bc38b5",
+   "address": "sha256:f0ab13ad0a54952b48d675e64e4641c843722942f4d008fb5e4238ef92ea6d46",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/limits.py"
+  },
+  {
+   "path": "source/training/replay/massive.py",
+   "size": 3857,
+   "hub_etag": "gitsha1:d553369f3791717a9c3f68761117fee4a0b83c6a",
+   "address": "sha256:d1b051a95629a33134ce67368806aa4abfd61d244220cca5566821858227aed7",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/massive.py"
+  },
+  {
+   "path": "source/training/replay/paste.js",
+   "size": 1705,
+   "hub_etag": "gitsha1:6ade0b3d23f92dee65b4f6e1b1467c6a6cb7e77c",
+   "address": "sha256:d4aa5c805c6781c7607899e3e4445dad3f56d3b2d1a0eed38b34bced1c3a289d",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/paste.js"
+  },
+  {
+   "path": "source/training/replay/prompts.js",
+   "size": 5345,
+   "hub_etag": "gitsha1:919c54753eab22f00c71e0d957b767dd29f1daf5",
+   "address": "sha256:07463ef8380d57bcbd29c83e73506d120d87c1f03e445cc7aae3d2a27eb301a5",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/prompts.js"
+  },
+  {
+   "path": "source/training/replay/punctuation.js",
+   "size": 2161,
+   "hub_etag": "gitsha1:7c9db57790e716c4a3d48a871a7cdbe56a515e80",
+   "address": "sha256:5be7db817b79d3bd463089da2e052beb03810269eb20b6d438a614881a05ea1e",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/punctuation.js"
+  },
+  {
+   "path": "source/training/replay/queries.py",
+   "size": 3792,
+   "hub_etag": "gitsha1:1cfb844ee1c26468af089c48fa165af95709a434",
+   "address": "sha256:16d26958b85ae49ec1867768d4f0ee482c17779b2a214be361a2ca35dfe3a44c",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/queries.py"
+  },
+  {
+   "path": "source/training/replay/refit.py",
+   "size": 3988,
+   "hub_etag": "gitsha1:3408cabbe8ab3a01820cbd6d0ee4d543edd3b983",
+   "address": "sha256:9fa8913a6a213a8c23f09572495164b5da6615b7ec3bb543ce5f6bd8c43f50b8",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/refit.py"
+  },
+  {
+   "path": "source/training/replay/replay.py",
+   "size": 5929,
+   "hub_etag": "gitsha1:107921cb950e5bda8b2eef0f2aaae38d71af0112",
+   "address": "sha256:d485f04fe2e5c1a172b2057279c4524a47015fbe4d8b16cedcc3fff044efca8b",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/replay.py"
+  },
+  {
+   "path": "source/training/replay/requirements.txt",
+   "size": 43,
+   "hub_etag": "gitsha1:0c555d39e921b8be38a05bc477b404617505b507",
+   "address": "sha256:bad317abb9182080de30bd558a11abb60bb060651f10922c59721a590016cf73",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/requirements.txt"
+  },
+  {
+   "path": "source/training/replay/reserve.js",
+   "size": 508,
+   "hub_etag": "gitsha1:c1e50a9233ffe1411a5110ee2b5c8cc4a0e4615c",
+   "address": "sha256:a9fd3b6cda516db60d4e24723937117b40d69498dcd5e9cad08dc9a106b39ed2",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/reserve.js"
+  },
+  {
+   "path": "source/training/replay/results.json",
+   "size": 227192,
+   "hub_etag": "gitsha1:416193e0701fffb9dbb0bafbba76cc396d060c3b",
+   "address": "sha256:087d8dae4602db2b75aef98a59b5ae2152b2b7ed933b98cd68d6bdd679b17fb0",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/results.json"
+  },
+  {
+   "path": "source/training/replay/results.md",
+   "size": 12674,
+   "hub_etag": "gitsha1:b81b5befc4bc1b956b97b6d46501b1fd027ce9e0",
+   "address": "sha256:4d17ce8744eeb36a00c388c93524fb7a449ce99afe7d1d227a6d8493b7f69293",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/results.md"
+  },
+  {
+   "path": "source/training/replay/rules.js",
+   "size": 1220,
+   "hub_etag": "gitsha1:396e79cb2f6dd90a32c012eec23bc988ac99c236",
+   "address": "sha256:ea755cba35336cd832c2c0f060173b303bd2313d83b86f8b76376565f6b13717",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/rules.js"
+  },
+  {
+   "path": "source/training/replay/runs.js",
+   "size": 2238,
+   "hub_etag": "gitsha1:a37d6002e83f10ff069367af2114b2e84af7072e",
+   "address": "sha256:a65edb150fdc11dae14db053aa924d8454dd34ba1245ae61888cc79edddd18b0",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/runs.js"
+  },
+  {
+   "path": "source/training/replay/sessions.js",
+   "size": 3501,
+   "hub_etag": "gitsha1:83fd2de38a6247307986dbc82b39347aa593b99b",
+   "address": "sha256:e95c3fc9f3b19967a82a7c601b3a18bb84f54d5f1ff99e60034f1b50691f9080",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/sessions.js"
+  },
+  {
+   "path": "source/training/replay/test.json",
+   "size": 17707,
+   "hub_etag": "gitsha1:b73f4848fc83af3e54c766270065ea5afe33ac0e",
+   "address": "sha256:e0de4ae9b466ecdc6b9971d6920fa45ca39ff4c647de3bdf66dff14cc769b650",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/test.json"
+  },
+  {
+   "path": "source/training/replay/test_replay.py",
+   "size": 3256,
+   "hub_etag": "gitsha1:5137c7e08529947a10de603caad9d1039dabf631",
+   "address": "sha256:7ff2b4855b5ae86e4c01688505d1bc1fde33add3b6539c1fb8cda92d0295b798",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/test_replay.py"
+  },
+  {
+   "path": "source/training/replay/timers.js",
+   "size": 629,
+   "hub_etag": "gitsha1:7704300bd6719299e63510bcbcbcaa759c343100",
+   "address": "sha256:76298c6d7b74612fc8542387249054af53fd210e436e531d2d9c0b7cd1d5f1c5",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/replay/timers.js"
+  },
+  {
+   "path": "source/training/requirements.txt",
+   "size": 26,
+   "hub_etag": "gitsha1:4153658dc8a07c8a8088ac54c85645aa04a0fcc0",
+   "address": "sha256:4073f066fe7aaba1e83b29c8ece4bb1eba8438ff39a4ad75359d9796580d2285",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/requirements.txt"
+  },
+  {
+   "path": "source/training/train.py",
+   "size": 9016,
+   "hub_etag": "gitsha1:bcfe8bd8c9c308ab3756485e28845daa907de205",
+   "address": "sha256:af37a4bbda489be157e146908af268c147dac52d3f258bfd295cedcad1a31af7",
+   "url": "https://huggingface.co/ecogpt/preemptive-prompter/resolve/8b9858a0bf0758ad251181f411c58b573affc66a/source/training/train.py"
+  }
+ ]
+}

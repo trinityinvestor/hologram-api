@@ -1,0 +1,190 @@
+{
+ "name": "opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1",
+ "substrate": "huggingface.co",
+ "revision": "78d58ddbbe5978106f3aa4708471e1bc2fe1d851",
+ "manifest": "blake3:056f408149f9ea6bb04b8559e7a9d9d9d672334d0dc6889a64589cfdabd2f8c3",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 481,
+   "hub_etag": "gitsha1:de55bc57553fa3276aebe2603f5abf3bbdba95e3",
+   "address": "sha256:fd6bc4dce4760a508635c41e15d4d00077857144eedcc4ca868da43658c5cab5",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/.gitattributes"
+  },
+  {
+   "path": "README.md",
+   "size": 15445,
+   "hub_etag": "gitsha1:634594e5c72f5fb593a6fb6d581f9cbaf4bba92b",
+   "address": "sha256:257480ed22d0af4de6d9a3027fd8f0373ec44172d799028d7e2082c9a346b8c1",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/README.md"
+  },
+  {
+   "path": "assets/opensearch-neural-sparse-encoding-asym-multilingual-v1-results.png",
+   "size": 464455,
+   "address": "sha256:92198994009557d7b721219322d5dd23f59ea04f6b7905344c8c0ae3c24ecdb9",
+   "weights": true,
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/assets/opensearch-neural-sparse-encoding-asym-multilingual-v1-results.png"
+  },
+  {
+   "path": "assets/opensearch-neural-sparse-encoding-asym-multilingual-v1-sparsity.png",
+   "size": 248502,
+   "address": "sha256:aebd12a0c045e204099745cd3e43ceffb61d53c5b4b58d6fe08b5dae9beda4c4",
+   "weights": true,
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/assets/opensearch-neural-sparse-encoding-asym-multilingual-v1-sparsity.png"
+  },
+  {
+   "path": "config.json",
+   "size": 744,
+   "hub_etag": "gitsha1:3643a11c1a4d4c882856a0abd71e35562c94a00c",
+   "address": "sha256:ff7c9386193faa45d68d7e52aadb13cf5c3caffedc3d4c0f614936e4fae7b30a",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/config.json"
+  },
+  {
+   "path": "config_sentence_transformers.json",
+   "size": 274,
+   "hub_etag": "gitsha1:c0e5c0be44abe119036f12990f8f95f8fa0c7998",
+   "address": "sha256:bb433bbcafdbc99872277804e796eaa34a7743401b3a1b2428e33030d9d3a9fd",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/config_sentence_transformers.json"
+  },
+  {
+   "path": "configuration_milco_sparse.py",
+   "size": 1813,
+   "hub_etag": "gitsha1:301f22b18f243082bf7e2b959fef27923dc56026",
+   "address": "sha256:15ee0bf9778989ddb0b3dd635a3672da932eefee8acc2558c5b5a82b788cf811",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/configuration_milco_sparse.py"
+  },
+  {
+   "path": "document_1_SpladePooling/config.json",
+   "size": 101,
+   "hub_etag": "gitsha1:a6c359ff86b820861a98e5d220842ae779ab1d1d",
+   "address": "sha256:117548bb326dfce4b84654fabe740eb552410c44055440a98d16fc2d3e239de3",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/document_1_SpladePooling/config.json"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 1320228568,
+   "address": "sha256:e7850db13990ba3b398b18c54afa8ea0c5b0904349411deac1b59fc6a1a0679c",
+   "weights": true,
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/model.safetensors"
+  },
+  {
+   "path": "modeling_milco_sparse.py",
+   "size": 8422,
+   "hub_etag": "gitsha1:ef38a1a0e5c010a1f58327c49354bc85dfa72054",
+   "address": "sha256:8666b4ea3bdc6942741adf04b48ec642be215d393c5418d3466886350bd7da1c",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/modeling_milco_sparse.py"
+  },
+  {
+   "path": "modules.json",
+   "size": 121,
+   "hub_etag": "gitsha1:6ee4ea5abb0c91501f27a60ad18b2e97beb72c93",
+   "address": "sha256:89b8a0549b360b10982508ca0e98996dfc48ca67b853f80ea9a5ee8cac93b87b",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/modules.json"
+  },
+  {
+   "path": "onnx/query_encoder_int8.onnx",
+   "size": 125483983,
+   "address": "sha256:fbc739922188472855da85ffe579a16178b2bf8d5c111d5d72ce32777afc459e",
+   "weights": true,
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/onnx/query_encoder_int8.onnx"
+  },
+  {
+   "path": "query_0_MLMTransformer/config.json",
+   "size": 1896,
+   "hub_etag": "gitsha1:506f658eaeeb77e63bc2d95f820ee4994fa72fde",
+   "address": "sha256:f05c3ff5a9c4bbe60bf31e31a20fcb6ccd1a78dd16a62249a4b62f4d2be5ab0c",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/query_0_MLMTransformer/config.json"
+  },
+  {
+   "path": "query_0_MLMTransformer/configuration_milco_sparse.py",
+   "size": 1813,
+   "hub_etag": "gitsha1:301f22b18f243082bf7e2b959fef27923dc56026",
+   "address": "sha256:15ee0bf9778989ddb0b3dd635a3672da932eefee8acc2558c5b5a82b788cf811",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/query_0_MLMTransformer/configuration_milco_sparse.py"
+  },
+  {
+   "path": "query_0_MLMTransformer/model.safetensors",
+   "size": 496775944,
+   "address": "sha256:552a212f7cad365e104ad4d40033d888badd8fd89f33993f13398a482c7df1c8",
+   "weights": true,
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/query_0_MLMTransformer/model.safetensors"
+  },
+  {
+   "path": "query_0_MLMTransformer/modeling_milco_sparse.py",
+   "size": 8422,
+   "hub_etag": "gitsha1:ef38a1a0e5c010a1f58327c49354bc85dfa72054",
+   "address": "sha256:8666b4ea3bdc6942741adf04b48ec642be215d393c5418d3466886350bd7da1c",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/query_0_MLMTransformer/modeling_milco_sparse.py"
+  },
+  {
+   "path": "query_0_MLMTransformer/sentence_bert_config.json",
+   "size": 193,
+   "hub_etag": "gitsha1:de4990cfd253c273713e680c825d74343be7ee49",
+   "address": "sha256:2c9fa1fa475f82703d26c9866f68ddc433f898005c1d68244297fd457afcd4bb",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/query_0_MLMTransformer/sentence_bert_config.json"
+  },
+  {
+   "path": "query_0_MLMTransformer/special_tokens_map.json",
+   "size": 871,
+   "hub_etag": "gitsha1:d1a49f7ece7a2cf8ba21f77d97b2413e142ab73b",
+   "address": "sha256:013787ee251ff611722479197c00853b62113ad303cb0a36524231783c676c69",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/query_0_MLMTransformer/special_tokens_map.json"
+  },
+  {
+   "path": "query_0_MLMTransformer/tokenizer.json",
+   "size": 25301666,
+   "address": "sha256:a9fbddce8a56c646661a85d77361eeca34900c1131aa11046d9a59dae291cf28",
+   "weights": true,
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/query_0_MLMTransformer/tokenizer.json"
+  },
+  {
+   "path": "query_0_MLMTransformer/tokenizer_config.json",
+   "size": 12853,
+   "hub_etag": "gitsha1:00a96f43f62b6ff7f466d212231836f78fe8e86d",
+   "address": "sha256:e1415b59722610dfb1fd268d2b82df2f470d61444f5d16a82674766188a4f6e4",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/query_0_MLMTransformer/tokenizer_config.json"
+  },
+  {
+   "path": "query_1_SpladePooling/config.json",
+   "size": 101,
+   "hub_etag": "gitsha1:a6c359ff86b820861a98e5d220842ae779ab1d1d",
+   "address": "sha256:117548bb326dfce4b84654fabe740eb552410c44055440a98d16fc2d3e239de3",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/query_1_SpladePooling/config.json"
+  },
+  {
+   "path": "router_config.json",
+   "size": 793,
+   "hub_etag": "gitsha1:d45ef80414ab4653c489fe4ab1181491c68769d4",
+   "address": "sha256:5f7c3852549e41292cad28b091f4ce3b620eb4933fdcd8ba8cfa4f13a79f0c48",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/router_config.json"
+  },
+  {
+   "path": "sentence_bert_config.json",
+   "size": 193,
+   "hub_etag": "gitsha1:de4990cfd253c273713e680c825d74343be7ee49",
+   "address": "sha256:2c9fa1fa475f82703d26c9866f68ddc433f898005c1d68244297fd457afcd4bb",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/sentence_bert_config.json"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 964,
+   "hub_etag": "gitsha1:b1879d702821e753ffe4245048eee415d54a9385",
+   "address": "sha256:8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/special_tokens_map.json"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 17082985,
+   "address": "sha256:2c5d470875764c4017cb218f42b73fafe0d0575a07ce85f9474c4070e74ce304",
+   "weights": true,
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1181,
+   "hub_etag": "gitsha1:91ae2bb2010cb9e3f90c75225ea4fb6368142bfc",
+   "address": "sha256:baa1e582ee9d8fac727fd1a946075cb263b30f8ecd4917c784bfac5ba57de842",
+   "url": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1/resolve/78d58ddbbe5978106f3aa4708471e1bc2fe1d851/tokenizer_config.json"
+  }
+ ]
+}

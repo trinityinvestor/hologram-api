@@ -1,0 +1,115 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "aidealab/AnimeGen-I2V",
+  "revision": "6278659f803518d72dd312a1f522e3b34b1afd72",
+  "manifest": "blake3:9aded6449994e79a4430be0912e4fd01729b7003d14f9a550e2b7c2d0f975a98",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/aidealab/AnimeGen-I2V",
+    "readme": "file:README.md@sha256:7ac1d55a1c68e383063571d548213e8ea11468e661ddffe7ada756f1c39ec43c"
+  },
+  "summary": {
+    "value": "AnimeGen I2V is a image-to-video generation model specialized for Japanese anime-style video generation.",
+    "source": "file:README.md@sha256:7ac1d55a1c68e383063571d548213e8ea11468e661ddffe7ada756f1c39ec43c"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 14288901184,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "diffusers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Wan-AI/Wan2.2-I2V-A14B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-06-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-07-13",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 69,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 197287,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 6,
+      "top": [
+        "aidealab/AnimeGen-I2V",
+        "aidealab/AnimeGen-Frame-Interpolation",
+        "testamentaddress01/image-generater"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

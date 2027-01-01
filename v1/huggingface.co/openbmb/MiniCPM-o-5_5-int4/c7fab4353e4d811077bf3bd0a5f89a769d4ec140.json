@@ -1,0 +1,687 @@
+{
+ "name": "openbmb/MiniCPM-o-5_5-int4",
+ "substrate": "huggingface.co",
+ "revision": "c7fab4353e4d811077bf3bd0a5f89a769d4ec140",
+ "manifest": "blake3:d55c11caa49b41226c5d760c34356e40894ce46145ac5ba76dfee423c3834478",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 4257,
+   "hub_etag": "gitsha1:fb1609eef3fbb43c3ee0c8e060a16e73530d9045",
+   "address": "sha256:09dbe34bda59d91877faac70b30d46a7a8a9f381648707acab2811d2995db502",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/.gitattributes"
+  },
+  {
+   "path": ".gitignore",
+   "size": 131,
+   "hub_etag": "gitsha1:9b755af76029e78bc6c4e2f2072d9f1592a38c9e",
+   "address": "sha256:f95bea912333341408004f8d60cfe74a8bb2cd646e24a0fab9996ce67d6cfab2",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/.gitignore"
+  },
+  {
+   "path": "README.md",
+   "size": 40091,
+   "hub_etag": "gitsha1:810081b8179d01da388eaa00c8c861ce41dd651c",
+   "address": "sha256:47b6081fe7c137df0a0a855989bb92abdadaa0f369fb9029304d97a161d5ef75",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/README.md"
+  },
+  {
+   "path": "README_zh.md",
+   "size": 39819,
+   "hub_etag": "gitsha1:ace948ad5ffdf2bcd46c13fe3793cf1ce09a059a",
+   "address": "sha256:f46c853587d80953b8c834b6b4c419917569bee0325525a59920244fd61444e6",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/README_zh.md"
+  },
+  {
+   "path": "assets/HT_ref_audio.wav",
+   "size": 192590,
+   "address": "sha256:cb8f06ba5080cdf548969138881fb8ad8b04e2516108f4e08ba0363b68b613ea",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/HT_ref_audio.wav"
+  },
+  {
+   "path": "assets/Skiing.mp4",
+   "size": 8534409,
+   "address": "sha256:479ace116d6ac92487ad90f415b3ef817cd019bba4521043ef0d5faaa1a8415d",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/Skiing.mp4"
+  },
+  {
+   "path": "assets/Trump_WEF_2018_10s.mp3",
+   "size": 161053,
+   "address": "sha256:4fb796c2bb95538eab22d9b68a31add560305b6d5ccbf150c3f96e7671b6db64",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/Trump_WEF_2018_10s.mp3"
+  },
+  {
+   "path": "assets/audio_cases/assistant_ref.mp4",
+   "size": 65478,
+   "hub_etag": "gitsha1:92967c5e31baae5f200281953c3b62d8d16759c3",
+   "address": "sha256:7e4a56e4418740ee0326f11ca2bd61a54d84e7d23e86a5e030369ee89f8e8390",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/assistant_ref.mp4"
+  },
+  {
+   "path": "assets/audio_cases/assistant_response.mp4",
+   "size": 269504,
+   "address": "sha256:d46268e3beb78b4287a896a09b2df0f895629ecbdcdc4cf3c519fe040084860f",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/assistant_response.mp4"
+  },
+  {
+   "path": "assets/audio_cases/elon_musk__000_assistant_audio.wav",
+   "size": 1762604,
+   "address": "sha256:ff6dced2e686b743f39eee36aef1410913c8d31459bb564dbbf8f81ef8a2da88",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/elon_musk__000_assistant_audio.wav"
+  },
+  {
+   "path": "assets/audio_cases/elon_musk__system_ref_audio.wav",
+   "size": 539032,
+   "address": "sha256:2c4109b2d685e1923ed66433eb08c92047a1f67510629a27edf49af4e5c606dd",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/elon_musk__system_ref_audio.wav"
+  },
+  {
+   "path": "assets/audio_cases/elon_musk_ref.mp4",
+   "size": 165179,
+   "address": "sha256:206c48ec4b08898fbfbfb1ea1fec058750c39c97cd2e5088b15b61fb194d6f7e",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/elon_musk_ref.mp4"
+  },
+  {
+   "path": "assets/audio_cases/elon_musk_response.mp4",
+   "size": 388534,
+   "address": "sha256:d83c3a977fd444351710c9ba2c347c90efd49ed990276c5309867374df373a4f",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/elon_musk_response.mp4"
+  },
+  {
+   "path": "assets/audio_cases/hermione__000_assistant_audio.wav",
+   "size": 1534124,
+   "address": "sha256:cfd18a2ee9e27fdcd65e2d9bf0fe0b3c9ebc28cda6c43279c12e077889c2b88d",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/hermione__000_assistant_audio.wav"
+  },
+  {
+   "path": "assets/audio_cases/hermione__system_ref_audio.wav",
+   "size": 197322,
+   "address": "sha256:46bd82796ce5ebc15b29bc21c1de38284cfa972b2f27cca1f17086516a757dee",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/hermione__system_ref_audio.wav"
+  },
+  {
+   "path": "assets/audio_cases/minicpm_assistant__000_assistant_audio.wav",
+   "size": 1246124,
+   "address": "sha256:fe3b793a6436682d1e684e0f4c158718208ed38926880e01ee84f5aa61c78331",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/minicpm_assistant__000_assistant_audio.wav"
+  },
+  {
+   "path": "assets/audio_cases/minicpm_assistant__system_ref_audio.wav",
+   "size": 192556,
+   "address": "sha256:ad576b50fd2f53ad4bb317b97ed33bc7027071e7e0811a2a2110d995614f1f42",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/minicpm_assistant__system_ref_audio.wav"
+  },
+  {
+   "path": "assets/audio_cases/paimon__000_assistant_audio.wav",
+   "size": 697004,
+   "address": "sha256:9ddd9d8358950a8dab385b8031cb8371a832460f3db4d91e399373705158f346",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/paimon__000_assistant_audio.wav"
+  },
+  {
+   "path": "assets/audio_cases/paimon__system_ref_audio.wav",
+   "size": 479304,
+   "address": "sha256:b9625e7115ff1f47cf842fecbb31db82057ff1863c080870539c31107aa93b9d",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/paimon__system_ref_audio.wav"
+  },
+  {
+   "path": "assets/audio_cases/readme.txt",
+   "size": 57,
+   "hub_etag": "gitsha1:e5364e8ddd7b78003689302b84b2d155bdd3f8be",
+   "address": "sha256:90adb232ace6df4ce062e7d586961ede04f59721a33bed713d69882eae1c192b",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/audio_cases/readme.txt"
+  },
+  {
+   "path": "assets/bajie.wav",
+   "size": 636512,
+   "address": "sha256:16aa8ca3da7dad53680bac68cfde569e11e2f9ef5387b3ae60d68626e94db9d7",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/bajie.wav"
+  },
+  {
+   "path": "assets/fossil.png",
+   "size": 465898,
+   "address": "sha256:b8b3f1668da6e2b503ecea5a6fd40c1a2a666b4bd07b903ba0728fd2fc9f74fb",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/fossil.png"
+  },
+  {
+   "path": "assets/haimianbaobao.wav",
+   "size": 343120,
+   "address": "sha256:27405cf5977f04d3f248693f9b978654fad4f02f931d9746006bffb0ed7b66e1",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/haimianbaobao.wav"
+  },
+  {
+   "path": "assets/highway.png",
+   "size": 840874,
+   "address": "sha256:87c32da6ee77730423ec5fc29d7110878ab18a35791eb11a803088976c3b1f76",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/highway.png"
+  },
+  {
+   "path": "assets/nezha.wav",
+   "size": 457802,
+   "address": "sha256:fe5d8932013ff30a9d8114a6d62e5342999d8c2ddf8509ecfeb1ead71cacf432",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/nezha.wav"
+  },
+  {
+   "path": "assets/omni_duplex1.mp4",
+   "size": 7295040,
+   "address": "sha256:31622e1efd9a7b197a340266037b45aeec13b3b27f010f1ea1d22d9c6e69405f",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/omni_duplex1.mp4"
+  },
+  {
+   "path": "assets/omni_duplex2.mp4",
+   "size": 29285216,
+   "address": "sha256:c04eaef27a821e18db3686fdcc9d4b1dafd441e08f6a0e12d4075b81cb04517e",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/omni_duplex2.mp4"
+  },
+  {
+   "path": "assets/sunwukong.wav",
+   "size": 644650,
+   "address": "sha256:3bdb6c175bd3b2bb02fe7a8cf0ced847d41ab552b2e318bc3c26ee477255eff7",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/sunwukong.wav"
+  },
+  {
+   "path": "assets/system_ref_audio.wav",
+   "size": 539032,
+   "address": "sha256:2c4109b2d685e1923ed66433eb08c92047a1f67510629a27edf49af4e5c606dd",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/system_ref_audio.wav"
+  },
+  {
+   "path": "assets/system_ref_audio_2.wav",
+   "size": 341192,
+   "address": "sha256:4a65d17099239711601cb17e28b7aa7b6149acd153b92fd0366c23902bd4f687",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/system_ref_audio_2.wav"
+  },
+  {
+   "path": "assets/token2wav/campplus.onnx",
+   "size": 28303423,
+   "address": "sha256:a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav/campplus.onnx"
+  },
+  {
+   "path": "assets/token2wav/flow.pt",
+   "size": 623466603,
+   "address": "sha256:15ccff24256ff61537c7f8b51e025116b83405f3fb017b54b008fc97da115446",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav/flow.pt"
+  },
+  {
+   "path": "assets/token2wav/flow.yaml",
+   "size": 1099,
+   "hub_etag": "gitsha1:8638dca97881751e50c132498acbfa41ecf74d6f",
+   "address": "sha256:723295d37bf11f5f1b896ca4f2f4c81ebc2fbb3e51b753c2507ef8461c751486",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav/flow.yaml"
+  },
+  {
+   "path": "assets/token2wav/hift.pt",
+   "size": 83390254,
+   "address": "sha256:3386cc880324d4e98e05987b99107f49e40ed925b8ecc87c1f4939432d429879",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav/hift.pt"
+  },
+  {
+   "path": "assets/token2wav/speech_tokenizer_v2_25hz.onnx",
+   "size": 496082973,
+   "address": "sha256:d43342aa12163a80bf07bffb94c9de2e120a8df2f9917cd2f642e7f4219c6f71",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav/speech_tokenizer_v2_25hz.onnx"
+  },
+  {
+   "path": "assets/token2wav_causal_vocoder/SHA256SUMS",
+   "size": 561,
+   "hub_etag": "gitsha1:0d12f35e859a6b75e0bbd79695129025aeb2f693",
+   "address": "sha256:3034313ff919521f7422764d21f611cd7f76cb9055fe790b9671d4987f1e1e6d",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav_causal_vocoder/SHA256SUMS"
+  },
+  {
+   "path": "assets/token2wav_causal_vocoder/campplus.onnx",
+   "size": 28303423,
+   "address": "sha256:a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav_causal_vocoder/campplus.onnx"
+  },
+  {
+   "path": "assets/token2wav_causal_vocoder/config.yaml",
+   "size": 2208,
+   "hub_etag": "gitsha1:2c68991f8458f827591ef7388293fd4e01bf5983",
+   "address": "sha256:ace4a1aedb96f68ce8d76efdf848cf67ab4d478978c3abbb73877671860be726",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav_causal_vocoder/config.yaml"
+  },
+  {
+   "path": "assets/token2wav_causal_vocoder/flow.pt",
+   "size": 623466603,
+   "address": "sha256:15ccff24256ff61537c7f8b51e025116b83405f3fb017b54b008fc97da115446",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav_causal_vocoder/flow.pt"
+  },
+  {
+   "path": "assets/token2wav_causal_vocoder/flow.yaml",
+   "size": 1099,
+   "hub_etag": "gitsha1:8638dca97881751e50c132498acbfa41ecf74d6f",
+   "address": "sha256:723295d37bf11f5f1b896ca4f2f4c81ebc2fbb3e51b753c2507ef8461c751486",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav_causal_vocoder/flow.yaml"
+  },
+  {
+   "path": "assets/token2wav_causal_vocoder/hift.pt",
+   "size": 83224239,
+   "address": "sha256:9feb63e57ee6e47c7c40ff5f10dcafb005ba9e891bd82cde7f81da3360275e62",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav_causal_vocoder/hift.pt"
+  },
+  {
+   "path": "assets/token2wav_causal_vocoder/hift_original.pt",
+   "size": 83390254,
+   "address": "sha256:3386cc880324d4e98e05987b99107f49e40ed925b8ecc87c1f4939432d429879",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav_causal_vocoder/hift_original.pt"
+  },
+  {
+   "path": "assets/token2wav_causal_vocoder/speech_tokenizer_v2_25hz.onnx",
+   "size": 496082973,
+   "address": "sha256:d43342aa12163a80bf07bffb94c9de2e120a8df2f9917cd2f642e7f4219c6f71",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/assets/token2wav_causal_vocoder/speech_tokenizer_v2_25hz.onnx"
+  },
+  {
+   "path": "cap_duplex.py",
+   "size": 46809,
+   "hub_etag": "gitsha1:ed4cd3cf548618d7e823acddf881f3d9fce2b86c",
+   "address": "sha256:10275f53319fa51cef799e71a12a0f115ebd1b0e8335c2b9c462b67a7e31e978",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/cap_duplex.py"
+  },
+  {
+   "path": "cap_fc_duplex.py",
+   "size": 78467,
+   "address": "sha256:8caa4073bf49d6602b6693580d33ec7298c614150b6b6ee1fb104dc0bddfe1cd",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/cap_fc_duplex.py"
+  },
+  {
+   "path": "cap_simplex.py",
+   "size": 56023,
+   "hub_etag": "gitsha1:000ee907d39c4c2665beba42874af1931112bf56",
+   "address": "sha256:f5c761bbe1112d4cba971a5f8e1321229520db9f4182d72dd7e8b4e1ff043144",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/cap_simplex.py"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7643,
+   "hub_etag": "gitsha1:9770a14854d7a0294bcf0b1aa83329cbb542a3a3",
+   "address": "sha256:c5bb3ab9196915df1287b8bd89b41d1391775981aa15a88a91dfa54f0a5a68fd",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 48270,
+   "hub_etag": "gitsha1:19ad93974b750737b83a8cbb42ded8bff981f6ab",
+   "address": "sha256:e36eea40f8e88cb6f5e337d8fabefc21ee0ed8c58dd692b03f07373ab6b7ee81",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/config.json"
+  },
+  {
+   "path": "configuration_minicpmo.py",
+   "size": 14057,
+   "hub_etag": "gitsha1:d640700fbd31c106f0ac19ae81fee72c8c57776f",
+   "address": "sha256:c9b3ec9e4fadb1f897637ccba7a4c46a77b0fe82dd6ab3ee71a5305c984ccd48",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/configuration_minicpmo.py"
+  },
+  {
+   "path": "fc_protocol.py",
+   "size": 65914,
+   "address": "sha256:be9ac3ebfd37fcec5c5980cbddd9d6d44fb53a2ef57a75cd8df845e3349b22e2",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/fc_protocol.py"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 240,
+   "hub_etag": "gitsha1:cd7544234ba08886c84b0728462fec19082b3a85",
+   "address": "sha256:cefe10a1d31569f347cb0c966be0b333208f40755b3d26c8094fdd596fcf3224",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/generation_config.json"
+  },
+  {
+   "path": "mlp_merger.py",
+   "size": 3109,
+   "hub_etag": "gitsha1:3be06019af0fa08907c15610dab9125837fdd3ec",
+   "address": "sha256:69e51705adc5e7b4d1850eb39056cbfce67b0258ab749dcaafe662d56ea0c532",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/mlp_merger.py"
+  },
+  {
+   "path": "model-00001-of-00005.safetensors",
+   "size": 4999654688,
+   "address": "sha256:fa15da47af1dcc244e0f26005c8031b8b5fbf210751d096641d9b6a517ba2ea0",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/model-00001-of-00005.safetensors"
+  },
+  {
+   "path": "model-00002-of-00005.safetensors",
+   "size": 4999833008,
+   "address": "sha256:39712596134bdc20b0e3c8031372b143c686cea69ef381c3a5b49ddab02a206d",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/model-00002-of-00005.safetensors"
+  },
+  {
+   "path": "model-00003-of-00005.safetensors",
+   "size": 4999830920,
+   "address": "sha256:c701bcc6e0e7adba4621351afe4b42aef78da891d693ca360c134ad20c822af4",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/model-00003-of-00005.safetensors"
+  },
+  {
+   "path": "model-00004-of-00005.safetensors",
+   "size": 4999997592,
+   "address": "sha256:c0f2244e79b9925e5318ed6ca3bc1d7ed69993b5e286f17d368aea6643379708",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/model-00004-of-00005.safetensors"
+  },
+  {
+   "path": "model-00005-of-00005.safetensors",
+   "size": 4107603860,
+   "address": "sha256:42de8324cefd4504a79d42144424927228caf412da97b29e1a24143c13e79733",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/model-00005-of-00005.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 9446354,
+   "address": "sha256:1c7f33a40c490e5c5b79fc6ae2e40635ba0801afcf694ce13ae931dda6d7de4c",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/model.safetensors.index.json"
+  },
+  {
+   "path": "modeling_minicpmo.py",
+   "size": 103980,
+   "address": "sha256:92bbac92f9006716df6522a5ae60c8ccbd5272c6b8791d1e3d101382e671d9dd",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/modeling_minicpmo.py"
+  },
+  {
+   "path": "modeling_navit_siglip.py",
+   "size": 42559,
+   "hub_etag": "gitsha1:58b991de066008f5dbf873e80e23e15fd5ddde2d",
+   "address": "sha256:1a40a58cb7dfa93f723685f860d1cf3caf3a0ecf52b7904db0c4007aacd1536f",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/modeling_navit_siglip.py"
+  },
+  {
+   "path": "modeling_navit_siglip_fast.py",
+   "size": 47899,
+   "hub_etag": "gitsha1:2d3304ee58cf130f2358c01856a4a6144712400b",
+   "address": "sha256:8d44fbec7d3f25355b5322abc7a7e380d77d4b7403818624b4fd02f51322bf17",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/modeling_navit_siglip_fast.py"
+  },
+  {
+   "path": "mrope_canvas.py",
+   "size": 35934,
+   "hub_etag": "gitsha1:dc4038433ea7e8924102347f8a59568cdcb7dc08",
+   "address": "sha256:61378e4a8b94916e650e29901f8804d1566ab4701412d4ade0fcb3745d0d2de2",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/mrope_canvas.py"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 871,
+   "hub_etag": "gitsha1:3a83422f2fc7710ca26e5b5f034f4a7e8f831423",
+   "address": "sha256:16f238d40d8b5abbe2f4773210c807e552e65bb7b3b5740c8cd07b29f474a6d5",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/preprocessor_config.json"
+  },
+  {
+   "path": "processing_minicpmo.py",
+   "size": 73795,
+   "address": "sha256:9ad79120489cfd1f9569f8d1654f1b5209d06a9aa876bf8089343503c2a748b4",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/processing_minicpmo.py"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 2565,
+   "hub_etag": "gitsha1:713c9ed48f582963226c8f2eefd5059a4555ff22",
+   "address": "sha256:f3d57dc0de60dc127515a5577f340d3637dfec8a2a49a9a6ca4f128ddb227fde",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/processor_config.json"
+  },
+  {
+   "path": "recipe.yaml",
+   "size": 713,
+   "hub_etag": "gitsha1:0ff6c4a05fd90e16154a2af2950a2a304d427b82",
+   "address": "sha256:dc80260960467ea429f520be0017cc780e75cf79299a0200cade24e98c52abf8",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/recipe.yaml"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 9676,
+   "hub_etag": "gitsha1:1af3b9a5907d6623578cb32eeae435a5aa7c2a7b",
+   "address": "sha256:fb29700e0b976058974cf522b0730b91760ef6f1ef0e35aa477a9dd03ace980f",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/special_tokens_map.json"
+  },
+  {
+   "path": "token2wav/LICENSE",
+   "size": 11357,
+   "hub_etag": "gitsha1:261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "address": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/LICENSE"
+  },
+  {
+   "path": "token2wav/README.md",
+   "size": 9838,
+   "hub_etag": "gitsha1:ccd242f662e2a282a27ce8f735cb49070eb38b84",
+   "address": "sha256:683a035db7b4c9960b1d657a38f11ab74154d5b63b061d0dc36726a6b3ad3d26",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/README.md"
+  },
+  {
+   "path": "token2wav/__init__.py",
+   "size": 150,
+   "hub_etag": "gitsha1:bcec9a88fcf549935d695514926dcc9b1ead87ff",
+   "address": "sha256:8cce97a3c36f81f709b242a2ada50d345560b21ccbffb0ff7c65a6c43c4b5b6c",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/__init__.py"
+  },
+  {
+   "path": "token2wav/bounded_vocoder.py",
+   "size": 10460,
+   "hub_etag": "gitsha1:db6b3415c08a0093b291cd30fb2e3f109d456183",
+   "address": "sha256:b28df93c87d81091a2a0b599d1e587d191c096e58a878c3d915b277b75053244",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/bounded_vocoder.py"
+  },
+  {
+   "path": "token2wav/cv3_activation.py",
+   "size": 3089,
+   "hub_etag": "gitsha1:8cea54816385d3b6585ccc2417bc71630d578177",
+   "address": "sha256:a4a96caea9f7b05111286de5ea760bdfdf9c4e53448f53420857dc04a50440c2",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/cv3_activation.py"
+  },
+  {
+   "path": "token2wav/cv3_common.py",
+   "size": 9323,
+   "hub_etag": "gitsha1:3f235a62e0455abbbf028635978b800e8be951af",
+   "address": "sha256:69aab9fe9cc80173f72a608e1b632611174f8c8e5032e4d9ce24fef18c8574bd",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/cv3_common.py"
+  },
+  {
+   "path": "token2wav/cv3_convolution.py",
+   "size": 9772,
+   "hub_etag": "gitsha1:edb32b241035852ae07f027d1ea6fcf42f7aaba4",
+   "address": "sha256:bc248837af9458d7fdfa620a072d5f9e5a2851c420e1275fdda34c294e3a75c7",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/cv3_convolution.py"
+  },
+  {
+   "path": "token2wav/cv3_f0_predictor.py",
+   "size": 3740,
+   "hub_etag": "gitsha1:0648db69bb2e732da6caf91700ef7627dc5d0f28",
+   "address": "sha256:2f61fafbd562104be604883e4f12506401d1740febb4d90b6d36d0b47194995e",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/cv3_f0_predictor.py"
+  },
+  {
+   "path": "token2wav/cv3_generator.py",
+   "size": 30431,
+   "hub_etag": "gitsha1:92797e3d1b00200d8e9f9ed554a4dc646e7a20c2",
+   "address": "sha256:817bbf4954353adc0848e73cd0e0fe6123e2b1caa522a3e7667d165851b98786",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/cv3_generator.py"
+  },
+  {
+   "path": "token2wav/original_hift.py",
+   "size": 9953,
+   "hub_etag": "gitsha1:cc6a0afc1d1164f27f51196b7a1b48e4c705e9c6",
+   "address": "sha256:8230deb0308dde1ed0bba65ad50190abdad2b8636a9dad1e33f028f94eeb7e81",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/original_hift.py"
+  },
+  {
+   "path": "token2wav/original_hift_layers.py",
+   "size": 16353,
+   "hub_etag": "gitsha1:e07c58725d8ee2bccffdb138300dac5500e2eda8",
+   "address": "sha256:8c46fc66e3d967a436371e42281ae60a401e4cb47e1e5c3b935ab1b94278903d",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/original_hift_layers.py"
+  },
+  {
+   "path": "token2wav/t2w_attention.py",
+   "size": 14314,
+   "hub_etag": "gitsha1:db4efdf69e5463858f6f42342a4ef1c48eb3d844",
+   "address": "sha256:632df19aa7e712313d0f1b06789ecd28a87960bbbb9ec2d22dc0a09a2794a3dd",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_attention.py"
+  },
+  {
+   "path": "token2wav/t2w_audio.py",
+   "size": 2162,
+   "hub_etag": "gitsha1:e0a81447fd77ca1518513d6ae09ea21db570f465",
+   "address": "sha256:69fc55008915fd0962233030c8e5b54328328d9c415178cbc33e2b4826c1b3e7",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_audio.py"
+  },
+  {
+   "path": "token2wav/t2w_class_utils.py",
+   "size": 1290,
+   "hub_etag": "gitsha1:db7407ea0616daa0df59dfced13d2399bb54d87b",
+   "address": "sha256:bbe9cd3001e98ccb87c7e6c0144590e1b7a6dd1cc72220adf2523be95d7cf8a0",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_class_utils.py"
+  },
+  {
+   "path": "token2wav/t2w_common.py",
+   "size": 3334,
+   "hub_etag": "gitsha1:7ea2ed65ee38163b4927a717713756db3c261b1b",
+   "address": "sha256:588b807789f4706c309353720f4a1e535a0afb972c5bbea45cbfb1cf582b6882",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_common.py"
+  },
+  {
+   "path": "token2wav/t2w_dit.py",
+   "size": 22418,
+   "hub_etag": "gitsha1:cb80edc768fbb42b62824321286bcc21c86bfa3d",
+   "address": "sha256:790c55d898d92c8d874961e5b47b5f9d4dd5c067ec20ca5ea66833b32ce2b15d",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_dit.py"
+  },
+  {
+   "path": "token2wav/t2w_embedding.py",
+   "size": 4766,
+   "hub_etag": "gitsha1:45697dcd493b5088b3c31f63c747bb3e91bb3541",
+   "address": "sha256:db10d92b23343f6e981b66417afafe1b7664c95ba46442a37ad868d32a1b4a8e",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_embedding.py"
+  },
+  {
+   "path": "token2wav/t2w_encoder_layer.py",
+   "size": 6838,
+   "hub_etag": "gitsha1:77921566afb3e17255e959ab83d6ceefede1cc02",
+   "address": "sha256:de5453aaede6eca849261a9ce81e0ce4eaa0bda933de3ba7997d934d8b555c41",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_encoder_layer.py"
+  },
+  {
+   "path": "token2wav/t2w_flow.py",
+   "size": 8095,
+   "hub_etag": "gitsha1:feaeea355d4d3b062275bd089a0cf8ea831df859",
+   "address": "sha256:ef8e1237ab4e6e450719f1c58e8f21653bb1c2c1475bbe7a9c281b72f5f924b0",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_flow.py"
+  },
+  {
+   "path": "token2wav/t2w_flow_matching.py",
+   "size": 8332,
+   "hub_etag": "gitsha1:1c622acb13470f0e1bd87e65e0f14e505ae7ace9",
+   "address": "sha256:f03da8fe91d592dbce66a2a55f1c5674156ea75ef80b24fabc5b48ce310dce60",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_flow_matching.py"
+  },
+  {
+   "path": "token2wav/t2w_mask.py",
+   "size": 1703,
+   "hub_etag": "gitsha1:f15769364c04857e30ba20e054744a13d851e9ae",
+   "address": "sha256:0a40981b9a460472c7f8576de5f11e42a9dcdf2b57158039837761b03e51b696",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_mask.py"
+  },
+  {
+   "path": "token2wav/t2w_positionwise_feed_forward.py",
+   "size": 1887,
+   "hub_etag": "gitsha1:c58b6d205b8c5b0ef7875fef7d1c2f1abde3d6bc",
+   "address": "sha256:af8f55d5d143c5b9c6a1c0ea08ef81f0e5e16f7678a32921443e43981320840a",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_positionwise_feed_forward.py"
+  },
+  {
+   "path": "token2wav/t2w_subsampling.py",
+   "size": 2529,
+   "hub_etag": "gitsha1:705416c203dab85dfc0a9ed8f1e20ef651de5026",
+   "address": "sha256:b858da9ca75ff39e62025ab7b2fe188696ce428227448d90ef10032c87c816a7",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_subsampling.py"
+  },
+  {
+   "path": "token2wav/t2w_upsample_encoder.py",
+   "size": 18748,
+   "hub_etag": "gitsha1:3ea5ff9c3589fa70fa0b7547cf58a1182dd53b16",
+   "address": "sha256:e672dc3c6f159dcdb40e4854067db09ec2da385f639370a70308e2fbe7386508",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/t2w_upsample_encoder.py"
+  },
+  {
+   "path": "token2wav/token2wav_causal_vocoder.py",
+   "size": 14435,
+   "hub_etag": "gitsha1:e64eba6668c8fe052d8b7b4d68a3b8b78af8216c",
+   "address": "sha256:ff3d2173ad0c69bff4e3dda361e1008a6449b46ae5af29d2f62408f0a2aed40e",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/token2wav/token2wav_causal_vocoder.py"
+  },
+  {
+   "path": "tokenization_minicpmo_fast.py",
+   "size": 3249,
+   "hub_etag": "gitsha1:5aa9932fdb825beaa25c1dddd59da426d4acfd63",
+   "address": "sha256:c9c71d0d7ef0c113829e2d810619c9e0a69cffe04c732c4d80599b40a33bc7bf",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/tokenization_minicpmo_fast.py"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 20006639,
+   "address": "sha256:5258fbbb4ba0f29e68974251e7fcbcf36d39c07cc6ccca063b7b6243ea93a14e",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 2517,
+   "hub_etag": "gitsha1:55f2415610e7e75249093d70131a58c67510a335",
+   "address": "sha256:837f3eb527b5144a75712c0ed5d90071c04899b80d45ded3a7c4cad6669f6055",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/tokenizer_config.json"
+  },
+  {
+   "path": "utils.py",
+   "size": 111733,
+   "address": "sha256:36ce1c957647777fc23cb4cdf5a0bbb90a9f541a8c9b9f1051a0b615a8a3a4c4",
+   "weights": true,
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/utils.py"
+  },
+  {
+   "path": "vit_insert_merger.py",
+   "size": 8867,
+   "hub_etag": "gitsha1:77175b4adffc1b48aadf07bc78925fb04b07c888",
+   "address": "sha256:96cce4751a69ddca1fc3967b3cfc26f3f40c4b504c365a6b6266ef8b33a914ed",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4/resolve/c7fab4353e4d811077bf3bd0a5f89a769d4ec140/vit_insert_merger.py"
+  }
+ ]
+}

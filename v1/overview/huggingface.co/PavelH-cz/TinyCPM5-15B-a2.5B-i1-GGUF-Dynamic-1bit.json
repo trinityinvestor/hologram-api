@@ -1,0 +1,78 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "PavelH-cz/TinyCPM5-15B-a2.5B-i1-GGUF-Dynamic-1bit",
+  "revision": "9f713f7bf138697d022388a28ea4c3228679ed83",
+  "manifest": "blake3:19e100517e5d62340ab3b6dccd3f1798989b153b6a027af385c24fcb1cf9ff75",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/PavelH-cz/TinyCPM5-15B-a2.5B-i1-GGUF-Dynamic-1bit",
+    "readme": "file:README.md@sha256:02c13ca80657de72818ec8b172e0b5745bf6b8fb3801873178e5af779f620bb4"
+  },
+  "summary": {
+    "value": "TinyCPM5-15B-a2.5B-i1-GGUF-Dynamic-1bit is a 15B MiniCPM 5 MoE model by PavelH-cz, released Dec 2026, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "parameters": {
+      "value": 15002556640,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "MiniCPM 5 MoE",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "minicpm5_moe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 524288,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "openbmb/MiniCPM5-15B-A2.5B-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

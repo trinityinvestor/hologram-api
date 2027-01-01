@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "TelegramMessenger/TinyASR",
-  "revision": "0b8ad96c026b90e3d47e20fa2b3d7b0c87a68239",
-  "manifest": "blake3:f3e2812e90ed8661406e9600773e1d9d2bf93df99b1ba6a24e46bdf8c703b8e6",
+  "revision": "e536ec4abc61625b162a37275b9bdb6b23c1cc5d",
+  "manifest": "blake3:08f9e7a3c32c5d378be98f451f460fd70c2e2a5acca25b3be32826f98a4bece4",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/TelegramMessenger/TinyASR",
-    "readme": "file:README.md@sha256:2ba039c77321cbb67d99383ad79917cdf24b21b6ced1c2d3e207a427764d90aa"
+    "readme": "file:README.md@sha256:3e96627b35f2b20de4ce53d00a214fb49653c02bd71dbea246dfdebaf30e97da"
   },
   "summary": {
     "value": "tinyasr is a lightweight speech recognition library and collection of quantized INT4 Zipformer models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size (30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
-    "source": "file:README.md@sha256:2ba039c77321cbb67d99383ad79917cdf24b21b6ced1c2d3e207a427764d90aa"
+    "source": "file:README.md@sha256:3e96627b35f2b20de4ce53d00a214fb49653c02bd71dbea246dfdebaf30e97da"
   },
   "glance": {
     "task": {
@@ -127,11 +127,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-29",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2421,
+      "value": 3916,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -142,22 +142,24 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 48,
-        "Fine tuned": 8
+        "Adapter": 1,
+        "Quantized": 70,
+        "Fine tuned": 54
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 48,
-        "finetune": 8
+        "adapter": 1,
+        "quantized": 70,
+        "finetune": 54
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 14,
+      "count": 34,
       "top": [
         "mrfakename/tinyasr",
         "VIDraft/AI-Model-Market",

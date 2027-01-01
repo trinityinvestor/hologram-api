@@ -1,0 +1,78 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mesmertech/MAGI-2-INT8-ConvRot",
+  "revision": "87240d4d2a2e3dd14d4d8221f04d4a57e56bee66",
+  "manifest": "blake3:a544826f4bdd60451d467860a881b882443a96d561f5e006fafdd661ea95ad12",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mesmertech/MAGI-2-INT8-ConvRot",
+    "readme": "file:README.md@sha256:fb635040b53434d8906c4219a5c66fa6d0ca595c5bffa3449baffa8145334f99"
+  },
+  "summary": {
+    "value": "Non-commercial use only under the MAGI Model Community License Agreement v1.0. Downloading or using these files binds you to the full agreement, including the use restrictions, the Acceptable Use Policy in Annex 1, the disclaimers and the liability limits.",
+    "source": "file:README.md@sha256:fb635040b53434d8906c4219a5c66fa6d0ca595c5bffa3449baffa8145334f99"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 482942210344,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "INT8 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "sand-ai/MAGI-2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

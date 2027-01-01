@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
-  "revision": "096ff30a3aaa20442b585d613026d3c4b778af8f",
-  "manifest": "blake3:825e35b4f363b1c75c563b1f2165455d4b783d75cf3067e71f242e2f3a64cad8",
+  "revision": "22c14a8dfce4b619308b1623782a3b3e0906342d",
+  "manifest": "blake3:e46e201006a3c8478863f44653c6db1c6f9a7e5b742de56b5c66afe8168973df",
   "addressed": true,
-  "generated": "2026-12-27",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt",
-    "readme": "file:README.md@sha256:f0cd8120777ccc379bdd6a8dfb2979afbd1641116b4d5b6e5ba471ebf6694f0f"
+    "readme": "file:README.md@sha256:2ed730c0ede650bea9ee41f21eb9dd1012ac67f974136e5c386ec6a0f7e3f738"
   },
   "summary": {
     "value": "From custom GPU quantization to hand-tuned PC decode kernels, these packs run on the native STQ-Trellis stack I engineered and merged directly into upstream Basalt:",
-    "source": "file:README.md@sha256:f0cd8120777ccc379bdd6a8dfb2979afbd1641116b4d5b6e5ba471ebf6694f0f"
+    "source": "file:README.md@sha256:2ed730c0ede650bea9ee41f21eb9dd1012ac67f974136e5c386ec6a0f7e3f738"
   },
   "glance": {
     "task": {
@@ -66,27 +66,29 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-26",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 164,
+      "value": 319,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 351063,
+      "value": 496871,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
+        "Quantized": 2,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "quantized": 2,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -94,9 +96,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 3,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Rights4AI/AI-Model-Market",
+        "rafathasan/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

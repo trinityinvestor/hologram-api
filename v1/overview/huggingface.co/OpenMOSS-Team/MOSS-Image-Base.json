@@ -4,7 +4,7 @@
   "revision": "85975793d8b3d432f1b6e27f352abaa4c2a4c0d3",
   "manifest": "blake3:8b618e5c79283d739cb10d02e2c48aaabd9c10a50e63b93f7a57156a1c996a11",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/OpenMOSS-Team/MOSS-Image-Base",
     "readme": "file:README.md@sha256:f9a207bae9ce68953a4b63a846a4bce858a498b354304e11180c89272c9fcfa1"
@@ -71,30 +71,30 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 716,
+      "value": 723,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 23720,
+      "value": 25600,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Adapter": 132,
+        "Adapter": 140,
         "Merged": 6,
-        "Quantized": 23,
-        "Fine tuned": 77
+        "Quantized": 24,
+        "Fine tuned": 80
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 132,
+        "adapter": 140,
         "merge": 6,
-        "quantized": 23,
-        "finetune": 77
+        "quantized": 24,
+        "finetune": 80
       },
       "source": "api:childrenModelCount"
     }
@@ -113,11 +113,11 @@
   },
   "spaces": {
     "value": {
-      "count": 62,
+      "count": 63,
       "top": [
+        "RioShiina/ImageGen",
         "OpenMOSS-Team/MOSS-Image",
-        "Kanameishi/ImageGen",
-        "0ppxnhximxr/snapref-moss-v4"
+        "mrfakename/moss-image-trainer"
       ]
     },
     "source": "api:spaces"

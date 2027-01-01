@@ -4,7 +4,7 @@
   "revision": "aea8dfbd88e18ccefa4df9404851a9a1fc73c80f",
   "manifest": "blake3:d6dd42695088c865c3a057c2b886b8dbfe48b58b8dfe34d348aee649cb3ec5ad",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/FenomAI/Qwen3.6-27B-AWQ-INT4",
     "readme": "file:README.md@sha256:85813960c287939b3fe25cb90fa087fce951d8cd5853aa2f257e7560960207f2",
@@ -33,7 +33,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 29325129246,
+      "value": 27781427952,
       "source": "api:safetensors.total"
     },
     "architecture": {
@@ -49,7 +49,7 @@
       "source": "file:config.json@sha256:a13b992719a73678c65ada989e7fc2b1d3f28044cccc3587046c73b14c99d4ff#max_position_embeddings"
     },
     "precision": {
-      "value": "INT32 87%, BF16 13%",
+      "value": "INT32 89%, BF16 11%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -91,7 +91,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 431827,
+      "value": 431863,
       "source": "api:downloadsAllTime"
     }
   },

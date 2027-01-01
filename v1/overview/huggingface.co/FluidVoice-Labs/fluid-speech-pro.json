@@ -4,7 +4,7 @@
   "revision": "46027a3bffc5817ce8f9b29add0a062610134a90",
   "manifest": "blake3:8f61fc932ccdc498785c44f5c8c54db69c85626c3a14f67b1f580f51e95e0c42",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/FluidVoice-Labs/fluid-speech-pro",
     "readme": "file:README.md@sha256:39104a379f96af66acfaa9ed1ec2eb4b538afb0d297fd8caebe64e92acb3ab1e",
@@ -112,11 +112,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 146,
+      "value": 151,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 11693,
+      "value": 12000,
       "source": "api:downloadsAllTime"
     }
   },
@@ -190,14 +190,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 12,
+        "Quantized": 13,
         "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 12,
+        "quantized": 13,
         "finetune": 6
       },
       "source": "api:childrenModelCount"
@@ -232,9 +232,9 @@
     "value": {
       "count": 5,
       "top": [
+        "SperoAI/open-asr-leaderboard-odesa",
         "RyeAI/danish-asr-leaderboard",
-        "fffiloni/voice-isolator",
-        "FluidVoice-Labs/fluid-speech-pro"
+        "fffiloni/voice-isolator"
       ]
     },
     "source": "api:spaces"

@@ -1,0 +1,168 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "DeepCybo/PhysBrain1.6-9B-Preview",
+  "revision": "cc9268d39981d6e151d76835747d6aead5917833",
+  "manifest": "blake3:a11503cdd53bedb7ebba52ac669cb74aebc7f5be87fb95979d52ea865a0fa126",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/DeepCybo/PhysBrain1.6-9B-Preview",
+    "readme": "file:README.md@sha256:d15cac0f98a7ed70fd3abce2614de1f91c556b9e4a26dd36fc2f249c1516d2d6",
+    "config": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923"
+  },
+  "summary": {
+    "value": "PhysBrain 1.6 Preview brings together powerful scene understanding and closed-loop robot use in a single physical foundation model. Across diverse environments, it can identify objects, reason about spatial relationships, and anticipate how scenes will evolve.",
+    "source": "file:README.md@sha256:d15cac0f98a7ed70fd3abce2614de1f91c556b9e4a26dd36fc2f249c1516d2d6"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9409813744,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5_vision",
+      "source": "file:config.json@sha256:663c3a08f8a7c1a6863a8fca0d3e94d445855270e0c06523f752ed177cfd9923#vision_config"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2609.14973",
+        "title": "PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models",
+        "first_author": "DeepCybo Team",
+        "authors": 54,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "DeepCybo/physbrain1-6-9b-preview-demo"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

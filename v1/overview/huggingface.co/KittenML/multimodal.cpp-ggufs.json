@@ -1,0 +1,70 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "KittenML/multimodal.cpp-ggufs",
+  "revision": "e1c24f9b860c0a2ce4a63e4d2abdc0fc6758b1e9",
+  "manifest": "blake3:35749584780196beddae56c7651c431f336b582b3fe967a1c583ecceb2312711",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/KittenML/multimodal.cpp-ggufs",
+    "readme": "file:README.md@sha256:a1f80d794a44cb61a981eb26a6941e898c93e5691d76f499dde60bd6e237dfd4"
+  },
+  "summary": {
+    "value": "GGUF and runtime weights for Multimodal.cpp — speech, transcription, image and video models in native C++.",
+    "source": "file:README.md@sha256:a1f80d794a44cb61a981eb26a6941e898c93e5691d76f499dde60bd6e237dfd4"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ACE-Music/Ace-Step1.5"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-11",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 6,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 432599,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

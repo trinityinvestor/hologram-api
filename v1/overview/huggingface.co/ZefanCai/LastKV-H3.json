@@ -1,0 +1,82 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ZefanCai/LastKV-H3",
+  "revision": "8636f16661527bc68e54f33ed88fc0b8356b80a6",
+  "manifest": "blake3:9f0bd49e0bd793524e49d9996b0336c3cf3ca76eadd32eec54a623098f88ba3d",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ZefanCai/LastKV-H3",
+    "readme": "file:README.md@sha256:c0856c5938aa4cd8d9fac6eff91ffdef2f54946683a08c10c1eca9201afedac9",
+    "config": "file:config.json@sha256:7623d1c77d4bee97dfc16391bb111d6ab04b842276d492aed275aaee233f3af5"
+  },
+  "summary": {
+    "value": "LastKV-H3 is a 33.12B-parameter, 50-layer autoregressive causal Video Diffusion Transformer trained with LastKV 1-layer historical KV cache sharing (50L → 1L).",
+    "source": "file:README.md@sha256:c0856c5938aa4cd8d9fac6eff91ffdef2f54946683a08c10c1eca9201afedac9"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "lastkv",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 33,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 50,
+      "source": "file:config.json@sha256:7623d1c77d4bee97dfc16391bb111d6ab04b842276d492aed275aaee233f3af5#num_layers"
+    },
+    "hidden": {
+      "value": 5376,
+      "source": "file:config.json@sha256:7623d1c77d4bee97dfc16391bb111d6ab04b842276d492aed275aaee233f3af5#hidden_size"
+    },
+    "heads": {
+      "value": 56,
+      "source": "file:config.json@sha256:7623d1c77d4bee97dfc16391bb111d6ab04b842276d492aed275aaee233f3af5#num_attention_heads"
+    },
+    "rope_theta": {
+      "value": 10000.0,
+      "source": "file:config.json@sha256:7623d1c77d4bee97dfc16391bb111d6ab04b842276d492aed275aaee233f3af5#rope_theta"
+    }
+  }
+}

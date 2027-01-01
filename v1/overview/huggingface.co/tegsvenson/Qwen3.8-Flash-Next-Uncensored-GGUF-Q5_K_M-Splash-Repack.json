@@ -1,0 +1,91 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "tegsvenson/Qwen3.8-Flash-Next-Uncensored-GGUF-Q5_K_M-Splash-Repack",
+  "revision": "9300dfec262a385a09f6af12a1981f2474013a32",
+  "manifest": "blake3:c2dbab68aaa4083a9c5c3cfba08c04c85db739178fd7365b5102e85acdb8269b",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/tegsvenson/Qwen3.8-Flash-Next-Uncensored-GGUF-Q5_K_M-Splash-Repack",
+    "readme": "file:README.md@sha256:3e88960c9dbce28532631c4805052d5eb18145bb473591b33ac36c305cf2b614"
+  },
+  "summary": {
+    "value": "A repack of the Q5KM quant from orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF for Splash. Two things differ from the original: 96 small tensors are stored as F32 instead of Q5K, and the embedded chat template is Sharp v22.5.0 instead of the stock one.",
+    "source": "file:README.md@sha256:3e88960c9dbce28532631c4805052d5eb18145bb473591b33ac36c305cf2b614"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 176943899520,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1928,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

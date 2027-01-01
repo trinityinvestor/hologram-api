@@ -1,0 +1,100 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "netprojects/Agent-Venus-35BA3B-GGUF",
+  "revision": "7288739da16fdf3704f75194a76f53bc1e3b1c7c",
+  "manifest": "blake3:e75aab1a5d7cd84b2da5a99db9445c703a99b6b71e213f7afe548deba511a249",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/netprojects/Agent-Venus-35BA3B-GGUF",
+    "readme": "file:README.md@sha256:a6908e10ef70e87b33ffdf98985c73d7ee477a6f7f7e6889bb64a59d8f414673"
+  },
+  "summary": {
+    "value": "These are GGUF files of Agent-Venus-35BA3B for llama.cpp and the apps built on it. The files are 35.2 to 60.0 GB.",
+    "source": "file:README.md@sha256:a6908e10ef70e87b33ffdf98985c73d7ee477a6f7f7e6889bb64a59d8f414673"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Agent-Venus-35BA3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 25052,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

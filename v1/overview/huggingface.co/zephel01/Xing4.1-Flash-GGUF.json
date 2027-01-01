@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "zephel01/Xing4.1-Flash-GGUF",
+  "revision": "5397872685225819b2a3d42dd3bd84f0c4ef1fce",
+  "manifest": "blake3:27f51ba37d4bc71aab12c3194e808f3002832e2ca98cb9c3185d331b7b25e453",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/zephel01/Xing4.1-Flash-GGUF",
+    "readme": "file:README.md@sha256:56dc618e721cf379de53c1543f4f1eaecd17820268df8ab557dcb8233624f066"
+  },
+  "summary": {
+    "value": "GGUFs of XingChen-AGI/Xing4.1-Flash (Apache-2.0; 285B parameters, 17B active), made from the official BF16 checkpoint. All 256 experts of every layer and the MTP layer are kept.",
+    "source": "file:README.md@sha256:56dc618e721cf379de53c1543f4f1eaecd17820268df8ab557dcb8233624f066"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 286106822656,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 32",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek32",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "ja"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "XingChen-AGI/Xing4.1-Flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

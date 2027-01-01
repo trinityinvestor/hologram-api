@@ -4,7 +4,7 @@
   "revision": "52a432672732425e4c19765b9fec9b5810e6f4ba",
   "manifest": "blake3:08c1fc30974c93acaaf9332478636e2188347da3cb4c66b324f72385edc60113",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/nvidia/Nemotron-3-Diarization",
     "readme": "file:README.md@sha256:111370508eeeb0f397b13cef6c0d5c6cfa55a0f7089c8df7dd54dd2e8e597e86",
@@ -61,11 +61,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 840,
+      "value": 849,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 586700,
+      "value": 642369,
       "source": "api:downloadsAllTime"
     }
   },
@@ -78,15 +78,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 58,
-        "Fine tuned": 27
+        "Quantized": 66,
+        "Fine tuned": 31
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 58,
-        "finetune": 27
+        "quantized": 66,
+        "finetune": 31
       },
       "source": "api:childrenModelCount"
     }
@@ -152,9 +152,9 @@
     "value": {
       "count": 15,
       "top": [
+        "Trelis/speaker-separation-1",
         "nvidia/nemotron-diarization",
-        "nvidia/NeMo-Speech-Streaming-Multispeaker-ASR",
-        "eustlb/vad-models-on-the-hub"
+        "hugging-apps/speaker-separation-1"
       ]
     },
     "source": "api:spaces"

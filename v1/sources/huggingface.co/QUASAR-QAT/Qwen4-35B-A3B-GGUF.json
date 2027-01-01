@@ -1,18 +1,18 @@
 {
   "name": "QUASAR-QAT/Qwen4-35B-A3B-GGUF",
-  "manifest": "blake3:3c991146c0f3652fd469fe60a35946bb5e48c0478c765eaf9dc79cf6816b6d7d",
-  "revision": "894b53b57d89dbef6e6c16cd0c89986009a5aa9b",
-  "checked": "2026-12-31",
+  "manifest": "blake3:8f758868d14dd7dae6e00d9c1e11a12bc683d8287aab67ea3502160bfed96a4b",
+  "revision": "4810fd843609097844e750d1211436bc86214ef6",
+  "checked": "2027-01-01",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "QUASAR-QAT/Qwen4-35B-A3B-GGUF",
       "page": "https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF",
-      "files": 34,
-      "identical": 34,
-      "weights": 31,
-      "weights_identical": 31
+      "files": 36,
+      "identical": 36,
+      "weights": 33,
+      "weights_identical": 33
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,27 @@
       "repo": "QUASAR-QAT/Qwen4-35B-A3B-GGUF",
       "page": "https://modelscope.cn/models/QUASAR-QAT/Qwen4-35B-A3B-GGUF",
       "resolve": "https://modelscope.cn/models/QUASAR-QAT/Qwen4-35B-A3B-GGUF/resolve/master/",
-      "files": 34,
-      "identical": 33,
-      "weights": 31,
-      "weights_identical": 31,
+      "files": 36,
+      "identical": 20,
+      "weights": 33,
+      "weights_identical": 19,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "Qwen4-35B-A3B-QUASAR-IQ1_S-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-IQ2_S-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-IQ2_XXS-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-IQ3_S-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-IQ3_XXS-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-Q2_K_XL-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-Q3_K_XL-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-Q4_K_M-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-Q4_K_XL-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-Q5_K_M-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-Q6_K-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-QUASAR-Q8_0-00001-of-00002.gguf",
+        "README.md",
+        "base_v2_kld_pareto.png",
+        "base_v2_vs_rivals.png"
       ]
     }
   ]

@@ -4,7 +4,7 @@
   "revision": "511b3709fccd1889fbc2f5abb8b957fbdbaf1872",
   "manifest": "blake3:8ab8683137db55b120dc4c1f631c6ee65eb824796881ef99509254c3ff93f1f5",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Hy4.1-flash-INT4",
     "readme": "file:README.md@sha256:09b2ffa8b46a79f521c4101452c10c72d9e1e5f3fce69493ed3a8be23a1ad95d",
@@ -33,7 +33,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 91736046125,
+      "value": 220628826669,
       "source": "api:safetensors.total"
     },
     "experts": {
@@ -57,7 +57,7 @@
       "source": "file:config.json@sha256:2b8f40a51f6e9aae56e5671d1d53a2728609e44a147ab1ed74e885b19b8af001#max_position_embeddings"
     },
     "precision": {
-      "value": "BF16 74%, INT32 20%, FP8 6%",
+      "value": "INT32 67%, BF16 30%, FP8 2%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 15,
+      "value": 68,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2,
+      "value": 5671,
       "source": "api:downloadsAllTime"
     }
   },
@@ -141,15 +141,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1,
-        "Fine tuned": 1
+        "Quantized": 8,
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1,
-        "finetune": 1
+        "quantized": 8,
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
     }
@@ -159,5 +159,14 @@
       "value": "AutoModelForSeq2SeqLM",
       "source": "api:transformersInfo.auto_model"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Rights4AI/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

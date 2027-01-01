@@ -1,18 +1,18 @@
 {
   "name": "Xylolabs/INTELLECT-4-GGUF",
-  "manifest": "blake3:5f90147c1d1e747238962b44c9d87f8b07fccc3b897d8a7534c0dc3b467d1d17",
-  "revision": "a782931d0b6d61cb7799c19d9847e75fc4096df8",
-  "checked": "2026-12-31",
+  "manifest": "blake3:1da70af830e97c60578c3dbbe69f89e72b5fed70b40df490bfbf405e3d763df4",
+  "revision": "deb126dc5d673c268d626e521aedd963280291f9",
+  "checked": "2027-01-01",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "Xylolabs/INTELLECT-4-GGUF",
       "page": "https://huggingface.co/Xylolabs/INTELLECT-4-GGUF",
-      "files": 29,
-      "identical": 29,
-      "weights": 20,
-      "weights_identical": 20
+      "files": 34,
+      "identical": 34,
+      "weights": 25,
+      "weights_identical": 25
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,23 @@
       "repo": "Xylolabs/INTELLECT-4-GGUF",
       "page": "https://modelscope.cn/models/Xylolabs/INTELLECT-4-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/INTELLECT-4-GGUF/resolve/master/",
-      "files": 29,
-      "identical": 28,
-      "weights": 20,
-      "weights_identical": 20,
+      "files": 34,
+      "identical": 22,
+      "weights": 25,
+      "weights_identical": 19,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "BENCHMARKS.md",
+        "INTELLECT-4-Q4_K_M-00001-of-00005.gguf",
+        "INTELLECT-4-Q4_K_M-00002-of-00005.gguf",
+        "INTELLECT-4-Q4_K_M-00003-of-00005.gguf",
+        "INTELLECT-4-Q4_K_M-00004-of-00005.gguf",
+        "INTELLECT-4-Q4_K_M-00005-of-00005.gguf",
+        "MANIFEST",
+        "README.md",
+        "accuracy-by-size.csv",
+        "accuracy-mean-kl-dark.png",
+        "accuracy-top1-dark.png"
       ]
     }
   ]

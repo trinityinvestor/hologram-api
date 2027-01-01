@@ -4,7 +4,7 @@
   "revision": "0e5e6aa7d6d750e2b1504ba11a8136cb58aeb3cd",
   "manifest": "blake3:9f28f0508fac0100721967ccc06ae600cd6747c727c229e3b0a919b5ea1b8198",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/internlm/Intern-Decision-4B",
     "readme": "file:README.md@sha256:61e1700574cbe987ce232c164ac815a638fc8ce709972e7d54c2a3422b4dccc3",
@@ -91,7 +91,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 18925,
+      "value": 19882,
       "source": "api:downloadsAllTime"
     }
   },
@@ -133,7 +133,7 @@
     "children": {
       "value": {
         "Adapter": 3,
-        "Quantized": 5,
+        "Quantized": 6,
         "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
@@ -141,7 +141,7 @@
     "children_raw": {
       "value": {
         "adapter": 3,
-        "quantized": 5,
+        "quantized": 6,
         "finetune": 4
       },
       "source": "api:childrenModelCount"
@@ -174,8 +174,8 @@
       "count": 10,
       "top": [
         "multimodalart/jev-decision-index",
-        "hotchpotch/S1MB-leaderboard",
-        "hugging-apps/internlm-intern-decision-4b"
+        "assix-research/jev-decision-index",
+        "hotchpotch/S1MB-leaderboard"
       ]
     },
     "source": "api:spaces"

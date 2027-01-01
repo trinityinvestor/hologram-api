@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "florian862-art/DeepSeek-V4.1-Flash-1214-STQ-Basalt",
-  "revision": "6b81219a3dbf5a4593e7514b4f1d121bd65fbe6d",
-  "manifest": "blake3:fbfcccbe12be7a987770d5516067f51640fb5a64c0a51b259cf78bbd78c54bc0",
+  "revision": "03d100ddb43f2b3d28ef82e1481154502c52ee1f",
+  "manifest": "blake3:defe6305e3d5de88067b0d00a8a4a4672a67af4eeb0e68ca1991a4fcb663dcb6",
   "addressed": true,
-  "generated": "2026-12-27",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/florian862-art/DeepSeek-V4.1-Flash-1214-STQ-Basalt",
-    "readme": "file:README.md@sha256:897b0b66f2d5c536ae65cb5fa856a87079162d73ed0e5f1707d7fae8aea2066d"
+    "readme": "file:README.md@sha256:21d1f4ffc9ce1cf72c184196cf7f0f7b529b21332cf7bea5eab038956650080c"
   },
   "summary": {
     "value": "From custom GPU quantization to hand-tuned PC decode kernels, these packs run on the native STQ-Trellis stack I engineered and merged directly into upstream Basalt:",
-    "source": "file:README.md@sha256:897b0b66f2d5c536ae65cb5fa856a87079162d73ed0e5f1707d7fae8aea2066d"
+    "source": "file:README.md@sha256:21d1f4ffc9ce1cf72c184196cf7f0f7b529b21332cf7bea5eab038956650080c"
   },
   "glance": {
     "task": {
@@ -65,16 +65,27 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-26",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 35,
+      "value": 50,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1429029,
+      "value": 2461756,
       "source": "api:downloadsAllTime"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 3,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "Rights4AI/AI-Model-Market",
+        "rafathasan/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

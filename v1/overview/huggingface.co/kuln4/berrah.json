@@ -1,0 +1,102 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "kuln4/berrah",
+  "revision": "7c94d82200372a362908b189913e29f322b1fb60",
+  "manifest": "blake3:9a72f48cdc5f4ca5d3343d410f605b37fe1ebd56798d22553453e9dcafcb95af",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/kuln4/berrah",
+    "readme": "file:README.md@sha256:4460f06bbfcfe8dfd71ccc68931c2322a21638de23a6a04089de984ab7b45e99",
+    "config": "file:config.json@sha256:405f0dcd92f7feba6011ed4eac5c8d4f74cba9712f07fd5cfa3063bbdd95402c"
+  },
+  "summary": {
+    "value": "Berrah (البرّاح) reads Moroccan Darija aloud, including sentences that switch to French halfway through. It is a full fine-tune of VoxCPM2 (2B) on conversational Darija, and it outputs 48 kHz audio.",
+    "source": "file:README.md@sha256:4460f06bbfcfe8dfd71ccc68931c2322a21638de23a6a04089de984ab7b45e99"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to speech",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2290004544,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "voxcpm",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ary",
+        "ar",
+        "fr"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "openbmb/VoxCPM2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 23,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/berrah"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

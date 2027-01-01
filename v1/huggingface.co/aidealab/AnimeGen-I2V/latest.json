@@ -1,0 +1,155 @@
+{
+ "name": "aidealab/AnimeGen-I2V",
+ "substrate": "huggingface.co",
+ "revision": "6278659f803518d72dd312a1f522e3b34b1afd72",
+ "manifest": "blake3:9aded6449994e79a4430be0912e4fd01729b7003d14f9a550e2b7c2d0f975a98",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1923,
+   "hub_etag": "gitsha1:8ccf00541805a8e5ce9157ca9f612caf58ac4881",
+   "address": "sha256:430d6110dae57218002455533a794e34cc811699f93cf5cc1a88cc3368023631",
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/.gitattributes"
+  },
+  {
+   "path": "FutureLoveSong.mp4",
+   "size": 57894999,
+   "address": "sha256:f2891b5070e1dca3ffea7754b3eb33122275081541433811c5a67d52bb6be4f1",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/FutureLoveSong.mp4"
+  },
+  {
+   "path": "LICENSE",
+   "size": 10173,
+   "hub_etag": "gitsha1:4947287f7b5ccb5d1e8b7b2d3aa5d89f322c160d",
+   "address": "sha256:0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9",
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 12231,
+   "hub_etag": "gitsha1:cd701f991a0f8be8cc98edad71df2fb2f3f19943",
+   "address": "sha256:7ac1d55a1c68e383063571d548213e8ea11468e661ddffe7ada756f1c39ec43c",
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/README.md"
+  },
+  {
+   "path": "README_ja.md",
+   "size": 13092,
+   "hub_etag": "gitsha1:036f6b50ea95d53ce52af5c3fd1b99494235b696",
+   "address": "sha256:aafa354c059dd795d61b2544d2bb597dcdcc82b58ab9e605818907bb8c7974a3",
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/README_ja.md"
+  },
+  {
+   "path": "animegen.jpg",
+   "size": 36579,
+   "hub_etag": "gitsha1:a7d4a4e5dbad13bedb6c03b9fb3b5c1d9668488f",
+   "address": "sha256:1f8e888f3356d9984d8344e09b919a05f4798837b97380d16654743c2a01912e",
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/animegen.jpg"
+  },
+  {
+   "path": "high_noise.safetensors",
+   "size": 28577915912,
+   "address": "sha256:38d68bb4183b6d6157a1b28ab5a8b4e6dbc409f19f439dcb5ea6fb63a7435b83",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/high_noise.safetensors"
+  },
+  {
+   "path": "low_noise.safetensors",
+   "size": 28577915912,
+   "address": "sha256:6696eef948b9577c7d44e94d46cd49e1d32abd1f1cb8e17bbd71014b2aa32ada",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/low_noise.safetensors"
+  },
+  {
+   "path": "sample.png",
+   "size": 2166329,
+   "address": "sha256:f57bc74a9c4f7548186e4f66e1baa1783b0fb3a1cae3f10fe67eb97449d0f8f2",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/sample.png"
+  },
+  {
+   "path": "sample_1.png",
+   "size": 1320118,
+   "address": "sha256:b4ed7ab44ac5c591b408cb5454843096288d0e0b688db9b162e74ad8d99a176f",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/sample_1.png"
+  },
+  {
+   "path": "sample_2.png",
+   "size": 1016547,
+   "address": "sha256:41f8d51a52ec5ce57483efd2953398b6ac2480523057d5d5bf079122ef5a0b01",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/sample_2.png"
+  },
+  {
+   "path": "transformer/config.json",
+   "size": 495,
+   "hub_etag": "gitsha1:6faa2a4784713cc61ef605d64ff148322ab4aa04",
+   "address": "sha256:1f7cf9ea332ceec5b3e6c8b18abcc2cf44c9f281b5f198fad0673488983e8e18",
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer/config.json"
+  },
+  {
+   "path": "transformer/diffusion_pytorch_model-00001-of-00003.safetensors",
+   "size": 9969048744,
+   "address": "sha256:cf4ac767fefaf0cabf785a799f15ca8bbe3e1378c46c2c1427b1d908e538498c",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer/diffusion_pytorch_model-00001-of-00003.safetensors"
+  },
+  {
+   "path": "transformer/diffusion_pytorch_model-00002-of-00003.safetensors",
+   "size": 9891560008,
+   "address": "sha256:2b767f23fc89409bde52128e53ec8624be2c3aeaf8baf6dfdffd8ff8672c5049",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer/diffusion_pytorch_model-00002-of-00003.safetensors"
+  },
+  {
+   "path": "transformer/diffusion_pytorch_model-00003-of-00003.safetensors",
+   "size": 8717306128,
+   "address": "sha256:8f3adce5e532f6977b4afa8876eb4ec8d9c5e35f28aa34cf38397ee4d3abd04c",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer/diffusion_pytorch_model-00003-of-00003.safetensors"
+  },
+  {
+   "path": "transformer/diffusion_pytorch_model.safetensors.index.json",
+   "size": 97307,
+   "hub_etag": "gitsha1:f96784391f499467487b164270ce26d51d0638dd",
+   "address": "sha256:9ab0946ec603b1c7e0482ca993665ad6dc9fe1eee02beb36401a2aaf1f35efcb",
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer/diffusion_pytorch_model.safetensors.index.json"
+  },
+  {
+   "path": "transformer_2/config.json",
+   "size": 495,
+   "hub_etag": "gitsha1:6faa2a4784713cc61ef605d64ff148322ab4aa04",
+   "address": "sha256:1f7cf9ea332ceec5b3e6c8b18abcc2cf44c9f281b5f198fad0673488983e8e18",
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer_2/config.json"
+  },
+  {
+   "path": "transformer_2/diffusion_pytorch_model-00001-of-00003.safetensors",
+   "size": 9969048744,
+   "address": "sha256:7179f8377244205578f330f08bf8c4d3d6468cba32f39709592e8fcd0c6e52ce",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer_2/diffusion_pytorch_model-00001-of-00003.safetensors"
+  },
+  {
+   "path": "transformer_2/diffusion_pytorch_model-00002-of-00003.safetensors",
+   "size": 9891560008,
+   "address": "sha256:26fe79c523bab788390e6bb99b81fa23044e57bdd3be0c2dca1b4dbdc072bbd0",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer_2/diffusion_pytorch_model-00002-of-00003.safetensors"
+  },
+  {
+   "path": "transformer_2/diffusion_pytorch_model-00003-of-00003.safetensors",
+   "size": 8717306128,
+   "address": "sha256:b945f1691543ab7f412374dd728f50a111c13ab8ce5d55169ad5ec8421ed92d6",
+   "weights": true,
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer_2/diffusion_pytorch_model-00003-of-00003.safetensors"
+  },
+  {
+   "path": "transformer_2/diffusion_pytorch_model.safetensors.index.json",
+   "size": 97307,
+   "hub_etag": "gitsha1:f96784391f499467487b164270ce26d51d0638dd",
+   "address": "sha256:9ab0946ec603b1c7e0482ca993665ad6dc9fe1eee02beb36401a2aaf1f35efcb",
+   "url": "https://huggingface.co/aidealab/AnimeGen-I2V/resolve/6278659f803518d72dd312a1f522e3b34b1afd72/transformer_2/diffusion_pytorch_model.safetensors.index.json"
+  }
+ ]
+}

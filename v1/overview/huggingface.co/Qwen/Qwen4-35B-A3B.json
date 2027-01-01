@@ -4,7 +4,7 @@
   "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
   "manifest": "blake3:e3ed5db2e3fc7bd1e44b435aab8149c3136c50a438ecfd3f8b0712c13bf55c00",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B",
     "readme": "file:README.md@sha256:eed00fb5a379276532f6441312e56ef0d80d1c51d429e72a1438cec40048db42",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 11551,
+      "value": 12741,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 496288,
+      "value": 639930,
       "source": "api:downloadsAllTime"
     }
   },
@@ -234,21 +234,21 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 294,
-        "Merged": 36,
-        "Quantized": 2004,
-        "drafter": 7,
-        "Fine tuned": 694
+        "Adapter": 347,
+        "Merged": 42,
+        "Quantized": 2268,
+        "drafter": 10,
+        "Fine tuned": 821
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 294,
-        "merge": 36,
-        "quantized": 2004,
-        "drafter": 7,
-        "finetune": 694
+        "adapter": 347,
+        "merge": 42,
+        "quantized": 2268,
+        "drafter": 10,
+        "finetune": 821
       },
       "source": "api:childrenModelCount"
     }
@@ -270,11 +270,6 @@
           "task": "conversational"
         },
         {
-          "provider": "deepinfra",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
           "provider": "featherless-ai",
           "status": "live",
           "task": "conversational"
@@ -292,9 +287,9 @@
     "value": {
       "count": 100,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "fastgpu/vram-and-gpu-cost-calculator",
-        "webml-community/Qwen4-WebGPU"
+        "webml-community/Qwen4-WebGPU",
+        "trl-lib/trl-recipes",
+        "VIDraft/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

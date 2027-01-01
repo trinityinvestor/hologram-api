@@ -1,0 +1,97 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Zapdev-Labs/CYBER-FROST-3.8-122726-GGUF",
+  "revision": "4598de404df702e999d6cb681b5100c2a7cdf0bd",
+  "manifest": "blake3:7a2a4a74b8b650ee0300fd5f3b9216732182e6d29e2d1aa19a63bb7685c891ff",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Zapdev-Labs/CYBER-FROST-3.8-122726-GGUF",
+    "readme": "file:README.md@sha256:d4fba4e53eea4acd639f3f45be82d1e30957c7bd6aac8c22f6e6e47fd28df193"
+  },
+  "summary": {
+    "value": "llama.cpp GGUF Ladder of Blackfrost-AI/CYBER-FROST-3.8-122726 (Qwen4ExpForConditionalGeneration · 48 Layers: 36 Linear-Attention + 12 Full-Attention · 512 Routed Experts [Top-10] + 1 Shared Expert · 180B Total Parameters, 6B Active · 1 Native BF16 MTP Layer · 262,144 Native Context · Intact 27-Block ViT-G/14…",
+    "source": "file:README.md@sha256:d4fba4e53eea4acd639f3f45be82d1e30957c7bd6aac8c22f6e6e47fd28df193"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 51200245760,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "llama.cpp",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Blackfrost-AI/CYBER-FROST-3.8-122726"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 12076,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

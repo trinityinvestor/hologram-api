@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "MobiusDevelopment/Dory2.0-4B-Uncensored-Q4_K_M",
+  "revision": "06e797f1f9ee3dcc1003d01993a45f91c57a393c",
+  "manifest": "blake3:21ccf747e81d43b0a04b7c033a729eb4b2d227789ccf5d741c3e02515bd94d25",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/MobiusDevelopment/Dory2.0-4B-Uncensored-Q4_K_M",
+    "readme": "file:README.md@sha256:46aad6703665b8558225846b48abd2f9c9d54a9272c07f37c39eb24930441145"
+  },
+  "summary": {
+    "value": "NVIDIA Nemotron Labs Dory 2.0 4B with refusals removed by Kujirachan's CHiPS edit, as one Q4KM GGUF (2.69 GB). Text only, English and code, up to 256K context, thinking on by default, tool calls supported.",
+    "source": "file:README.md@sha256:46aad6703665b8558225846b48abd2f9c9d54a9272c07f37c39eb24930441145"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4116202816,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Dory2",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "dory2",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 502,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

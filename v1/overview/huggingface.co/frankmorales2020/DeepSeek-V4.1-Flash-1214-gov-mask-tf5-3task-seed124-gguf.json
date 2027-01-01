@@ -1,0 +1,75 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "frankmorales2020/DeepSeek-V4.1-Flash-1214-gov-mask-tf5-3task-seed124-gguf",
+  "revision": "83c3c64acc6aae04f682de0cdac56ab4703be049",
+  "manifest": "blake3:6b68045771adff93eeba286602d0a750c82ec835898252a4ebdfee065c3059a6",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/frankmorales2020/DeepSeek-V4.1-Flash-1214-gov-mask-tf5-3task-seed124-gguf",
+    "readme": "file:README.md@sha256:d0b6e1bca8f1fa5566f0427b4b343f221e458a10fc013c86c847c3e16a792863"
+  },
+  "summary": {
+    "value": "Continual learning without forgetting: bottleneck adapters after blocks 36-39 of 40 (d = 5120, 128 units per layer) on the frozen unsloth DeepSeek-V4.1-Flash-1214 UD-IQ1S GGUF, trained on three overlapping AG News tasks in sequence (A: World vs Sports, B: Business vs Sci/Tech, C: World vs Sci/Tech).",
+    "source": "file:README.md@sha256:d0b6e1bca8f1fa5566f0427b4b343f221e458a10fc013c86c847c3e16a792863"
+  },
+  "glance": {
+    "parameters": {
+      "value": 5275654,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Govmask",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "govmask",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 640,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "datasets": {
+    "value": [
+      "fancyzhx/ag_news"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

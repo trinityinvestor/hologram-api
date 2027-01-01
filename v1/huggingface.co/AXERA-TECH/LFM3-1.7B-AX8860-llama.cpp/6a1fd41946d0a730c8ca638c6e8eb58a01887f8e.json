@@ -1,0 +1,113 @@
+{
+ "name": "AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp",
+ "substrate": "huggingface.co",
+ "revision": "6a1fd41946d0a730c8ca638c6e8eb58a01887f8e",
+ "manifest": "blake3:5239226a64112db0452220aff214f7f8361f760af5515d37906cc81d7d3871fc",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 2017,
+   "hub_etag": "gitsha1:60944d626ce46668113a24e63da2374440dea5ee",
+   "address": "sha256:43167d4bf504724dee60314d7c9800ddb42d0b045e7ef0f34a1e285ad236a5d0",
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/.gitattributes"
+  },
+  {
+   "path": "BIN_COMMIT",
+   "size": 10,
+   "hub_etag": "gitsha1:6b6d48eb2c7578144aad552972b450c9d4703ea3",
+   "address": "sha256:0ef85e85083ccb68936f05991db4d5977241c3cc35928bcf1892c5b1493f15fa",
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/BIN_COMMIT"
+  },
+  {
+   "path": "LFM3-1.7B-Q4_K_M.gguf",
+   "size": 1099627808,
+   "address": "sha256:3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+   "weights": true,
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/LFM3-1.7B-Q4_K_M.gguf"
+  },
+  {
+   "path": "LFM3-1.7B-Q8_0.gguf",
+   "size": 1846238496,
+   "address": "sha256:8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6",
+   "weights": true,
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/LFM3-1.7B-Q8_0.gguf"
+  },
+  {
+   "path": "LFM3-1.7B-QAD-Q4_0.gguf",
+   "size": 1049615680,
+   "address": "sha256:43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452",
+   "weights": true,
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/LFM3-1.7B-QAD-Q4_0.gguf"
+  },
+  {
+   "path": "LICENSE",
+   "size": 10574,
+   "hub_etag": "gitsha1:25e731c697c4fe4c52ee654cedf7106a827748d2",
+   "address": "sha256:4d28ca14dedc0b3d0fcc2b3339f0e79931faa33874f3d24f522183a8fc70068c",
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 7136,
+   "hub_etag": "gitsha1:e17e5fc4768b3d70a42e9e18a0b41558e8b87cff",
+   "address": "sha256:52e274d490a90f26791351275faf7c640f91231e2e2e3ad5585276c2754636fd",
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/README.md"
+  },
+  {
+   "path": "bench.sh",
+   "size": 1013,
+   "hub_etag": "gitsha1:81b453b8d703cd161202b4731bc159dc8e01c201",
+   "address": "sha256:ebcc3571618c6a47764b3900fea553505c524689439c853330a4db19e0f2e211",
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/bench.sh"
+  },
+  {
+   "path": "bin/llama-bench",
+   "size": 16741984,
+   "address": "sha256:92da8eb61703e651aa3f31e14e3c1954aba717d25a01d2bc8afc6b04fcbfc82e",
+   "weights": true,
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/bin/llama-bench"
+  },
+  {
+   "path": "bin/llama-cli",
+   "size": 25058264,
+   "address": "sha256:9261745f97db26b7ee28818bedc854356f30e36dc00ca83f55394270c502c067",
+   "weights": true,
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/bin/llama-cli"
+  },
+  {
+   "path": "bin/llama-completion",
+   "size": 16663384,
+   "address": "sha256:c8f8bd9192c57ca382bb97e7b496976daaaa7d5c02b4686b02544c7f9f33a3f8",
+   "weights": true,
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/bin/llama-completion"
+  },
+  {
+   "path": "bin/llama-mtmd-cli",
+   "size": 19169816,
+   "address": "sha256:892327c7a446268ec5eebe578fb708cb7fbf064dfd04fd187c75353b6eee1ef4",
+   "weights": true,
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/bin/llama-mtmd-cli"
+  },
+  {
+   "path": "bin/llama-perplexity",
+   "size": 16666568,
+   "address": "sha256:df8f427ae14c8d737ebf0223d67ecf13f9874f4a7aa439f743b5f58f474959f1",
+   "weights": true,
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/bin/llama-perplexity"
+  },
+  {
+   "path": "bin/llama-server",
+   "size": 24911200,
+   "address": "sha256:be74d9765a70f67e04118d83f728fc0a218f8ab1d0403465eda341b95134f647",
+   "weights": true,
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/bin/llama-server"
+  },
+  {
+   "path": "run.sh",
+   "size": 2759,
+   "hub_etag": "gitsha1:753a1b9f1d8bc9077c3a80cc43cde591c5b4dcfc",
+   "address": "sha256:aa2093f010afca7dea95a57d7b800128befbf105b78302b103935231ecd58e72",
+   "url": "https://huggingface.co/AXERA-TECH/LFM3-1.7B-AX8860-llama.cpp/resolve/6a1fd41946d0a730c8ca638c6e8eb58a01887f8e/run.sh"
+  }
+ ]
+}

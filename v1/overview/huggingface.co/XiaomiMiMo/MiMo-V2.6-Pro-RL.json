@@ -4,7 +4,7 @@
   "revision": "a066ba0057192126bd5d255f37138265fc1a435e",
   "manifest": "blake3:d50bba484807c07c86610c7253ed29a7c87368da7f5f48f3000688d02c11d9f7",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/XiaomiMiMo/MiMo-V2.6-Pro-RL",
     "readme": "file:README.md@sha256:6a404a7763105f70d5b259b06306562d192735a905e76fab1609ecad79fdbd0a",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 828,
+      "value": 830,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 174376,
+      "value": 180713,
       "source": "api:downloadsAllTime"
     }
   },
@@ -156,6 +156,24 @@
   },
   "benchmarks": {
     "value": [
+      {
+        "dataset": "llamaindex/BackOfficeBench",
+        "task": "days_passed",
+        "value": 0,
+        "date": "2026-12-16",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/llamaindex/BackOfficeBench-results/tree/5a5d726c76c2882a5ad09ccabf3c7f120993f738/sessions/mimo-v2.6-pro",
+        "notes": "claude-code, xiaomi/mimo-v2.6-pro (0/71 days)"
+      },
+      {
+        "dataset": "llamaindex/BackOfficeBench",
+        "task": "companies_passed",
+        "value": 0,
+        "date": "2026-12-16",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/llamaindex/BackOfficeBench-results/tree/5a5d726c76c2882a5ad09ccabf3c7f120993f738/sessions/mimo-v2.6-pro",
+        "notes": "claude-code, xiaomi/mimo-v2.6-pro (0/20 companies)"
+      },
       {
         "dataset": "SeerRay-Lab/TAE-Bench",
         "task": "teb191",
@@ -275,8 +293,8 @@
       "count": 11,
       "top": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "FineEnvs/multi-harness-rl",
-        "quaedra/best-local-llm-for-your-gpu"
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "FineEnvs/multi-harness-rl"
       ]
     },
     "source": "api:spaces"

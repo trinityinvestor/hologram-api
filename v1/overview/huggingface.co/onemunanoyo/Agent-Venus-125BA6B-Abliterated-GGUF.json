@@ -1,0 +1,101 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "onemunanoyo/Agent-Venus-125BA6B-Abliterated-GGUF",
+  "revision": "04109ea4ed936cfb353f9f22c1532cc34167eb6f",
+  "manifest": "blake3:8f54b99ecccc09cbdac06fb085a2e6b990d9e4b8f9a0f8f84469bb038a55cb4e",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/onemunanoyo/Agent-Venus-125BA6B-Abliterated-GGUF",
+    "readme": "file:README.md@sha256:4a386b1cad20079a05ac3400a0527bfe216da0807c093d27c1b896cc1b7d7d74"
+  },
+  "summary": {
+    "value": "Split-PLE, split-mmproj GGUF quantizations of an abliterated derivative of inclusionAI/Agent-Venus-125BA6B, with the n-gram PLE table (perlayertokenembd.weight) stored separately so any body quant can be paired with any PLE quant.",
+    "source": "file:README.md@sha256:4a386b1cad20079a05ac3400a0527bfe216da0807c093d27c1b896cc1b7d7d74"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 51200245760,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "inclusionAI/Agent-Venus-125BA6B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 8,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 25282,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

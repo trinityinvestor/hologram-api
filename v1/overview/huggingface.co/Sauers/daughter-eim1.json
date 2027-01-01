@@ -4,7 +4,7 @@
   "revision": "1b49d8f5743cfd0d6be303f63105ca12a6844371",
   "manifest": "blake3:53b3b7e1acaef04fbd1db86a23f919522f9cf8f42b07d108e1cde1a929eddf54",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/Sauers/daughter-eim1",
     "readme": "file:README.md@sha256:a4c145e9ef2eb97592b809afaf1be2a148e45f777614e395d9ec3b1aef5fdb85",
@@ -62,33 +62,37 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 60,
+      "value": 417,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 5108,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Fine tuned": 1
+        "Merged": 1,
+        "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "finetune": 1
+        "merge": 1,
+        "finetune": 4
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 5,
       "top": [
-        "hugging-apps/daughter-eim1-poetry"
+        "VIDraft/AI-Model-Market",
+        "hugging-apps/daughter-eim1-poetry",
+        "Rights4AI/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

@@ -4,15 +4,13 @@
   "revision": "3a85363986b55eb3aed97e837d6431bdf86d5c45",
   "manifest": "blake3:b723faf6a61ff57554cf228f9927ed02654b9c30eb9a65f9e8b8e6ee359ed1a2",
   "addressed": true,
-  "generated": "2026-12-24",
+  "generated": "2027-01-01",
   "provenance": {
-    "api": "https://huggingface.co/api/models/SenturkAI/SenturkMini-1.7B-TR-Instruct-v0.1",
-    "readme": "file:README.md@sha256:a62a9ae420e6bc1bffeb1d82d7c6a2d80262fc4b08eeb12df3cc981547912b19",
-    "config": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9"
+    "api": "https://huggingface.co/api/models/SenturkAI/SenturkMini-1.7B-TR-Instruct-v0.1"
   },
   "summary": {
-    "value": "SenturkMini-1.7B-TR-Instruct-v0.1, Qwen/Qwen3-1.7B-Base temel modeli üzerine inşa edilmiş, 16K (16.384 token) bağlam uzunluğuna ve 161.600 genişletilmiş Türkçe sözlüğe sahip, kompakt ve yüksek verimli bir Türkçe kurumsal dil modelidir.",
-    "source": "file:README.md@sha256:a62a9ae420e6bc1bffeb1d82d7c6a2d80262fc4b08eeb12df3cc981547912b19"
+    "value": "SenturkMini-1.7B-TR-Instruct-v0.1 is a 1.7B Qwen 3 model for text generation by SenturkAI, released Nov 2026, under Apache 2.0.",
+    "source": "derived:template"
   },
   "glance": {
     "task": {
@@ -37,15 +35,15 @@
     },
     "architecture": {
       "value": "Qwen 3",
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#model_type"
+      "source": "api:config.model_type"
     },
     "architecture_id": {
       "value": "qwen3",
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#model_type"
+      "source": "api:config.model_type"
     },
     "context": {
       "value": 32768,
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#max_position_embeddings"
+      "source": "api:gguf.context_length"
     },
     "precision": {
       "value": "BF16",
@@ -88,7 +86,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-27",
+      "value": "2026-12-28",
       "source": "api:lastModified"
     },
     "likes": {
@@ -96,38 +94,8 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1564,
+      "value": 2250,
       "source": "api:downloadsAllTime"
-    }
-  },
-  "architecture": {
-    "layers": {
-      "value": 28,
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#num_hidden_layers"
-    },
-    "hidden": {
-      "value": 2048,
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#hidden_size"
-    },
-    "heads": {
-      "value": 16,
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#num_attention_heads"
-    },
-    "kv_heads": {
-      "value": 8,
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#num_key_value_heads"
-    },
-    "vocab": {
-      "value": 161600,
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#vocab_size"
-    },
-    "context": {
-      "value": 32768,
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#max_position_embeddings"
-    },
-    "tied": {
-      "value": true,
-      "source": "file:config.json@sha256:cdac9e0cb1503ef8528f3f3820383c130269a8a6222edab81c771a963437afa9#tie_word_embeddings"
     }
   },
   "run": {

@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "smoothovalrock/Xing4.1-Flash-285B-A17B-Plato-v1-Heretic-Uncensored-GGUF",
+  "revision": "b0f8ec2745cad4f10feaa195434eb3a9af39024b",
+  "manifest": "blake3:82d513378387dec7ed874ce8c64d3c22cf2260a67afb3e123bd3bc29ca6fbe84",
+  "addressed": true,
+  "generated": "2027-01-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/smoothovalrock/Xing4.1-Flash-285B-A17B-Plato-v1-Heretic-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:5ac96be5af48c8ae7f9747a0518d6e853d05397f4534ffa36edf214063f90819"
+  },
+  "summary": {
+    "value": "Zero-patch stock ggml-org/llama.cpp-compatible (general.architecture = \"glm-dsa\", KL = 3.9e-7 nats vs official PyTorch Xing41FlashForCausalLM), Bilingual (EN + ZH) 4-Gate SVD-shielded CleanHeretic Uncensored GGUF suite for XingChen-AGI/Xing4.1-Flash (285B total / 17B active per token, native 1M context, Artificial…",
+    "source": "file:README.md@sha256:5ac96be5af48c8ae7f9747a0518d6e853d05397f4534ffa36edf214063f90819"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 3211264,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "GLM Dsa",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "glm-dsa",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "XingChen-AGI/Xing4.1-Flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 2,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}
