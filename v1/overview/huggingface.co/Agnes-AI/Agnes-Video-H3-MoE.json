@@ -1,0 +1,79 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Agnes-AI/Agnes-Video-H3-MoE",
+  "revision": "25012eb29c1beebd665a2799ee3ecbc4351960d8",
+  "manifest": "blake3:23ab3a998d67362de119aaae2a21035b33e818215cc7933a37c0d9a879287f59",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Agnes-AI/Agnes-Video-H3-MoE",
+    "readme": "file:README.md@sha256:31921f384a2f417e17d949f1882c781091ecb5fd3a2d28141c8ffa124a02bf83"
+  },
+  "summary": {
+    "value": "This experimental checkpoint converts the FFNs in blocks 15–34 of MiniMax-H3 FL2VA to token-level sparse MoE. Each token runs one shared expert and selects one of eight private experts.",
+    "source": "file:README.md@sha256:31921f384a2f417e17d949f1882c781091ecb5fd3a2d28141c8ffa124a02bf83"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "minimax-h3",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "MiniMaxAI/MiniMax-H3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 28,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6819,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/agnes-video-h3-moe"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

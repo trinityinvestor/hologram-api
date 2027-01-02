@@ -1,18 +1,18 @@
 {
   "name": "TenStrip/LTX2.5-10Eros",
-  "manifest": "blake3:3785bea551e5c9aa705128136836eb92574809a83cb57a44e2d1b2781c77be0c",
-  "revision": "b403ab446a3ff34e67cca05f999c4df2a770b818",
-  "checked": "2027-01-01",
+  "manifest": "blake3:0f770baf74a1eaa5c6bf653f3a0edd6d971d4a794d93e02428fde123d5332a40",
+  "revision": "6cdc26930d25f675638d45b773af3f4a98b26819",
+  "checked": "2027-01-02",
   "sources": [
     {
       "kind": "huggingface.co",
       "name": "Hugging Face",
       "repo": "TenStrip/LTX2.5-10Eros",
       "page": "https://huggingface.co/TenStrip/LTX2.5-10Eros",
-      "files": 3,
-      "identical": 3,
-      "weights": 1,
-      "weights_identical": 1
+      "files": 5,
+      "identical": 5,
+      "weights": 3,
+      "weights_identical": 3
     },
     {
       "kind": "modelscope.cn",
@@ -20,12 +20,15 @@
       "repo": "TenStrip/LTX2.5-10Eros",
       "page": "https://modelscope.cn/models/TenStrip/LTX2.5-10Eros",
       "resolve": "https://modelscope.cn/models/TenStrip/LTX2.5-10Eros/resolve/master/",
-      "files": 3,
-      "identical": 2,
-      "weights": 1,
+      "files": 5,
+      "identical": 1,
+      "weights": 3,
       "weights_identical": 1,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "distilled lora/ltx-2.5-distilled-lora-rank128_energy.safetensors",
+        "ltx-2.5-10Eros_v1.6_bf16_distilled.safetensors"
       ]
     }
   ]

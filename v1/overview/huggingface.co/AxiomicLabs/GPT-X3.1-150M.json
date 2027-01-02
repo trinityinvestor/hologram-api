@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "AxiomicLabs/GPT-X3.1-150M",
-  "revision": "ff951ce6c87b9e0777d68420188010460988e8a3",
-  "manifest": "blake3:ee097d65f95a6c774809d23e4298e4f5482e9b63b9c5e8f6fe214f2627ba9cd7",
+  "revision": "31c8ee7fa042a54105d1f62122feb1dc68bd984f",
+  "manifest": "blake3:0441af1b478090ad42477367f0d374bab41de4b4555931a683e0e00a27f4a862",
   "addressed": true,
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AxiomicLabs/GPT-X3.1-150M",
-    "readme": "file:README.md@sha256:0c64ff3de76953e33af27697dfa0cf667fc99e132c03021748d9f2c7894ca7d8",
+    "readme": "file:README.md@sha256:a192b9f4976ee8453597d9559b549fb3e88c4f70c90631f67969a90ed93fe81e",
     "config": "file:config.json@sha256:8af4f81abcb6588f0ead057bacbb6a77e3135fb3adff89e0466ee3949b51f032"
   },
   "summary": {
     "value": "GPT-X3.1-150M is a continued-pretraining release of AxiomicLabs/GPT-X3-150M, using the same 149M-parameter TX5 hybrid GDN2/gated GQA architecture trained with TrainWork on an additional 80B tokens of heavily processed new data (155B total compute tokens)",
-    "source": "file:README.md@sha256:0c64ff3de76953e33af27697dfa0cf667fc99e132c03021748d9f2c7894ca7d8"
+    "source": "file:README.md@sha256:a192b9f4976ee8453597d9559b549fb3e88c4f70c90631f67969a90ed93fe81e"
   },
   "glance": {
     "task": {
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2027-01-01",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 13,
+      "value": 25,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 2,
       "source": "api:downloadsAllTime"
     }
   },
@@ -137,13 +137,13 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 3
       },
       "source": "api:childrenModelCount"
     }
@@ -157,19 +157,51 @@
   "datasets": {
     "value": [
       "nvidia/Nemotron-ClimbMix",
-      "openbmb/UltraData-Code",
-      "openbmb/UltraData-Math",
-      "AxiomicLabs/SFTset-SLM",
+      "karpathy/climbmix-400b-shuffle",
+      "HuggingFaceTB/dclm-edu",
+      "openbmb/Ultra-FineWeb",
       "IFM/TxT360-v2",
-      "nvidia/OpenMathInstruct-2"
+      "HuggingFaceFW/finephrase",
+      "openbmb/UltraX-Preview",
+      "AxiomicLabs/FactBase-DCLM",
+      "allenai/dolma3_dolmino_mix-100B-1025",
+      "nvidia/OpenMathInstruct-2",
+      "IFM/Math-Reasoning",
+      "ostapeno/tinygsm-mind",
+      "openbmb/UltraData-Math",
+      "nvidia/Nemotron-Math-v2",
+      "openbmb/UltraData-Code",
+      "nvidia/OpenCodeInstruct",
+      "OpenCoder-LLM/opc-sft-stage2",
+      "bigcode/self-oss-instruct-sc2-exec-filter-50k",
+      "IFM/Code-Reasoning",
+      "PleIAs/SYNTH",
+      "IFM/Pretrain-Behaviors",
+      "IFM/SFT-Reasoning",
+      "IFM/TxT360-3efforts",
+      "AxiomicLabs/SFTset-SLM",
+      "nvidia/Nemotron-SFT-Instruction-Following-Chat-v4",
+      "nvidia/Nemotron-SFT-Instruction-Following-Chat-v3",
+      "nvidia/Nemotron-Cascade-2-SFT-Data",
+      "nvidia/Nemotron-SFT-Agentic-v4",
+      "nvidia/Nemotron-SFT-Science-v2",
+      "nvidia/Nemotron-SFT-Finance-Document-Grounded-Reasoning-v1",
+      "OpenMed/Medical-Reasoning-SFT-GPT-OSS-120B-V2",
+      "jacobmorrison/puzzle_data_160k_with_reasoning",
+      "PleIAs/synth-ethics-mcq-100k",
+      "HuggingFaceTB/Countdown-Task-GOLD",
+      "ianncity/GLM-5.2-Logic-Puzzles",
+      "slmconsortium/OpenThink",
+      "HuggingFaceTB/smoltalk2"
     ],
     "source": "api:cardData.datasets"
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "CriterionResearch/SLM-STRATA-LEADERBOARD"
+        "CriterionResearch/SLM-STRATA-LEADERBOARD",
+        "Specialgfhdhdh/continual-lfm"
       ]
     },
     "source": "api:spaces"

@@ -4,7 +4,7 @@
   "revision": "c821f00ff9acc5fb406b0a4005b0b68d990f6c38",
   "manifest": "blake3:75659f2008aeb7d184a050d776f451d009d185218c574b20629b64460b041cf0",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/runmyai/Qwen3.8-Flash-Next-TokenWing",
     "readme": "file:README.md@sha256:74ac038acb1b029cfe6b33e976f7f74a9c9a13a767bcbfa4301b885ace0da628"
@@ -14,6 +14,23 @@
     "source": "file:README.md@sha256:74ac038acb1b029cfe6b33e976f7f74a9c9a13a767bcbfa4301b885ace0da628"
   },
   "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
     "parameters": {
       "value": 176943899520,
       "source": "api:gguf.total"
@@ -55,15 +72,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-01",
+      "value": "2026-12-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 3,
+      "value": 4,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 382737,
+      "value": 384743,
       "source": "api:downloadsAllTime"
     }
   }

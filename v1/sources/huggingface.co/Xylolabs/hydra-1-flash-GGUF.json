@@ -2,7 +2,7 @@
   "name": "Xylolabs/hydra-1-flash-GGUF",
   "manifest": "blake3:5882136bcd9a6a5fd9672a5a33882c0de7b4dc77a1320ed072137fd6365d7015",
   "revision": "a5a8ff3d85e67fca28d8c99e33fdad752ec2f4b3",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,14 @@
       "page": "https://modelscope.cn/models/Xylolabs/hydra-1-flash-GGUF",
       "resolve": "https://modelscope.cn/models/Xylolabs/hydra-1-flash-GGUF/resolve/master/",
       "files": 68,
-      "identical": 67,
+      "identical": 64,
       "weights": 60,
       "weights_identical": 60,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "BENCHMARKS.md",
+        "MANIFEST",
+        "README.md"
       ]
     }
   ]

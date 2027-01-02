@@ -1,0 +1,3123 @@
+{
+ "name": "arcee-ai/Neo-Flash-Base",
+ "substrate": "huggingface.co",
+ "revision": "577797b0fe24bd596185f374d58cc0faa6445119",
+ "manifest": "blake3:952f1baafc4a439d02c5af69e7fdf9598231fd863aaab5988f89b9c67f746d8b",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1646,
+   "hub_etag": "gitsha1:02cf3c8f72a746931a1a789e3936c2a061403b9b",
+   "address": "sha256:eb41c6d2d67e477cebea8275a6191de2851c56926a34994857f543be2a36de44",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 2619,
+   "hub_etag": "gitsha1:ec297ac5456384786644013ec196da33b916be97",
+   "address": "sha256:2ab44b68365473c112f5092211a38f231cb23e50de68b75a13369adbd76a74df",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 8677,
+   "hub_etag": "gitsha1:b7f6ad4c479cf93c857b09b2c3cecc90bd585b9f",
+   "address": "sha256:b0f4b7452a63c9bc88d496690b590d3a6bbff12840dd9c1fc69a4f7d648657a1",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/README.md"
+  },
+  {
+   "path": "assets/uncheatable-eval.png",
+   "size": 244829,
+   "address": "sha256:697c52f249162de6d22d955bbc490d7b866f6f333d2b5190ecd5727c999f2855",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/assets/uncheatable-eval.png"
+  },
+  {
+   "path": "config.json",
+   "size": 2453,
+   "hub_etag": "gitsha1:62d849ee82245b48d095e667dc22fd85695a5682",
+   "address": "sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/config.json"
+  },
+  {
+   "path": "configuration_loopedafmoe.py",
+   "size": 8574,
+   "hub_etag": "gitsha1:cce9b0682a49abb4fbfb0a4c07d4bbc19d5117cf",
+   "address": "sha256:71383952aad5700e26eb0a35bec95fd32f125716f546cb663b8fcf78eb6a1c86",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/configuration_loopedafmoe.py"
+  },
+  {
+   "path": "encoding.py",
+   "size": 35891,
+   "hub_etag": "gitsha1:1405e97a16500b07bebefa346d43a6904ba41fe5",
+   "address": "sha256:9e86e817c7bb79346246a1b08cf9c799fcea92055edd72fe1243d2b1e99e5cf0",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/encoding.py"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 25,
+   "hub_etag": "gitsha1:5d65cba8c7efd3de7e70130e5a50303bd2ba63fb",
+   "address": "sha256:c7f92b2bf744d478e72293cae2317fb9dcedcab72bee9938f8189fc36479e462",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/generation_config.json"
+  },
+  {
+   "path": "model-00001.safetensors",
+   "size": 2288590980,
+   "address": "sha256:0b6e8a1da059a3c54043689556286b02539ed7ffb1a4db5e6ac2395b815f45bf",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00001.safetensors"
+  },
+  {
+   "path": "model-00002.safetensors",
+   "size": 4288090168,
+   "address": "sha256:7b93e95fa8aed4a168644dd964c8be345ad7643759c404351035c07592376dc0",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00002.safetensors"
+  },
+  {
+   "path": "model-00003.safetensors",
+   "size": 4289250752,
+   "address": "sha256:9195d9a6abda759dc41aa12c8be3e0e348fa225f90cb9e7d593fe41bb30c5c81",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00003.safetensors"
+  },
+  {
+   "path": "model-00004.safetensors",
+   "size": 4289250704,
+   "address": "sha256:cf5fcc00e18e4fdad4f1a33df9200c160576851943680bfe3494142197aa005b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00004.safetensors"
+  },
+  {
+   "path": "model-00005.safetensors",
+   "size": 4289250000,
+   "address": "sha256:9a17c235c5e5126540825b51888e4dab9787e45d875541d8742b1db48fbe58df",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00005.safetensors"
+  },
+  {
+   "path": "model-00006.safetensors",
+   "size": 1319159088,
+   "address": "sha256:6b756dcb3df5a14de974fec7d970b6821262405a48708de86ec97a5e3316a955",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00006.safetensors"
+  },
+  {
+   "path": "model-00007.safetensors",
+   "size": 4288090168,
+   "address": "sha256:9a6ecfa701a3976e02a0093ef943d7715c6c14205b94712514231c2d16fbfcd0",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00007.safetensors"
+  },
+  {
+   "path": "model-00008.safetensors",
+   "size": 4289250752,
+   "address": "sha256:200d3e79934640559946302c11c18a1192dce1aa3f4e255183c5c2650f43083c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00008.safetensors"
+  },
+  {
+   "path": "model-00009.safetensors",
+   "size": 4289250704,
+   "address": "sha256:a2661f263c4ac14fe12d01efc2ca1e7ab634608c0f515211cec04405d0315994",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00009.safetensors"
+  },
+  {
+   "path": "model-00010.safetensors",
+   "size": 4289250000,
+   "address": "sha256:60ef4a923aee71ff685d8f949bfe919ecb3c562502e2173ea716db83c6ce7a60",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00010.safetensors"
+  },
+  {
+   "path": "model-00011.safetensors",
+   "size": 1319159088,
+   "address": "sha256:09399d09eeb020cd068d293a661003f18ece54fcd4e0a5783290e410ce392b60",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00011.safetensors"
+  },
+  {
+   "path": "model-00012.safetensors",
+   "size": 4288090168,
+   "address": "sha256:47b81d4a75668920d46ffef78b15ec69949097e0b073f9cb16b23599b6cfe448",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00012.safetensors"
+  },
+  {
+   "path": "model-00013.safetensors",
+   "size": 4289250752,
+   "address": "sha256:c9c73c6d6677d651cfc7952dd84b2738a46fd27e91efb562bf35174379388418",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00013.safetensors"
+  },
+  {
+   "path": "model-00014.safetensors",
+   "size": 4289250704,
+   "address": "sha256:77fb7e0a37eafb7c1bce1734caa0c469457e8a4c5036b5b3e53b1a9f60eb03f5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00014.safetensors"
+  },
+  {
+   "path": "model-00015.safetensors",
+   "size": 4289250000,
+   "address": "sha256:5ced029108795b34be09865131ed22c27d0b8350f768385a91aa950077c33841",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00015.safetensors"
+  },
+  {
+   "path": "model-00016.safetensors",
+   "size": 1319159088,
+   "address": "sha256:35b6884b87ff7433289dbc6a4020441cc433c69f52fc3eebe50dbd67368a943d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00016.safetensors"
+  },
+  {
+   "path": "model-00017.safetensors",
+   "size": 4288090168,
+   "address": "sha256:c146f782a0ea9a306b20a8b4a09c5db90c9f7f5c18ae15fd66e2dac87d49cd3e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00017.safetensors"
+  },
+  {
+   "path": "model-00018.safetensors",
+   "size": 4289250752,
+   "address": "sha256:5b4c3e7fc39ac4f607890232e02d5529dc0205aa62b52e33ab0be45266c123f9",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00018.safetensors"
+  },
+  {
+   "path": "model-00019.safetensors",
+   "size": 4289250704,
+   "address": "sha256:48ce229a7b2440a723ec60b3d74be0d7938c3b8f9fc6c2505ee3ab649bc3245a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00019.safetensors"
+  },
+  {
+   "path": "model-00020.safetensors",
+   "size": 4289250000,
+   "address": "sha256:a6aa760cc96ba0dd4bb50acef6e3ed5e36f9a72235088abdb56ae5cf1697a4f2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00020.safetensors"
+  },
+  {
+   "path": "model-00021.safetensors",
+   "size": 1319159088,
+   "address": "sha256:828f2b472dfa711b368bf282d4399b1b4257cf544b20bff08fb04f16ecd7a503",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00021.safetensors"
+  },
+  {
+   "path": "model-00022.safetensors",
+   "size": 4288090168,
+   "address": "sha256:1d943d76b831fb132c6f0d55ccc2e17d5a6c0bc724031e6684d029fdac251022",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00022.safetensors"
+  },
+  {
+   "path": "model-00023.safetensors",
+   "size": 4289250752,
+   "address": "sha256:5027682bb72cad306865ddecafe1783edb3fba7e3ccb625175e16c9e434ff5e6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00023.safetensors"
+  },
+  {
+   "path": "model-00024.safetensors",
+   "size": 4289250704,
+   "address": "sha256:08688de94c15b5adcd89b9a88aa6f52dd12fcb49c31f1ef06d4e05c566f57806",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00024.safetensors"
+  },
+  {
+   "path": "model-00025.safetensors",
+   "size": 4289250000,
+   "address": "sha256:176e0c120537e3cfd00e2df3058b161fe5d8c5430cc1a1115d721f62521fb7fc",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00025.safetensors"
+  },
+  {
+   "path": "model-00026.safetensors",
+   "size": 1319159088,
+   "address": "sha256:2f2cff75e939de29def987a6bfe83fce8ce425616cc51a46ceea3c9cd9591936",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00026.safetensors"
+  },
+  {
+   "path": "model-00027.safetensors",
+   "size": 4288090600,
+   "address": "sha256:97a8178f8e1efee5514cd9d1f5716ad06a4bcee28ad52ca57886905ca198ad55",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00027.safetensors"
+  },
+  {
+   "path": "model-00028.safetensors",
+   "size": 4289250752,
+   "address": "sha256:2fcabc68dc2b2718257cdd79c7b735717167ab09258ffed1435d8b3b10973025",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00028.safetensors"
+  },
+  {
+   "path": "model-00029.safetensors",
+   "size": 4289250704,
+   "address": "sha256:c255d26b050086e1335f5f56321af2a834164c267aa81925142b59654e44f6fb",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00029.safetensors"
+  },
+  {
+   "path": "model-00030.safetensors",
+   "size": 4289250000,
+   "address": "sha256:480bca3e35183308880fedac1089bc30f0c20cb8a016b815aa9dc4734778c6ec",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00030.safetensors"
+  },
+  {
+   "path": "model-00031.safetensors",
+   "size": 1319159088,
+   "address": "sha256:d40abf464756c5c9ea3886a69188b9f6e5f49faf34f81331ad011a89aa41998a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00031.safetensors"
+  },
+  {
+   "path": "model-00032.safetensors",
+   "size": 4288090168,
+   "address": "sha256:7150b23c12d7fd36f908bd04cfc630ae3c03889d7fef365b79079ee801f1e2a6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00032.safetensors"
+  },
+  {
+   "path": "model-00033.safetensors",
+   "size": 4289250752,
+   "address": "sha256:50142c457a1924dbe87f620cec9562fbb6b88d37e74d38eec1585ec99752eafa",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00033.safetensors"
+  },
+  {
+   "path": "model-00034.safetensors",
+   "size": 4289250704,
+   "address": "sha256:ceaf957e21e1fc5966ee4778977d0d384da344290aea52dab1817fdfda3bf595",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00034.safetensors"
+  },
+  {
+   "path": "model-00035.safetensors",
+   "size": 4289250000,
+   "address": "sha256:2e9730c88ea8c8331fc83a61412a5fd8bc0a543f542772cc5fab2f6bf9f4967a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00035.safetensors"
+  },
+  {
+   "path": "model-00036.safetensors",
+   "size": 1319159088,
+   "address": "sha256:e0da61ee238ca1b853cb8b62721cc5e5715e11c3281a65d442c03e6a917bafe8",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00036.safetensors"
+  },
+  {
+   "path": "model-00037.safetensors",
+   "size": 4288090168,
+   "address": "sha256:bb408584b7b839f7a187cd29ad46f6b6d926684792bed4bd73430cca4f3f435d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00037.safetensors"
+  },
+  {
+   "path": "model-00038.safetensors",
+   "size": 4289250752,
+   "address": "sha256:ee98bc4280120e57afee82a003b4ae84a000cd47bee73a0a91f87874d3c390db",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00038.safetensors"
+  },
+  {
+   "path": "model-00039.safetensors",
+   "size": 4289250704,
+   "address": "sha256:bd8fa89561c482f149861e5df170fc2bea7019226b5bd846c836cf199977a7b5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00039.safetensors"
+  },
+  {
+   "path": "model-00040.safetensors",
+   "size": 4289250000,
+   "address": "sha256:024951ae125f66df8f36118d48cdf56d0f4afd79a010762ba169a4e9bc2caa11",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00040.safetensors"
+  },
+  {
+   "path": "model-00041.safetensors",
+   "size": 1319159088,
+   "address": "sha256:86f7062f9198ead734ff25364265d8b5e7eda32f99e66c597a1826442656e9e6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00041.safetensors"
+  },
+  {
+   "path": "model-00042.safetensors",
+   "size": 4288090576,
+   "address": "sha256:ce9d1d82637b6e4c51267379ba9ab08aa25ec2d07b70d46b04379f9a12a58a88",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00042.safetensors"
+  },
+  {
+   "path": "model-00043.safetensors",
+   "size": 4289251160,
+   "address": "sha256:448743b933d55b365fde774534d28a8713ce5b4049c63e960084ae228c144b3e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00043.safetensors"
+  },
+  {
+   "path": "model-00044.safetensors",
+   "size": 4289251112,
+   "address": "sha256:390d3a4974897d7e4266144abb9a6bc56fc852568e1a7eeab2eaa17a98bed0c2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00044.safetensors"
+  },
+  {
+   "path": "model-00045.safetensors",
+   "size": 4289250408,
+   "address": "sha256:9fc4e18d43d689bcf8fc8e4ef36ffd6613a8c269e28fb41bba7c7c943e1289e7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00045.safetensors"
+  },
+  {
+   "path": "model-00046.safetensors",
+   "size": 1319159216,
+   "address": "sha256:7ed217f867dd70668a1c11da844c2dc5bea57103d62a2a031313492e1541aac3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00046.safetensors"
+  },
+  {
+   "path": "model-00047.safetensors",
+   "size": 4288090576,
+   "address": "sha256:f44a2ff2bb240cbdef10b09c1dd70e0e2e063e0477dd59bd2e0bd2bea3d036c7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00047.safetensors"
+  },
+  {
+   "path": "model-00048.safetensors",
+   "size": 4289251160,
+   "address": "sha256:f16cf32a67b78fd2a03e89e44935bb39c5ea7bce166b5a17b34d9213d2dc7cc3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00048.safetensors"
+  },
+  {
+   "path": "model-00049.safetensors",
+   "size": 4289251112,
+   "address": "sha256:1e8da0e0ce66ef852759b1e90b59ef49fcc07b09ad29b3959d3f68f839b00619",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00049.safetensors"
+  },
+  {
+   "path": "model-00050.safetensors",
+   "size": 4289250408,
+   "address": "sha256:c488e9c32dc830610c76676f2db2ff82b70964a0e73a1cc7cae8dbaaa53e69d0",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00050.safetensors"
+  },
+  {
+   "path": "model-00051.safetensors",
+   "size": 1319159216,
+   "address": "sha256:024f8d5fe53da250035a8e61e0b2fa1dd6d310233f1f28681fa97f87ca1a3a88",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00051.safetensors"
+  },
+  {
+   "path": "model-00052.safetensors",
+   "size": 4288090576,
+   "address": "sha256:3d32dbd3db68051e74188b4a56892126160d3457b257b6bf0fde18ca2f507ce6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00052.safetensors"
+  },
+  {
+   "path": "model-00053.safetensors",
+   "size": 4289251160,
+   "address": "sha256:595a3353adf96211f54a7e0b430266b11386479f62d247cb0df5a8dd7a851d26",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00053.safetensors"
+  },
+  {
+   "path": "model-00054.safetensors",
+   "size": 4289251112,
+   "address": "sha256:6d36065d8a3c0f7030f656231bbddde0a4fd271692651a7f5d6f224a28750944",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00054.safetensors"
+  },
+  {
+   "path": "model-00055.safetensors",
+   "size": 4289250408,
+   "address": "sha256:ef913cc8c01812c4fb4f6e4061025762949d27e7985c92028a7aeffa377377b5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00055.safetensors"
+  },
+  {
+   "path": "model-00056.safetensors",
+   "size": 1319159216,
+   "address": "sha256:41e5da535b138cc529d623d4d6ed5dc8dd61921fb4d84dac7a68ec09b607d7be",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00056.safetensors"
+  },
+  {
+   "path": "model-00057.safetensors",
+   "size": 4288090576,
+   "address": "sha256:f547bb992eebed48bc35ac4d7f83a30714cb997756399290da15e74d6c92008d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00057.safetensors"
+  },
+  {
+   "path": "model-00058.safetensors",
+   "size": 4289251160,
+   "address": "sha256:c275b78376db0c6a4ee93e4816e93b514af412488748b4161f52b16732b6e0a5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00058.safetensors"
+  },
+  {
+   "path": "model-00059.safetensors",
+   "size": 4289251112,
+   "address": "sha256:6c662c3f201bb27eda22277074be36488805d943e9541c86afa839c01857770e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00059.safetensors"
+  },
+  {
+   "path": "model-00060.safetensors",
+   "size": 4289250408,
+   "address": "sha256:648ac1d525373bba24c9ddf60a2145938973846781b6972cb91a6e17e10d1fa5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00060.safetensors"
+  },
+  {
+   "path": "model-00061.safetensors",
+   "size": 1319159216,
+   "address": "sha256:a7cc902e8db3b6df2f20bd7c3dd196a07ccc0e3939736a473b8d78e7ab894fb3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00061.safetensors"
+  },
+  {
+   "path": "model-00062.safetensors",
+   "size": 4288090576,
+   "address": "sha256:52ae0a1027fca20049baa277f02a059802d81fbe9a3804a164ba9d49c881395c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00062.safetensors"
+  },
+  {
+   "path": "model-00063.safetensors",
+   "size": 4289251160,
+   "address": "sha256:44f6ab9be13d9434dc5748291b47402375bf62482251852b0930dd141564aebe",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00063.safetensors"
+  },
+  {
+   "path": "model-00064.safetensors",
+   "size": 4289251112,
+   "address": "sha256:01982718228f068efc12106e8ef73bb24639ef7aad03eed5970dd7a98842f2ff",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00064.safetensors"
+  },
+  {
+   "path": "model-00065.safetensors",
+   "size": 4289250408,
+   "address": "sha256:ff1fceb8c502d848ab8da7c1603dbe682c5350a2c6ff9e659ccb88b02b407946",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00065.safetensors"
+  },
+  {
+   "path": "model-00066.safetensors",
+   "size": 1319159216,
+   "address": "sha256:cfb7bde59da6ce5778422c8cd53185b2582f16b776befc168e7b6e98c95238d6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00066.safetensors"
+  },
+  {
+   "path": "model-00067.safetensors",
+   "size": 4288091008,
+   "address": "sha256:a139817e7be8eab0c7506ff259601f6b49dd97705a9be67ba9eed936d3d65602",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00067.safetensors"
+  },
+  {
+   "path": "model-00068.safetensors",
+   "size": 4289251160,
+   "address": "sha256:3a1eda21b907cc404d5cd8d1090f5ae7b418c3eb1bb7c28acf1ca7557664378e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00068.safetensors"
+  },
+  {
+   "path": "model-00069.safetensors",
+   "size": 4289251112,
+   "address": "sha256:a189304d08097aa9645813de3a012b859ca872ad77722e93feddabec23145477",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00069.safetensors"
+  },
+  {
+   "path": "model-00070.safetensors",
+   "size": 4289250408,
+   "address": "sha256:3b4445b270e09b47412221a7b4cd5f2e8ccdf6b98c62c556077b10956519bb12",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00070.safetensors"
+  },
+  {
+   "path": "model-00071.safetensors",
+   "size": 1319159216,
+   "address": "sha256:fe1f1288d42d49be9a2aa6378c1ce961f90cdca4d7c23547ad52f265c83cbb59",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00071.safetensors"
+  },
+  {
+   "path": "model-00072.safetensors",
+   "size": 4288090576,
+   "address": "sha256:42442e9b30ea5468c7c7917724d05cd7769f401e8ee68c96a68c83dfb1e6a45a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00072.safetensors"
+  },
+  {
+   "path": "model-00073.safetensors",
+   "size": 4289251160,
+   "address": "sha256:3542ab4285b38d06c3f96b0a4f7c1d8a2e842411ed42d3e9d6910906216f98fd",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00073.safetensors"
+  },
+  {
+   "path": "model-00074.safetensors",
+   "size": 4289251112,
+   "address": "sha256:65bf1c0a741ca83e99907aefe1ee677e4ff5f8ecca6bbfc11303a99c4dd2c0a7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00074.safetensors"
+  },
+  {
+   "path": "model-00075.safetensors",
+   "size": 4289250408,
+   "address": "sha256:fb8b9d7b3c650e21fdcf4d952efb90b37c73b0f83570159e6315efb62f98f49d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00075.safetensors"
+  },
+  {
+   "path": "model-00076.safetensors",
+   "size": 1319159216,
+   "address": "sha256:e7c9a7acadee2666b74957be24f53420296962a74e9378ebb287fdf584671a8c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00076.safetensors"
+  },
+  {
+   "path": "model-00077.safetensors",
+   "size": 4288090576,
+   "address": "sha256:470d7a3700b2ae25c5cbb643e9d7bd25e104b8a6ad1dca87678ab651c213362c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00077.safetensors"
+  },
+  {
+   "path": "model-00078.safetensors",
+   "size": 4289251160,
+   "address": "sha256:ab405745f38ffd92cff7262b9dc2aedd89086632d4bce11e95468df4b8073f16",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00078.safetensors"
+  },
+  {
+   "path": "model-00079.safetensors",
+   "size": 4289251112,
+   "address": "sha256:7940bef03f42f473630c4f5da5b338764309671e89bfa56bfc85469ab4ee82e7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00079.safetensors"
+  },
+  {
+   "path": "model-00080.safetensors",
+   "size": 4289250408,
+   "address": "sha256:7362c2ab09dde6a33f92ea519c8878a941e1c6291c21b54453669063e6314d7a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00080.safetensors"
+  },
+  {
+   "path": "model-00081.safetensors",
+   "size": 1319159216,
+   "address": "sha256:b458255ab11c34b98def3435833c202e72f5c54b5f022da9fae56ccc14d4ba78",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00081.safetensors"
+  },
+  {
+   "path": "model-00082.safetensors",
+   "size": 4288090576,
+   "address": "sha256:8f45a504926719af19d05d2e44bfe5563cec5ded260a657eec6194b12340c8d5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00082.safetensors"
+  },
+  {
+   "path": "model-00083.safetensors",
+   "size": 4289251160,
+   "address": "sha256:eae1d350bf44cae88a282765e00dcd735b0a9a384e6926b9549b8a52f97d33d3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00083.safetensors"
+  },
+  {
+   "path": "model-00084.safetensors",
+   "size": 4289251112,
+   "address": "sha256:032de0dca4119f5cd2e984708ba5c2e8cf5531080eb0f71b34381be6a2785c03",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00084.safetensors"
+  },
+  {
+   "path": "model-00085.safetensors",
+   "size": 4289250408,
+   "address": "sha256:a37d185d4f89596e464aa701f9ad700047b4311d1becf2fd84925f12d3f36c03",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00085.safetensors"
+  },
+  {
+   "path": "model-00086.safetensors",
+   "size": 1319159216,
+   "address": "sha256:78dc05c250c8fcb9e97fc577d8fdc3405bd1282454ee3d3bc054d78fdf54eaa9",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00086.safetensors"
+  },
+  {
+   "path": "model-00087.safetensors",
+   "size": 4288090576,
+   "address": "sha256:b0ad29e488c17096c9a7530b4e3bf872100002676aa9dc41982b465a91cdb278",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00087.safetensors"
+  },
+  {
+   "path": "model-00088.safetensors",
+   "size": 4289251160,
+   "address": "sha256:169290f33e60dc05ef1fa48164f62940f0515920c34afd87d1f8c784f2510216",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00088.safetensors"
+  },
+  {
+   "path": "model-00089.safetensors",
+   "size": 4289251112,
+   "address": "sha256:5218faf3de90b1f7fbd2264658d86ebc37bd22577c8c59becfcc5b3a62393c13",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00089.safetensors"
+  },
+  {
+   "path": "model-00090.safetensors",
+   "size": 4289250408,
+   "address": "sha256:2821299637954d37f3042ca30f927a62dfd79acebe555db8f4d330654db945f0",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00090.safetensors"
+  },
+  {
+   "path": "model-00091.safetensors",
+   "size": 1319159216,
+   "address": "sha256:f3264b81a29c8fc7b5224d50c46681a691ab1f42348ca71baceef2a19b43ca2e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00091.safetensors"
+  },
+  {
+   "path": "model-00092.safetensors",
+   "size": 4288090576,
+   "address": "sha256:ecc6f2010b1f76083cb01efca47a3ee732398f78386ba9b602e755220bd026e1",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00092.safetensors"
+  },
+  {
+   "path": "model-00093.safetensors",
+   "size": 4289251160,
+   "address": "sha256:6fe73f8445df45bfea1b6cf718b787c39a76ac2dba59f02ab5791094e3d1ff9e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00093.safetensors"
+  },
+  {
+   "path": "model-00094.safetensors",
+   "size": 4289251112,
+   "address": "sha256:a3c027d6e3fb594d0e27928f014e9e3161738962ccea042204236d08591db8a8",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00094.safetensors"
+  },
+  {
+   "path": "model-00095.safetensors",
+   "size": 4289250408,
+   "address": "sha256:a9f331b64cac897ebb0613bdf7f3ee34038150edfbc622c20a525c307b27ef41",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00095.safetensors"
+  },
+  {
+   "path": "model-00096.safetensors",
+   "size": 1319159216,
+   "address": "sha256:8441dbba9f93ed5c246d6e21b095114e41d6e16d3a1f148cb17cae1b0781c6ff",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00096.safetensors"
+  },
+  {
+   "path": "model-00097.safetensors",
+   "size": 4288090576,
+   "address": "sha256:5cb9a333b47de0fd9fd9e249cab5d797cff398db2aa0a4885a6fed24cca8863b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00097.safetensors"
+  },
+  {
+   "path": "model-00098.safetensors",
+   "size": 4289251160,
+   "address": "sha256:fdecd4867c1cb2e3a91cc7c730a3c2888c2596d93fe50d050f32df750d0b3b9b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00098.safetensors"
+  },
+  {
+   "path": "model-00099.safetensors",
+   "size": 4289251112,
+   "address": "sha256:275ee38363848f50515abb8063caa8c4a3964a1635e707c8070777711c36c633",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00099.safetensors"
+  },
+  {
+   "path": "model-00100.safetensors",
+   "size": 4289250408,
+   "address": "sha256:fc81210f7fb73d880b536a26ac6cabb74cbb9232ce2fce2e8c4ec3967340d4c2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00100.safetensors"
+  },
+  {
+   "path": "model-00101.safetensors",
+   "size": 1319159216,
+   "address": "sha256:64146e17010d315003cd16000a9d4dfb217b8531a53a3494e809dffbf047f34c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00101.safetensors"
+  },
+  {
+   "path": "model-00102.safetensors",
+   "size": 4288090576,
+   "address": "sha256:1854531f3404395240acdfd58f082daea999108070ab6fe6dd8c4949af02018e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00102.safetensors"
+  },
+  {
+   "path": "model-00103.safetensors",
+   "size": 4289251160,
+   "address": "sha256:5f7a7b539a8fb31f900f95e324e6185e6d9075b26fcafb3f61d15ffc80f42ea7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00103.safetensors"
+  },
+  {
+   "path": "model-00104.safetensors",
+   "size": 4289251112,
+   "address": "sha256:3faa81b8169fa348f1e7f1d824d20ae33c784d9aa7e28549e3c5a8397e07669e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00104.safetensors"
+  },
+  {
+   "path": "model-00105.safetensors",
+   "size": 4289250408,
+   "address": "sha256:bfd53eecae6f03941c4c638e844471d5193171dd4e73ab5b6c5ea6b205443df1",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00105.safetensors"
+  },
+  {
+   "path": "model-00106.safetensors",
+   "size": 1319159216,
+   "address": "sha256:456388c85d94496d41106282c882488b08e3ba3cba5b03da97990d244f094882",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00106.safetensors"
+  },
+  {
+   "path": "model-00107.safetensors",
+   "size": 4288091008,
+   "address": "sha256:c251548db58b311ffee409123310700c37fe3889603e57bb173284183d30ef62",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00107.safetensors"
+  },
+  {
+   "path": "model-00108.safetensors",
+   "size": 4289251160,
+   "address": "sha256:b6afb3ec2a2887df097956165bc52ff45141bd8b2a0dd7ea6307d28ede59fc59",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00108.safetensors"
+  },
+  {
+   "path": "model-00109.safetensors",
+   "size": 4289251112,
+   "address": "sha256:7006cd0596d299d53941dfef1d67b90f7e391b77c6a8a17be472711a7495d472",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00109.safetensors"
+  },
+  {
+   "path": "model-00110.safetensors",
+   "size": 4289250408,
+   "address": "sha256:5477a3dab5906bbed2b3d4d0c4dcc04cd6b74161f11b906a07585ee893698f29",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00110.safetensors"
+  },
+  {
+   "path": "model-00111.safetensors",
+   "size": 1319159216,
+   "address": "sha256:40071e1f962c083604905e3d07135f195e57dd983add8d8279bac6769727814e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00111.safetensors"
+  },
+  {
+   "path": "model-00112.safetensors",
+   "size": 4288090576,
+   "address": "sha256:bd9600d4b8465cbe6ec4252d23398b49372495207f9cfad6994130fdba6bb7d4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00112.safetensors"
+  },
+  {
+   "path": "model-00113.safetensors",
+   "size": 4289251160,
+   "address": "sha256:59333e16b06cc02d93bdaa85673da203924c8b6a76a703cc58789fb7302b59b4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00113.safetensors"
+  },
+  {
+   "path": "model-00114.safetensors",
+   "size": 4289251112,
+   "address": "sha256:b31c76a58b0cf2df6f3355a8ee7f7652166e9f6fb92cb67395825465c16d2397",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00114.safetensors"
+  },
+  {
+   "path": "model-00115.safetensors",
+   "size": 4289250408,
+   "address": "sha256:3877fbcdfa9c60a11e4506286c91da692840435a5fe30b1260291c52d82a19ff",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00115.safetensors"
+  },
+  {
+   "path": "model-00116.safetensors",
+   "size": 1319159216,
+   "address": "sha256:58912adc9662f17175a66593f83a8d5b38feb824905034958ffc3d6367ec031e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00116.safetensors"
+  },
+  {
+   "path": "model-00117.safetensors",
+   "size": 4288090576,
+   "address": "sha256:665d1b3ac4a61b1c13bf12a265f9012828328aed145ac3336f09d8157c355902",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00117.safetensors"
+  },
+  {
+   "path": "model-00118.safetensors",
+   "size": 4289251160,
+   "address": "sha256:221ef3419126f568396df07680def0886a95981ec86f51407f0e0af36f56da6f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00118.safetensors"
+  },
+  {
+   "path": "model-00119.safetensors",
+   "size": 4289251112,
+   "address": "sha256:e1fbb80fb4d03b0409f08a27bbbe479415d979c5763be7f334b81bd747448d61",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00119.safetensors"
+  },
+  {
+   "path": "model-00120.safetensors",
+   "size": 4289250408,
+   "address": "sha256:47ea9ad41ba8f9e2e6734871e3f333341b8b94a5eee48db912cf1318e3da4688",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00120.safetensors"
+  },
+  {
+   "path": "model-00121.safetensors",
+   "size": 1319159216,
+   "address": "sha256:2c288a003fb0e61bc5e70e97ec6d583d4128a6f6f4f83a95b0b726636d402c14",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00121.safetensors"
+  },
+  {
+   "path": "model-00122.safetensors",
+   "size": 4288090576,
+   "address": "sha256:148e70fe3caf3409afd1b679f193867bcf6c979381e17d9bb078af7e48b6c462",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00122.safetensors"
+  },
+  {
+   "path": "model-00123.safetensors",
+   "size": 4289251160,
+   "address": "sha256:8b9d571f80375b1068ea40062954afa51a71ce23d22adee48915d16b56cb3b93",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00123.safetensors"
+  },
+  {
+   "path": "model-00124.safetensors",
+   "size": 4289251112,
+   "address": "sha256:dcc497d09725fa60de216e852f7078c7e6c2901d2f5cdb6e1b376809327c4f8d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00124.safetensors"
+  },
+  {
+   "path": "model-00125.safetensors",
+   "size": 4289250408,
+   "address": "sha256:90efeac2ca13d06469a172db93c64ba970e751ae4157e77f58e5c3341f90d863",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00125.safetensors"
+  },
+  {
+   "path": "model-00126.safetensors",
+   "size": 1319159216,
+   "address": "sha256:7f00706f58d13cde5fc212ccbf4f1f4b8fe77305a8168c2f5aa7b0652bc09932",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00126.safetensors"
+  },
+  {
+   "path": "model-00127.safetensors",
+   "size": 4288090576,
+   "address": "sha256:94b7f453c4ae50fa7a7e92654d64141e202c17d8dd409c32fae327b41de290fc",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00127.safetensors"
+  },
+  {
+   "path": "model-00128.safetensors",
+   "size": 4289251160,
+   "address": "sha256:e620507a9be8a1c702ad47960c1d9a05dca8690073dfe2b482d689c97ea242d3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00128.safetensors"
+  },
+  {
+   "path": "model-00129.safetensors",
+   "size": 4289251112,
+   "address": "sha256:c6d149caade7771099b85e8dc89738d703fb0512ec37e2539659f12284b258a0",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00129.safetensors"
+  },
+  {
+   "path": "model-00130.safetensors",
+   "size": 4289250408,
+   "address": "sha256:f36cd43a35ee60b8babd05c35c5401739b79f1c103d12a49747050078c00ea0a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00130.safetensors"
+  },
+  {
+   "path": "model-00131.safetensors",
+   "size": 1319159216,
+   "address": "sha256:f57fc238f47abbc50525ba5e50b3bc56a7a19f58b5ddc3a4629600b3953e6f34",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00131.safetensors"
+  },
+  {
+   "path": "model-00132.safetensors",
+   "size": 4288090576,
+   "address": "sha256:4ccf1738967c0946cace2921117ad73405d9210dbb6b4ce5e4c212f2a2aad0dc",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00132.safetensors"
+  },
+  {
+   "path": "model-00133.safetensors",
+   "size": 4289251160,
+   "address": "sha256:399693eaf3787682a75a96d72494ab534e50232cd5b4aa96baf355f37ed45e70",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00133.safetensors"
+  },
+  {
+   "path": "model-00134.safetensors",
+   "size": 4289251112,
+   "address": "sha256:fd00ebeeac5a51cf01a6fb58062b71bc0fcae2bece46dc6a08e7dc47e1f02aab",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00134.safetensors"
+  },
+  {
+   "path": "model-00135.safetensors",
+   "size": 4289250408,
+   "address": "sha256:b39ce05e2dc5e9cad30b7ddda6bc590d84bc2a2ceb26b584cf3aa4808641c037",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00135.safetensors"
+  },
+  {
+   "path": "model-00136.safetensors",
+   "size": 1319159216,
+   "address": "sha256:0ceb1d0f20b576277124ca9ae3bdff66305cef5a23473891bbc2ae7d50224d59",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00136.safetensors"
+  },
+  {
+   "path": "model-00137.safetensors",
+   "size": 4288090576,
+   "address": "sha256:69c4f16d457a4ff28942db48365d2f24afba6357588c509e43f2bf398394f97d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00137.safetensors"
+  },
+  {
+   "path": "model-00138.safetensors",
+   "size": 4289251160,
+   "address": "sha256:7cdcf580c4bae8354c38713fc531d284ddacf7a8ee65a0020bc22f1d7c2c6dbf",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00138.safetensors"
+  },
+  {
+   "path": "model-00139.safetensors",
+   "size": 4289251112,
+   "address": "sha256:0038615b2add6c79a2227f55185718584faac0ff74fdc967aac2804354193dbb",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00139.safetensors"
+  },
+  {
+   "path": "model-00140.safetensors",
+   "size": 4289250408,
+   "address": "sha256:d1317ff7c877926b6faffad4e9508ece2d253637de41fc3e4eb5a139fc7ce015",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00140.safetensors"
+  },
+  {
+   "path": "model-00141.safetensors",
+   "size": 1319159216,
+   "address": "sha256:efe3928047163bf0cd9ed2678dbf5e7134ad5d23ca6d27dc39e1214c80abd1f8",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00141.safetensors"
+  },
+  {
+   "path": "model-00142.safetensors",
+   "size": 4288090576,
+   "address": "sha256:d5aa2c8fd9382eebbfe4dbcc262e76554467f30bf3332a21f9d183bc4b40ce33",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00142.safetensors"
+  },
+  {
+   "path": "model-00143.safetensors",
+   "size": 4289251160,
+   "address": "sha256:77cc420034c35150431ffe8a2b0d39eff676b32f9917ae65a3249421659c02f4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00143.safetensors"
+  },
+  {
+   "path": "model-00144.safetensors",
+   "size": 4289251112,
+   "address": "sha256:1c159a5d3ef2842e341027a590875d8698c2d416647877f00e284957b326510b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00144.safetensors"
+  },
+  {
+   "path": "model-00145.safetensors",
+   "size": 4289250408,
+   "address": "sha256:1da5a82dd84cf7c0df01a4e422386986eb0b8dce9e796ba5fbb7c1a8011c4e12",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00145.safetensors"
+  },
+  {
+   "path": "model-00146.safetensors",
+   "size": 1319159216,
+   "address": "sha256:d1684bef4f0c2b21fe74f721746cdcdc4cdae31f51106b83626a8524f44a0e5d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00146.safetensors"
+  },
+  {
+   "path": "model-00147.safetensors",
+   "size": 4288091008,
+   "address": "sha256:aa21dbafa20e3b451e2cec3762457a9d8874905048e97ee1d1537be3d83fc8b3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00147.safetensors"
+  },
+  {
+   "path": "model-00148.safetensors",
+   "size": 4289251160,
+   "address": "sha256:44c2ee320f0f6d65159c4db88b23a1cbd8b05e191b2fe3f4bd6cbb45aabffc20",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00148.safetensors"
+  },
+  {
+   "path": "model-00149.safetensors",
+   "size": 4289251112,
+   "address": "sha256:4cd46ea5be6f409f3b6cbfafbcb46cab3b2d7661e912a837a85b7b0df4fefa68",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00149.safetensors"
+  },
+  {
+   "path": "model-00150.safetensors",
+   "size": 4289250408,
+   "address": "sha256:006c4c0f5322ff20ce8b12ad928e1da1f79cd84d5f3f0af392ddae0936ad7535",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00150.safetensors"
+  },
+  {
+   "path": "model-00151.safetensors",
+   "size": 1319159216,
+   "address": "sha256:1a7039a9c31f78b345850ba270518a9a6a58927c544eeb1ba10792b12db526ba",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00151.safetensors"
+  },
+  {
+   "path": "model-00152.safetensors",
+   "size": 4288090576,
+   "address": "sha256:52e419740a962d8b01033659d865f13e6882aedacd204c5a54488a07710fc596",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00152.safetensors"
+  },
+  {
+   "path": "model-00153.safetensors",
+   "size": 4289251160,
+   "address": "sha256:b4cd425c6e27468a5a45c9485aaebaf0ff9e924b82918035803da31cf48316fa",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00153.safetensors"
+  },
+  {
+   "path": "model-00154.safetensors",
+   "size": 4289251112,
+   "address": "sha256:0c2a894587012bd94758d3964a8a18e6ec2f87806ea44ecff87c61cda47b8d84",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00154.safetensors"
+  },
+  {
+   "path": "model-00155.safetensors",
+   "size": 4289250408,
+   "address": "sha256:a921bbb31c6bfb77d053909fd3fdb3682a6a8e91de4ceec66275ffff7cfb4354",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00155.safetensors"
+  },
+  {
+   "path": "model-00156.safetensors",
+   "size": 1319159216,
+   "address": "sha256:fed1e072aa9ed2ebc4d99c92dfc1c9663c9e76f774b8b5c0480e9cf779fdbba4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00156.safetensors"
+  },
+  {
+   "path": "model-00157.safetensors",
+   "size": 4288090576,
+   "address": "sha256:e0e571847fa4ed6cd59b92138780fa34aa734387bb81741a034fb514a389db77",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00157.safetensors"
+  },
+  {
+   "path": "model-00158.safetensors",
+   "size": 4289251160,
+   "address": "sha256:7c30a6f5ef20c183c9b39084703a734dc528ecd87b8c6a9c948b6b6f31edcd9b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00158.safetensors"
+  },
+  {
+   "path": "model-00159.safetensors",
+   "size": 4289251112,
+   "address": "sha256:3e6b5f608e0ea89dcfc8453aa95f971015df5493180b88810644e92510e308c3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00159.safetensors"
+  },
+  {
+   "path": "model-00160.safetensors",
+   "size": 4289250408,
+   "address": "sha256:9610e090aff308fdb8f4b6b73e8bc02b5f5275fe917ea195828d5b31d5767ed4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00160.safetensors"
+  },
+  {
+   "path": "model-00161.safetensors",
+   "size": 1319159216,
+   "address": "sha256:0d23e6a5e14c759bbb7c9cb0bebdb92824446f9ade64f807f91727b12b6505ec",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00161.safetensors"
+  },
+  {
+   "path": "model-00162.safetensors",
+   "size": 4288090576,
+   "address": "sha256:576722096c32d6f1fea9650b2b96c1f144980b8d9c8d2b94da30e6a33c87bc48",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00162.safetensors"
+  },
+  {
+   "path": "model-00163.safetensors",
+   "size": 4289251160,
+   "address": "sha256:7a7d7271454032ed3756c83be56570adc8683547b2f947a7d3b123ec79afec8b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00163.safetensors"
+  },
+  {
+   "path": "model-00164.safetensors",
+   "size": 4289251112,
+   "address": "sha256:2eee761e99e850e90977f2c634cd3db411230c1c852adee7ee80fcbda30656c3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00164.safetensors"
+  },
+  {
+   "path": "model-00165.safetensors",
+   "size": 4289250408,
+   "address": "sha256:ec0d9e3d2d7dfe44adb2ee9325ed6b05cbe84990c7e6517c500ddb2ea0132335",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00165.safetensors"
+  },
+  {
+   "path": "model-00166.safetensors",
+   "size": 1319159216,
+   "address": "sha256:dbd75c1bfeed3a921914a191913475e49db82bd0129976363cc168e78211911e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00166.safetensors"
+  },
+  {
+   "path": "model-00167.safetensors",
+   "size": 4288090576,
+   "address": "sha256:ecfc78f0067d5f710dbbfc8bace5803afb2391a46c9a298ceae3e2638a680f0f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00167.safetensors"
+  },
+  {
+   "path": "model-00168.safetensors",
+   "size": 4289251160,
+   "address": "sha256:8678ac90b9c403dcb7b9e8de2b94a92b1be1abf19a873e8aac2bba8987a3629d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00168.safetensors"
+  },
+  {
+   "path": "model-00169.safetensors",
+   "size": 4289251112,
+   "address": "sha256:3b41d1efe38cacd7166de164246312acee81f2712ce913147530a4fa200893e7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00169.safetensors"
+  },
+  {
+   "path": "model-00170.safetensors",
+   "size": 4289250408,
+   "address": "sha256:88e162d05fe8d56c25ff7b527a34d1b6a93869c86040d5e67b6017770287155c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00170.safetensors"
+  },
+  {
+   "path": "model-00171.safetensors",
+   "size": 1319159216,
+   "address": "sha256:50c6126b2937e9c313d16aaed6ce8a558cb6935ccb8e78bca08050d92c8bf82b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00171.safetensors"
+  },
+  {
+   "path": "model-00172.safetensors",
+   "size": 4288090576,
+   "address": "sha256:2df6dcda8b24db36872f7e581d96e8e25e665df129e945058925f925571a36ea",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00172.safetensors"
+  },
+  {
+   "path": "model-00173.safetensors",
+   "size": 4289251160,
+   "address": "sha256:9c6ce0b4f32dc1fb85af2be7181fdaba7bb5da9419c28f0a0ca62985fe2fc714",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00173.safetensors"
+  },
+  {
+   "path": "model-00174.safetensors",
+   "size": 4289251112,
+   "address": "sha256:aed4e0ca4d229459573b62c964988009013a2b52e4f670894b919449a0016c2b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00174.safetensors"
+  },
+  {
+   "path": "model-00175.safetensors",
+   "size": 4289250408,
+   "address": "sha256:73aa08729c72c05197d6f52151b170a532b2e70104f7041153e1166675aac6ad",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00175.safetensors"
+  },
+  {
+   "path": "model-00176.safetensors",
+   "size": 1319159216,
+   "address": "sha256:83e5a1f22b4a9db765f3fe29544bc7a4d2dba16d87ae45099b7dc04b40c008fe",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00176.safetensors"
+  },
+  {
+   "path": "model-00177.safetensors",
+   "size": 4288090576,
+   "address": "sha256:45644cc0b92dc8fb2d5c15ab98dbfca3e1dc909ec7e0d8636eca05a216bfe2f8",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00177.safetensors"
+  },
+  {
+   "path": "model-00178.safetensors",
+   "size": 4289251160,
+   "address": "sha256:dce17a5e002544d9f8658ef1aaf9bad9c5ed852630f61bdf87f671bcf56d73ce",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00178.safetensors"
+  },
+  {
+   "path": "model-00179.safetensors",
+   "size": 4289251112,
+   "address": "sha256:503b9a043adc92d9be106bda4c51fdcb22582e52aa0501521cfab432022365c0",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00179.safetensors"
+  },
+  {
+   "path": "model-00180.safetensors",
+   "size": 4289250408,
+   "address": "sha256:2f357f1bf2d2c3252dd52970d27a5f729cf25ff3ee2c7cf64c71b56afb74f2ff",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00180.safetensors"
+  },
+  {
+   "path": "model-00181.safetensors",
+   "size": 1319159216,
+   "address": "sha256:94947da250908dec925992f9e28ad4f5ba717a240c286dd96cdd4acfbfd390ad",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00181.safetensors"
+  },
+  {
+   "path": "model-00182.safetensors",
+   "size": 4288090576,
+   "address": "sha256:7515741974162289aa0ce0b799b50e5b9fd95e7c01f88724f5ddb788a30afeb4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00182.safetensors"
+  },
+  {
+   "path": "model-00183.safetensors",
+   "size": 4289251160,
+   "address": "sha256:cdfa57e20475b54d2dfa042e38a946994927c7d2d075c0a8958b9b10ce943949",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00183.safetensors"
+  },
+  {
+   "path": "model-00184.safetensors",
+   "size": 4289251112,
+   "address": "sha256:b2e878d1963106b3aa0f7fbaec0d4ac877ad067b15e7336a19d3be511f695a3f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00184.safetensors"
+  },
+  {
+   "path": "model-00185.safetensors",
+   "size": 4289250408,
+   "address": "sha256:704fd18a0db7084d18b8aa8f2c2a025965f1f9da31d4edcd87913e1b3cd3a3c2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00185.safetensors"
+  },
+  {
+   "path": "model-00186.safetensors",
+   "size": 1319159216,
+   "address": "sha256:07afe8d21fa9e038e608f75fea0a9a11f81fce65d40d7f5494e54941ffb61ab7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00186.safetensors"
+  },
+  {
+   "path": "model-00187.safetensors",
+   "size": 4288091008,
+   "address": "sha256:ccc3b3bfcea3b0bd357d661737c790d1078f26e66a1156d9fc0db3b0109842ff",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00187.safetensors"
+  },
+  {
+   "path": "model-00188.safetensors",
+   "size": 4289251160,
+   "address": "sha256:91d5259c46f4817f8a62ce7accb3a679cc9973417faf19b48276d32623a1f87a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00188.safetensors"
+  },
+  {
+   "path": "model-00189.safetensors",
+   "size": 4289251112,
+   "address": "sha256:9e92198bddf9093f2fc38257f9a9b0181f4cedde8ff0abe6d94523a3930e2c03",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00189.safetensors"
+  },
+  {
+   "path": "model-00190.safetensors",
+   "size": 4289250408,
+   "address": "sha256:4377b13749f7f89462cfbd5db9c05d43b8b6a07ae87d50907c26b29f22654ae4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00190.safetensors"
+  },
+  {
+   "path": "model-00191.safetensors",
+   "size": 1319159216,
+   "address": "sha256:b9c892aea02da565e9f2ebb042ffac2ad0b7eb1e937bafdf9a3b3711309aeb5e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00191.safetensors"
+  },
+  {
+   "path": "model-00192.safetensors",
+   "size": 4288090576,
+   "address": "sha256:22944696603a8b24a52aa05b69fb64ae0b3f433b99b512343015c227068247f3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00192.safetensors"
+  },
+  {
+   "path": "model-00193.safetensors",
+   "size": 4289251160,
+   "address": "sha256:f8b340684e9b1e435e142de71ecb5a877e18f633686f07544a3b3e70b40af662",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00193.safetensors"
+  },
+  {
+   "path": "model-00194.safetensors",
+   "size": 4289251112,
+   "address": "sha256:b6a60ab282531a07a1a58db9de64f82e69e400986310c3be143481bb34b93e5a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00194.safetensors"
+  },
+  {
+   "path": "model-00195.safetensors",
+   "size": 4289250408,
+   "address": "sha256:1da2c38a8956ba3e1033f1cd67bdf33c7cc3b92d30e1a3f5b80733129df99c41",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00195.safetensors"
+  },
+  {
+   "path": "model-00196.safetensors",
+   "size": 1319159216,
+   "address": "sha256:e8e3d290a70aed96a7e52b38034d49eb205cccffac84d179e2a98d35cad371c8",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00196.safetensors"
+  },
+  {
+   "path": "model-00197.safetensors",
+   "size": 4288090576,
+   "address": "sha256:7df6468260d531724cc98de3d5f2002f6a71bbb9dfc2740e99c0e79fac006423",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00197.safetensors"
+  },
+  {
+   "path": "model-00198.safetensors",
+   "size": 4289251160,
+   "address": "sha256:f0a4caa2f528e2d7a7dbf344bcb1c48e65218c76f2518c2800b5743f25067838",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00198.safetensors"
+  },
+  {
+   "path": "model-00199.safetensors",
+   "size": 4289251112,
+   "address": "sha256:57dbab8d229307a8876411e52bfefe7795c868b379a31dcf2b78011fb89dfeee",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00199.safetensors"
+  },
+  {
+   "path": "model-00200.safetensors",
+   "size": 4289250408,
+   "address": "sha256:eec0600ecbbc54406e24b64bf3a87547df8c5b1f33aa58b4505ff62a0f587df1",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00200.safetensors"
+  },
+  {
+   "path": "model-00201.safetensors",
+   "size": 1319159216,
+   "address": "sha256:1b3a8838d55c4779019c083dd2d1e13690f51568774187260cffbb6f4d090d19",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00201.safetensors"
+  },
+  {
+   "path": "model-00202.safetensors",
+   "size": 4288090576,
+   "address": "sha256:e7da41c8ac9bffd2d7cfdce9ac80e5447dfeb6c93cc917a1ac967b1cd5677a30",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00202.safetensors"
+  },
+  {
+   "path": "model-00203.safetensors",
+   "size": 4289251160,
+   "address": "sha256:e3426bf04bbc73ffadfaf7972f0d1a79fcaa3070233e03d5bf1a44e963dc139a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00203.safetensors"
+  },
+  {
+   "path": "model-00204.safetensors",
+   "size": 4289251112,
+   "address": "sha256:e9317686854de75afab5291aa7fd8bd16272c3a3a23aaff9b86c0bd50d8790c6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00204.safetensors"
+  },
+  {
+   "path": "model-00205.safetensors",
+   "size": 4289250408,
+   "address": "sha256:ba2183d41377f0f0d43456cdb7e3c140ac656c0ff0f5b38f34571761f65223e4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00205.safetensors"
+  },
+  {
+   "path": "model-00206.safetensors",
+   "size": 1319159216,
+   "address": "sha256:a013ce7f52b90ecc422cee920107a9f3f947a4494eba2f4fb4336aa111a5d53e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00206.safetensors"
+  },
+  {
+   "path": "model-00207.safetensors",
+   "size": 4288090576,
+   "address": "sha256:20b629b97b7f3e4ca5b44dbe5a112c82f19254086daab44c000af4aa25f854f0",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00207.safetensors"
+  },
+  {
+   "path": "model-00208.safetensors",
+   "size": 4289251160,
+   "address": "sha256:112f7aff002325ad96afe71456279b8aa3ed0aea7d74b3729147cb930e4bdc92",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00208.safetensors"
+  },
+  {
+   "path": "model-00209.safetensors",
+   "size": 4289251112,
+   "address": "sha256:b4f2d8ef10d02c7301d0b4b6dbfec4d56a61fb95d21bf0af7ea7a94f66a70897",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00209.safetensors"
+  },
+  {
+   "path": "model-00210.safetensors",
+   "size": 4289250408,
+   "address": "sha256:b5702c06e04a4cd24f8c941e86ebcce3e31e5ea836be516714666ccee250e570",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00210.safetensors"
+  },
+  {
+   "path": "model-00211.safetensors",
+   "size": 1319159216,
+   "address": "sha256:95b8e33b016eee2ed65965340bc10a4e044052b2ef3c5e24d85f184d788042ab",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00211.safetensors"
+  },
+  {
+   "path": "model-00212.safetensors",
+   "size": 4288090576,
+   "address": "sha256:f9202f685ddc3c537c1d30504aaf4beae2c62ce1b8dbda2ac36c2751f789fee6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00212.safetensors"
+  },
+  {
+   "path": "model-00213.safetensors",
+   "size": 4289251160,
+   "address": "sha256:2f87e1fa50c2540c93485c1bce3afa6d36c9f4fcf07f1ae6ca9debc27d15e229",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00213.safetensors"
+  },
+  {
+   "path": "model-00214.safetensors",
+   "size": 4289251112,
+   "address": "sha256:5705172c154266e4a94d8e1719406eae271f7af76e2a703533f427483986917f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00214.safetensors"
+  },
+  {
+   "path": "model-00215.safetensors",
+   "size": 4289250408,
+   "address": "sha256:2aba64d5e84691de6921463c6e77569c05f2f0fe538878f620d931c4c089976f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00215.safetensors"
+  },
+  {
+   "path": "model-00216.safetensors",
+   "size": 1319159216,
+   "address": "sha256:17ba8c94cad55b58c4b6852cbd030ec2835278731abac75bfef0f692a013fbb5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00216.safetensors"
+  },
+  {
+   "path": "model-00217.safetensors",
+   "size": 4288090576,
+   "address": "sha256:91d0ac11b25eedc1d8b0f9b732892ae5a6e5b1f6ace82db2388f430b4c8b1e24",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00217.safetensors"
+  },
+  {
+   "path": "model-00218.safetensors",
+   "size": 4289251160,
+   "address": "sha256:7565277dd1594d22227c9c8908e8a418e9a1d5c31a40b3b10081b7b373f703ca",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00218.safetensors"
+  },
+  {
+   "path": "model-00219.safetensors",
+   "size": 4289251112,
+   "address": "sha256:8a82ef2bdcd1d5f32a11cfdb3958775c95660d9df0be71ae83a05562884a237e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00219.safetensors"
+  },
+  {
+   "path": "model-00220.safetensors",
+   "size": 4289250408,
+   "address": "sha256:0afb812979627b910934962850901cecd7508f48962a97bdeb5968d553930d14",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00220.safetensors"
+  },
+  {
+   "path": "model-00221.safetensors",
+   "size": 1319159216,
+   "address": "sha256:5069c556597a883123b46a4e5628d41664a7ee3e037fd62b6d16d88f0a4a2108",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00221.safetensors"
+  },
+  {
+   "path": "model-00222.safetensors",
+   "size": 4288090576,
+   "address": "sha256:edeb4d84206c636c89bd074a2e3be16abb3cd164d6da81feb0569d4b66d563b9",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00222.safetensors"
+  },
+  {
+   "path": "model-00223.safetensors",
+   "size": 4289251160,
+   "address": "sha256:a905c4cf3f10e5023ba898946a26ec72a82bd3ee58171a87093b3815ee41244b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00223.safetensors"
+  },
+  {
+   "path": "model-00224.safetensors",
+   "size": 4289251112,
+   "address": "sha256:74668cbb7c450c90eb563c10aa19ca93802e32a33979cd7227008e05876d2c48",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00224.safetensors"
+  },
+  {
+   "path": "model-00225.safetensors",
+   "size": 4289250408,
+   "address": "sha256:e90869f3edfd82d8a747b2b26bdd3be2b3306ae727991e39fa9cbe2ded8bad56",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00225.safetensors"
+  },
+  {
+   "path": "model-00226.safetensors",
+   "size": 1319159216,
+   "address": "sha256:fe38f73c194e431e743d7c7428d16baa99d39c7cbebf2707bce8658d6a68f195",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00226.safetensors"
+  },
+  {
+   "path": "model-00227.safetensors",
+   "size": 4288091008,
+   "address": "sha256:43d4227003791bffe56ab31d5b95d8655eda6fab0f87125ab7b1ca7f6da5badf",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00227.safetensors"
+  },
+  {
+   "path": "model-00228.safetensors",
+   "size": 4289251160,
+   "address": "sha256:c5ea221684f1954c6a43a82d01d52bd82d1c1e8a88f65ade5a2b5f61992742d7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00228.safetensors"
+  },
+  {
+   "path": "model-00229.safetensors",
+   "size": 4289251112,
+   "address": "sha256:554eb4e3cc60342317a7602df48985477927084f33ca984b677d93a9e1d0ca15",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00229.safetensors"
+  },
+  {
+   "path": "model-00230.safetensors",
+   "size": 4289250408,
+   "address": "sha256:fe6db5729a5f2c47d98b90e597f787795ae460c60f443def312b280aae5b833b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00230.safetensors"
+  },
+  {
+   "path": "model-00231.safetensors",
+   "size": 1319159216,
+   "address": "sha256:ff7981eb228df565928c0da2f286e62b623b0b729813d1f765e05a79fcc63ca8",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model-00231.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 6574966,
+   "hub_etag": "gitsha1:2ca0c69ee55bd88665f975fbcac5a68d9c0f6221",
+   "address": "sha256:458b56c574c0bfd3aca1c830b8285e27ed0297270456b9edfd7988c364e3a263",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/model.safetensors.index.json"
+  },
+  {
+   "path": "modeling_loopedafmoe.py",
+   "size": 33162,
+   "hub_etag": "gitsha1:79f272d1e047b284495817bc7e5e149a3928945a",
+   "address": "sha256:34bd0c18aa8dcf447deaa7b10b32c396ba62a4f7f58bb68a441ba2d13b589168",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/modeling_loopedafmoe.py"
+  },
+  {
+   "path": "neo-flash-dark.svg",
+   "size": 11490,
+   "hub_etag": "gitsha1:e119ce89d53d2062d45027306e8a6274c9824557",
+   "address": "sha256:9501e2b3de328e05624cecbf7b3bad9ebbd8aace5691ea2d15ec314f5d8d782b",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/neo-flash-dark.svg"
+  },
+  {
+   "path": "neo-flash-light.svg",
+   "size": 11490,
+   "hub_etag": "gitsha1:63ab1eab09a0ebdc4ccd3692b2ced898401034c7",
+   "address": "sha256:d799ff78a8bef1814b8e22bb30607a32c31d1b54601faf1bb2deb1d8d2e022d8",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/neo-flash-light.svg"
+  },
+  {
+   "path": "prepacked/ep4/config.json",
+   "size": 2453,
+   "hub_etag": "gitsha1:62d849ee82245b48d095e667dc22fd85695a5682",
+   "address": "sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/config.json"
+  },
+  {
+   "path": "prepacked/ep4/configuration_loopedafmoe.py",
+   "size": 8574,
+   "hub_etag": "gitsha1:cce9b0682a49abb4fbfb0a4c07d4bbc19d5117cf",
+   "address": "sha256:71383952aad5700e26eb0a35bec95fd32f125716f546cb663b8fcf78eb6a1c86",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/configuration_loopedafmoe.py"
+  },
+  {
+   "path": "prepacked/ep4/encoding.py",
+   "size": 35891,
+   "hub_etag": "gitsha1:1405e97a16500b07bebefa346d43a6904ba41fe5",
+   "address": "sha256:9e86e817c7bb79346246a1b08cf9c799fcea92055edd72fe1243d2b1e99e5cf0",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/encoding.py"
+  },
+  {
+   "path": "prepacked/ep4/generation_config.json",
+   "size": 25,
+   "hub_etag": "gitsha1:5d65cba8c7efd3de7e70130e5a50303bd2ba63fb",
+   "address": "sha256:c7f92b2bf744d478e72293cae2317fb9dcedcab72bee9938f8189fc36479e462",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/generation_config.json"
+  },
+  {
+   "path": "prepacked/ep4/model-common-0.safetensors",
+   "size": 2288590980,
+   "address": "sha256:0b6e8a1da059a3c54043689556286b02539ed7ffb1a4db5e6ac2395b815f45bf",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-common-0.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-common-1.safetensors",
+   "size": 2167404192,
+   "address": "sha256:5d1b4397282d0335d8f4cd91ed099ee660de479d628266b311c1b2e54ccfb8c5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-common-1.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-common-2.safetensors",
+   "size": 2191294968,
+   "address": "sha256:1c2ad4bc092815bfcbc8743d9fe44804db127ab54a1c5a9629d56abbe73e85fe",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-common-2.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-common-3.safetensors",
+   "size": 1570687272,
+   "address": "sha256:1fd67ad9f94f53cef43d0e60264f397b4013ae72ea67da9372d4732340ab6bd4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-common-3.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer02.safetensors",
+   "size": 2364899888,
+   "address": "sha256:439aaf53327cb94a5f0deed3d8af903de9c25845f811b44a1babadcc0f13ef35",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer02.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer03.safetensors",
+   "size": 2364899888,
+   "address": "sha256:3fcc7e188ba14a099d53c54bc7e615bdb6fa9b73230668ffc2aeebb27a937b51",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer03.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer04.safetensors",
+   "size": 2364899888,
+   "address": "sha256:bcc6ec47fc310ad89d21a6433d102cf4573d2ab03f0f02b7a470b14a43820a12",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer04.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer05.safetensors",
+   "size": 2364899888,
+   "address": "sha256:5c0b19a0c78f4705ba30a6c419ac3eee190a68ae1d66125abc9cd20c6f12eca1",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer05.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer06.safetensors",
+   "size": 2364899888,
+   "address": "sha256:d9c62df026d1ebc7ba397beaea922aee9747624b6f0f3809d87b0d47741ff5d9",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer06.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer07.safetensors",
+   "size": 2364899888,
+   "address": "sha256:d99d3d697dfd2fbecb0c50599afb029f4bc77e1778f01a4279984f29255d31f6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer07.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer08.safetensors",
+   "size": 2364899888,
+   "address": "sha256:9931f8aa29f275acc3ff4f16d692bbf1cf1a74b40e3633959b0e58f62cdab499",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer08.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer09.safetensors",
+   "size": 2364899888,
+   "address": "sha256:9da2dc4f596e60a10f7b42b660a019b8c610e5a781d06ac82808deed1cff365d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer09.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer10.safetensors",
+   "size": 2364899888,
+   "address": "sha256:226876cdb56592aa33199c428e07168bebdc3ddb1cd8db0b0a4ef82a3bcc21c7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer10.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer11.safetensors",
+   "size": 2364899888,
+   "address": "sha256:51b8711dbcfdbbb5863fe677c337a0acff86f5beda2eb84c0ec0d2e63eef8fa4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer11.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer12.safetensors",
+   "size": 1289947040,
+   "address": "sha256:6849799221c51a565a26c27f82b4a3f933458fbc204e9b839282c7af5267ee89",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer12.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer13.safetensors",
+   "size": 1289947040,
+   "address": "sha256:58d25e44911d160b304e879f3d6452e6888bc644e06848b5b8a14df209ecb39b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer13.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer14.safetensors",
+   "size": 1289947040,
+   "address": "sha256:b1f01decb9e2b33f205a32d322372d1922a96b538aad582d988147e3a5d2c5ed",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer14.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer15.safetensors",
+   "size": 1289947040,
+   "address": "sha256:754c0ee581a5d7e4151de50cfa0b73153c57ab8399a29e671962ce1a93bb97c6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer15.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer16.safetensors",
+   "size": 1289947040,
+   "address": "sha256:a54948eb9a97fe755788a8116932d259e98cadbb6fe8ab9720833ac968cf062f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer16.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer17.safetensors",
+   "size": 1289947040,
+   "address": "sha256:c4d887543ce4d31aff86e7d862546fe5ddaf131da62b255deb22042860be2317",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer17.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer18.safetensors",
+   "size": 1289947040,
+   "address": "sha256:41d587e496bb17cb565a6310989da8204f31097767c9b57aa0803ed9a84e054b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer18.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer19.safetensors",
+   "size": 1289947040,
+   "address": "sha256:47dae4a9becc1cb2a060af7c619ebaed1ac11b96cbecf1165df07824fd72ab94",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer19.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer20.safetensors",
+   "size": 1289947040,
+   "address": "sha256:44ce6e0ec78e2035707d285727c3652c177d6bf31bd5278693b1035a95b3dc43",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer20.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer21.safetensors",
+   "size": 1289947040,
+   "address": "sha256:a7f6e12cdb6c70eac442f3a1ea6278e30ab38b6c71cc9ec60dd4c0eab6c230ee",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer21.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer22.safetensors",
+   "size": 1289947040,
+   "address": "sha256:d3ae609682f9a983cff4f2ae6732a826a9b274206249e9a04e6581c1d38a013f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer22.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer23.safetensors",
+   "size": 1289947040,
+   "address": "sha256:b43ca863973eaaa3f3071daa6cd2b4537dd97a14a536d17012f2b095a951fe19",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer23.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer24.safetensors",
+   "size": 1289947040,
+   "address": "sha256:cfcb348f34c0f6e3bd12f2d44d6ae7868500126b0d6eb5c3d0d8cac2efd1487b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer24.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer25.safetensors",
+   "size": 1289947040,
+   "address": "sha256:db0ad2ac077547c58adc0d406900b4fd5bb316b5823d3985f4cdbbbb05d6151d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer25.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer26.safetensors",
+   "size": 1289947040,
+   "address": "sha256:3691e16a3930a4da45f7efec79d5f58aad88ffbff86cf52c118d7b06637fa9ae",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer26.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer27.safetensors",
+   "size": 1289947040,
+   "address": "sha256:558161af7bdecffda279b56ee84bb1f1f4d2c8a3b6b909adf93ab5de36ca19aa",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer27.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer28.safetensors",
+   "size": 1289947040,
+   "address": "sha256:c6b48eeb6f792926388d44843ada10a1d33bcea41726ab1bcb25b3e407d81440",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer28.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer29.safetensors",
+   "size": 1289947040,
+   "address": "sha256:08db61052a1032eb15864d790c71c8dfc2bff0b360c1ec50b93714c97e7c6ae5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer29.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer30.safetensors",
+   "size": 1289947040,
+   "address": "sha256:99ddce132973fabc8727a548715c9bfc5b413eac5252c4f33482c90f3fb58a7b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer30.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer31.safetensors",
+   "size": 1289947040,
+   "address": "sha256:12b18e16447022ccc561d28cced5710298a3658343605cfe9f8ecf5b38b9d589",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer31.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer32.safetensors",
+   "size": 1289947040,
+   "address": "sha256:fe74a8941d480e829afbc444e37396351d86efe70139d02d52d51b19e0e492a7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer32.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer33.safetensors",
+   "size": 1289947040,
+   "address": "sha256:de69d8f7b774ecc4a0f94f34f368a6e7794ac122a67a738b8a2b6f914948f1cc",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer33.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer34.safetensors",
+   "size": 1289947040,
+   "address": "sha256:15d68480f3a873ca0a5703a5ffeb07f2a62e7042d2634a7cc1c9f8ad4d2f49d7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer34.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer35.safetensors",
+   "size": 1289947040,
+   "address": "sha256:0a66d2794b2f86e33a819fddc8802d522a4b8cf217db1e700919e7a4ffc58a0a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer35.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer36.safetensors",
+   "size": 2364899888,
+   "address": "sha256:b76dcf07044939a4060904e1360556355bd644c258bce0f73d5af602aae3c9b4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer36.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer37.safetensors",
+   "size": 2364899888,
+   "address": "sha256:d5ab554f23e6559755a9fbad6d8f6549449d49153977a3b2f56f69cbbb484ced",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer37.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer38.safetensors",
+   "size": 2364899888,
+   "address": "sha256:e64101c4b646624b0748ff58ba42a64ec9f47327c8d09961859dae513467d65e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer38.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer39.safetensors",
+   "size": 2364899888,
+   "address": "sha256:52a050b1d401de45952b3de23262f0cc6d7a799c96dfbacee4bd483fc2765404",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer39.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer40.safetensors",
+   "size": 2364899888,
+   "address": "sha256:dc3a4f6b485b4c3fb60dc7eae72af6a99ded19cd064294c0bd49faea32e8cc59",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer40.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer41.safetensors",
+   "size": 2364899888,
+   "address": "sha256:5e1750374860a5e55b398e61d08fdca3daa0db127f70b40adccc8a216063c045",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer41.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer42.safetensors",
+   "size": 2364899888,
+   "address": "sha256:aae1ef3cc1ad9092bc99d0309cdd3b132f8e6db3bce857274053cf4cc42c9a1d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer42.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer43.safetensors",
+   "size": 2364899888,
+   "address": "sha256:0fe81cc436abd7db6272a2cbb232dfba50454635ddfb1d523d631b9b568b04b2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer43.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer44.safetensors",
+   "size": 2364899888,
+   "address": "sha256:2547e9f529c88d299a0139ade80d8b043d1389935bba666d49ff7905243426bc",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer44.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer45.safetensors",
+   "size": 2364899888,
+   "address": "sha256:63df2562066ee2d00ab32aaec4a1b8debd3c147a1f1475994434649424eb7fd5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer45.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer46.safetensors",
+   "size": 2364899888,
+   "address": "sha256:ac6f1ccdabf95d4733de41db57f3a2b9cb38792ff2e7b6729e43b175d043e611",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer46.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep0-layer47.safetensors",
+   "size": 2364899888,
+   "address": "sha256:d6ddcd2dca347156b893e772aa750727e5b9ff8c84c2d0907542f6a1d9298ee4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep0-layer47.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer02.safetensors",
+   "size": 2364899896,
+   "address": "sha256:db1328fe51f6ebcf48e70e95fd6c24db85edef7a1f0e15745199245460152415",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer02.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer03.safetensors",
+   "size": 2364899896,
+   "address": "sha256:cddd6e0d2552eab5503d2e961488493a7f90be356b1c6e83eae38f23fad3ef44",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer03.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer04.safetensors",
+   "size": 2364899896,
+   "address": "sha256:a60837222759acf9c3862b598a51d5cd91b1b70429e0ac4d7a2d1464fe4fff75",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer04.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer05.safetensors",
+   "size": 2364899896,
+   "address": "sha256:e84e041137b3a9992d2847b65ca8b2e7aa340799c0d41807474876c2c01df0c2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer05.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer06.safetensors",
+   "size": 2364899896,
+   "address": "sha256:96381617d83bdf21da3366b8b39020e854405dbd478b3f29c3fdf1cba5be3839",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer06.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer07.safetensors",
+   "size": 2364899896,
+   "address": "sha256:091f676e216d1b4a82b1165c1fc3fff3de90dcddcd47c7656df4e123656abf6a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer07.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer08.safetensors",
+   "size": 2364899896,
+   "address": "sha256:73babad6a91bf57b075f8c597f7d4d240b658616fccf985dbddac7992f33f578",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer08.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer09.safetensors",
+   "size": 2364899896,
+   "address": "sha256:10f697d46058ef60ad87bc99d71f0ebfec41a75a4b801c0f1f784488c088e850",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer09.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer10.safetensors",
+   "size": 2364899896,
+   "address": "sha256:8fb4c33fa8ab2087d959589399371c4254f40e9cc71b4817ef4b3518d3a42aec",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer10.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer11.safetensors",
+   "size": 2364899896,
+   "address": "sha256:d2dc6bf3c5199a1b1c5dc084ae5dc674c3e068057eeec47898232cf677cce52a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer11.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer12.safetensors",
+   "size": 1289947056,
+   "address": "sha256:35dd5673774d41055cc1a6104068c977a484acb3fc662f3cb4a60e13dab000d6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer12.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer13.safetensors",
+   "size": 1289947056,
+   "address": "sha256:59ef06a26f7296fe7bba654106e13aff34a7d0507fc3c4b61facd13416712461",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer13.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer14.safetensors",
+   "size": 1289947056,
+   "address": "sha256:2a18ba6d666b4d4545b25e6d13ea479879e3c61f76b64215aa13787d93ca06b4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer14.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer15.safetensors",
+   "size": 1289947056,
+   "address": "sha256:ec443e16929a8147551f4568e578143e0d9b5dc8ae2c89804e6f5d9054bbb733",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer15.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer16.safetensors",
+   "size": 1289947056,
+   "address": "sha256:eaf4c0eca6fa39f0a0de82d76fbde2dbbc1cae6f55065cfe9380e3bd555edcd7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer16.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer17.safetensors",
+   "size": 1289947056,
+   "address": "sha256:15eab9d6710471eb973d629da5b2d78f2e43b45a6f74e5b2b9e7f3603ae9347f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer17.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer18.safetensors",
+   "size": 1289947056,
+   "address": "sha256:a3a22abbe2d1226192260161e62dff70d29a23a3df8a06d2c1e8417913aae16c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer18.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer19.safetensors",
+   "size": 1289947056,
+   "address": "sha256:4945103bc2294ac0c1712c54170ca96d07e9057a4d0bb00770a70156c9776630",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer19.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer20.safetensors",
+   "size": 1289947056,
+   "address": "sha256:3da5f81130d2b35dd143fcd19e10e2bab3a938796cff15ed77bee2afc0e06e39",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer20.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer21.safetensors",
+   "size": 1289947056,
+   "address": "sha256:d0a919a994af5eb5c86438d713e001baf5459a20475a35a518645e9f6f02fae2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer21.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer22.safetensors",
+   "size": 1289947056,
+   "address": "sha256:a415def38ff3ce9ecc2ef9d922a9154d51082890143bd00cc49927e5b82ffebc",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer22.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer23.safetensors",
+   "size": 1289947056,
+   "address": "sha256:2c6ea637315e9347499d6fccdcb4d1794c8983679a151faaf023e1deba7011a7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer23.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer24.safetensors",
+   "size": 1289947056,
+   "address": "sha256:6ce8514d7301a3bf23b1cd70221eaebb265b158f3f431c85a3568e4e2c1fd2b9",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer24.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer25.safetensors",
+   "size": 1289947056,
+   "address": "sha256:f791df21d332168f43a56743b1a58df956ba942aea7a9fc0d24d50f74757dd27",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer25.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer26.safetensors",
+   "size": 1289947056,
+   "address": "sha256:a9e93981a8178b4a842fce3645ebab961c8e3eadae94d4908e42b5f840bacfe4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer26.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer27.safetensors",
+   "size": 1289947056,
+   "address": "sha256:6e2c116bda2cf1ef6c56bd594d5ea6c91c62e3cf09b58a86de0e4ca9dd59396c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer27.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer28.safetensors",
+   "size": 1289947056,
+   "address": "sha256:6d89ab615292b1d3f5409e7f9f159cde7cba2bce628cbbeefb0e1ac88ecf6bc5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer28.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer29.safetensors",
+   "size": 1289947056,
+   "address": "sha256:43c593f8464c6de2fc1c4fbc79998d25a7ba3a2b91b88f4c19c20af5a5bc0328",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer29.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer30.safetensors",
+   "size": 1289947056,
+   "address": "sha256:15a6f3945bf45079704ad0c7d6cd0d45874f499f5bfeff388732e7219db9e4bb",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer30.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer31.safetensors",
+   "size": 1289947056,
+   "address": "sha256:af315260cac7c1f4a87af32518189dcd85b4f342feabf36fe1370f470ae156ae",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer31.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer32.safetensors",
+   "size": 1289947056,
+   "address": "sha256:494a327d902b966393c186e7be7a6e6a175648d6d3336573f801e5e66e77168f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer32.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer33.safetensors",
+   "size": 1289947056,
+   "address": "sha256:d569596859566eb83d46367c8c0f2280e72acccb8fdfa6c8caca124cf5c50a55",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer33.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer34.safetensors",
+   "size": 1289947056,
+   "address": "sha256:91590ac94aa783ae5b9c305c6ad59d1c2ad6e4c17056f62885ae09df4f34f0ba",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer34.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer35.safetensors",
+   "size": 1289947056,
+   "address": "sha256:edfb0f9c61a3df2a430b9a437ef4ab8705584726c6e880c4dc794154f2963e0e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer35.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer36.safetensors",
+   "size": 2364899896,
+   "address": "sha256:ad88515141af82d2dfa4d03e7f1104fed706b44e6eac68b0e49da267e00b79f0",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer36.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer37.safetensors",
+   "size": 2364899896,
+   "address": "sha256:a2e0203174a359183be2b0d0db2688df13c516f2580dacf4d6b67724cd313da7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer37.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer38.safetensors",
+   "size": 2364899896,
+   "address": "sha256:3b63bfe31e742dc55413935cd471d1d57140364c43837f120f9ae6d156a3fe84",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer38.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer39.safetensors",
+   "size": 2364899896,
+   "address": "sha256:35dde34025d852eddffae265b5d0a02a1380f19c61c7f3f11a4808ae19f591e9",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer39.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer40.safetensors",
+   "size": 2364899896,
+   "address": "sha256:b587ec786e4f70f7785c585d693de2f71bfe17f4239a2f43cacf9ec14520f62d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer40.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer41.safetensors",
+   "size": 2364899896,
+   "address": "sha256:8b061ccc4cf5fcba8c6e83353ea738aecb624924abe9bc50525f518ac81d7a74",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer41.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer42.safetensors",
+   "size": 2364899896,
+   "address": "sha256:3be37e1cc7569cea32a396b0284940f49cdf52fe236104574f5def84a90c0182",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer42.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer43.safetensors",
+   "size": 2364899896,
+   "address": "sha256:ec6b06c0dd7ce8872274f6fc3e6577be4f932882a64aa7ddfe282c108e8af52a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer43.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer44.safetensors",
+   "size": 2364899896,
+   "address": "sha256:cd6b3c989873ea1cd0d686264bd10f5303242beb01ab862d692f438e0f0718fb",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer44.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer45.safetensors",
+   "size": 2364899896,
+   "address": "sha256:7dcdd08b756e6be78ede846e785854ed956c3b904e82aebbbe6f8ec8679799a5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer45.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer46.safetensors",
+   "size": 2364899896,
+   "address": "sha256:82e5167c136f596e220c1d66a0c895d143ff653383c39cad25c873f0a2bcde6e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer46.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep1-layer47.safetensors",
+   "size": 2364899896,
+   "address": "sha256:9fefe8a602d7d9d35bf581898edd67d2e8cd22dd34bba5aa9da72b68c2848d1a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep1-layer47.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer02.safetensors",
+   "size": 2364899896,
+   "address": "sha256:6af9104034a923e76c530d5c04e8d25e39b02cbad379ae5a726614ec37f43b71",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer02.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer03.safetensors",
+   "size": 2364899896,
+   "address": "sha256:bd48d8ea4956faad90800d6bf3930c4a49b7bfe64d7cfbce2398d4ced4046b51",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer03.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer04.safetensors",
+   "size": 2364899896,
+   "address": "sha256:404ac756c647454e2e51c86da917dce712028db7bc1307c40a4370c6f85ed616",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer04.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer05.safetensors",
+   "size": 2364899896,
+   "address": "sha256:a5f85f0c893849205500f6878c2fda4dd6906e49c7c3b30807f575413f9ee143",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer05.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer06.safetensors",
+   "size": 2364899896,
+   "address": "sha256:d3176ad0e46e0bb9c2273eb63e12aea73228062ca5429d7f0a524df4bc1d7a08",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer06.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer07.safetensors",
+   "size": 2364899896,
+   "address": "sha256:02409dad679ba104e73a21b51f605dfd9b365c4467ae2016029a21aafe86d2b4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer07.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer08.safetensors",
+   "size": 2364899896,
+   "address": "sha256:331f6e4182d0d601989c4476c2c68e1981b27c84540134410b4dae62ad93452e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer08.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer09.safetensors",
+   "size": 2364899896,
+   "address": "sha256:8f8df279374ee9dd56c9ecfe5e3205aab2fa1c303ef438b3cc059e55a36267f5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer09.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer10.safetensors",
+   "size": 2364899896,
+   "address": "sha256:8479c006b39e0bc5443b80d0a423493db3f95383b84acf45eaec91ee35cbd9e6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer10.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer11.safetensors",
+   "size": 2364899896,
+   "address": "sha256:c0d20e6f2f17b6552cc78e82c7ed16af83e593ad6439bc1f40d56161842134ea",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer11.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer12.safetensors",
+   "size": 1289947056,
+   "address": "sha256:9b50c07b3c3727e90f3e6858e9cced43eb97ad6eaa6c2564bbdcebb99ec44556",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer12.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer13.safetensors",
+   "size": 1289947056,
+   "address": "sha256:9fafb09fe489875de57921787dd51755765474ef7a6a66523c9218fe32b35f5a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer13.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer14.safetensors",
+   "size": 1289947056,
+   "address": "sha256:5d77510a79972d81c0c2e80b6b059af0d242f4e9ef9481f937c075412de0b283",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer14.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer15.safetensors",
+   "size": 1289947056,
+   "address": "sha256:bd995f47d630a20b7a1fd76142c67128611a6e2ea2454902d0cd61307f627258",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer15.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer16.safetensors",
+   "size": 1289947056,
+   "address": "sha256:83691f24113c2aee4a4ff09325242ba27b5cf63dc28cee95cf50275d7dd3e2b4",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer16.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer17.safetensors",
+   "size": 1289947056,
+   "address": "sha256:542f4613862bfcae96ebfebd71a0fbbcea0762c85e53d3868bbf92aaa5715d79",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer17.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer18.safetensors",
+   "size": 1289947056,
+   "address": "sha256:dc24cc6099011919db6458087540f34f3bc4cbe5c0a5561275c8140004ddd05b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer18.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer19.safetensors",
+   "size": 1289947056,
+   "address": "sha256:9839a4fca32c8a5c2aa98ec4afb9664d4d5a3a9831a40b96787939c6878ff7e2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer19.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer20.safetensors",
+   "size": 1289947056,
+   "address": "sha256:c696c71a97c0d539f9533f880bc90745ec6a9b35bcb0819b681c171b80424edf",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer20.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer21.safetensors",
+   "size": 1289947056,
+   "address": "sha256:04bae696e40d9a4557c3db198537126f180649aa4a67938c84237f77eeed94c1",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer21.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer22.safetensors",
+   "size": 1289947056,
+   "address": "sha256:ba4aa082594c6a76cf6bf8cfb69269663b97ccfdde840c60c4e7d8d94636dac8",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer22.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer23.safetensors",
+   "size": 1289947056,
+   "address": "sha256:e35c420022064f4e354c83f6d9b5824f029dca5a1a00ec73fd9f9020313460ea",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer23.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer24.safetensors",
+   "size": 1289947056,
+   "address": "sha256:ef28fec8be9248407ef88f394a1e82744dfd05db590ed2ee8a72f591f1ef9e05",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer24.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer25.safetensors",
+   "size": 1289947056,
+   "address": "sha256:58f4e5be0f466d3b4aec0fe15279af8c4c9406cfe1774da18dca9d67979f6bc9",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer25.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer26.safetensors",
+   "size": 1289947056,
+   "address": "sha256:34d331f72babe079c2fd277d7db1d39f2155033340600bd04372d92e75651cb7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer26.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer27.safetensors",
+   "size": 1289947056,
+   "address": "sha256:4d7e6409dfd23a73f8b127d0b45a1991ed982874369965475a7bdcfe94accfe3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer27.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer28.safetensors",
+   "size": 1289947056,
+   "address": "sha256:cfe32fb61d38d4ba3617c7ea8b31754b1ab59f7e088b6d6295489b23d38e657b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer28.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer29.safetensors",
+   "size": 1289947056,
+   "address": "sha256:e39c71d79f288de3d0107e421f7f94562fe7b40bee71e549b5890fe08193425a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer29.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer30.safetensors",
+   "size": 1289947056,
+   "address": "sha256:0a8f9f7ed1d9054554ac931d84343d4afe35be6db23116d3996410cfb60f4d2f",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer30.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer31.safetensors",
+   "size": 1289947056,
+   "address": "sha256:de75e2dd2363a2cbcf64127e29c3477c0ecae0b5e9460a16956ebbf35128edea",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer31.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer32.safetensors",
+   "size": 1289947056,
+   "address": "sha256:2bf9ba487780390418599064a8d9cdfd6c48e5dd0b5ed8f042458f00c541d4e2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer32.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer33.safetensors",
+   "size": 1289947056,
+   "address": "sha256:11d4d29838211a4e565950d63a1982b7ca7aa0a02838595a4e5a67e428e9f2c6",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer33.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer34.safetensors",
+   "size": 1289947056,
+   "address": "sha256:541ccd238adc6f47970a9e16bf5f1faccd65be23d1cc278b6762a4b0dbdb7f42",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer34.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer35.safetensors",
+   "size": 1289947056,
+   "address": "sha256:420b8d28d4f5fd13fc0a7937bf50cafe806eb58f8214823719146a06175a16ac",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer35.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer36.safetensors",
+   "size": 2364899896,
+   "address": "sha256:cef6a4995600af6163da7c3727fb8a81d16c966205cef1a69b5849f5874bc6fb",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer36.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer37.safetensors",
+   "size": 2364899896,
+   "address": "sha256:e02f84c9339447dbc4d5df1b8c220d3badb8007f53150793193b578a752a2ff2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer37.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer38.safetensors",
+   "size": 2364899896,
+   "address": "sha256:a83808a501ecda4bce806a5a93169616510d44b067a0ba6cdb342acc28f0f8e5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer38.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer39.safetensors",
+   "size": 2364899896,
+   "address": "sha256:c9f1502f313d9a8552a34451a802296cb84fc2c6c5556facff27b69f1cd8babd",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer39.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer40.safetensors",
+   "size": 2364899896,
+   "address": "sha256:e0191296edbd645d5e85098f85d7709858bf55e4837c945d8410209338017bfa",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer40.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer41.safetensors",
+   "size": 2364899896,
+   "address": "sha256:14f5cd3faa045ab78bf7552b5ab632e51e140c41d6c32db28da34eb774513676",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer41.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer42.safetensors",
+   "size": 2364899896,
+   "address": "sha256:51ad928a842a90791d5d17487d5c8dd26acc7d0dd329bf278118bf0c9caa7ace",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer42.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer43.safetensors",
+   "size": 2364899896,
+   "address": "sha256:0804836b6295b5af0bb8eca87777656f915e01b8811d5831efdae543f26d34a3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer43.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer44.safetensors",
+   "size": 2364899896,
+   "address": "sha256:0e2edfe9e4898307762da9fd434e2f95572e8b050d922a1fd4b0e75957d14f2a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer44.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer45.safetensors",
+   "size": 2364899896,
+   "address": "sha256:bb797b796f7457a4bb06fe9786acdd7cf74edc8b409ec14525cec538b394151d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer45.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer46.safetensors",
+   "size": 2364899896,
+   "address": "sha256:232dc2bbf31de5ac747a9bb1e9ba9cc5fd4d84ddf6991a8dd3f2944ad984c88e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer46.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep2-layer47.safetensors",
+   "size": 2364899896,
+   "address": "sha256:eacc059f330bf1dbdde3a8847044a7628d5652ca43024e3a908ab2cb2fbc42d0",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep2-layer47.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer02.safetensors",
+   "size": 2364899896,
+   "address": "sha256:d385dce7258fc2ad3ea5a18a02c16d5ed2861be781e1a34f4815709aa727887b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer02.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer03.safetensors",
+   "size": 2364899896,
+   "address": "sha256:1a5251e087cbae2a4bc86c5291849ef93bba034526faeb7a12fbef57e8e06ab5",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer03.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer04.safetensors",
+   "size": 2364899896,
+   "address": "sha256:6a464ecf8122be46ac7e7212e5c2b3914c18fe06f1a5347a7c01d721815f21fd",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer04.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer05.safetensors",
+   "size": 2364899896,
+   "address": "sha256:887fe4172a631d2973efb278640553287740ce89216fdfbc056fd496123904f2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer05.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer06.safetensors",
+   "size": 2364899896,
+   "address": "sha256:3429a9549a9705802faa12ebac6641ec352e8005c2eda36f7c8da2c88651df09",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer06.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer07.safetensors",
+   "size": 2364899896,
+   "address": "sha256:733b724773db02383f8ceacf47600c404ae653fbc2692c40ceca24a328f74ae9",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer07.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer08.safetensors",
+   "size": 2364899896,
+   "address": "sha256:229e6047ba73ef2db5e1b6a3ec1259599ddbd47933435e103a7d1d10ff87fbfc",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer08.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer09.safetensors",
+   "size": 2364899896,
+   "address": "sha256:467d95299a29d080d6dc04dbb0a27397fe8140055065ba18d20e30a7aceff043",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer09.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer10.safetensors",
+   "size": 2364899896,
+   "address": "sha256:9f560bc58715a176dfc525f255c4db9a5b6042d5f6747a8daa125875a7df8d1c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer10.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer11.safetensors",
+   "size": 2364899896,
+   "address": "sha256:457793dabd87fe81b473dd7492d25459dd33c1604729601a4a384f412b3b1971",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer11.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer12.safetensors",
+   "size": 1289947056,
+   "address": "sha256:93ec2dac47010425b382bf21d19bb9f8f3820c075a19522d09368c40a9b0c6b7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer12.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer13.safetensors",
+   "size": 1289947056,
+   "address": "sha256:befd1bb290d7711c4bffee33a97365545eb9b429ce10063e1faa8c3603de8652",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer13.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer14.safetensors",
+   "size": 1289947056,
+   "address": "sha256:fe8efd20ff07ec8f214170efa34fe9e845906bb6f57b51a0e1ee14864df37656",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer14.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer15.safetensors",
+   "size": 1289947056,
+   "address": "sha256:aea821bcbe5ae08d3a3403cf7dab655e3477a243ec842d7fb549f0c5dcdb225c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer15.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer16.safetensors",
+   "size": 1289947056,
+   "address": "sha256:eb187c951674acb052842ca9a7b0a00e0d03aadc9ac928e4f80490f10efc920d",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer16.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer17.safetensors",
+   "size": 1289947056,
+   "address": "sha256:7a9159c8fbb22a9c1b8debb316b12449ef7cbdf22bcfef8c7e13a71b7a8c5a99",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer17.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer18.safetensors",
+   "size": 1289947056,
+   "address": "sha256:154bcd0620c01e433de13bff794292ca2e99720124a1c0ac877304f7626389f8",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer18.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer19.safetensors",
+   "size": 1289947056,
+   "address": "sha256:03291cc9c59700700dbe8ce739fbe2120994067edcb557358ac3f322aca2c289",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer19.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer20.safetensors",
+   "size": 1289947056,
+   "address": "sha256:5a319c67a02050ccdddb02ce90bd25d4b88a7c50df6c6f0251cb3e2b0717e0dd",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer20.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer21.safetensors",
+   "size": 1289947056,
+   "address": "sha256:87102955b0ca9b93e23dc5dd4d22f151657575eb747871c5ba008c16a4bbab3a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer21.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer22.safetensors",
+   "size": 1289947056,
+   "address": "sha256:307f3c1748f2d5c0785f1c7882e3ff423db6211249013f40e5a8655dbc0be395",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer22.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer23.safetensors",
+   "size": 1289947056,
+   "address": "sha256:912f7408c6251242658a7c524bddc7d45cf6715da765c558d5b7340d2953c25e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer23.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer24.safetensors",
+   "size": 1289947056,
+   "address": "sha256:17f7ec62b34af1e7d6f35dea18b4a347dcbd7f2f8e90308caf3e0d6291e91cac",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer24.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer25.safetensors",
+   "size": 1289947056,
+   "address": "sha256:4a1360d2c1d331a34015bd46609cae9b244c67b4225c28bd93920e1c2ea3ba5e",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer25.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer26.safetensors",
+   "size": 1289947056,
+   "address": "sha256:68002fe5ab5661bfabc154b3dd9fb84368af608bec92e9c3c3609abc876f4c48",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer26.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer27.safetensors",
+   "size": 1289947056,
+   "address": "sha256:4cf487abb1d66ab34042a68d5f99cc5e86832680908d6d3be12db05991d1d6d7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer27.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer28.safetensors",
+   "size": 1289947056,
+   "address": "sha256:dd2524ae4bfeae90ab0cfd50f08ef42d32f151893504dd89668faa0795eb4fd1",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer28.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer29.safetensors",
+   "size": 1289947056,
+   "address": "sha256:f662b51c5f2b6c45bc145ef7217f8e628c50d7d1e8d8a71656512bd29ef36932",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer29.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer30.safetensors",
+   "size": 1289947056,
+   "address": "sha256:6cb298942f3e6fd4102b130fb2f98ac2684704d5f9e52af8da760b1a164f2605",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer30.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer31.safetensors",
+   "size": 1289947056,
+   "address": "sha256:9fe4a83ac96d92334ec816930295567425411f26e8b62683991896f74cea1ac9",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer31.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer32.safetensors",
+   "size": 1289947056,
+   "address": "sha256:a01eb424625334962e9b3bccfa7f32aaca6f236e237a128b78949f0d02a672df",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer32.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer33.safetensors",
+   "size": 1289947056,
+   "address": "sha256:6b5af2bf908835e7e9e0090acd73493a0fb582d95d5cec86f79e5985625d8e30",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer33.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer34.safetensors",
+   "size": 1289947056,
+   "address": "sha256:c7c10786c1bb82ccb4fd3241241b201092252d39ee92b091668580ec6ee75eaa",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer34.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer35.safetensors",
+   "size": 1289947056,
+   "address": "sha256:2a8e4f321b0b8ca80209d5c439afebae2a4ff3d38bd194c3efc5e44ce5b1801a",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer35.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer36.safetensors",
+   "size": 2364899896,
+   "address": "sha256:6ae516639a6efee51fbf0aac810abe3c8e95eeb6f6611cc781696ddfe8c96384",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer36.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer37.safetensors",
+   "size": 2364899896,
+   "address": "sha256:aa1950d01a5604cf4d06703df3993f5c56e51fb9ffa87f740b0945ba621d84a2",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer37.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer38.safetensors",
+   "size": 2364899896,
+   "address": "sha256:5b5e033f933cafe1e37a3d516264c6653142c4d2a521ddb60f995bf4d3cba97b",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer38.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer39.safetensors",
+   "size": 2364899896,
+   "address": "sha256:72979214083b2cfcf58b15a4554026f014556089dc1f5e4256b8e1f1db82abe1",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer39.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer40.safetensors",
+   "size": 2364899896,
+   "address": "sha256:13bf99071db6f765db9104827ab51e86f7c3c3b9587490f0ecffd76efdffe3b7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer40.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer41.safetensors",
+   "size": 2364899896,
+   "address": "sha256:3fc3693a653408091f818ce938ad978ac0ecacb6b337cd6b520499f7306b6f80",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer41.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer42.safetensors",
+   "size": 2364899896,
+   "address": "sha256:09cf008bb558ee1e8bda447bc72997b3cb7c6a38516224785bd830dc7869896c",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer42.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer43.safetensors",
+   "size": 2364899896,
+   "address": "sha256:5c89744b808756c4e402cb7612850fcaf2c185ba04160e4257c495f873065f88",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer43.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer44.safetensors",
+   "size": 2364899896,
+   "address": "sha256:013340eeb4da4a61f44580354bf1a8ba069a3c2387b694886d8a16a20214fc81",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer44.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer45.safetensors",
+   "size": 2364899896,
+   "address": "sha256:d3e3e1e5cecc0ee4c2c8c0104cb1749397345738c8cfdb9279852f633124b1f7",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer45.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer46.safetensors",
+   "size": 2364899896,
+   "address": "sha256:5b9e41f209a8338c3f1445f0611c0796161907b96e460e09783ea777e47459d3",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer46.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model-ep3-layer47.safetensors",
+   "size": 2364899896,
+   "address": "sha256:a7f99641132d2aeb485680dccb52e6d151f1268a4055b94af297a768df4c7767",
+   "weights": true,
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model-ep3-layer47.safetensors"
+  },
+  {
+   "path": "prepacked/ep4/model.safetensors.index.json",
+   "size": 143634,
+   "hub_etag": "gitsha1:6e4bf70db751bfb47cb50b97590041584c3ab965",
+   "address": "sha256:c2ad4efafa8b032fbe3ba719480a007babf03c479a8a54423e1c814ea70345e5",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/model.safetensors.index.json"
+  },
+  {
+   "path": "prepacked/ep4/modeling_loopedafmoe.py",
+   "size": 33162,
+   "hub_etag": "gitsha1:79f272d1e047b284495817bc7e5e149a3928945a",
+   "address": "sha256:34bd0c18aa8dcf447deaa7b10b32c396ba62a4f7f58bb68a441ba2d13b589168",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/modeling_loopedafmoe.py"
+  },
+  {
+   "path": "prepacked/ep4/special_tokens_map.json",
+   "size": 456,
+   "hub_etag": "gitsha1:1535f969af1978e0927efe8976677dcd78b09d65",
+   "address": "sha256:26708ddbde9dd59357a1b01215b4b7bf1def2eed6c02b75a3c8e0e5a8e4994e1",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/special_tokens_map.json"
+  },
+  {
+   "path": "prepacked/ep4/tokenization_chattok.py",
+   "size": 15607,
+   "hub_etag": "gitsha1:de849a88c78efa2eea008a889fad7bfc5aa5c304",
+   "address": "sha256:ae2fc895ba929f66995c36ef1035179b20a3e1d057b04568f673b43fb5058651",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/tokenization_chattok.py"
+  },
+  {
+   "path": "prepacked/ep4/tokenizer.json",
+   "size": 6621086,
+   "hub_etag": "gitsha1:a3002a40a04d214fcf969c66e4f81af6044dc8d1",
+   "address": "sha256:94f6bd2a4b3b114ce26e81a599350af0e3efe0dd01b957568193f998ebfe55a3",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/tokenizer.json"
+  },
+  {
+   "path": "prepacked/ep4/tokenizer_config.json",
+   "size": 4805,
+   "hub_etag": "gitsha1:907f692be45304e921465ce7360fc8d8d7f7d97b",
+   "address": "sha256:07e3ad2c2b5c26ddb22ff8e669a6e7db01416de7a7844e9209e173885d96eb4f",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/prepacked/ep4/tokenizer_config.json"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 456,
+   "hub_etag": "gitsha1:1535f969af1978e0927efe8976677dcd78b09d65",
+   "address": "sha256:26708ddbde9dd59357a1b01215b4b7bf1def2eed6c02b75a3c8e0e5a8e4994e1",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/special_tokens_map.json"
+  },
+  {
+   "path": "tokenization_chattok.py",
+   "size": 15607,
+   "hub_etag": "gitsha1:de849a88c78efa2eea008a889fad7bfc5aa5c304",
+   "address": "sha256:ae2fc895ba929f66995c36ef1035179b20a3e1d057b04568f673b43fb5058651",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/tokenization_chattok.py"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 6621086,
+   "hub_etag": "gitsha1:a3002a40a04d214fcf969c66e4f81af6044dc8d1",
+   "address": "sha256:94f6bd2a4b3b114ce26e81a599350af0e3efe0dd01b957568193f998ebfe55a3",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 4805,
+   "hub_etag": "gitsha1:907f692be45304e921465ce7360fc8d8d7f7d97b",
+   "address": "sha256:07e3ad2c2b5c26ddb22ff8e669a6e7db01416de7a7844e9209e173885d96eb4f",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/resolve/577797b0fe24bd596185f374d58cc0faa6445119/tokenizer_config.json"
+  }
+ ]
+}

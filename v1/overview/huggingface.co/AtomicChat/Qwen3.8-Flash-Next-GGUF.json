@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Qwen3.8-Flash-Next-GGUF",
-  "revision": "5099aa6425400669a013bfb44eed7023d9b8ad9d",
-  "manifest": "blake3:3f1ec84d81eac5553aa7750cc1a188c82339d90b683566aa2c6d7c7754827e89",
+  "revision": "b12841a39486e13c96192dd06ccc926ee8036618",
+  "manifest": "blake3:fd54f57ee91c8243f7309f9665d5c8621471a871e7de250c6e2cad0587f41b94",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen3.8-Flash-Next-GGUF",
-    "readme": "file:README.md@sha256:cec2d0489ee075452af656e45840bae72109c87bd0943913c5f9a2c43ac6edc3"
+    "readme": "file:README.md@sha256:9c4df3222d1fa224bcd9f083dcec59b38b8a322a3c1509a22dff40a59d60ac7a"
   },
   "summary": {
-    "value": "Qwen3.8-Flash-Next has 177B parameters. Our 85 GB quant runs on an M5 Max with 64 GB of memory, with vision, at 36 tok/s.",
-    "source": "file:README.md@sha256:cec2d0489ee075452af656e45840bae72109c87bd0943913c5f9a2c43ac6edc3"
+    "value": "Built from Qwen's original weights with our own importance matrix. The calibration corpora behind our builds are public.",
+    "source": "file:README.md@sha256:9c4df3222d1fa224bcd9f083dcec59b38b8a322a3c1509a22dff40a59d60ac7a"
   },
   "glance": {
     "task": {
@@ -75,7 +75,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
@@ -83,7 +83,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2866464,
+      "value": 2916211,
       "source": "api:downloadsAllTime"
     }
   },

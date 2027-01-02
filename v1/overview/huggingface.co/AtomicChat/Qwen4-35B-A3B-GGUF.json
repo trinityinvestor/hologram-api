@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Qwen4-35B-A3B-GGUF",
-  "revision": "8e0c58c2d6f9e7d6702cf4b4e00803530802c250",
-  "manifest": "blake3:e2cf7663f36eec82373520a753d4c02e888d46d45b835c97658f69d54f6276f5",
+  "revision": "d7ed7787963bd977e0cde27ee55374b1391da0b1",
+  "manifest": "blake3:9bfc2141b40fc17bbd7ef6939fcb17f4c5ec9df1b66c9acb10e4fe77dc313ab0",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen4-35B-A3B-GGUF",
-    "readme": "file:README.md@sha256:2b22c4e35945f3436b6f753c12f99e47363db812e8dbd814b0e8bb84a9c41a1f"
+    "readme": "file:README.md@sha256:c52b9778d0cbe5552c9d32ea8d6d0693a0f7f940bc19e82dedf8a82d74c83fec"
   },
   "summary": {
-    "value": "Each December 15 build includes PLE and omits the speculative MTP head. Download just one file for text generation.",
-    "source": "file:README.md@sha256:2b22c4e35945f3436b6f753c12f99e47363db812e8dbd814b0e8bb84a9c41a1f"
+    "value": "Atomic Dynamic GGUFs of Qwen4-35B-A3B. The eight new NoMTP builds each include the n-gram lookup table in a single file.",
+    "source": "file:README.md@sha256:c52b9778d0cbe5552c9d32ea8d6d0693a0f7f940bc19e82dedf8a82d74c83fec"
   },
   "glance": {
     "task": {
@@ -78,15 +78,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 208,
+      "value": 209,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1375148,
+      "value": 1413407,
       "source": "api:downloadsAllTime"
     }
   },

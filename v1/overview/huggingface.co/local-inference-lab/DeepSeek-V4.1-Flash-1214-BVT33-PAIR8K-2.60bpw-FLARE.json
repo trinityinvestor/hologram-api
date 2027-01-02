@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "local-inference-lab/DeepSeek-V4.1-Flash-1214-BVT33-PAIR8K-2.60bpw-FLARE",
-  "revision": "7e84fe5806df5a751c19ea455ac9f74308c02836",
-  "manifest": "blake3:3640f4d522b1914ce71a82233f708e7b641146f1ed05520b1ad126cbc125b561",
+  "revision": "51652678006d73afbe3eb298631f5d8cdd306691",
+  "manifest": "blake3:7293f171660ce3148a1881e262d3a7094477325703c683b3c480f31b5b079dfb",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/local-inference-lab/DeepSeek-V4.1-Flash-1214-BVT33-PAIR8K-2.60bpw-FLARE",
     "readme": "file:README.md@sha256:c5cc2efbe3e4942903a3f7ff4f5075b95ade626060fc2c0e4295a5714e5e79fa",
@@ -52,6 +52,10 @@
       "value": 1048576,
       "source": "file:config.json@sha256:8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879#max_position_embeddings"
     },
+    "library": {
+      "value": "hyperflare",
+      "source": "api:library_name"
+    },
     "license": {
       "value": {
         "id": "mit",
@@ -75,15 +79,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-26",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 11,
+      "value": 18,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 150,
+      "value": 330,
       "source": "api:downloadsAllTime"
     }
   },

@@ -4,7 +4,7 @@
   "revision": "0a1513241ed08e53fcc3e6695f7bb0b69249c4a4",
   "manifest": "blake3:96f3e2ded8a3ffa5ca0908167e21d431c718f3e2335e752ca1975cbd535cb5d3",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/LoyalAI/Loyal-Puli-1.5-30B",
     "readme": "file:README.md@sha256:e088b8c54e4e8213f84ea3dfb52c50555c29dd6f3fb65d3b90e22ef4ea6cdeec",
@@ -68,11 +68,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 52,
+      "value": 322,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 3700,
       "source": "api:downloadsAllTime"
     }
   },
@@ -113,24 +113,26 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 4,
-        "Fine tuned": 1
+        "Quantized": 5,
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 4,
-        "finetune": 1
+        "quantized": 5,
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 5,
       "top": [
-        "paulccg/which-gguf"
+        "VIDraft/AI-Model-Market",
+        "paulccg/which-gguf",
+        "Rights4AI/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

@@ -4,7 +4,7 @@
   "revision": "7ce6ff8e4aac449e61f6086641912161b09216ae",
   "manifest": "blake3:3054d5f0ee90a62ff081c4dba45d19920e91724b344f2d1b363f69ba4881f7be",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/PaddlePaddle/PaddleOCR-VL-1.8",
     "readme": "file:README.md@sha256:fa140e6b92812e1d967c47efd97e2187c54332bd6eb861ebd7ed91aa198e2b88",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 764,
+      "value": 779,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 114475,
+      "value": 151059,
       "source": "api:downloadsAllTime"
     }
   },
@@ -504,7 +504,7 @@
     "children": {
       "value": {
         "Adapter": 1,
-        "Quantized": 37,
+        "Quantized": 41,
         "Fine tuned": 12
       },
       "source": "api:childrenModelCount"
@@ -512,7 +512,7 @@
     "children_raw": {
       "value": {
         "adapter": 1,
-        "quantized": 37,
+        "quantized": 41,
         "finetune": 12
       },
       "source": "api:childrenModelCount"
@@ -535,8 +535,8 @@
       "count": 5,
       "top": [
         "quantid/huggingface-official-benchmark-leaderboards",
-        "PaddlePaddle/PaddleOCR-VL-1.8_Online_Demo",
-        "finebooks/bhl-ocr-leaderboard"
+        "finebooks/bhl-ocr-leaderboard",
+        "PaddlePaddle/PaddleOCR-VL-1.8_Online_Demo"
       ]
     },
     "source": "api:spaces"

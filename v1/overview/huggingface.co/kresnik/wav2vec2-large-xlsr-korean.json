@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "kresnik/wav2vec2-large-xlsr-korean",
-  "revision": "629c9a3501c10ba128bf3fa1eebb12af3be03f61",
-  "manifest": "blake3:274faf7424de09cb1e0b5f8112c20c195c3965b6f9093cd6566651bc358e455b",
+  "revision": "64d83432da6637b9940e9a38e351190ead9fd133",
+  "manifest": "blake3:99c52906eb23ef24a0b695fbd04c866151504f89c1799eeacc21e5357fa32662",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/kresnik/wav2vec2-large-xlsr-korean",
-    "readme": "file:README.md@sha256:9a1472ae3d3f81d17789147112929375736b480bd43798c634f5824a298f0d53",
+    "readme": "file:README.md@sha256:5933decd36d9bc229fe57820c57264106557f3f196fdbe965a149f80ee74c0d6",
     "config": "file:config.json@sha256:51dc5f213d247606740afc690711e9880349d2e2ff29c922c657e2116b660ffa"
   },
   "summary": {
-    "value": "wav2vec2-large-xlsr-korean is a 317M Wav2vec2 model for speech recognition by kresnik, released Mar 2022, under Apache 2.0.",
-    "source": "derived:template"
+    "value": "If this model is useful to you or your company, please consider sponsoring my work on GitHub.",
+    "source": "file:README.md@sha256:5933decd36d9bc229fe57820c57264106557f3f196fdbe965a149f80ee74c0d6"
   },
   "glance": {
     "task": {
@@ -75,15 +75,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2023-07-03",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 56,
+      "value": 57,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 51806189,
+      "value": 51927343,
       "source": "api:downloadsAllTime"
     }
   },
@@ -127,14 +127,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2,
+        "Quantized": 3,
         "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2,
+        "quantized": 3,
         "finetune": 5
       },
       "source": "api:childrenModelCount"
@@ -160,8 +160,8 @@
     "value": {
       "count": 10,
       "top": [
-        "kresnik/asr-kor-streaming",
         "kresnik/asr",
+        "kresnik/asr-kor-streaming",
         "haepada/roots"
       ]
     },

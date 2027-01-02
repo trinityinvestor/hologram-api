@@ -1,0 +1,134 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "SupraLabs/Supra2.7-Nano",
+  "revision": "ddc76d92d2796cce14b3b4f602690924cb3e6d2d",
+  "manifest": "blake3:706137fdc2b04192c21b7fbceaecbe6bffb9781d6aa3fcf464f3af256058eb23",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/SupraLabs/Supra2.7-Nano",
+    "readme": "file:README.md@sha256:1cfb849ab879d4ba25ce5fe75c96643d6ea8deb27dce5a78ff272c7c870fbc2a",
+    "config": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495"
+  },
+  "summary": {
+    "value": "Supra2.7-Nano is a 498,512 parameter (0.5M) base language model trained from scratch using a 7:1 hybrid architecture (7 Mamba-3 SSM layers and 1 Qwen3 SDPA attention layer).",
+    "source": "file:README.md@sha256:1cfb849ab879d4ba25ce5fe75c96643d6ea8deb27dce5a78ff272c7c870fbc2a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 498512,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Mamba 3 Hybrid 7to1 Custom",
+      "source": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495#model_type"
+    },
+    "architecture_id": {
+      "value": "mamba3_hybrid_7to1_custom",
+      "source": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495#model_type"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 8,
+      "source": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 72,
+      "source": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495#hidden_size"
+    },
+    "heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495#num_heads"
+    },
+    "vocab": {
+      "value": 264,
+      "source": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495#vocab_size"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:d96eb490aac95688e3e4a1abec6f780769d068e5736f90b1d903214770964495#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "datasets": {
+    "value": [
+      "maveriq/fineweb-edu-top1pct-score",
+      "AxiomicLabs/DCLM-X",
+      "openbmb/UltraX-Preview"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

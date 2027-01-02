@@ -1,0 +1,56 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "pewdsiepie/Ajax-Router",
+  "revision": "d8881b065c7928a77bbdb8a51b6bcd6ab7440039",
+  "manifest": "blake3:8629b2f540e663d6ce3f8bb0b03fa37c8347cd065a67fbc781553dee0297f0bb",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/pewdsiepie/Ajax-Router",
+    "readme": "file:README.md@sha256:4c70161676cc3a90a7a230f2f49262690179e8ddd64193c47dd25003349dbe97"
+  },
+  "summary": {
+    "value": "A tiny model that picks the tools for Ajax-9B in Odysseus. At each step it offers the 9B the 8 best tools out of about 100.",
+    "source": "file:README.md@sha256:4c70161676cc3a90a7a230f2f49262690179e8ddd64193c47dd25003349dbe97"
+  },
+  "glance": {
+    "library": {
+      "value": "peft",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "mstrasser/jeff-base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 39,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

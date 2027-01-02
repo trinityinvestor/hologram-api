@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "smoothovalrock/Xing4.1-Flash-285B-A17B-Plato-v1-Heretic-Uncensored-GGUF",
-  "revision": "b0f8ec2745cad4f10feaa195434eb3a9af39024b",
-  "manifest": "blake3:82d513378387dec7ed874ce8c64d3c22cf2260a67afb3e123bd3bc29ca6fbe84",
+  "revision": "0bb4424fbe1b62efa7b095b033c6ac1ccc418c06",
+  "manifest": "blake3:560bb88596e1d5e224385bbaadf392b31ed1df12f140e98b510ebe8a47ae7c91",
   "addressed": true,
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/smoothovalrock/Xing4.1-Flash-285B-A17B-Plato-v1-Heretic-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:5ac96be5af48c8ae7f9747a0518d6e853d05397f4534ffa36edf214063f90819"
+    "readme": "file:README.md@sha256:06a725514b3420effd68d8c18fc1ff31d95d73292eeb9e5c810b4d64073af97c"
   },
   "summary": {
     "value": "Zero-patch stock ggml-org/llama.cpp-compatible (general.architecture = \"glm-dsa\", KL = 3.9e-7 nats vs official PyTorch Xing41FlashForCausalLM), Bilingual (EN + ZH) 4-Gate SVD-shielded CleanHeretic Uncensored GGUF suite for XingChen-AGI/Xing4.1-Flash (285B total / 17B active per token, native 1M context, Artificial…",
-    "source": "file:README.md@sha256:5ac96be5af48c8ae7f9747a0518d6e853d05397f4534ffa36edf214063f90819"
+    "source": "file:README.md@sha256:06a725514b3420effd68d8c18fc1ff31d95d73292eeb9e5c810b4d64073af97c"
   },
   "glance": {
     "task": {
@@ -78,7 +78,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2027-01-01",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
@@ -89,5 +89,17 @@
       "value": 0,
       "source": "api:downloadsAllTime"
     }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "HumanEval Smoke Subset (n=16)",
+        "task": "pass@1",
+        "value": 81.2,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
   }
 }

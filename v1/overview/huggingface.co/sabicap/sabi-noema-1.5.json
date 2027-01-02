@@ -4,7 +4,7 @@
   "revision": "5124b31c9d04218c82623a0bd963a4db5e16ef99",
   "manifest": "blake3:01418a4bad316705b960f64960aa48417e95d92c4492d5ebb8666d58a30135a8",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/sabicap/sabi-noema-1.5",
     "readme": "file:README.md@sha256:0e7e9fae8a1c5d5c3f775f06657f2675c30cbc846f45ea8ce884b67ef1ff37ca",
@@ -82,11 +82,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 418,
+      "value": 417,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2600,
+      "value": 3661,
       "source": "api:downloadsAllTime"
     }
   },
@@ -128,6 +128,7 @@
     "children": {
       "value": {
         "Adapter": 1,
+        "Merged": 2,
         "Quantized": 16,
         "Fine tuned": 2
       },
@@ -136,6 +137,7 @@
     "children_raw": {
       "value": {
         "adapter": 1,
+        "merge": 2,
         "quantized": 16,
         "finetune": 2
       },

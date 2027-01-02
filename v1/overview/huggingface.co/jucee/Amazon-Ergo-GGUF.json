@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "jucee/Amazon-Ergo-GGUF",
+  "revision": "7e56ec4778a030c1200a89569342003e29bbab3c",
+  "manifest": "blake3:4a18bf0d24576a84c1aebf414405a6ffc9a5acdea8c0d328eb5c68d73ff1e1da",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/jucee/Amazon-Ergo-GGUF",
+    "readme": "file:README.md@sha256:b8227fbe418a1f9d7270c0dbe22e4885b7bf966a46535d3a86f7c52acfd7c0e0"
+  },
+  "summary": {
+    "value": "Measured on Mac Studio (M5 Ultra, 256 GB) + MacBook Pro (M5 Max, 128 GB) in fully resident asymmetric Tensor Parallelism over dual-cable Thunderbolt 5 RDMA (Ergo-IQ2XXS-Q2K + Ergo-DSpark-Q8, cold KV cache, 128 tokens out).",
+    "source": "file:README.md@sha256:b8227fbe418a1f9d7270c0dbe22e4885b7bf966a46535d3a86f7c52acfd7c0e0"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1105550933760,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Ergo",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "ergo",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Amazon-FMR/Ergo"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-14",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 20531,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

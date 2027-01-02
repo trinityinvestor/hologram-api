@@ -1,0 +1,93 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF",
+  "revision": "e265860ce7639c5f9f7a1abf46dcbd66bf92b026",
+  "manifest": "blake3:f6af324754d82d4061a7b4d7a0b90999e694df630a018907dd951a55b2b03314",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF",
+    "readme": "file:README.md@sha256:322af706043062e402569a0ec628b5e8297437e68fd54195090b8fff696ebb87"
+  },
+  "summary": {
+    "value": "A refusal-ablated Qwen4-35B-A3B, baked into the original BF16 weights and released as Q4KM GGUF.",
+    "source": "file:README.md@sha256:322af706043062e402569a0ec628b5e8297437e68fd54195090b8fff696ebb87"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 55518065792,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 19,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3961,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

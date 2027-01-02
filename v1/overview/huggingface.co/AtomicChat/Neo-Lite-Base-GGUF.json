@@ -1,0 +1,90 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AtomicChat/Neo-Lite-Base-GGUF",
+  "revision": "d1bb43b9bdf982aa1d56a70aeeb84b94247bc3a5",
+  "manifest": "blake3:9290491a9e50b33bd7b25f007de771b50b7411c352cc68e05ae582a5e6f7ccc4",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AtomicChat/Neo-Lite-Base-GGUF",
+    "readme": "file:README.md@sha256:721691a42f4343686fd0c654c130cdd1de5fbe545f13aa2d9c0a6c5a16a65a88"
+  },
+  "summary": {
+    "value": "Sizes use decimal GB. Leave extra memory for the KV cache and runtime buffers.",
+    "source": "file:README.md@sha256:721691a42f4343686fd0c654c130cdd1de5fbe545f13aa2d9c0a6c5a16a65a88"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 206323722112,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Afmoe",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "afmoe",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 524288,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "arcee-ai/Neo-Lite-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2027-01-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-02",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

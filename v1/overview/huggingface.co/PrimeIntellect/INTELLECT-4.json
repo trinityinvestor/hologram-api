@@ -4,7 +4,7 @@
   "revision": "77108025f8f549cb7a31a0d344ad4ce10ad46812",
   "manifest": "blake3:b94e6e2bbc2fd7e468f52322ebeea898d15e676e3a75b618febd1ed442301b77",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/PrimeIntellect/INTELLECT-4",
     "readme": "file:README.md@sha256:239adade010d191ce35e122add66b5a29e429ed7b07ea66f80b82697a9e678a7",
@@ -100,11 +100,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 277,
+      "value": 413,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2913,
+      "value": 6586,
       "source": "api:downloadsAllTime"
     }
   },
@@ -189,15 +189,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 5,
-        "Fine tuned": 1
+        "Adapter": 1,
+        "Quantized": 11
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 5,
-        "finetune": 1
+        "adapter": 1,
+        "quantized": 11
       },
       "source": "api:childrenModelCount"
     }
@@ -230,8 +230,8 @@
     "value": {
       "count": 2,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "tensorust/llm-api-cost"
       ]
     },
     "source": "api:spaces"

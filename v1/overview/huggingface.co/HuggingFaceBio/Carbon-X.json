@@ -4,7 +4,7 @@
   "revision": "17de89165e25c49e7de4f845d0e5d464469de359",
   "manifest": "blake3:8b67df385a5b22eb2bc575f8fc8b5294f8d075b73c7b3c642a5043d1672c0131",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/HuggingFaceBio/Carbon-X",
     "readme": "file:README.md@sha256:e57db655c2701442f280fa1c6570f548db958d98ca317d1129c0cf3a93ec59aa",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 295,
+      "value": 294,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8039,
+      "value": 8464,
       "source": "api:downloadsAllTime"
     }
   },
@@ -133,14 +133,14 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 14,
+        "Quantized": 16,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 14,
+        "quantized": 16,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -158,11 +158,11 @@
   },
   "spaces": {
     "value": {
-      "count": 10,
+      "count": 11,
       "top": [
         "trl-lib/trl-recipes",
-        "HuggingFaceBio/Carbon-X-Release",
-        "fffiloni/Carbon-X-Playground"
+        "unabridgedsavage/trl-recipes",
+        "HuggingFaceBio/Carbon-X-Release"
       ]
     },
     "source": "api:spaces"

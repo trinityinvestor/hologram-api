@@ -4,7 +4,7 @@
   "revision": "100b653e5c986f2fda9adc7b44301a1b4f27b9dc",
   "manifest": "blake3:ae62c5e8ab86920820a2d88626a7f3c35830aa7461d52dfd576f2a47c3822ac5",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/Blackfrost-Research/GLM-5.4-DERISKED",
     "readme": "file:README.md@sha256:f37a942d4aa827000e4c2958cb423b4141794221cd4d08c89e4ccb03f94635b6",
@@ -99,11 +99,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 20,
+      "value": 25,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 41,
+      "value": 835,
       "source": "api:downloadsAllTime"
     }
   },
@@ -151,6 +151,20 @@
     "vision_encoder": {
       "value": "glm_loop_vision",
       "source": "file:config.json@sha256:373d86231c3e19337c4bb57c3482efc528404b27e43b3335ef8f583d6718fd1f#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

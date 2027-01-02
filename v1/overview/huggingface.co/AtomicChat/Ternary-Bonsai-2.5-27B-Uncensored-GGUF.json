@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-  "revision": "982a8898327fbd99f0266ca0e7fe70a07eec412a",
-  "manifest": "blake3:b4b037525d4f0747608e5b95171456296f04ae661ecd6a78332247edf80a6a7b",
+  "revision": "020bb69359610fde2a83886ecd9606fd094a57e5",
+  "manifest": "blake3:256c84e2b69819928c604d6fc4a27465d1469248a4cd46d9a90fc1a866f21941",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:f05566754857fae00eec4b707775572346a5dd5b76ac6bccf48b56ccd0e64262"
+    "readme": "file:README.md@sha256:3189d7c5b680ae865579d92f4eb297cd0e370637adda389469ccad5ba399006c"
   },
   "summary": {
-    "value": "A standalone PTQ10 GGUF with a residual projection baked directly into the ternary codes. The file is 5,993,834,848 bytes, the same size as the upstream PTQ10.",
-    "source": "file:README.md@sha256:f05566754857fae00eec4b707775572346a5dd5b76ac6bccf48b56ccd0e64262"
+    "value": "A standalone 5.99 GB PTQ10 GGUF with the residual projection baked into the ternary codes.",
+    "source": "file:README.md@sha256:3189d7c5b680ae865579d92f4eb297cd0e370637adda389469ccad5ba399006c"
   },
   "glance": {
     "task": {
@@ -73,7 +73,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
@@ -81,7 +81,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 192650,
+      "value": 198271,
       "source": "api:downloadsAllTime"
     }
   },

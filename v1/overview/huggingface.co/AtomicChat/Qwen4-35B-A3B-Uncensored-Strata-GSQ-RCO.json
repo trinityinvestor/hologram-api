@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO",
-  "revision": "f176c71fa6f91332384d409f3dd9697c5f902ac2",
-  "manifest": "blake3:9b78d4414b85745043901b301dfa59339649823c760eb7cffca216bd0d4da549",
+  "revision": "b80e03c72ce5eb1f8a9263ce8da2f76eb80dbc98",
+  "manifest": "blake3:e82614206f45f26c9b3b9836e0a53d509d04cea748c6ed5e9ddea96cdba1fa4d",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO",
-    "readme": "file:README.md@sha256:2d62535f15b5a703fa6669144d4383988b87452b47c7729f726cc10f4db97fff"
+    "readme": "file:README.md@sha256:631f36b1fd4d73d271fd8fab7ad2838ba6b9e5446707bc0cd653c5344785c785"
   },
   "summary": {
-    "value": "We ran both Q5KM variants on the same 300 questions. Each score counts correct final answers on the indicated subset.",
-    "source": "file:README.md@sha256:2d62535f15b5a703fa6669144d4383988b87452b47c7729f726cc10f4db97fff"
+    "value": "Qwen4 Uncensored v6 for Strata. All 24 S8K builds include the Repair LoRA, so you only need one model file, the shared PLE table and the tokenizer.",
+    "source": "file:README.md@sha256:631f36b1fd4d73d271fd8fab7ad2838ba6b9e5446707bc0cd653c5344785c785"
   },
   "glance": {
     "task": {
@@ -69,15 +69,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 144,
+      "value": 148,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 191445,
+      "value": 201954,
       "source": "api:downloadsAllTime"
     }
   }

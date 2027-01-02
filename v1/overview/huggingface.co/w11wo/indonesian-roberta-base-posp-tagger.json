@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "w11wo/indonesian-roberta-base-posp-tagger",
-  "revision": "5067796360930a7b9c5e1d76e1ab2b8c6b4cd103",
-  "manifest": "blake3:a3feb1b15941765eb000fbbd72605c4d8bdcf886651c354e302e7ba966ab3f2d",
+  "revision": "3123ed1faadf5129ac0a7952acc4fa1415c243a1",
+  "manifest": "blake3:8c0c174eed03025037bb9c87f7fc0fe9c0b9e2e60f0cbf4cb4caab4419df9850",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/w11wo/indonesian-roberta-base-posp-tagger",
     "readme": "file:README.md@sha256:579ef92dd78f55385a0a7fedb9969f4c930894adf9d566fe764249ed4d282ff8",
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2024-02-19",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 35,
+      "value": 40,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 72171410,
+      "value": 72554466,
       "source": "api:downloadsAllTime"
     }
   },
@@ -158,12 +158,14 @@
   "family": {
     "children": {
       "value": {
+        "Quantized": 1,
         "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "quantized": 1,
         "finetune": 6
       },
       "source": "api:childrenModelCount"

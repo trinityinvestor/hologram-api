@@ -4,7 +4,7 @@
   "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
   "manifest": "blake3:3b6ed6d8fd1d523e87f651fe58eeccb85b872003d3594b60980454bc30cf4c6b",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/allenai/olmicro-2.7b-base",
     "readme": "file:README.md@sha256:a1b1d977c7cb0fb92b9e81b326023bbffea66262d482481096c5318a9b9395dc",
@@ -83,11 +83,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 93,
+      "value": 97,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 50063,
+      "value": 60551,
       "source": "api:downloadsAllTime"
     }
   },
@@ -125,6 +125,7 @@
     "children": {
       "value": {
         "Adapter": 2,
+        "Quantized": 1,
         "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
@@ -132,6 +133,7 @@
     "children_raw": {
       "value": {
         "adapter": 2,
+        "quantized": 1,
         "finetune": 3
       },
       "source": "api:childrenModelCount"

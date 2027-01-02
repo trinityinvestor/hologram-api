@@ -4,7 +4,7 @@
   "revision": "be129bcbf3248bd3144fd6fb69126ea74af5510c",
   "manifest": "blake3:9f1309532a5def768c50adc4bb9b73c6b0ebe97fbeeb8de27a0f840464314aab",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/EdgeInstant/EdgeIn-Omni-2B",
     "readme": "file:README.md@sha256:ad638307f4a0b4af4051f671d3dc3a6c8a272b54bee446145050a74691c29d34",
@@ -89,15 +89,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-29",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 31,
+      "value": 36,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 14747,
+      "value": 17181,
       "source": "api:downloadsAllTime"
     }
   },
@@ -114,13 +114,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Quantized": 2,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "quantized": 2,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }

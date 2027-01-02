@@ -1,0 +1,87 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "d0p3/Agnes-3.1-Pro-EXL3-z256-Basalt",
+  "revision": "1c92efc81932e0cc154e1fd9cd70f66f3aa6474a",
+  "manifest": "blake3:93b99dc0c3ad6bfc0f6a618d53e12c7789827e009387d79b019014311cadcc97",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/d0p3/Agnes-3.1-Pro-EXL3-z256-Basalt",
+    "readme": "file:README.md@sha256:52946ada0ad69b46d667d22a50b338e61929cfe4fc99cd47b8c084b676da4fcf"
+  },
+  "summary": {
+    "value": "Agnes-AI/Agnes-3.1-Pro (revision dee00f89ec79, 139 BF16 shards, 396 GB) quantized directly from BF16 with ExLlamaV3 (EXL3, mul1 codebook, calibrated on 128 × 2048 rows) and packed into one 94.98 GiB .basalt file for the Basalt engine (qwen4exp backend).",
+    "source": "file:README.md@sha256:52946ada0ad69b46d667d22a50b338e61929cfe4fc99cd47b8c084b676da4fcf"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 58880,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Controlvector",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "controlvector",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "basalt",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Agnes-AI/Agnes-3.1-Pro"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2027-01-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 10,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

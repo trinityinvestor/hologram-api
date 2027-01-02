@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF",
-  "revision": "80ad1c27129add65552b21550425ea47286d9a00",
-  "manifest": "blake3:7037678d10110535058df5110c9a809be94ade7a6b0e3f5279c272478cb2bf10",
+  "revision": "a80f670b617e8f4a6287c0bb1b2d8bb8c91051bd",
+  "manifest": "blake3:7e2f590e806f3114fd12158ec4703f16a9f20f532b08e7f784bdf1d71e3197c9",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF",
-    "readme": "file:README.md@sha256:b91a90a18755563883283cd04aefbc74300df32385305aaae07e90cf0e4ea332"
+    "readme": "file:README.md@sha256:e46e241f4b5b337e3dc90dc13fb0b7a97bec97c01f3b2ad20a319db9aa90db5d"
   },
   "summary": {
-    "value": "Top-1 agreement and mean KL compare the corresponding Repair-merged GGUF and Strata over 42,987 held-out tokens. The external adapter scored 260/300 on the IQ3S-GSQ task panel.",
-    "source": "file:README.md@sha256:b91a90a18755563883283cd04aefbc74300df32385305aaae07e90cf0e4ea332"
+    "value": "24 GSQ and RCO GGUFs of Qwen4 Uncensored v6. One shared rank-8 Repair LoRA works with every build.",
+    "source": "file:README.md@sha256:e46e241f4b5b337e3dc90dc13fb0b7a97bec97c01f3b2ad20a319db9aa90db5d"
   },
   "glance": {
     "task": {
@@ -64,15 +64,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 76,
+      "value": 83,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 470652,
+      "value": 522074,
       "source": "api:downloadsAllTime"
     }
   },

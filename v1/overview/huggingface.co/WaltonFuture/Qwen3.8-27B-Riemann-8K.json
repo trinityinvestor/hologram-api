@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "WaltonFuture/Qwen3.8-27B-Riemann-8K",
-  "revision": "65209f7a2e8ad748fd128eb22c2e80ac017e7714",
-  "manifest": "blake3:4eb2ea364b5adea7d1e97585fe99321f57ac034d9cc3aeb79bcc055e0cbd3db5",
+  "revision": "22952f157a4a7ebbf05c66886be5cde1b8243e7c",
+  "manifest": "blake3:f6edc892c013acaf539050ee2a7631a2a044adce5980fcf41ece95e770e0c2c2",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/WaltonFuture/Qwen3.8-27B-Riemann-8K",
-    "readme": "file:README.md@sha256:8ba1c4c2031909936843111a1bcacf2ffea4c774e13a50f442ded33059cfee1d",
+    "readme": "file:README.md@sha256:502ed8cb84d2f6d0049d1c2637e51e941708eb6f66e8699985756f21a04a4ee4",
     "config": "file:config.json@sha256:b608e43e70c2e2c8595434d74a9a4acd4d517a2a26fbe4d30c6810d81f888572"
   },
   "summary": {
     "value": "Paper · GitHub · Training data · Base model · Quick start · Citation",
-    "source": "file:README.md@sha256:8ba1c4c2031909936843111a1bcacf2ffea4c774e13a50f442ded33059cfee1d"
+    "source": "file:README.md@sha256:502ed8cb84d2f6d0049d1c2637e51e941708eb6f66e8699985756f21a04a4ee4"
   },
   "glance": {
     "task": {
@@ -59,6 +59,15 @@
       "value": "transformers",
       "source": "api:library_name"
     },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
     "base": {
       "value": {
         "relation": "Fine tuned from",
@@ -73,15 +82,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-22",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 28,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 110,
+      "value": 773,
       "source": "api:downloadsAllTime"
     }
   },
@@ -122,13 +131,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Merged": 2,
+        "Quantized": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "merge": 2,
+        "quantized": 3
       },
       "source": "api:childrenModelCount"
     }

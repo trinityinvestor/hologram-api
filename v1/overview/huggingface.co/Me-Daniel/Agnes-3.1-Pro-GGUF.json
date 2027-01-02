@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Me-Daniel/Agnes-3.1-Pro-GGUF",
-  "revision": "a928bf2f50abe70ee65a02e9209828c500f0fa18",
-  "manifest": "blake3:bd12ad26b8fbc1b643eb7077baacac68e6c398778046374f8004c10e2308d0ab",
+  "revision": "bbd47c7bfb77adbd9423efbb574946f214096861",
+  "manifest": "blake3:fc3ac1b9ab517eb823c477e32374ac721c0983ae4e2706b2b58351bf304dc036",
   "addressed": true,
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/Me-Daniel/Agnes-3.1-Pro-GGUF",
-    "readme": "file:README.md@sha256:b20ddcd4a8feae0342cf7595bd1f4015a6bdb11b528d2855b48386f79867ea48"
+    "readme": "file:README.md@sha256:1a5ccff55f4b3e08c2e4f940349a8c3e23c99bcd2faafba277b8c7fead832e0d"
   },
   "summary": {
-    "value": "A 198B model, sized for machines with 96 GB of memory. It runs in normal llama.cpp, without a patch.",
-    "source": "file:README.md@sha256:b20ddcd4a8feae0342cf7595bd1f4015a6bdb11b528d2855b48386f79867ea48"
+    "value": "A 198B model for 64 to 128 GB of memory. 46G keeps up with the 8-bit version in tool calls and maths, at under a third of the memory.",
+    "source": "file:README.md@sha256:1a5ccff55f4b3e08c2e4f940349a8c3e23c99bcd2faafba277b8c7fead832e0d"
   },
   "glance": {
     "task": {
@@ -83,11 +83,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2027-01-01",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2,
+      "value": 9,
       "source": "api:likes"
     },
     "downloads_all_time": {

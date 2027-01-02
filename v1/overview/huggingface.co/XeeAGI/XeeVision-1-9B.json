@@ -1,0 +1,76 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "XeeAGI/XeeVision-1-9B",
+  "revision": "747d36c451fa2e9ad0ecce6367ae376a08a99f75",
+  "manifest": "blake3:9412831b1e28d5178867afdfdc62ba7ff07a9a971db6869cef37025fa149bf70",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/XeeAGI/XeeVision-1-9B",
+    "readme": "file:README.md@sha256:d96acc6c542916c1b928767677833d150e06dab86342ea16ca452b94bb144b5e"
+  },
+  "summary": {
+    "value": "XeeVision-1-9B is a 9B-class vision-language model developed by XeeAGI (PrimeVision). It allocates visual tokens adaptively where spatial detail or temporal motion matters—from small text in high-resolution images to fast action in long videos.",
+    "source": "file:README.md@sha256:d96acc6c542916c1b928767677833d150e06dab86342ea16ca452b94bb144b5e"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

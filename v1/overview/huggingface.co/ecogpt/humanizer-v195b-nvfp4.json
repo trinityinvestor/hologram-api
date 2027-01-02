@@ -4,7 +4,7 @@
   "revision": "2412d7385d7446564f9671d90bcdcf529da41844",
   "manifest": "blake3:867fcc67748f1cd754eaa433a482de9e9614e65bd42a3394029e12d136320f3e",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/ecogpt/humanizer-v195b-nvfp4",
     "readme": "file:README.md@sha256:7e9fe21902ecc95841b847d3f49b614dc8a4ad1a70b95f32a3b45ef619d37593",
@@ -32,7 +32,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 79274520576,
+      "value": 84694225388,
       "source": "api:safetensors.total"
     },
     "architecture": {
@@ -48,7 +48,7 @@
       "source": "file:config.json@sha256:f74873ce31724b6309c355a981a4e41531f5349b6abe5a6d6b8b651686043d40#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT8 55%, FP8 44%, BF16 1%",
+      "value": "UINT8 102%, FP8 41%, BF16 1%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 56,
+      "value": 66,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1006,
+      "value": 1648,
       "source": "api:downloadsAllTime"
     }
   },

@@ -2,7 +2,7 @@
   "name": "AXERA-TECH/LFM3-1.7B-AX650-llama.cpp",
   "manifest": "blake3:55e0cca752272efd5d600f750e24f885a346d5ae9321e84794f19dbe9c111a64",
   "revision": "67bf57d72c3df365d7d9e789f34f2baf386790b5",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,33 +21,11 @@
       "page": "https://modelscope.cn/models/AXERA-TECH/LFM3-1.7B-AX650-llama.cpp",
       "resolve": "https://modelscope.cn/models/AXERA-TECH/LFM3-1.7B-AX650-llama.cpp/resolve/master/",
       "files": 26,
-      "identical": 3,
+      "identical": 25,
       "weights": 20,
-      "weights_identical": 2,
+      "weights_identical": 20,
       "missing": [
-        ".gitattributes",
-        "BIN_COMMIT",
-        "README.md",
-        "bench.sh",
-        "bin/axcl/aarch64/llama-bench",
-        "bin/axcl/aarch64/llama-cli",
-        "bin/axcl/aarch64/llama-completion",
-        "bin/axcl/aarch64/llama-mtmd-cli",
-        "bin/axcl/aarch64/llama-perplexity",
-        "bin/axcl/aarch64/llama-server",
-        "bin/axcl/x86_64/llama-bench",
-        "bin/axcl/x86_64/llama-cli",
-        "bin/axcl/x86_64/llama-completion",
-        "bin/axcl/x86_64/llama-mtmd-cli",
-        "bin/axcl/x86_64/llama-perplexity",
-        "bin/axcl/x86_64/llama-server",
-        "bin/soc/llama-bench",
-        "bin/soc/llama-cli",
-        "bin/soc/llama-completion",
-        "bin/soc/llama-mtmd-cli",
-        "bin/soc/llama-perplexity",
-        "bin/soc/llama-server",
-        "run.sh"
+        ".gitattributes"
       ]
     }
   ]

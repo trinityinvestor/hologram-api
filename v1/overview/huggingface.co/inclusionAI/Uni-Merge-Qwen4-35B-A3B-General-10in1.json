@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
-  "revision": "9b5786bb4c5edfbf982b7cab5d3e2f7ae086ff9e",
-  "manifest": "blake3:32c4ba6d2f064eec03b8b04086d7a58d6ab1566ce8d6b4f6af727a5da67bb6ce",
+  "revision": "e6520339dac515fc99004f803bed948eb39b83e6",
+  "manifest": "blake3:3f26938e56cab236e274cceb0687a0bdd85aec992a8a079b247d8dffdb53c7c0",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
-    "readme": "file:README.md@sha256:9f90c23e6ce739ada792ea6cb459f06463ce002e33111d4acb5d71dce054a30c",
+    "readme": "file:README.md@sha256:36ed727b9a3c695b9bfaebd440cf3509f0560ea13fbe0fea48d80694f766add6",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
     "value": "🌐 Project Page · 🧰 GitHub Toolkit · 📄 Paper (arXiv:2612.38977) · PDF · 🤗 Collection · Base: Qwen4-35B-A3B · 🟢 GGUF⚡️ (gguf/) · ✉️ Contact",
-    "source": "file:README.md@sha256:9f90c23e6ce739ada792ea6cb459f06463ce002e33111d4acb5d71dce054a30c"
+    "source": "file:README.md@sha256:36ed727b9a3c695b9bfaebd440cf3509f0560ea13fbe0fea48d80694f766add6"
   },
   "glance": {
     "task": {
@@ -108,15 +108,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 57,
+      "value": 120,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 14320,
+      "value": 50636,
       "source": "api:downloadsAllTime"
     }
   },
@@ -165,15 +165,19 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 18,
-        "Fine tuned": 3
+        "Adapter": 1,
+        "Merged": 1,
+        "Quantized": 25,
+        "Fine tuned": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 18,
-        "finetune": 3
+        "adapter": 1,
+        "merge": 1,
+        "quantized": 25,
+        "finetune": 2
       },
       "source": "api:childrenModelCount"
     }
@@ -199,5 +203,16 @@
       }
     ],
     "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 4,
+      "top": [
+        "VIDraft/AI-Model-Market",
+        "Jevibe/vexia-api",
+        "rafathasan/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

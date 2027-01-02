@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "onemunanoyo/Inkling-2-Mini-Abliterated-GGUF",
-  "revision": "97c9d0175d9ab211a64b5fbd562180a48420b349",
-  "manifest": "blake3:088e967bd77c28bdecd9c49d9bac6ffa128c1fb3df4acc4b0c08070ecc64b21f",
+  "revision": "3f77d7e3aac50641609b5df595be7d3cc835afdb",
+  "manifest": "blake3:5a99eecac24b163fc34a79aaf3ab1ec88c1282a53d9aa1e872b1bb644525bc63",
   "addressed": true,
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/onemunanoyo/Inkling-2-Mini-Abliterated-GGUF",
-    "readme": "file:README.md@sha256:4fc62dabeb363805b0315609ea3f4ce7d05087daa29c443ef796c15878e9f572"
+    "readme": "file:README.md@sha256:8901b4bbcebd15094acfe4d40c96d0b05da23c4a79a8975f41fb4367215f7299"
   },
   "summary": {
-    "value": "In-place abliterated Unsloth Dynamic (UD) GGUF builds of thinkingmachines/Inkling-2-Mini derived directly from unsloth/Inkling-2-Mini-GGUF, preserving every tensor's original UD per-tensor quantization allocation (BF16, Q80, Q6K, Q5K, Q4K, Q20, NVFP4, MXFP4).",
-    "source": "file:README.md@sha256:4fc62dabeb363805b0315609ea3f4ce7d05087daa29c443ef796c15878e9f572"
+    "value": "In-place abliterated Unsloth Dynamic (UD) GGUF builds of Inkling-2-Mini (v1), derived directly from unsloth/Inkling-2-Mini-GGUF. Newer v2 builds: Balanced · Aggressive.",
+    "source": "file:README.md@sha256:8901b4bbcebd15094acfe4d40c96d0b05da23c4a79a8975f41fb4367215f7299"
   },
   "glance": {
     "task": {
@@ -89,7 +89,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 10883,
+      "value": 10932,
       "source": "api:downloadsAllTime"
     }
   },

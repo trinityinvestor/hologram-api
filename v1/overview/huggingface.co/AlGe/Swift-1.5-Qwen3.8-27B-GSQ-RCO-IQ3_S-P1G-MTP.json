@@ -1,0 +1,96 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AlGe/Swift-1.5-Qwen3.8-27B-GSQ-RCO-IQ3_S-P1G-MTP",
+  "revision": "3eb5f472d213878586d1d80d267e21a641e2bdbf",
+  "manifest": "blake3:5db5f3a4eb7164e184f4cf87ea195fded78c2f3deb1626cd9dbcc4ae54412617",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AlGe/Swift-1.5-Qwen3.8-27B-GSQ-RCO-IQ3_S-P1G-MTP",
+    "readme": "file:README.md@sha256:6d5377a19408bb2d3c9aeeb2c65f49791e386da2bf83ca39c819dc725bc3c17c"
+  },
+  "summary": {
+    "value": "Single-file GUI build. This is the P1G vocabulary with the stock MTP head.",
+    "source": "file:README.md@sha256:6d5377a19408bb2d3c9aeeb2c65f49791e386da2bf83ca39c819dc725bc3c17c"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 26109305856,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen 35",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen35",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-03",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-03",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1089,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

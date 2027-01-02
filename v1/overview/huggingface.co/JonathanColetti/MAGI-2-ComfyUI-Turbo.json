@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "JonathanColetti/MAGI-2-ComfyUI-Turbo",
-  "revision": "bffdf5f2451379c782fd06d2afc83f3e7f538d49",
-  "manifest": "blake3:9649e1859c4c2efa9cdb48bb20f6d393103c79a6a309c21f50c369d339d0eb62",
+  "revision": "80da1d28e9a18a0da45ce5642ec0cedfe12bfb42",
+  "manifest": "blake3:1eed663c43f1ecba3f9229d57d7e3cef91e2c60d496e2633bae858790ff34e0d",
   "addressed": true,
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/JonathanColetti/MAGI-2-ComfyUI-Turbo",
-    "readme": "file:README.md@sha256:f52eb5c9051ba11fc1c337379d39a7467e9cdf3cfd8606e8fbe8151736ee59f5"
+    "readme": "file:README.md@sha256:00013d41c9e4aac0a270cab5d647075fd14cfff549d28e7aeb8ad2a930518004"
   },
   "summary": {
-    "value": "A huge MoE video model, made to work on a smaller graphics card.",
-    "source": "file:README.md@sha256:f52eb5c9051ba11fc1c337379d39a7467e9cdf3cfd8606e8fbe8151736ee59f5"
+    "value": "Type what you want to see, and get a video with sound, on your own PC.",
+    "source": "file:README.md@sha256:00013d41c9e4aac0a270cab5d647075fd14cfff549d28e7aeb8ad2a930518004"
   },
   "glance": {
     "task": {
@@ -55,11 +55,11 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2027-01-01",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 39,
+      "value": 52,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -67,24 +67,13 @@
       "source": "api:downloadsAllTime"
     }
   },
-  "papers": {
-    "value": [
-      {
-        "id": "2612.19171",
-        "title": "KwaiMuse Technical Report",
-        "first_author": "Boheng Zhang",
-        "authors": 15,
-        "year": "2026"
-      }
-    ],
-    "source": "api:tags(arxiv)+api:papers"
-  },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 4,
       "top": [
         "akhaliq/magi-2-omega-super-fast",
-        "JonathanColetti/MAGI-2-8GB"
+        "JonathanColetti/MAGI-2-8GB",
+        "JIAZWE/magi-2-lite-omni"
       ]
     },
     "source": "api:spaces"

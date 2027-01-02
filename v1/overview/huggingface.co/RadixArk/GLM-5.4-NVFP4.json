@@ -4,7 +4,7 @@
   "revision": "69929848b847614a96f75c8609f353d14532a179",
   "manifest": "blake3:047ded7cceaa4111ded8716e95d8031019d589a825b6f6d72e80f0c5b0a43b41",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/RadixArk/GLM-5.4-NVFP4",
     "readme": "file:README.md@sha256:b34bbed1afe0587f307f3f8bb0fbafa5c5ad556909fa11117951e61284a2e824",
@@ -33,7 +33,7 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 391597995010,
+      "value": 753985860610,
       "source": "api:safetensors.total"
     },
     "experts": {
@@ -57,7 +57,7 @@
       "source": "file:config.json@sha256:a86936c4ca67e78fa5a053268393b1a3459182c50aa44439f741d799bf683d8b#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT8 93%, BF16 7%",
+      "value": "UINT8 96%, BF16 4%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -100,11 +100,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 14,
+      "value": 17,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 505,
+      "value": 2154,
       "source": "api:downloadsAllTime"
     }
   },
@@ -159,7 +159,7 @@
       "value": {
         "Adapter": 1,
         "Quantized": 1,
-        "Fine tuned": 2
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
@@ -167,7 +167,7 @@
       "value": {
         "adapter": 1,
         "quantized": 1,
-        "finetune": 2
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }

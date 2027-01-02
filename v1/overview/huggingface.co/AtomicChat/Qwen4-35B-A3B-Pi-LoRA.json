@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
-  "revision": "31061f1c87ae9fb32a97f3068fe98a252910ec4d",
-  "manifest": "blake3:8010c3099f350e1a1928dd05a1c474f8ea5523810ca8c9c8c289bfdf6e93f877",
+  "revision": "374286e93d1dbd7653ba3434cdeddf6dbad02d1c",
+  "manifest": "blake3:6652409eb5008cc16fcf6b107996083e0c4b57a29cf40eaf21d581085e5ae67f",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
-    "readme": "file:README.md@sha256:16dbfaa5a17b74ec11080723dac6d9dec8921188d09b83a057f6e556ee89e2b6"
+    "readme": "file:README.md@sha256:28572526da7b08831a9a0bc7ece8581fc548cbe05766bae053ab5b227fdb0043"
   },
   "summary": {
-    "value": "All five standalone builds include the Pi step 070 adapter at scale 1. Start with AD-Q4-Quality if the 36 GB download fits your setup.",
-    "source": "file:README.md@sha256:16dbfaa5a17b74ec11080723dac6d9dec8921188d09b83a057f6e556ee89e2b6"
+    "value": "We trained this Qwen4-35B-A3B adapter inside the Pi coding agent. Step 070 is available as a standalone GGUF or a separate LoRA.",
+    "source": "file:README.md@sha256:28572526da7b08831a9a0bc7ece8581fc548cbe05766bae053ab5b227fdb0043"
   },
   "glance": {
     "task": {
@@ -73,15 +73,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 78,
+      "value": 79,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1266174,
+      "value": 1311746,
       "source": "api:downloadsAllTime"
     }
   },

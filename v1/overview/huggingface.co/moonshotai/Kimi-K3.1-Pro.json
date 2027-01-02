@@ -4,7 +4,7 @@
   "revision": "c51ef0766d2cef8b78c972f97710245f9866c939",
   "manifest": "blake3:580543015aa583e2331ecbe3218815765184c943983efcf6f5a6da01d972f6b2",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro",
     "readme": "file:README.md@sha256:5daa13793292c65cf198b2f4997c69a21378a1688c40c8b3dbdf48a27dd15085",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2648,
+      "value": 2929,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 278339,
+      "value": 329425,
       "source": "api:downloadsAllTime"
     }
   },
@@ -148,6 +148,24 @@
         "verified": false,
         "source": "https://omnicompass.netlify.app/#leaderboard",
         "notes": "OmniCompass-VL; Overall Cross-Specification Consistency Score on a 0-100 scale, higher is better. 64 video frames; paired Text and Text+Image; temporal grounding, spatial grounding and question answering. API evaluation of kimi-k3.1-pro on 820 videos and 4,920 requests, completed on October 27, 2026. All requests received successful responses; four unparseable answers are scored zero. Imported from the benchmark authors' published results, rounded to one decimal. This entry reports the existing API evaluation, not a new evaluation of downloaded weights. This submission does not claim HF verified status."
+      },
+      {
+        "dataset": "llamaindex/BackOfficeBench",
+        "task": "days_passed",
+        "value": 1.41,
+        "date": "2026-12-16",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/llamaindex/BackOfficeBench-results/tree/5a5d726c76c2882a5ad09ccabf3c7f120993f738/sessions/kimi-k3.1-pro",
+        "notes": "claude-code, moonshotai/kimi-k3.1-pro (1/71 days)"
+      },
+      {
+        "dataset": "llamaindex/BackOfficeBench",
+        "task": "companies_passed",
+        "value": 0,
+        "date": "2026-12-16",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/llamaindex/BackOfficeBench-results/tree/5a5d726c76c2882a5ad09ccabf3c7f120993f738/sessions/kimi-k3.1-pro",
+        "notes": "claude-code, moonshotai/kimi-k3.1-pro (0/20 companies)"
       },
       {
         "dataset": "cyberplayground-bench/cyberplayground",
@@ -699,18 +717,18 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 3,
-        "Quantized": 47,
-        "drafter": 3,
+        "Adapter": 4,
+        "Quantized": 51,
+        "drafter": 4,
         "Fine tuned": 51
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 3,
-        "quantized": 47,
-        "drafter": 3,
+        "adapter": 4,
+        "quantized": 51,
+        "drafter": 4,
         "finetune": 51
       },
       "source": "api:childrenModelCount"
@@ -774,7 +792,7 @@
   },
   "spaces": {
     "value": {
-      "count": 56,
+      "count": 69,
       "top": [
         "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",

@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "sand-ai/MAGI-2",
-  "revision": "b2622a9d6c127c66ca73d28a73fdd7050f9e171c",
-  "manifest": "blake3:4144b7e55ce2bd8764a98f01c315f9f10906593cd98a1f83f6e71c5f80798dd5",
+  "revision": "fb1f282d55dc3c06f894caf7fb556e270406db6c",
+  "manifest": "blake3:2b46a4ef2e809ef5b4291acf12a61d3f28d2ec4ec5eaf316250949a5a5cbb631",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/sand-ai/MAGI-2",
-    "readme": "file:README.md@sha256:a761da8e5e2ad1b80e88bdc188fab21e84c582ffa3fe811a553f1d753b6b5409",
+    "readme": "file:README.md@sha256:f2318b3cac1682650561b537a8fe36f6e5d48f0416e800216f368a265011a7dc",
     "config": "file:config.json@sha256:0cfe996fb700ef6d06817647d205a61f510d694aeaf301327d222cf0b418f478"
   },
   "summary": {
     "value": "MAGI-2 is an audio-video generation model with 482B parameters, about 27B of them active per token. It generates a video together with its sound in one pass: from a text prompt (T2V), from a prompt plus a first-frame image (I2V), or from a prompt plus reference images, videos and audio (R2V).",
-    "source": "file:README.md@sha256:a761da8e5e2ad1b80e88bdc188fab21e84c582ffa3fe811a553f1d753b6b5409"
+    "source": "file:README.md@sha256:f2318b3cac1682650561b537a8fe36f6e5d48f0416e800216f368a265011a7dc"
   },
   "glance": {
     "task": {
@@ -59,15 +59,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-29",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 404,
+      "value": 778,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 3198,
       "source": "api:downloadsAllTime"
     }
   },
@@ -84,26 +84,28 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 11,
-        "Fine tuned": 1
+        "Adapter": 2,
+        "Quantized": 38,
+        "Fine tuned": 11
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 11,
-        "finetune": 1
+        "adapter": 2,
+        "quantized": 38,
+        "finetune": 11
       },
       "source": "api:childrenModelCount"
     }
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 15,
       "top": [
         "VIDraft/AI-Model-Market",
-        "Lawrence-cj/magi2-motion-prompt-ab",
-        "Lawrence-cj/magi2-motion-prompt-ab-media"
+        "hugging-apps/magi-2-zerogpu-2bit",
+        "hugging-apps/magi-2-zerogpu"
       ]
     },
     "source": "api:spaces"

@@ -1,0 +1,176 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Emergent-Knowledge/kestrel-1.6",
+  "revision": "6661606333847204b439707fc2b299f7f651722f",
+  "manifest": "blake3:e39cab4be8517babd5663521fa218a1b13c90088a7b784da91f231fdc14a0af8",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Emergent-Knowledge/kestrel-1.6",
+    "readme": "file:README.md@sha256:175ee776488af907d837e4e2307abe1221afe5092b35bb2f4b0f47da72ff9141",
+    "config": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb"
+  },
+  "summary": {
+    "value": "Kestrel 1.6 is a 98.1M-parameter English base language model from Emergent Knowledge. Built on the looped recurrent-attention Kestrel architecture, it deepens effective computation to 36 layers while keeping total parameter count at 98,099,890.",
+    "source": "file:README.md@sha256:175ee776488af907d837e4e2307abe1221afe5092b35bb2f4b0f47da72ff9141"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 98214578,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Kestrel",
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#model_type"
+    },
+    "architecture_id": {
+      "value": "kestrel",
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#model_type"
+    },
+    "context": {
+      "value": 4096,
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-28",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 417,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 512,
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#hidden_size"
+    },
+    "heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 8192,
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#vocab_size"
+    },
+    "context": {
+      "value": 4096,
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 10000.0,
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#rope_theta"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:3e2a933ece945ce1a0833044be653cfb336abd6abff96817044266f28075ddfb#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2605.22791",
+        "title": "Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention",
+        "first_author": "Ali Hatamizadeh",
+        "authors": 3,
+        "year": "2026"
+      },
+      {
+        "id": "2603.15031",
+        "title": "Attention Residuals",
+        "first_author": "Kimi Team",
+        "authors": 37,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Emergent-Knowledge/website"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

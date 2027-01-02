@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-  "revision": "6f16393cbbf5ad26a29b52dbc61e57852aaeac87",
-  "manifest": "blake3:7c50636b55ec96b29b922af2df36bb8091ce84e6d8cfede7fefaa6407f099a74",
+  "revision": "d6542251f75bfeadc49a7587c47ad687beae4110",
+  "manifest": "blake3:d56a59c90da67cceafe58ef28c9de617d53c8ae7b45e0048ca3a1f7593001ca5",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
     "readme": "file:README.md@sha256:ab6ad7f72574f305791c4681fd33b29ee3c29ebb2a65b521f70c65b4df644d97"
@@ -77,16 +77,30 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-24",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 12,
+      "value": 35,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 12,
+      "value": 28650,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

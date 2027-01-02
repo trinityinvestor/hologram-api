@@ -1,0 +1,117 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "InVRAM-Labs/Qwen4-27B-12GB-1M-Gauss8D-Coder-DevEdition",
+  "revision": "1d0eb6bd35edee6bee657e503f62470b7c8fa507",
+  "manifest": "blake3:607784970b8e885f80fdd4edc7221d84e3394882c32ac1b053dca4fe2dbfedf6",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/InVRAM-Labs/Qwen4-27B-12GB-1M-Gauss8D-Coder-DevEdition",
+    "readme": "file:README.md@sha256:3e790b1a3fa41e2310a603b2a132b9012fc8d521736fc757aefff58cad674238",
+    "config": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006"
+  },
+  "summary": {
+    "value": "Qwen4-27B-12GB-1M-Gauss8D-Coder-DevEdition is a single-GPU 27B (64-layer) local coding and developer release derived from Qwen/Qwen3.8-27B for invram-run™ v2.0.0 (ABI = 0x02000000 — our 5.51 MB / 5,514,001 B pure native C++17 + ahead-of-time CUDA runner with precompiled AOT .cubin kernels across sm61..sm121, zero…",
+    "source": "file:README.md@sha256:3e790b1a3fa41e2310a603b2a132b9012fc8d521736fc757aefff58cad674238"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Qwen 4",
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4",
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#max_position_embeddings"
+    },
+    "library": {
+      "value": "invram-run",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.8-27B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 21,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 213,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 64,
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 5120,
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#hidden_size"
+    },
+    "heads": {
+      "value": 24,
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen4_vision",
+      "source": "file:config.json@sha256:3af010f11bbb5a99312dd46a906c3bb80a0edcccdf22699c2b3cb27cbb317006#vision_config"
+    }
+  }
+}

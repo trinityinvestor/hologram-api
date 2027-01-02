@@ -1,0 +1,79 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mcnameface/ACE-Music-V1-Flash-Reference-Slot-LoRA-v2",
+  "revision": "cf6633931e915f00efb7c267978f4bc2d80bc6e2",
+  "manifest": "blake3:05788438df2bb7ea2afcdacbe3f26516ac0c6b013a1165a63c47a325e790a933",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mcnameface/ACE-Music-V1-Flash-Reference-Slot-LoRA-v2",
+    "readme": "file:README.md@sha256:0294e3128f7123971ae6a43fbb16b71143c74dd7d0ffc5d9c27543cf6ee72320"
+  },
+  "summary": {
+    "value": "Give ACE Music V1 Flash a reference, get new music with that voice and sound.",
+    "source": "file:README.md@sha256:0294e3128f7123971ae6a43fbb16b71143c74dd7d0ffc5d9c27543cf6ee72320"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to audio",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "peft",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "ACE-Music/ACE-Music-V1-Flash"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/ace-music-reference-slot-lora"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

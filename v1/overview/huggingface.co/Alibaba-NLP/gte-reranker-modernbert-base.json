@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Alibaba-NLP/gte-reranker-modernbert-base",
-  "revision": "f7481e6055501a30fb19d090657df9ec1f79ab2c",
-  "manifest": "blake3:f77e86afa6a4e440db344a0695086ff560c3fc387239cbb93b5c4d349b5060a0",
+  "revision": "22eeadb2de60aeb4992a5edbb11fc9440e1ecb03",
+  "manifest": "blake3:d7a2c0f70a7ce65682ddc12484f96fbcd2f2f162e4f0b7040a4e219f54273e66",
   "addressed": true,
-  "generated": "2026-12-29",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/Alibaba-NLP/gte-reranker-modernbert-base",
-    "readme": "file:README.md@sha256:02b4dbe7c93b7962270fa44ea8b294986265556ff7dd69492dd708d4a69e606e",
+    "readme": "file:README.md@sha256:f8c1406554de6837b2c5861cef8cf2750fea6f423c52c35b1121252ed4270502",
     "config": "file:config.json@sha256:c9316ff715158502dad782f35454eee18de984160618dc30afe7508feb46b7ce"
   },
   "summary": {
     "value": "We are excited to introduce the gte-modernbert series of models, which are built upon the latest modernBERT pre-trained encoder-only foundation models. The gte-modernbert series models include both text embedding models and rerank models.",
-    "source": "file:README.md@sha256:02b4dbe7c93b7962270fa44ea8b294986265556ff7dd69492dd708d4a69e606e"
+    "source": "file:README.md@sha256:f8c1406554de6837b2c5861cef8cf2750fea6f423c52c35b1121252ed4270502"
   },
   "glance": {
     "task": {
@@ -76,15 +76,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2025-07-04",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 103,
+      "value": 105,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 21940655,
+      "value": 21984823,
       "source": "api:downloadsAllTime"
     }
   },
@@ -114,14 +114,14 @@
     "children": {
       "value": {
         "Quantized": 13,
-        "Fine tuned": 31
+        "Fine tuned": 32
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 13,
-        "finetune": 31
+        "finetune": 32
       },
       "source": "api:childrenModelCount"
     }
@@ -160,11 +160,11 @@
   },
   "spaces": {
     "value": {
-      "count": 7,
+      "count": 8,
       "top": [
-        "hotchpotch/S1MB-leaderboard",
+        "embedl/hfviewer",
         "benchmarkheaven/JevBench",
-        "embedl/hfviewer"
+        "kairusama/embedserve"
       ]
     },
     "source": "api:spaces"

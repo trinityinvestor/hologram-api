@@ -1,0 +1,92 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF",
+  "revision": "41574d7a6d44cf6439c8c298d94ec2f84197d5c5",
+  "manifest": "blake3:02208f5b24dc5c42c3202e62961bebb10b46cc48307d47d60db2b878a772b4cb",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF",
+    "readme": "file:README.md@sha256:2fcf0af2c686bde7b516693c4c40acf3d8a41fdc1a936f7415b5d4b2fdd17ba1"
+  },
+  "summary": {
+    "value": "This is an independent community edit of Muse-Glimmer-1.5-30B. It preserves the quantization layout of the source GSQ-RCO GGUFs.",
+    "source": "file:README.md@sha256:2fcf0af2c686bde7b516693c4c40acf3d8a41fdc1a936f7415b5d4b2fdd17ba1"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27854794240,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Muse Glimmer",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "muse-glimmer",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 20,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 62409,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

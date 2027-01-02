@@ -4,7 +4,7 @@
   "revision": "4f01d2c46d00ad66cdaf1e58992749c4d4f0023f",
   "manifest": "blake3:62e0462092e6e2a8f7af6ecbaad7be0c8df70ef1d947092694b56718f3669fee",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/melcheikh/gemma-4-31B-it-qat-NVFP4-Blackwell",
     "readme": "file:README.md@sha256:df00a0336b8853780e21cdb7d76914c88c4705650c6b3bdf99e5fcacbffb879c",
@@ -48,7 +48,7 @@
       "source": "file:config.json@sha256:8f6b8db125a8dc57eb83508aca2a72871065dc560a4a02e9043081a428453012#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT8 88%, BF16 12%",
+      "value": "UINT8 176%, BF16 12%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -86,7 +86,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 783823,
+      "value": 783888,
       "source": "api:downloadsAllTime"
     }
   },

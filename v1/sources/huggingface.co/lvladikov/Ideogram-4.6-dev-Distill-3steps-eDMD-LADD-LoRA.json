@@ -2,7 +2,7 @@
   "name": "lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA",
   "manifest": "blake3:3f8b17da53caabb7f2ce747cec23d4f73ff44ff040d058938333c80a8a9af5dc",
   "revision": "0e0a21847a1848ba62ecf9ed8d95a83db64b01df",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "sources": [
     {
       "kind": "huggingface.co",
@@ -21,11 +21,33 @@
       "page": "https://modelscope.cn/models/lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA",
       "resolve": "https://modelscope.cn/models/lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA/resolve/master/",
       "files": 1032,
-      "identical": 1031,
+      "identical": 1009,
       "weights": 1001,
-      "weights_identical": 1001,
+      "weights_identical": 985,
       "missing": [
-        ".gitattributes"
+        ".gitattributes",
+        "README.md",
+        "assets/compare_edit_chalk_text.jpg",
+        "assets/compare_edit_hair_blue.jpg",
+        "assets/compare_market_1824x1024.jpg",
+        "assets/compare_portrait_1824x1024.jpg",
+        "assets/compare_snowleopard_1824x1024.jpg",
+        "assets/compare_text_cafe_1824x1024.jpg",
+        "assets/images/claychef.jpg",
+        "assets/images/inventor.jpg",
+        "assets/images/kingfisher.jpg",
+        "assets/images/portrait.jpg",
+        "assets/images/snowleopard.jpg",
+        "assets/images/text_cafe.jpg",
+        "assets/images/text_menu5.jpg",
+        "assets/images/watercolourfox.jpg",
+        "ideogram46_3steps_edmd_ladd_rank_64_lora.safetensors",
+        "ideogram46_3steps_edmd_ladd_rank_64_lora_checkpoint_info.md",
+        "ideogram46_3steps_edmd_ladd_rank_64_lora_comfyui.safetensors",
+        "ideogram46_3steps_lora_edit_i2i_cloud.json",
+        "ideogram46_3steps_lora_edit_i2i_local.json",
+        "ideogram46_3steps_lora_t2i_cloud.json",
+        "ideogram46_3steps_lora_t2i_local.json"
       ]
     }
   ]

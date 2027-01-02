@@ -1,0 +1,3004 @@
+{
+ "name": "nvidia/ASTER",
+ "substrate": "huggingface.co",
+ "revision": "e4c6fa77b57f2635a0601795de02d7bffb073e13",
+ "manifest": "blake3:b1479fe319e69b79770e8cb8903ede1fb6d8fdedcd9ccb93b33a6ca0fb2b4f26",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 24121,
+   "hub_etag": "gitsha1:72563625655a4403ca12e1b8b069880a4238a9b4",
+   "address": "sha256:0e0e0f143e4eac422108a8aee16d4431186391e4db303b72902f413d66c6b10c",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 2694,
+   "hub_etag": "gitsha1:a5b8c94f0e6853b91b841725be0832f5ffc93ea4",
+   "address": "sha256:6bd3fdb9356edb6e4c1f00ad9cd6639a1cf06ca0a415a5071fd70d68799209e6",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 4671,
+   "hub_etag": "gitsha1:85d7447c3652a21c41d4f324dcb776a98295b840",
+   "address": "sha256:3847d490fe7367ed7fdc643cdc5a519fe74d9d3f523b5321e930e97527d038ed",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/README.md"
+  },
+  {
+   "path": "assets/banner.jpg",
+   "size": 275326,
+   "address": "sha256:f06b50b4558c743934afd8cab6b2ae473004bb3097e4852c07daef9be7b3845a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/banner.jpg"
+  },
+  {
+   "path": "assets/bowling.gif",
+   "size": 1160493,
+   "address": "sha256:229e3cae5a0178be25b72245647185298e7c77604c575b009c4aaa688bf6f2d3",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/bowling.gif"
+  },
+  {
+   "path": "assets/hand_pencil.gif",
+   "size": 390557,
+   "address": "sha256:998eb8ecfd6bbb2cff8b479ec009407c9a5711a2a20f91ee98ce369960d1c53e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/hand_pencil.gif"
+  },
+  {
+   "path": "assets/hands_dishes.gif",
+   "size": 1528446,
+   "address": "sha256:1ca2a39abc72a45efb23bfe369ca495bda0b5b4797e0545bc112c66a5cc7b920",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/hands_dishes.gif"
+  },
+  {
+   "path": "assets/humanoid_mower.gif",
+   "size": 1467903,
+   "address": "sha256:258a288e9b9c16e7a625226e2a7fcba9e2eaf697155ddb3e89192a80aa9a9cc7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/humanoid_mower.gif"
+  },
+  {
+   "path": "assets/interfaces.jpg",
+   "size": 277207,
+   "address": "sha256:0f8529fcd264b79c3ffc58c3e25ea616935170e6b0792bb5f18db56dea334ca7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/interfaces.jpg"
+  },
+  {
+   "path": "assets/paraglider.gif",
+   "size": 883237,
+   "address": "sha256:4599166daa89d8e1d23d5a3b71b1b062719345d579eb4fc2b44f826d2bc15a30",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/paraglider.gif"
+  },
+  {
+   "path": "assets/pipeline.jpg",
+   "size": 213716,
+   "address": "sha256:b9ed1f36f7948d68df8c29620c40ed74e57ee0c8ffd9336095a21f45b6abb58f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/pipeline.jpg"
+  },
+  {
+   "path": "assets/robot_banana.gif",
+   "size": 513855,
+   "address": "sha256:3e66fa7fca3df225d34681c377680fd9767b2c68a528421211fd78268c735975",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/robot_banana.gif"
+  },
+  {
+   "path": "assets/world-simulators-map.png",
+   "size": 794553,
+   "address": "sha256:bb82f02f153baee982840a8a12ae240f18ae2feeca0e2811e0edbe5070bafa60",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/assets/world-simulators-map.png"
+  },
+  {
+   "path": "aster-8b/model-00001-of-00026.safetensors",
+   "size": 1244659864,
+   "address": "sha256:75dc08adff595b3f84735858555f79f7de7cc583ca34b62d5da70e8e23cdf8e5",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00001-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00002-of-00026.safetensors",
+   "size": 1073787152,
+   "address": "sha256:e592791b6f83d4f5be29dc1bba3126889a5fded4af9cd20060746b0ea906f4ac",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00002-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00003-of-00026.safetensors",
+   "size": 1157666216,
+   "address": "sha256:df12474b41cafb63420ce2e1e98b0a1c112a0c45466b87107f43920da55d40da",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00003-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00004-of-00026.safetensors",
+   "size": 1140923408,
+   "address": "sha256:e5e6acf8bbd7b3bc6aa26b60f8780852d3134d33fcac878940a3c711d9926664",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00004-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00005-of-00026.safetensors",
+   "size": 1157682856,
+   "address": "sha256:6f2670c65e90e76576e8fc321fd43e99aa9ae5c9514b19ea6b30fc4dc47e6e8c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00005-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00006-of-00026.safetensors",
+   "size": 1073795520,
+   "address": "sha256:15d2f22c39787ffa9c6bf23b62a293fc5cf5b03d8a548d7da8880c156a0c7e58",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00006-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00007-of-00026.safetensors",
+   "size": 1157674568,
+   "address": "sha256:22126c0b700ddd7a6335ebd12034c13405c11efcc87d7976106dc8432bce2612",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00007-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00008-of-00026.safetensors",
+   "size": 1157691192,
+   "address": "sha256:e1c9897129b3068e749982c4ec3fb33be5f785af8988741378426fce99352d16",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00008-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00009-of-00026.safetensors",
+   "size": 1157682888,
+   "address": "sha256:5df3b2eae9ea6ff9830eb4259518ceb4cb4dcbfcc066f7ea898d84effaed5749",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00009-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00010-of-00026.safetensors",
+   "size": 1157682888,
+   "address": "sha256:20b2bd20f878c3ffd43eff47c9e6dfca9b1aa00183a0dbe9fde9a78c5d6b1e40",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00010-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00011-of-00026.safetensors",
+   "size": 1157682888,
+   "address": "sha256:998d8fe543449a1eeea164434c246e77289e489d3a8b38c6abda6191e7db7d88",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00011-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00012-of-00026.safetensors",
+   "size": 1157682888,
+   "address": "sha256:61494c13e497593e2b2f3dc453c02024ae290450267637cc758a95e2fdb51989",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00012-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00013-of-00026.safetensors",
+   "size": 1157682888,
+   "address": "sha256:897ff62dffe83039146e1e828f57c5d97aedef32ec9932f883de0062681ff499",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00013-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00014-of-00026.safetensors",
+   "size": 1097069568,
+   "address": "sha256:2c610988555f5ac35732328fa25194c3436d3b4e4070326355e6814cf73f71f4",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00014-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00015-of-00026.safetensors",
+   "size": 1157683160,
+   "address": "sha256:d48c0689b4f59b3eda93257fdf41f93bbc6334e7acb5abbcf0b4d3b59b493b42",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00015-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00016-of-00026.safetensors",
+   "size": 1157683160,
+   "address": "sha256:6fdc86bbd6da10320fd5ee596de6b23da0aace7b318ec0a45087f1fb8a7b302f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00016-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00017-of-00026.safetensors",
+   "size": 1157683160,
+   "address": "sha256:2050c18b92f8fd6a9ffb1ed4379c8cb2121eb81e354c40cf88ec1c3d7045cf8d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00017-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00018-of-00026.safetensors",
+   "size": 1157683144,
+   "address": "sha256:251ff254049e991b15cc9f9f0cabfbf50c320f97ebd0fb75794b4ccd684b7484",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00018-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00019-of-00026.safetensors",
+   "size": 1157683160,
+   "address": "sha256:95dad0dea81c62ca457c8668e6ae412e28a46efdfa4cdff5b220b0b9f524dee7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00019-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00020-of-00026.safetensors",
+   "size": 1157683160,
+   "address": "sha256:43bb94570c94e8d44ec6094ed2291a9d6c0009e33c31845b318c316c5118d5ac",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00020-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00021-of-00026.safetensors",
+   "size": 1157683152,
+   "address": "sha256:8dda3f13396b6dfda32364300809b7ef7a849906aadcfc2b223785841c7a5135",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00021-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00022-of-00026.safetensors",
+   "size": 1157683144,
+   "address": "sha256:3858c6744f644b4afb369d7713e8e98766ef62009d2b47a1e179a2c2dd976f72",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00022-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00023-of-00026.safetensors",
+   "size": 1157683160,
+   "address": "sha256:b295929a6f7df5e0514582f198fb520d3c139d6e53b7fd4e38131c80d418b103",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00023-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00024-of-00026.safetensors",
+   "size": 1157683136,
+   "address": "sha256:84dabf8476324d0d7dbe118d27e15cc35ed326161f4b1dacde43d1bbe608cac0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00024-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00025-of-00026.safetensors",
+   "size": 1157683120,
+   "address": "sha256:131a1bf0cc6fe01fe53cfb3b8ad1ff07f3ccd8e7701c3a6fc9a7e1917493559c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00025-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model-00026-of-00026.safetensors",
+   "size": 324053960,
+   "address": "sha256:2c5e3307effbb4586d7149eebb1074691884809bb76270bdd7bc3904d58c831e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model-00026-of-00026.safetensors"
+  },
+  {
+   "path": "aster-8b/model.safetensors.index.json",
+   "size": 83115,
+   "hub_etag": "gitsha1:e1fae00dacd0da8fe4ccc3860aef61cb6606101f",
+   "address": "sha256:ef9004e0e46f2abbfb3923a8c5b9a4662d0696266ee4a88e824ab59057ebdc61",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/aster-8b/model.safetensors.index.json"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 90667,
+   "hub_etag": "gitsha1:9a22c64a568d554b3762d69e240c3ea6d3239210",
+   "address": "sha256:f060d8bad805a19c2659ca55d2371e6d2eaa3f3c94804ec24e62a06880584b38",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/model.safetensors.index.json"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/.metadata",
+   "size": 3955029,
+   "address": "sha256:c054c5b18e300ef5383b41b84adffff985f4300da89221b9bc6a5c39ad618cbd",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/.metadata"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__0_0.distcp",
+   "size": 660779365,
+   "address": "sha256:8ebbee91c418d5580d595fac63b0b045633209b4d7c3f0da892a3da0bf639c25",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__0_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__100_0.distcp",
+   "size": 660831309,
+   "address": "sha256:dbb5c9acade388151604d7a3b893790fd46595a4c0b17c99a240df6d9d4f9d47",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__100_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__101_0.distcp",
+   "size": 660831309,
+   "address": "sha256:f77256ddcc395d138e304a2c465d1326b06d014e6d172b40baa7f15f87e7abf0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__101_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__102_0.distcp",
+   "size": 660834150,
+   "address": "sha256:cc090b8b9a365707b9342e632da28e882c58ebed54faa0a915a0acd772e1783c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__102_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__103_0.distcp",
+   "size": 652939527,
+   "address": "sha256:31530a7a88af78c3d9a54be148ae6ef57fe366cbf3e83930a226f1da7fc033db",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__103_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__104_0.distcp",
+   "size": 650268396,
+   "address": "sha256:4014105572bf6a90718732f00204c844ea2fd7907325358883c204dace38fdd0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__104_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__105_0.distcp",
+   "size": 660794816,
+   "address": "sha256:c081267e9818ad458fc0e102a0807e0de265e2517701d8e2afce2329dc0be4cd",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__105_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__106_0.distcp",
+   "size": 652942994,
+   "address": "sha256:bb12e46b8893ba99bf4b7c4e72843e89256be60e22769ae3fab243a363e28c88",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__106_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__107_0.distcp",
+   "size": 660792546,
+   "address": "sha256:6d10766e0573f313f4ff74f4eb6c025cbf1a7d2d534ca4e7bd929caccc26ea1c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__107_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__108_0.distcp",
+   "size": 660792546,
+   "address": "sha256:c1a018872fa3417ff314d625feba6fc6153a718a91315d1399bd83f6a1e9f6e6",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__108_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__109_0.distcp",
+   "size": 660792546,
+   "address": "sha256:5a4cd59152cd79dff155d3ecb1d693eacab1a92f79424b50f578cbc984a4c6ed",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__109_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__10_0.distcp",
+   "size": 660832570,
+   "address": "sha256:cf661822fdcf0c641bde1216cdb6139c4a3a9183771bdb2e4fa00ff056426f7e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__10_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__110_0.distcp",
+   "size": 658683719,
+   "address": "sha256:deb0aa78d990b640a1415cc1a8628eeb78501cc96a4781880a9388f9ca8510cd",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__110_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__111_0.distcp",
+   "size": 650286940,
+   "address": "sha256:d60e4e73e4efee567cac2b2ea2ef354aca5185339359a65faa986084166faeb8",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__111_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__112_0.distcp",
+   "size": 656565817,
+   "address": "sha256:bbc33d9004796006ed9e775d980f35ab6a9e383f1fcb94990ae4901f3f0bb678",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__112_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__113_0.distcp",
+   "size": 656581271,
+   "address": "sha256:11074d34d1a408e53b4dd7cf59256cc9f856d8ca31d96c16dacb5c7b0891f477",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__113_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__114_0.distcp",
+   "size": 650286940,
+   "address": "sha256:3b0867be8ac9e76eb4a7b08f8b2b8cc52cec6bb3d9429d6449d0760c85374ac4",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__114_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__115_0.distcp",
+   "size": 646776627,
+   "address": "sha256:c6406f695aa6829a7d7039c6a5303013c9b6692688b0b446ca87d1785058ef45",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__115_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__116_0.distcp",
+   "size": 650289146,
+   "address": "sha256:5b3f23237a5bd5403e6ad37a7f4bf9f41c7b84576cf2a66fceeb9e656c0e65a8",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__116_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__117_0.distcp",
+   "size": 660818901,
+   "address": "sha256:60f2b29aabe3887e51f37ba429e5d930cd665cd6202d08a9503d3f144279b826",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__117_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__118_0.distcp",
+   "size": 660811967,
+   "address": "sha256:defe4719f3ddd3f735ea7c363cea7088785b02de0182216f052e2f9806ccb965",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__118_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__119_0.distcp",
+   "size": 660827842,
+   "address": "sha256:487084731e23cffb9443c2c3d3387417869527271bc5a7c2d736c3037dc5f0c0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__119_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__11_0.distcp",
+   "size": 660816695,
+   "address": "sha256:65d8a89a0391d560cf12abcd9c1af5de7946da0aa68b33bb3d0c66dd62664f15",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__11_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__120_0.distcp",
+   "size": 660768326,
+   "address": "sha256:27f70c6d890ba7277b5e058db94a3379c504cdf51054595654512d311e0ff466",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__120_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__121_0.distcp",
+   "size": 660810454,
+   "address": "sha256:a7dadd8aa2c2615deb679e191cea491be0a98b41759868960af9743a214ec898",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__121_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__122_0.distcp",
+   "size": 656590979,
+   "address": "sha256:d6afb20f3f99a85b71db127681d297c9d5a92360c59c556df57217be8f033e63",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__122_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__123_0.distcp",
+   "size": 652939527,
+   "address": "sha256:de297ce1994699abd4b1dc85c10b61fa3784888cf4cb63ade510fb61b77700ea",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__123_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__124_0.distcp",
+   "size": 660770363,
+   "address": "sha256:47b3035bbb8f43f89cc79b80832073fbb664346d0522f73e18aa94acef87cbe8",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__124_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__125_0.distcp",
+   "size": 660775094,
+   "address": "sha256:32fd3651e6a443e9be426ee6973330634bda5e5f0be1e38d7ddae593c9c8b5d9",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__125_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__126_0.distcp",
+   "size": 660786238,
+   "address": "sha256:c2eb9e057057d3ba2f42339bd73fd44586abf5931d1c9876ed10978d5f2937fd",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__126_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__127_0.distcp",
+   "size": 660792862,
+   "address": "sha256:e00fa36e2848dd3476b176f8b2594d86be32905a30720a365853fed1261c1eb6",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__127_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__12_0.distcp",
+   "size": 654492949,
+   "address": "sha256:1f44a50ecf5bbaf229edc77ec6fee2b3b6b59484cfb016a39d002ea3f08aec0e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__12_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__13_0.distcp",
+   "size": 647680359,
+   "address": "sha256:448b6b4eccf82b0ef0a51e41197f6da4bfba21c83e11c4f824f67cbe4f41b451",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__13_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__14_0.distcp",
+   "size": 660794123,
+   "address": "sha256:17f002aa10101fc46d0f3262282141f54f7641d7d8412f95f1756c95c0fac702",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__14_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__15_0.distcp",
+   "size": 653460974,
+   "address": "sha256:bb199b96fd0eac2c617e72623cbdc041dfb92ce1fc75f572d1c38ed480c44b9d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__15_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__16_0.distcp",
+   "size": 653167750,
+   "address": "sha256:d3bcfa90226878b54801410c864ad6ae17c9d43b458a7d966cb095527f45006c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__16_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__17_0.distcp",
+   "size": 658682206,
+   "address": "sha256:a1532f06af302cd95d12e7c2dfdbda9924fc6ac33ba8577c004fede4fe2f1ca4",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__17_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__18_0.distcp",
+   "size": 653457507,
+   "address": "sha256:70106c7939a6489ebaf1f161abc8ff4c2dcb0c4cf724ca97cd3838700c653d8a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__18_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__19_0.distcp",
+   "size": 653457507,
+   "address": "sha256:c980b6c0f69e98167abbf8a078c69ad66c3f8c0a9e0a312aecdc671944f4c534",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__19_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__1_0.distcp",
+   "size": 653455994,
+   "address": "sha256:bc53ae64a84a728853e6b941c5164e884d8696406f45726405a35afdbadad769",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__1_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__20_0.distcp",
+   "size": 658683719,
+   "address": "sha256:4b0f3b2876f5c18cf13bdec7385d9360c7d2ae3481a2fdb6b4f0a7f1f9c95d80",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__20_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__21_0.distcp",
+   "size": 656584990,
+   "address": "sha256:0e50be6b1fcfdcd3298470a0a5093cd4914222f0f871cb9cbaa442f5260d029a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__21_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__22_0.distcp",
+   "size": 656586251,
+   "address": "sha256:3986ab22d6756ec69900533743b7ab08dac7a625bfd6a94a69d6766623013865",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__22_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__23_0.distcp",
+   "size": 653189761,
+   "address": "sha256:178c7900910572ac8cca877d3baf3d2742c3e725360cb1fd28ac5b9621639064",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__23_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__24_0.distcp",
+   "size": 652921299,
+   "address": "sha256:ebb426aa2bf8143e5bb885e0b8d418c416feb336aefc4c2c42d9d21b3cceee0f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__24_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__25_0.distcp",
+   "size": 652936753,
+   "address": "sha256:8301ce4d1f8ef6823436e347dd5dd923a57554b64d445d781b856069b13a6b66",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__25_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__26_0.distcp",
+   "size": 660813228,
+   "address": "sha256:0a4636c015ff7e398e14d527b4130193f5f944a2a38c872eaca6b6a7dc1fff2a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__26_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__27_0.distcp",
+   "size": 658725323,
+   "address": "sha256:b6966bfd8ff2f4a2289b49df3b01a2d821c204cb4e14ec00d777c31bfcefe2c4",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__27_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__28_0.distcp",
+   "size": 653230104,
+   "address": "sha256:ca22f9c56eadfe952ee6eff924ec79d0a5db7ef7900c5eab666c95141b23c860",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__28_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__29_0.distcp",
+   "size": 652985543,
+   "address": "sha256:ea1e1ce649dce9fc1567977c784a84cd7a8858b3a062428753bba81a0e4ee7dc",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__29_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__2_0.distcp",
+   "size": 653187555,
+   "address": "sha256:1fd962c342b5ec485ae067ae5353a3d08c1de4dd8cf506f0b0760eb7610b1822",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__2_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__30_0.distcp",
+   "size": 647680359,
+   "address": "sha256:d4a5253c76506be4f4862873db30f9a8dda78c94ff11221b42c04c2ffce4e8dd",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__30_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__31_0.distcp",
+   "size": 647680359,
+   "address": "sha256:ffa1c194454815e49b006526e584ad8bae2c56ddb7363ac953a2199aefda9686",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__31_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__32_0.distcp",
+   "size": 653440856,
+   "address": "sha256:cbc8ca0962299e28197e2ff35c07d2792b8514ff4f5bfaff806b6f7c919f5a58",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__32_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__33_0.distcp",
+   "size": 654494903,
+   "address": "sha256:a233245e258686b9f8856fe301d7d951420b7cca9dc07ac1ae76551d862febf3",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__33_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__34_0.distcp",
+   "size": 654497045,
+   "address": "sha256:41bf4156b4d6c8bcdbd5252b65fd42857cef3bd090dfaf2dec23ccffcb7a4c04",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__34_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__35_0.distcp",
+   "size": 656587512,
+   "address": "sha256:f619a6d5b73b559f75453c23e9f72e6c0a0042babbbc57a94249b429d8d23efa",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__35_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__36_0.distcp",
+   "size": 653457507,
+   "address": "sha256:7ec288a845a538b7fd1cb1d4619c98cf31a02c8ccb030dd7ec2923b596aa6a0a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__36_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__37_0.distcp",
+   "size": 646776627,
+   "address": "sha256:9bf4f42bd317d507e88f856fdc61f1bbd262e81f936258324159ee67256df443",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__37_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__38_0.distcp",
+   "size": 660776355,
+   "address": "sha256:deae3aac442612e32d447ecdbf52d3e694c92f40fb8257151e6c3c95a7b10329",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__38_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__39_0.distcp",
+   "size": 660790340,
+   "address": "sha256:8655efa9b691fc07f28c7613d7666c14a20e3c54e91797140736154a66984c52",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__39_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__3_0.distcp",
+   "size": 654493578,
+   "address": "sha256:21aedd322a2e1f67cb9a1fc5a1a2d21ddf6787e04df950cab02c9cda7b8fc158",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__3_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__40_0.distcp",
+   "size": 660776211,
+   "address": "sha256:8615d4d6d9a56cef6f0acb0726502a3a3c5812b690182be5ed4af5399dd337f8",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__40_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__41_0.distcp",
+   "size": 654490804,
+   "address": "sha256:05ee7651cbbb356f517700df933bdb07e4d9972ae7da554070364f68444d5e82",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__41_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__42_0.distcp",
+   "size": 658681513,
+   "address": "sha256:e02bf83032351dd116e93a91b58be0c300e93bd3a2967f530f49fd11986f4d4c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__42_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__43_0.distcp",
+   "size": 653186294,
+   "address": "sha256:8d46d778cc8e618580ec8e53e6e65f632fcacded8e8539543b59b59c5c668e3e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__43_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__44_0.distcp",
+   "size": 660821426,
+   "address": "sha256:bea9008f0409718dd2eb787cbc4b6adc6902320c65702ef0aea8b121376f3099",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__44_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__45_0.distcp",
+   "size": 658725323,
+   "address": "sha256:d07236a3ac726daa89fd5a36b8642140352c09c8e361496942c6d128b93ccbd8",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__45_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__46_0.distcp",
+   "size": 646818231,
+   "address": "sha256:58b3198d2b96c23359942a796ea1f3aa75bf7a80f2bb62c6afaf41018bde889c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__46_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__47_0.distcp",
+   "size": 660817959,
+   "address": "sha256:e354538e95faad10d0b7b5da10b88298e2926f82ca7b5ee26ef7ace94e38cfe0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__47_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__48_0.distcp",
+   "size": 654478191,
+   "address": "sha256:469ac1da3618b3dcddeaa85f471939adc19c12cc332f4222a7f57e6ebea8c6bf",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__48_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__49_0.distcp",
+   "size": 647682313,
+   "address": "sha256:acd3d5f8f34a74170a3448b74a2034776678be65dda2d099b5de1624e6b78518",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__49_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__4_0.distcp",
+   "size": 654495784,
+   "address": "sha256:40756bfa1941e8c31544ce0f7e333a927cb1edeacc098ba021baf2afc43bcb63",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__4_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__50_0.distcp",
+   "size": 654496416,
+   "address": "sha256:e1c26e5729056dd5cfa9736676043180fea9f9a708bfd31ead4a0366e70f1f1e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__50_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__51_0.distcp",
+   "size": 654496352,
+   "address": "sha256:abb0fd7e5b2bc87713b71cb59fd018fdb14560d1bcd9ed26da65d5dc747b36e0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__51_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__52_0.distcp",
+   "size": 648208373,
+   "address": "sha256:4561055d21e281cf3d83b921fdcf5c9cad93ef6904e8b4e954854c3dd297d2c5",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__52_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__53_0.distcp",
+   "size": 648208373,
+   "address": "sha256:4bcdc0180afb522212f48ede9bd6769aebc71a464424e063c05d7ae7a4c0241a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__53_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__54_0.distcp",
+   "size": 653457507,
+   "address": "sha256:ae9926e0d24a54ae15e97c2dfcb7ac3489f87b89a98343b6a6bcb4cf266d8948",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__54_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__55_0.distcp",
+   "size": 646776627,
+   "address": "sha256:496cc9b0032b6eb0644464a091ef95a21a8d879fad75cc3f72bbc0ec5666f22e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__55_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__56_0.distcp",
+   "size": 648193299,
+   "address": "sha256:fca43e7e09726bd4c3bfaa7c3779b7bc11a7e3bc38ddd0b23b71f50c4bf90c16",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__56_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__57_0.distcp",
+   "size": 650287633,
+   "address": "sha256:21b3031acf41c4b5f32784a8f1f6a71a09185e3c86a567de5d9ceaa4b53db85c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__57_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__58_0.distcp",
+   "size": 660774149,
+   "address": "sha256:a7eb9fda4df80037d9c10c0a4e9dc4aa8a1e936cde86f7ebf90c2594118c250b",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__58_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__59_0.distcp",
+   "size": 650290407,
+   "address": "sha256:618a35f77a72f5d49e32ced6cf2d8c14507660c923ed5d18109d0f1a127e8da6",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__59_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__5_0.distcp",
+   "size": 653463180,
+   "address": "sha256:43f914c42d3df1438bea3ae804074a9091fc9ffe1a86d1f36c787bb0dcc30a42",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__5_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__60_0.distcp",
+   "size": 656586251,
+   "address": "sha256:525e3f5ab8811e19a458bd324a23ad7f4501bcee9368ef8f086ba8169cfc7e61",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__60_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__61_0.distcp",
+   "size": 653188500,
+   "address": "sha256:003dc612f60d260ce1a1920b46a65bd56d980b047b9da44c291d289662baaaf5",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__61_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__62_0.distcp",
+   "size": 654537956,
+   "address": "sha256:bc810c903c8b71f8568b4f6896bd230d745dd68478c3677bf69c3af12d762a61",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__62_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__63_0.distcp",
+   "size": 654537956,
+   "address": "sha256:499e158328995b77c471f4a1ad71b9263a7acf01f90e43f31539c2ac24db3927",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__63_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__64_0.distcp",
+   "size": 647667178,
+   "address": "sha256:06ab6deb46b5fa3bd6407320d0fb04ec29808ea72ceb991d18807d524ae3e220",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__64_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__65_0.distcp",
+   "size": 660832637,
+   "address": "sha256:e3f5aab06268764d1dd99fa02cd83ba680b122910e1fcfa89b21cc7843018393",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__65_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__66_0.distcp",
+   "size": 648251174,
+   "address": "sha256:a9f098622824a3c3487aca44f5e53bc072d4006c4287245da7e91e8801517236",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__66_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__67_0.distcp",
+   "size": 648209570,
+   "address": "sha256:ff9c06fa3e27d3231108c6ab18653f9c7aafd884c4ba9c3562a3d1562a31babe",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__67_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__68_0.distcp",
+   "size": 660794059,
+   "address": "sha256:c311d00badc13099378972291274ac2ffc49136fea461d25d142d6144c1e507f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__68_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__69_0.distcp",
+   "size": 654492885,
+   "address": "sha256:00a70a66f800d31fd0b3f1cccb70b43686860a0a51cb3afab9aa344fcbd07a23",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__69_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__6_0.distcp",
+   "size": 653189761,
+   "address": "sha256:63ce21c75f0638a3002484749198550cdefe9d0d0aa9ab23c76fed0a387ecaae",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__6_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__70_0.distcp",
+   "size": 652939527,
+   "address": "sha256:fd960dfa1e2611564ace029bde7b66dc3b515fb835331bf2875b3252bf229d4e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__70_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__71_0.distcp",
+   "size": 656584045,
+   "address": "sha256:1d955b76c1ac64e111e0d0d9d98c72095645b0aa2f3066145cc2717eb4968b7a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__71_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__72_0.distcp",
+   "size": 660744566,
+   "address": "sha256:61729c1c78f7fc944761b92abd0de03c454592d1fda0c0fb8f01a86cd1503c9c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__72_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__73_0.distcp",
+   "size": 648206860,
+   "address": "sha256:0f3b9951a6c3380a53f28da8d7ecde1c6d7b3652f9d5dba61c485377f6d91781",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__73_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__74_0.distcp",
+   "size": 660793807,
+   "address": "sha256:a592305620bc2e9c82f3ef7a6489aac0ff5c0707ca1f05b538d6dbcebe63a5ba",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__74_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__75_0.distcp",
+   "size": 660779822,
+   "address": "sha256:64e8b80af977787079ebbecddd1b759f25ff40b4f2043474134c6cf985b9e742",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__75_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__76_0.distcp",
+   "size": 652941733,
+   "address": "sha256:2fba693f71e01591dbc0eb2dabb46609860de9a28e3b2dd1f8d03731f85823bd",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__76_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__77_0.distcp",
+   "size": 650292613,
+   "address": "sha256:98a2b474d6ff9ff6ac97a5354ccf7a71edc4bba28e8996ac4ca8c7ddd62f0fd1",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__77_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__78_0.distcp",
+   "size": 654492317,
+   "address": "sha256:3141fb0dfddb5262a5f4e024c7fefae5297fac313c7a2f6b3845c56d7f2e6631",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__78_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__79_0.distcp",
+   "size": 658681513,
+   "address": "sha256:2e87fa0e2a923129a90e6a54659ed629f6f047eedd8110d31558d6a69af5d5bd",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__79_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__7_0.distcp",
+   "size": 660809761,
+   "address": "sha256:e03c52ac3ef5f572e2bf0f6bde4eef8571517b3165a0c8a179a0d8267cf0ac59",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__7_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__80_0.distcp",
+   "size": 660749297,
+   "address": "sha256:cac8d91ab89c285cc3bb905a5a153ef867e7275a86dfe9e4fd2b25753fdbc40c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__80_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__81_0.distcp",
+   "size": 660815185,
+   "address": "sha256:44971fa3527b6d271524b08a4804706375c70cfaa17901ebf7d9e13d5d6ed85a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__81_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__82_0.distcp",
+   "size": 647725366,
+   "address": "sha256:ca6c1cbade44b137dd861eaad4b7b84b4343a060aee6c60acc97ddfe1ec28aa4",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__82_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__83_0.distcp",
+   "size": 647725366,
+   "address": "sha256:f3568428583ca2bf8ab951f3dd37241185b28d0c48bd96b86621fbbb3bfa3f36",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__83_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__84_0.distcp",
+   "size": 647725366,
+   "address": "sha256:43a7438e14efb6cc7d01221ddd5d1c121e31386475e3ecf51b76aef5fc425998",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__84_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__85_0.distcp",
+   "size": 660796329,
+   "address": "sha256:1b9e68afad43bfa4414f395f241e224cb92fc7e591fe9304bfb13f9ddeb56c7a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__85_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__86_0.distcp",
+   "size": 648208373,
+   "address": "sha256:21d6005c4bd42af3c327ac23d6a396ebfc04e51f93ca34a2c69196e44c168298",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__86_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__87_0.distcp",
+   "size": 648208373,
+   "address": "sha256:4b3ce570761b868dfc671de6f107712668b27ed9ff98352069039ecfa40d7422",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__87_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__88_0.distcp",
+   "size": 658659815,
+   "address": "sha256:dc57158b2c9056736f6cf433dd873d801c28e61991bf9c8f16edda21395b6b36",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__88_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__89_0.distcp",
+   "size": 660784725,
+   "address": "sha256:ad946cf68e001c1ab117ef224b1b36ee04a287bdfb326d6c339aaacfce4be4a3",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__89_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__8_0.distcp",
+   "size": 654471883,
+   "address": "sha256:28a723d9d69e860c4d74b90848ac4f19164eae63e6667f9da867112a28383284",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__8_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__90_0.distcp",
+   "size": 660794059,
+   "address": "sha256:809dcde897f362f2405e76ea005f611073a0de5fcb56462b7c1b09e7bc990603",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__90_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__91_0.distcp",
+   "size": 660794059,
+   "address": "sha256:d15fd3dea84ac4325638f2fc3e42b7c20b8af4602dc71106c901776b137e81e7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__91_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__92_0.distcp",
+   "size": 646776627,
+   "address": "sha256:5e429a5ea4f99c9fe33e902701c198668caa7f2bf011e5ccc23523739495a39c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__92_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__93_0.distcp",
+   "size": 654491056,
+   "address": "sha256:17860d5e3d29d61f62e0fad18344bd74a232959148c74c39895e5cefcf9a82bd",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__93_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__94_0.distcp",
+   "size": 650289146,
+   "address": "sha256:c16477bcdda0567679ebf50a7bf5415f74618f5e33065068f7104722b615c00d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__94_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__95_0.distcp",
+   "size": 654488850,
+   "address": "sha256:2f8a40449bfb978a1f171da0072ed77176b3addf53951aa38316ee2d54cba857",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__95_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__96_0.distcp",
+   "size": 646752723,
+   "address": "sha256:44d530b46c4cf1dccd3284eeabac2727ed008308909aa72ee8018784f7fab991",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__96_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__97_0.distcp",
+   "size": 653184781,
+   "address": "sha256:c89eb9adfd74aaeb4bab1af29cb90ecdfe33ed273c492d774d175f4d27ed26a0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__97_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__98_0.distcp",
+   "size": 646777888,
+   "address": "sha256:9260bc654df7b6a85f44b90cad3880ae9f614dfd896842c357af87deacf0f852",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__98_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__99_0.distcp",
+   "size": 660831309,
+   "address": "sha256:1a8eac011ce0051adcf11e962b310f2b4d6befe5a2b5f986ce1e35c2119d6f53",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__99_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/optimizer/__9_0.distcp",
+   "size": 646816718,
+   "address": "sha256:904af7f086df5a53128bb5769be97c5ec7332e5e6080a19bbe4ee1cf0688b464",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/optimizer/__9_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/.metadata",
+   "size": 903995,
+   "address": "sha256:ca3fc1cdc1fd582d88363d6bbd36151670221ec7242b01331b6e153f34bf4c09",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/.metadata"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__0_0.distcp",
+   "size": 106989899,
+   "address": "sha256:6166248737fc64f85d70366aa1e2b1747019edfd86c83b54d43223f5bc87273b",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__0_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__100_0.distcp",
+   "size": 105159238,
+   "address": "sha256:4bb56b76716fbd281a78f776056ec3705030fdc6357871a08abb2f169f0cab35",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__100_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__101_0.distcp",
+   "size": 105159238,
+   "address": "sha256:803d8a76029e73969aa0f3eb98b5ba69a3fd07bee31fd02fde0ed4f6a6aeb44b",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__101_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__102_0.distcp",
+   "size": 114344060,
+   "address": "sha256:02a17f7f3fd68d8c070fa3a4672b071b44d33773bef10cc75fb285eb638b2e5f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__102_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__103_0.distcp",
+   "size": 105159238,
+   "address": "sha256:7044672fe5d09a80df8c30cc3467c9124322ad340e2252f94fe896f654349942",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__103_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__104_0.distcp",
+   "size": 114557462,
+   "address": "sha256:ee141224e312b87624e10306a4365f3101d637e3274bbb5dca161c0d43d61607",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__104_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__105_0.distcp",
+   "size": 105180591,
+   "address": "sha256:aeb14dd6662a288e01fdb88744d294d4299268200d5523c5922566dacb74439b",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__105_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__106_0.distcp",
+   "size": 108042118,
+   "address": "sha256:60c0e683b7d509f9df6d1424ac46606afac30db25ae5d371a107f47f0072fb70",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__106_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__107_0.distcp",
+   "size": 111200462,
+   "address": "sha256:ad2aca23d33c0d7068722c5d7030eac9bdaaf39691d85c5efe0ace818beaf144",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__107_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__108_0.distcp",
+   "size": 111200462,
+   "address": "sha256:5fc271cc768af13134dfc503c2bea2a99f0eac654df6661e5a9cc9be6a5c521a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__108_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__109_0.distcp",
+   "size": 108298507,
+   "address": "sha256:2bf5d32fd54d2afb67dbbf9d4a7e340896bf8310f9bfdb1b8f85077170cc3615",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__109_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__10_0.distcp",
+   "size": 105099242,
+   "address": "sha256:f9035e8324d90da26656eb868e41ff3613307d6e0410ec00728f700380b4e99d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__10_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__110_0.distcp",
+   "size": 114342483,
+   "address": "sha256:51d525035a831dfcf91f7b557e1c0a7c958ec8906b24f821fa6d9c4755f7791d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__110_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__111_0.distcp",
+   "size": 108298507,
+   "address": "sha256:fab7c0d6f297988ceb76e06d5c8da0d0a79d4d269b763699e36292cfd267b9d7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__111_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__112_0.distcp",
+   "size": 108043695,
+   "address": "sha256:81cc35724b594745cab3c3f4058e261a98b21b6b8c46e304dbb3dc56bdf8ba42",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__112_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__113_0.distcp",
+   "size": 108056229,
+   "address": "sha256:1dda86f44a8f02ec8f124aca68effaee7a0ab099b9e7a158ce1a3fc6d38a61aa",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__113_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__114_0.distcp",
+   "size": 105180591,
+   "address": "sha256:95bb0a9db8caba34e0b90654c877a6826df3e126b9dc4e603ad2e2943ac3b035",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__114_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__115_0.distcp",
+   "size": 105180591,
+   "address": "sha256:e08286938cebfb370076afb59e7a87b61fd072facb6b90158b78b13347fd179e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__115_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__116_0.distcp",
+   "size": 105180591,
+   "address": "sha256:f8eb4ad9f902a0a936117e08fb37ff89818467ca18625d990ddc530529f017ac",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__116_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__117_0.distcp",
+   "size": 111197308,
+   "address": "sha256:69b40c0fc1f11294fdfc4c96f99fe5de07dda8003abf101ccf2e8899b8f628fb",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__117_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__118_0.distcp",
+   "size": 105180591,
+   "address": "sha256:61623ef88b2172bae61fd4da1cfbd7488ef438bcc09914b9160ea84214ec82c1",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__118_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__119_0.distcp",
+   "size": 114342483,
+   "address": "sha256:caa89ec8ecb943f10dfd432cbb693e88e9fc080aff328798aa4b36c18aac15b5",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__119_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__11_0.distcp",
+   "size": 105099242,
+   "address": "sha256:093782a722d5dbe4fe73482e1644e19527543fbda66f039ced50a8a71e0d58ad",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__11_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__120_0.distcp",
+   "size": 109083362,
+   "address": "sha256:8739f8dc3492e31401af42cbea677fa29f9dae1e1ce90c6b6782777cee9cbd7f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__120_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__121_0.distcp",
+   "size": 111200462,
+   "address": "sha256:666eb7acb9e7d1bd12746709bdbd17db1c5bcb3a836bf40737e458a5e0a40f0f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__121_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__122_0.distcp",
+   "size": 114342483,
+   "address": "sha256:647430651a12adbe7cb476e4cb1026a152bbc6f4a186939e9844e9f82ded4b25",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__122_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__123_0.distcp",
+   "size": 108042118,
+   "address": "sha256:819784cca7303daa2b333fabe4824c236eb126a09f59bed1e1bf261623f64d74",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__123_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__124_0.distcp",
+   "size": 108042118,
+   "address": "sha256:996596c5c2c7408e62c915392bada213c282fc2dcf1af8163c97604b3c27e8c0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__124_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__125_0.distcp",
+   "size": 105180591,
+   "address": "sha256:95c8e25ca31d548c5ec477043fb9435194fa13874e1269afef1536647e6bd1aa",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__125_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__126_0.distcp",
+   "size": 106989899,
+   "address": "sha256:e119928cfb6121c930b11207d6bdfdfad6eabc8f5b67b3aa0dd5297472587104",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__126_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__127_0.distcp",
+   "size": 114551154,
+   "address": "sha256:9b36bd26fe45c32e48055aed019b06c01bbbaf1470ade7d689b180cdbc0b345d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__127_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__12_0.distcp",
+   "size": 105099242,
+   "address": "sha256:302177ed76672223bb152dcb21c909823170a0cf2587b54c56845e66acb099d7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__12_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__13_0.distcp",
+   "size": 105099242,
+   "address": "sha256:3f84876f48ca26e03111eb14ae2bdfec77c074bdcfb9ec407f9c299d5fa54706",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__13_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__14_0.distcp",
+   "size": 105099242,
+   "address": "sha256:4eb62de21beda46051391e579cb0f5e0be2d525f71a3b3c92802cdb15ae0f17d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__14_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__15_0.distcp",
+   "size": 105099242,
+   "address": "sha256:20369f74246d09550a49d17b1cd5f98c392206f38e0dd03e39da44f4acecf074",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__15_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__16_0.distcp",
+   "size": 111203616,
+   "address": "sha256:7b29c24f25a90d4eb2e6240facf6f2e49d95632f275b52bf7dd520debf2164d5",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__16_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__17_0.distcp",
+   "size": 111210313,
+   "address": "sha256:50fa1a22853e07cb8341278b2d5c48f62f0240fe9b444d516742a06c64feebb1",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__17_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__18_0.distcp",
+   "size": 109115780,
+   "address": "sha256:37e7294e37b50290c58a681689d566671713d845c4ed2dba0f93edecf4778305",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__18_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__19_0.distcp",
+   "size": 109115780,
+   "address": "sha256:9c98d42c8e9467edd836f0b1122c142a657a0d3c0669f864d75400a257f0d5d8",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__19_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__1_0.distcp",
+   "size": 105159238,
+   "address": "sha256:5e10c6bb748ec4396f287903f4a3400e56515dc96e8945d97e84f17694a39861",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__1_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__20_0.distcp",
+   "size": 109115780,
+   "address": "sha256:91fff09648d9da471b0c29254afedd835973b4a7da0e47e1faf5882ebbb1b2fd",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__20_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__21_0.distcp",
+   "size": 109115780,
+   "address": "sha256:9daf9ae147b1a67eb4f8c8e253812ab804627066a969ab5bb795e677e604475c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__21_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__22_0.distcp",
+   "size": 109115780,
+   "address": "sha256:c60b26d2ddb9c9d225c36361750792926d4d69b164e9866df6120ecac1ff437a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__22_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__23_0.distcp",
+   "size": 109115780,
+   "address": "sha256:1bae36ce0899ba57db9f0752cd3122eb587ad669a02160e5d825faeb9825cb16",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__23_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__24_0.distcp",
+   "size": 108057806,
+   "address": "sha256:2a2a4bbd13bebdb0adfd6f1a8f78d0fe11d96d15ca743ce8f0aa3dca78fda315",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__24_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__25_0.distcp",
+   "size": 109114267,
+   "address": "sha256:a203d23a4db4fa6d80a8fb8fe2ab2da2b6b522b4a46d39e912db2d31745a306f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__25_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__26_0.distcp",
+   "size": 109084875,
+   "address": "sha256:69b371d9a173ee9cd7004254f95b0c19d11cf35b5f2b156ca8a611fa12fe02c2",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__26_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__27_0.distcp",
+   "size": 109084875,
+   "address": "sha256:8426c1d4c76966013924f56cc43656d09e644fb73dbe358cfd457a31e20c4b0a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__27_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__28_0.distcp",
+   "size": 109084875,
+   "address": "sha256:7410e2da02823a050223f824ec3ad926ad54ee6f78126bac223ec222d0857980",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__28_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__29_0.distcp",
+   "size": 109084875,
+   "address": "sha256:a86cd2f2410b1e27a40373e1c607c15a42ae31be8f177d0072f7732d31e1b558",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__29_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__2_0.distcp",
+   "size": 111211826,
+   "address": "sha256:cf754d12826f733ba8a32975dec2195f12bc76f008ca655e4df31b016c32e5a7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__2_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__30_0.distcp",
+   "size": 109084875,
+   "address": "sha256:7e8a00066dec2c2f14aec396454ab749aceee3343bd515f3795a43fd5e1286d6",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__30_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__31_0.distcp",
+   "size": 109084875,
+   "address": "sha256:10d9048a3123d0ea07e26fae1532cf19a829dc77390efe5c49d10e2043c629d1",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__31_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__32_0.distcp",
+   "size": 105162392,
+   "address": "sha256:547473a1bdaf0a58c485e0766cd604aae3c5d8c39807e3da9f31de31d732a56c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__32_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__33_0.distcp",
+   "size": 114344060,
+   "address": "sha256:8c26edb34550a56f4dd9392e802a089240f845c59b07806b01dd0fef187e71d0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__33_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__34_0.distcp",
+   "size": 105165249,
+   "address": "sha256:ac5fe83120c9d5426fc6d3ac1db034516e843b0084b102c5238844a80665e09f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__34_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__35_0.distcp",
+   "size": 105165249,
+   "address": "sha256:025848a8c6919c5a37543c97522b7ae9ff5dd67e6c5bcac0b30225815844df0f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__35_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__36_0.distcp",
+   "size": 105165249,
+   "address": "sha256:1b0182b29419a464eb1bd41d03efc50585a91d8bf641a2cc5ee12f53292c1ed9",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__36_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__37_0.distcp",
+   "size": 111211826,
+   "address": "sha256:9233504f8c0797655f05d2636e40a0dd29ca81b6b7e0bd3a09b7ab38606c3d58",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__37_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__38_0.distcp",
+   "size": 111211826,
+   "address": "sha256:a0868e691b6100021e4aca972e3d5f3a043aac923f8eff6c13225680b6dbe23c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__38_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__39_0.distcp",
+   "size": 111211826,
+   "address": "sha256:e104d0660e2699c86712fe2fed5e0a3044e8f136d92989add522d599337e0332",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__39_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__3_0.distcp",
+   "size": 111211826,
+   "address": "sha256:250cf88b7f7e4a402339e695ddd8b0e45fa642faa7dfcf5980add0ebb2650e02",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__3_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__40_0.distcp",
+   "size": 111205193,
+   "address": "sha256:aa944c980ef4e482505943c760f6a1bcc513f5e0ad22b2c075d2e746c54dc7fb",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__40_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__41_0.distcp",
+   "size": 114551154,
+   "address": "sha256:7c6fe27efa06ee61b9e421aea0a8eb88a63cd1f05c1a9b3de2fe21149a3541ff",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__41_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__42_0.distcp",
+   "size": 108057742,
+   "address": "sha256:b84825f53ce1dc6be09087b97fbf0dc12d8518f882e47b77398530f622ddbb7c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__42_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__43_0.distcp",
+   "size": 108057742,
+   "address": "sha256:58d8880d679eac500d0ea065d26287eab253d60ff1fa61b3758f2cd30f3a8fd9",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__43_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__44_0.distcp",
+   "size": 108057742,
+   "address": "sha256:30f09d0b601ed7254030d92915dbc9532481f55ade3b4e548a043d0381969898",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__44_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__45_0.distcp",
+   "size": 108057742,
+   "address": "sha256:7bff3f171958ed658a05d38cd5ece17b3c419aed31297e571bd9145a1bb6a860",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__45_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__46_0.distcp",
+   "size": 108057742,
+   "address": "sha256:47f8157f8af8aec3f1c6cd2acf17f02ddb4511cf88b9b16b40855b016e54b003",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__46_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__47_0.distcp",
+   "size": 108057742,
+   "address": "sha256:8b686bf550f9fca507a450715133f2d9c7474a1a79509a43cf0551bce7c164e7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__47_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__48_0.distcp",
+   "size": 105183745,
+   "address": "sha256:64910749db50cf7250c779f11fec1261fdb7a60a8b1a62d9ef04779e8caf1ebc",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__48_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__49_0.distcp",
+   "size": 105163736,
+   "address": "sha256:ab23d3a7bd0d615c7b4a7836f1ff2ec89fb963c5ffde6cac2412c72f6b11e94d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__49_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__4_0.distcp",
+   "size": 111211826,
+   "address": "sha256:dac0359d97518b4b1c44e320ef6e081d5669bfb07bb3874988561a3197d1da2e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__4_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__50_0.distcp",
+   "size": 114551154,
+   "address": "sha256:f7dba1185773b40e7803a2cb849b8436319d779ed3021d7f22c4619c67526fd4",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__50_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__51_0.distcp",
+   "size": 114551154,
+   "address": "sha256:90d39f7be5ced7284c3984832c3bf97c60d84b4859f551333e5d371503aa1787",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__51_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__52_0.distcp",
+   "size": 114551154,
+   "address": "sha256:c545bae15adf77a0dc106a73515fb7266bfdfed9226ad0a1fc79bad8441615dc",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__52_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__53_0.distcp",
+   "size": 108042118,
+   "address": "sha256:210c9030f291b95f5c3e092ad4f3ee392ffac7fbab04367644b33a436512ede6",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__53_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__54_0.distcp",
+   "size": 108042118,
+   "address": "sha256:223580ca187e0ff582cc39c5335a20efbd0d3e357be44dbf5adffde0bc8895d2",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__54_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__55_0.distcp",
+   "size": 111200462,
+   "address": "sha256:c39c43d8b7ab9d1665ee3cf9a7bc20173f81de3b50aa0c6cd484841836307d3d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__55_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__56_0.distcp",
+   "size": 109122152,
+   "address": "sha256:a235320c64bed5d0fc8b91b47f8314a39e28ecdf3470db2c7287f29ba1e33e35",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__56_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__57_0.distcp",
+   "size": 109083362,
+   "address": "sha256:35a5c3298372189ed15eed3ee53f3f00ae1ec78760c34dc662d6f458fc48c986",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__57_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__58_0.distcp",
+   "size": 106989899,
+   "address": "sha256:076034cda0b3449de0aa3096d65c6f96b077a1ecff8979473bb571eac5b1f880",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__58_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__59_0.distcp",
+   "size": 114344060,
+   "address": "sha256:2b2ca575bdefdb3b65a1d4f5bfcd941056ac2c2403877f15264f9ba2a4379efc",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__59_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__5_0.distcp",
+   "size": 105165249,
+   "address": "sha256:b30c1a91036a71ddf6f43a4a46acb4f89eda64f144e518b0502e73234ca0c0ac",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__5_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__60_0.distcp",
+   "size": 114344060,
+   "address": "sha256:573dffbe63827efd1d6d33cda1d2f00cc79109ea0a1bd5788deb09d613663fb6",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__60_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__61_0.distcp",
+   "size": 114342483,
+   "address": "sha256:74ccd36e59151c1c436221228a9576397d71dd675f07eb1336507ee117f83d95",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__61_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__62_0.distcp",
+   "size": 114551154,
+   "address": "sha256:5cfbf6829eb2564f3589b51851a058f3f28c09f2e0f7b72a444ee9af1fac95e2",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__62_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__63_0.distcp",
+   "size": 111197308,
+   "address": "sha256:914329ffebcba18d2f73889f1552d349df7b64a5d9f2b4da9e2bfd4f836745e7",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__63_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__64_0.distcp",
+   "size": 114347214,
+   "address": "sha256:dca59521e101fdfb487545d12f323c52975e5e801ee642f8bbc9749905a9f90f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__64_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__65_0.distcp",
+   "size": 108298507,
+   "address": "sha256:a570bffeac49624428c4869938364e4e12dd80763259afa3f0e0c7ac19b02684",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__65_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__66_0.distcp",
+   "size": 105159238,
+   "address": "sha256:a481ce805a780f9a6da16160d0017a75a8ca68a98118faf007274c889238259f",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__66_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__67_0.distcp",
+   "size": 106989899,
+   "address": "sha256:c2550017ddc2e70dd30971085e8b2701d5adf2794eee9b976b51a39040f7e38c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__67_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__68_0.distcp",
+   "size": 106989899,
+   "address": "sha256:757f58379585ee289fb60f038959f053c411d447c149f9f711a8ff67ea281d17",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__68_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__69_0.distcp",
+   "size": 106989899,
+   "address": "sha256:98a06940600f55c45f86a0cfee1bdf1d2f0e9c958652dcc0ec73afd43e0a223b",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__69_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__6_0.distcp",
+   "size": 105165249,
+   "address": "sha256:710c81ae3858d9db91a74a21c044724c8ffb9c8e215de8946000e07e8870eab6",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__6_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__70_0.distcp",
+   "size": 105159238,
+   "address": "sha256:161f01268defd217ef885af31cc6d9b636dfc248dceffefe6462ab881ea7be1e",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__70_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__71_0.distcp",
+   "size": 106989899,
+   "address": "sha256:373c3f4172245b6e3077e09a98f701f53b405fbe91d3848018fc49fe50eabaa8",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__71_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__72_0.distcp",
+   "size": 105166890,
+   "address": "sha256:c2d61adf2b6d42075b1139465827446650db37582991cda0cd89b63ccbf9fb13",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__72_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__73_0.distcp",
+   "size": 111197308,
+   "address": "sha256:f1a856a1706aaa47611c3988f40f555224955840304af9e58ac9e7f03da2c40a",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__73_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__74_0.distcp",
+   "size": 111200462,
+   "address": "sha256:25ed983ea18f334c5adb3a0e0164b24549751fd0aa30ad0e1f2a8a655d3d9e63",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__74_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__75_0.distcp",
+   "size": 114342483,
+   "address": "sha256:426e00f1208b3cee14144659f87ae6f53781027c8190d49865e3d2a0b9663bd3",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__75_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__76_0.distcp",
+   "size": 108298507,
+   "address": "sha256:761d0d2aa2475e1db2a8727fb4309e3c756d779d02014d5262096b4150b5edaa",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__76_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__77_0.distcp",
+   "size": 114344060,
+   "address": "sha256:730ac29ca84a5208751815931e43f5cb7003a7893a97ff0eef76afb7cf624aac",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__77_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__78_0.distcp",
+   "size": 108298507,
+   "address": "sha256:e8f0499c09b027d4cbb7807dd11c13dae58dc548d9577ae47bc45d5ec74d6d8c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__78_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__79_0.distcp",
+   "size": 114344060,
+   "address": "sha256:1c24e638af811c5a606e62eb292f384f3711642d1e01a8461b49c83f6341462b",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__79_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__7_0.distcp",
+   "size": 105165249,
+   "address": "sha256:74a73382640592d5aa8c051054edf978d445e74c687d1c6d746654a9c241b837",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__7_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__80_0.distcp",
+   "size": 111216621,
+   "address": "sha256:c489fa80a1405bf2272cc0610e4bb7fd0e86dc0f346db8cc5ad9fd1bff78e396",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__80_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__81_0.distcp",
+   "size": 105097729,
+   "address": "sha256:943e1165990c96c3fecf9c3105cb058e9ce3371412a6f1d8a6d68b5f98624129",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__81_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__82_0.distcp",
+   "size": 111197308,
+   "address": "sha256:0f8e945ac06524fcb68409912c2174e4733c32f4f6c97d2867836b01301af284",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__82_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__83_0.distcp",
+   "size": 111197308,
+   "address": "sha256:1e759643f1bb888458b0588b822a385a35831d3a9352df4dc3a4db2afc608157",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__83_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__84_0.distcp",
+   "size": 111197308,
+   "address": "sha256:3ce4cfc9178d588bdfd955ae784fbe0ad5f87e65089e27c45b42afcbcf8e58fa",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__84_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__85_0.distcp",
+   "size": 114551154,
+   "address": "sha256:27486e6f43a1c93880b14f96cce1e0e7808a0d1dab67b0bc3582aa8839a56538",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__85_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__86_0.distcp",
+   "size": 111197308,
+   "address": "sha256:3ff7604cd05c652542af58db139498e68e150b8b8d24c1e3713ed7181d1810a8",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__86_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__87_0.distcp",
+   "size": 108042118,
+   "address": "sha256:e9c1da492c3ddc55d0b828b361d16b594afac5b3fc75357d35cd798f115e5532",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__87_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__88_0.distcp",
+   "size": 114345637,
+   "address": "sha256:f727b97cc63c26860d6731bb70f29ce3e316f100d494121b7ecb436e6607eab2",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__88_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__89_0.distcp",
+   "size": 106989899,
+   "address": "sha256:841b33e9bfa809a26b6452edd2b449821e2531cd11472657471d2fe07013d94d",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__89_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__8_0.distcp",
+   "size": 105104037,
+   "address": "sha256:2337cd71682a98c50485776f7d4ab4ed2ccc0dac100bd4e3c62619d7a364a631",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__8_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__90_0.distcp",
+   "size": 114344060,
+   "address": "sha256:07f53b17d80639e22837554a6b3d83108025ce5649eacc14442dc564b8427df3",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__90_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__91_0.distcp",
+   "size": 108298507,
+   "address": "sha256:3914311fd5889ceee817fb863ef096c43fc6a65133d0ccade0551627c39ca1d0",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__91_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__92_0.distcp",
+   "size": 114342483,
+   "address": "sha256:8c890c6fc9acffb7eb0709055c8e1377825151d7f6f6fcc1bfbf8f52256fd471",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__92_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__93_0.distcp",
+   "size": 111200462,
+   "address": "sha256:68b71d2c5782917e7ff6a037e698bbcdb3ffef9290730b6acd6086d1b0dcd14c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__93_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__94_0.distcp",
+   "size": 111200462,
+   "address": "sha256:de8dba42328b4ca764f9db87be83e6d3940233ef7e6542feee6ddaa8ce7394e2",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__94_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__95_0.distcp",
+   "size": 105180591,
+   "address": "sha256:3fb62aecfe7c8ba8a7ca0c5c9744a3cab5f0d808bc430cc8908c82a174be0ca9",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__95_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__96_0.distcp",
+   "size": 108298507,
+   "address": "sha256:b20ff3ef54094977019dc7b78090a419a0f0f8d2effd730acfe4494aa5841e95",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__96_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__97_0.distcp",
+   "size": 114342483,
+   "address": "sha256:996032457700ded5accb4f0c6876f05d026dfd6c73a5a1349d00ebaa5a2e6412",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__97_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__98_0.distcp",
+   "size": 108298507,
+   "address": "sha256:71587771dd7fb19ddec5ff6ec2d32d834367ecc8dc40e92ec8a052835e6dafad",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__98_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__99_0.distcp",
+   "size": 105159238,
+   "address": "sha256:35134c4321590af957df5bdab2f6579e1577c461e56d8fa27298b3623a577e0c",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__99_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/r29/__9_0.distcp",
+   "size": 108042118,
+   "address": "sha256:60104ebe6f0ba6479c311d176ad746cc031e03b8276efffcdb2e30080cdd02a9",
+   "weights": true,
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/r29/__9_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/.metadata",
+   "size": 2843,
+   "hub_etag": "gitsha1:ede62ecd58d8ca1816166f12a15925f665950cbe",
+   "address": "sha256:d95a9210362408fed1b25daae33026f9f623538bd11d3f849f0d7efbb663ffcf",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/.metadata"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__0_0.distcp",
+   "size": 1577,
+   "hub_etag": "gitsha1:5acf30b07f82ed7c92cd5dae073846d97cd9a27f",
+   "address": "sha256:68ffd9f6dbe9216849ecb17b190ade14314cc104f03ee67dd649f09c9e65f27a",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__0_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__100_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__100_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__101_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__101_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__102_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__102_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__103_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__103_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__104_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__104_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__105_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__105_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__106_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__106_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__107_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__107_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__108_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__108_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__109_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__109_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__10_0.distcp",
+   "size": 1577,
+   "hub_etag": "gitsha1:541758b8d66e555cca83036e6b9418d3eb4aec97",
+   "address": "sha256:249dbd0bc6c69dbe161ed32c8494314027ca0a377f3151fc9f715b318f33f7f0",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__10_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__110_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__110_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__111_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__111_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__112_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__112_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__113_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__113_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__114_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__114_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__115_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__115_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__116_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__116_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__117_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__117_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__118_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__118_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__119_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__119_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__11_0.distcp",
+   "size": 1577,
+   "hub_etag": "gitsha1:541758b8d66e555cca83036e6b9418d3eb4aec97",
+   "address": "sha256:249dbd0bc6c69dbe161ed32c8494314027ca0a377f3151fc9f715b318f33f7f0",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__11_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__120_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__120_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__121_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__121_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__122_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__122_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__123_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__123_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__124_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__124_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__125_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__125_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__126_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__126_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__127_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__127_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__12_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__12_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__13_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__13_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__14_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__14_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__15_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__15_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__16_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__16_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__17_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__17_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__18_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__18_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__19_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__19_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__1_0.distcp",
+   "size": 1577,
+   "hub_etag": "gitsha1:5acf30b07f82ed7c92cd5dae073846d97cd9a27f",
+   "address": "sha256:68ffd9f6dbe9216849ecb17b190ade14314cc104f03ee67dd649f09c9e65f27a",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__1_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__20_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__20_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__21_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__21_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__22_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__22_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__23_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__23_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__24_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__24_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__25_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__25_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__26_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__26_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__27_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__27_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__28_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__28_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__29_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__29_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__2_0.distcp",
+   "size": 1577,
+   "hub_etag": "gitsha1:541758b8d66e555cca83036e6b9418d3eb4aec97",
+   "address": "sha256:249dbd0bc6c69dbe161ed32c8494314027ca0a377f3151fc9f715b318f33f7f0",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__2_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__30_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__30_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__31_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__31_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__32_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__32_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__33_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__33_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__34_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__34_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__35_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__35_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__36_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__36_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__37_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__37_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__38_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__38_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__39_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__39_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__3_0.distcp",
+   "size": 1577,
+   "hub_etag": "gitsha1:541758b8d66e555cca83036e6b9418d3eb4aec97",
+   "address": "sha256:249dbd0bc6c69dbe161ed32c8494314027ca0a377f3151fc9f715b318f33f7f0",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__3_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__40_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__40_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__41_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__41_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__42_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__42_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__43_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__43_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__44_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__44_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__45_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__45_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__46_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__46_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__47_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__47_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__48_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__48_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__49_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__49_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__4_0.distcp",
+   "size": 1261,
+   "hub_etag": "gitsha1:0005b9dc5cffddaea43a9b3fbe4defd819cbf2e1",
+   "address": "sha256:51d00339b2bdee2d832b08ca12f55c82fb0b01bbb3fee96e2257d73d512f5d37",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__4_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__50_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__50_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__51_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__51_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__52_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__52_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__53_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__53_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__54_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__54_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__55_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__55_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__56_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__56_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__57_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__57_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__58_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__58_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__59_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__59_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__5_0.distcp",
+   "size": 1261,
+   "hub_etag": "gitsha1:969acdb91955e378ac94f3727f7a12ddc9f5d2ea",
+   "address": "sha256:c25ddb27c2547c8c22e2bd07bc31c43b3e2e713e4d889dfc26a1bb40ca9d7cd4",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__5_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__60_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__60_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__61_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__61_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__62_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__62_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__63_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__63_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__64_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__64_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__65_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__65_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__66_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__66_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__67_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__67_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__68_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__68_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__69_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__69_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__6_0.distcp",
+   "size": 1261,
+   "hub_etag": "gitsha1:dd3d89ef96b51712f6ad8bc55e8d1079e5452ad2",
+   "address": "sha256:7861ea8cbf0ef7606bb30dc5468ee0be1e3be9f2b6bb923cbeb48b29bab53ddc",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__6_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__70_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__70_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__71_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__71_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__72_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__72_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__73_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__73_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__74_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__74_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__75_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__75_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__76_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__76_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__77_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__77_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__78_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__78_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__79_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__79_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__7_0.distcp",
+   "size": 1261,
+   "hub_etag": "gitsha1:dd3d89ef96b51712f6ad8bc55e8d1079e5452ad2",
+   "address": "sha256:7861ea8cbf0ef7606bb30dc5468ee0be1e3be9f2b6bb923cbeb48b29bab53ddc",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__7_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__80_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__80_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__81_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__81_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__82_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__82_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__83_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__83_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__84_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__84_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__85_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__85_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__86_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__86_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__87_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__87_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__88_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__88_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__89_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__89_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__8_0.distcp",
+   "size": 1577,
+   "hub_etag": "gitsha1:5acf30b07f82ed7c92cd5dae073846d97cd9a27f",
+   "address": "sha256:68ffd9f6dbe9216849ecb17b190ade14314cc104f03ee67dd649f09c9e65f27a",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__8_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__90_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__90_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__91_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__91_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__92_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__92_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__93_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__93_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__94_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__94_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__95_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__95_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__96_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__96_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__97_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__97_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__98_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__98_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__99_0.distcp",
+   "size": 0,
+   "hub_etag": "gitsha1:e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "address": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__99_0.distcp"
+  },
+  {
+   "path": "training-resume/iter_040000/scheduler/__9_0.distcp",
+   "size": 1577,
+   "hub_etag": "gitsha1:5acf30b07f82ed7c92cd5dae073846d97cd9a27f",
+   "address": "sha256:68ffd9f6dbe9216849ecb17b190ade14314cc104f03ee67dd649f09c9e65f27a",
+   "url": "https://huggingface.co/nvidia/ASTER/resolve/e4c6fa77b57f2635a0601795de02d7bffb073e13/training-resume/iter_040000/scheduler/__9_0.distcp"
+  }
+ ]
+}

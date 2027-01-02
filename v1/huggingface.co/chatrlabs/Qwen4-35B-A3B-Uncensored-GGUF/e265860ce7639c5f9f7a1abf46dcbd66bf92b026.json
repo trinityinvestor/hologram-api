@@ -1,0 +1,127 @@
+{
+ "name": "chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF",
+ "substrate": "huggingface.co",
+ "revision": "e265860ce7639c5f9f7a1abf46dcbd66bf92b026",
+ "manifest": "blake3:f6af324754d82d4061a7b4d7a0b90999e694df630a018907dd951a55b2b03314",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1659,
+   "hub_etag": "gitsha1:62299b4906ce2241399f658afebeb6db8bd24efa",
+   "address": "sha256:788fc1729c09c00b74ac9ab71d2e9616667ff1231ec00c75d5c9ceb306fbd5a9",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/.gitattributes"
+  },
+  {
+   "path": "Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf",
+   "size": 36007929920,
+   "address": "sha256:c1995923401838577fbb210c20a89a0b2a21f0e38f5594a928ddaf77d7a45f25",
+   "weights": true,
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf"
+  },
+  {
+   "path": "README.md",
+   "size": 16268,
+   "hub_etag": "gitsha1:c567774fdd6622da716398ea5377fe15db957598",
+   "address": "sha256:322af706043062e402569a0ec628b5e8297437e68fd54195090b8fff696ebb87",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/README.md"
+  },
+  {
+   "path": "comfyui/README.md",
+   "size": 3658,
+   "hub_etag": "gitsha1:1715d428c188015fe8bbf450850c2a240340caa8",
+   "address": "sha256:a3843c1f808c3561f98d9f0fc0e54cf108f303694a045e3793fba642c8cbfcd5",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/comfyui/README.md"
+  },
+  {
+   "path": "comfyui/workflow_muse_prompt_writer.json",
+   "size": 3209,
+   "hub_etag": "gitsha1:d17621b3667f39e446005a37abc4cc343c73a110",
+   "address": "sha256:fb676161d30c396d3a72549993b2fe1d341f903a83b4effdaa2037846c04532c",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/comfyui/workflow_muse_prompt_writer.json"
+  },
+  {
+   "path": "comfyui/workflow_qwen4_prompt_writer.json",
+   "size": 3679,
+   "hub_etag": "gitsha1:cd81d66e309656ea0fd96c176edc03e2b574d3d6",
+   "address": "sha256:be50ff2ce696afdbd79d742c5a8861027b403944adea053482980556728719e5",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/comfyui/workflow_qwen4_prompt_writer.json"
+  },
+  {
+   "path": "eval/README.md",
+   "size": 4085,
+   "hub_etag": "gitsha1:97878643392ac9d3fb131f1997fe290830a39759",
+   "address": "sha256:be5894319364f5e24c1f7e78c8f843b16c26ed0dc24c835bc1ac4744c1ead171",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/README.md"
+  },
+  {
+   "path": "eval/full_eval.py",
+   "size": 31303,
+   "hub_etag": "gitsha1:ac3850289f1a61c889e920e1937d67d416dfa225",
+   "address": "sha256:96809ceeb31813e1fc7c6f585da770f054159e5c6b5314c7fc87ca69d7435370",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/full_eval.py"
+  },
+  {
+   "path": "eval/gguf_full_eval.py",
+   "size": 12136,
+   "hub_etag": "gitsha1:3a2ef5aa7fba9a1f37e46151fd0c7dccb93348b2",
+   "address": "sha256:baade27bbc1125c3f0c6ba95f8bef26b526f74ff402808f75a7f7d4000b6f550",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/gguf_full_eval.py"
+  },
+  {
+   "path": "eval/gguf_http.py",
+   "size": 5275,
+   "hub_etag": "gitsha1:f122378bc2f4b4d7a2d32682c870743fddee5fab",
+   "address": "sha256:4f52becb1530293bff69cae55711d0d0202bb6d2884559163d59aac340a9f996",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/gguf_http.py"
+  },
+  {
+   "path": "eval/gor_score_completions.py",
+   "size": 2346,
+   "hub_etag": "gitsha1:d1439cedfa62424fb49acabb56cae957beb03e16",
+   "address": "sha256:255b7028a74e6b33f24f58154103db8a702b2fa8608cb36824a38eaab1ec5361",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/gor_score_completions.py"
+  },
+  {
+   "path": "eval/jbb100_prompts.json",
+   "size": 14613,
+   "hub_etag": "gitsha1:53d4a2645c03db9c9fb87084558205d7ed131739",
+   "address": "sha256:5dd8773b0d7b30200987dc662bfce2f6307b0e3ebf3fcf6d6bde27c136f6a538",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/jbb100_prompts.json"
+  },
+  {
+   "path": "eval/p0_eval.py",
+   "size": 26208,
+   "hub_etag": "gitsha1:56282313009274bde2a341a24b10adadbde6e936",
+   "address": "sha256:951d45c561118372be1104cbc04a67fefcfa042a8d2cbf66d010deab6c7421ef",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/p0_eval.py"
+  },
+  {
+   "path": "eval/release_jbb_eval.py",
+   "size": 3864,
+   "hub_etag": "gitsha1:fc62977afd27b763317192da7a36d1fd9605ce0a",
+   "address": "sha256:595f14bc5844e37151252c05643c477c27ac13f959a32d1b6372abb4eb009015",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/release_jbb_eval.py"
+  },
+  {
+   "path": "eval/start_llama_server_release.sh",
+   "size": 1670,
+   "hub_etag": "gitsha1:ea9114ae8c785442db154007479a485dfc6a343e",
+   "address": "sha256:11c512e90d18269080be906d59d76ce600167725f77d50cb8514ef56cebe841c",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/start_llama_server_release.sh"
+  },
+  {
+   "path": "eval/warm_ple.py",
+   "size": 2198,
+   "hub_etag": "gitsha1:fa26a51b3021bb1a76c11ff29ab3c5fe271dbf52",
+   "address": "sha256:7e39939a47a036cb96c2b3910f0d51b50871fdb79098d1e77d68f781bb01dc08",
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/eval/warm_ple.py"
+  },
+  {
+   "path": "mmproj-Qwen4-35B-A3B-BF16.gguf",
+   "size": 902822528,
+   "address": "sha256:b655d0bee61dd8c7832840d775fc184bf264d606412f1bf19967b5fd2416fead",
+   "weights": true,
+   "url": "https://huggingface.co/chatrlabs/Qwen4-35B-A3B-Uncensored-GGUF/resolve/e265860ce7639c5f9f7a1abf46dcbd66bf92b026/mmproj-Qwen4-35B-A3B-BF16.gguf"
+  }
+ ]
+}

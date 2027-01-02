@@ -1,0 +1,101 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nvidia/ASTER",
+  "revision": "e4c6fa77b57f2635a0601795de02d7bffb073e13",
+  "manifest": "blake3:b1479fe319e69b79770e8cb8903ede1fb6d8fdedcd9ccb93b33a6ca0fb2b4f26",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nvidia/ASTER",
+    "readme": "file:README.md@sha256:3847d490fe7367ed7fdc643cdc5a519fe74d9d3f523b5321e930e97527d038ed"
+  },
+  "summary": {
+    "value": "Try the community demo ↗ · Project · Paper · Technical blog · Weights · License",
+    "source": "file:README.md@sha256:3847d490fe7367ed7fdc643cdc5a519fe74d9d3f523b5321e930e97527d038ed"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 14553912560,
+      "source": "api:safetensors.total"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "openmdw-1.1",
+        "name": "OpenMDW 1.1",
+        "commercial": "yes",
+        "note": "Permissive, for models"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "nvidia/Cosmos3-Nano"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 25,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.49319",
+        "title": "ASTER: Interaction Pretraining for Video World Simulator",
+        "first_author": "Haoyang Li",
+        "authors": 8,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/aster-video-world-simulator"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

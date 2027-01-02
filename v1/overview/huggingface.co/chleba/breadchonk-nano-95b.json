@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "chleba/breadchonk-nano-95b",
-  "revision": "bbe7bc50d6e9aac240df4ea5ff87ad73dd676598",
-  "manifest": "blake3:adee6b2c950e7740cb622d1fe801a7d54c86a9331177497cbff1f54236c043b8",
+  "revision": "d04481f258c07987b3c3326d0aabc6c513f8a447",
+  "manifest": "blake3:085356fc9c167ac255b0ce128930192e743afa4c9c44690157262e5f7a76814d",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/chleba/breadchonk-nano-95b",
-    "readme": "file:README.md@sha256:27510cc6d5846dba09a90b07cdb30a687ecac802acbfb5d9e170a574d6e43935"
+    "readme": "file:README.md@sha256:ac29b300d7a2ec882ba81fbd5e0fceba1da952e8d670481e004577cfb732d960"
   },
   "summary": {
-    "value": "Standalone, bitwise-verified merged weights of breadchonk-nano-95b (v5.0) — post-trained from 100% untouched Base mistralai/NemoChonk-Nano-95B-A7B-Preview (mistrallarge5, 95B total / 7B active, 32 GDP + 8 Global DSA Sparse MQA, 512 MXFP4 Shortcut Latent MoE experts, 30-layer Pixtral Vision ViT, native MTP-3…",
-    "source": "file:README.md@sha256:27510cc6d5846dba09a90b07cdb30a687ecac802acbfb5d9e170a574d6e43935"
+    "value": "Standalone, bitwise-verified merged weights of breadchonk-nano-95b (v6.0) — post-trained from 100% untouched Base mistralai/NemoChonk-Nano-95B-A7B-Preview (mistrallarge5, 95B total / 7B active, 32 GDP + 8 Global DSA Sparse MQA, 512 MXFP4 Shortcut Latent MoE experts, 30-layer Pixtral Vision ViT, native MTP-3…",
+    "source": "file:README.md@sha256:ac29b300d7a2ec882ba81fbd5e0fceba1da952e8d670481e004577cfb732d960"
   },
   "glance": {
     "license": {
@@ -35,28 +35,28 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-29",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 25,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 209,
+      "value": 287,
       "source": "api:downloadsAllTime"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 3
+        "Quantized": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 3
+        "quantized": 4
       },
       "source": "api:childrenModelCount"
     }

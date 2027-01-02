@@ -1,0 +1,86 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "aimlapi/River-1-Base-GGUF",
+  "revision": "8cebeb75dc487346370e661129c423922a101db6",
+  "manifest": "blake3:2c9a8e4c162a627a5546f8011e3bcaed305451d741673ab9d64923de22e1a240",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/aimlapi/River-1-Base-GGUF",
+    "readme": "file:README.md@sha256:fbd18f0bbeb48de8aa32f0af23ef04632649fa1dbfcc73248b264d52ab67170e"
+  },
+  "summary": {
+    "value": "Need a model that chats or writes code on request? Try Kimi K3.1 Pro on AI/ML API",
+    "source": "file:README.md@sha256:fbd18f0bbeb48de8aa32f0af23ef04632649fa1dbfcc73248b264d52ab67170e"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2661500656025,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "River1 Component",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "river1-component",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "riverai-org/River-1-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2027-01-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 10,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

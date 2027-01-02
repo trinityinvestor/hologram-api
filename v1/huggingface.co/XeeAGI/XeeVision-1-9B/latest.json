@@ -1,0 +1,477 @@
+{
+ "name": "XeeAGI/XeeVision-1-9B",
+ "substrate": "huggingface.co",
+ "revision": "747d36c451fa2e9ad0ecce6367ae376a08a99f75",
+ "manifest": "blake3:9412831b1e28d5178867afdfdc62ba7ff07a9a971db6869cef37025fa149bf70",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 5417,
+   "hub_etag": "gitsha1:bff86c0f875bc6529dff2f656e7342ce4c210c41",
+   "address": "sha256:e54e9805aa15282440ee4aba98a1944e1ee380a02a3d645490f121d6090b7a6a",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/.gitattributes"
+  },
+  {
+   "path": "DEMOS.md",
+   "size": 13342,
+   "hub_etag": "gitsha1:e74caef80a7d40bab4f3f9cec8cd98dfca473931",
+   "address": "sha256:58be4cfd6b5b733c3c39ae4484cdc7c36962d8a68c76ed1b4cfee4bfb0ab7115",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/DEMOS.md"
+  },
+  {
+   "path": "DEMOS_CN.md",
+   "size": 16150,
+   "hub_etag": "gitsha1:a2d866b7261941fc98eba1f9528fd126bf6890cb",
+   "address": "sha256:18ff2e2b65dd5ffb106a325df7dc786975b8ec18b91eb940f3afbb41ae18e59b",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/DEMOS_CN.md"
+  },
+  {
+   "path": "README.md",
+   "size": 7141,
+   "hub_etag": "gitsha1:916add9d9b9923aaf88c2e027a848c74851a0594",
+   "address": "sha256:d96acc6c542916c1b928767677833d150e06dab86342ea16ca452b94bb144b5e",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/README.md"
+  },
+  {
+   "path": "README_CN.md",
+   "size": 7778,
+   "hub_etag": "gitsha1:5b02224b4862f5fd371b6d73e152eb5e84c34a9d",
+   "address": "sha256:fcdd96e84a65f37421d08847998ae2763b11cdb2303314b5056ea82da38459f2",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/README_CN.md"
+  },
+  {
+   "path": "assets/demos/poster_4k_highres.jpg",
+   "size": 160463,
+   "address": "sha256:dce6d4f3c854970c404cf5a05717279c7a67e4559a801b39dcdd9522e7afce9e",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/poster_4k_highres.jpg"
+  },
+  {
+   "path": "assets/demos/poster_highfps.jpg",
+   "size": 196854,
+   "address": "sha256:23cce63539e398f5de8bfaefda6b5fc2dcb8f4bdc9de6bea3cb4c9e76b07f6f8",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/poster_highfps.jpg"
+  },
+  {
+   "path": "assets/demos/poster_magic_60fps.jpg",
+   "size": 148861,
+   "address": "sha256:7e2d532e7d0d128e9094090dcc960b148bb90a638ba6b0ed38868a53135b11d8",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/poster_magic_60fps.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_01_delta_sort.jpg",
+   "size": 121987,
+   "address": "sha256:e8f777b603b27674661c57e32f39120c9db5071b47e16ab97f4d4e9d1e1bf8d5",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_01_delta_sort.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_01_delta_sort.mp4",
+   "size": 1872065,
+   "address": "sha256:3befc1f38f968176cd4a1d06d935d0799bc7fe6d337ded2a55b240a480a4f193",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_01_delta_sort.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hf_02_checkweigher.jpg",
+   "size": 110046,
+   "address": "sha256:ec11b41afa78410b26b6c0651b4707eaa0f2796f828e739f978b16df1b39b6d7",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_02_checkweigher.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_02_checkweigher.mp4",
+   "size": 2274246,
+   "address": "sha256:5e8eaa1bb80ec8341d76e0c2992614a354f7a4cc86adc369355c596d77960fad",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_02_checkweigher.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hf_03_air_blast.jpg",
+   "size": 102881,
+   "address": "sha256:ec48f565e03566bd381984771d9fdc5133b2b3eb5b4f100a81ff6627dd8f2b1a",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_03_air_blast.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_03_air_blast.mp4",
+   "size": 1146866,
+   "address": "sha256:bec3c3fde076f4f33c81f6b894566c3fb5cb9d18fc5872ac1d7bc6d36844edf3",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_03_air_blast.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hf_04_pantograph_arc.jpg",
+   "size": 90440,
+   "hub_etag": "gitsha1:452489eb0d36a7dc733042915507b29fa3a16e07",
+   "address": "sha256:7d7352131a81c488a9f16b41ca88fa0f452c9e0c3ea7fb018b4811c0181206cc",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_04_pantograph_arc.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_04_pantograph_arc.mp4",
+   "size": 1632813,
+   "address": "sha256:0eac3a5d34f712568989d95f21f90473db65bbb1c4c6b9e4e58021f005fcda96",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_04_pantograph_arc.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hf_05_wrc_rally.jpg",
+   "size": 93141,
+   "hub_etag": "gitsha1:41e488b949ef55799474a14ef8ed4d36eac081b3",
+   "address": "sha256:792cdbbe2a4d04c2c78c3b96a599b3491d8523e180a49adc9f3b12af6f5c0a85",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_05_wrc_rally.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_05_wrc_rally.mp4",
+   "size": 3109199,
+   "address": "sha256:913fae0295ac0b0593cbd89bdec2a87669bf210b7a1e134aafe6662a9e3edb09",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_05_wrc_rally.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hf_06_pancake_flip.jpg",
+   "size": 86695,
+   "hub_etag": "gitsha1:33c42ee8ecc1d2f75c43affcf4949ae06be20a03",
+   "address": "sha256:a907c00bdbf9ff7d489feffc9eec2fd1dfc614b9e8af0b369b5ca0456c18cd86",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_06_pancake_flip.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_06_pancake_flip.mp4",
+   "size": 1909109,
+   "address": "sha256:38547a1bac1463cbc92726b90f7e34f7882ea8919f7f528c6babfc5f873288dd",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_06_pancake_flip.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hf_07_card_topshot.jpg",
+   "size": 85734,
+   "hub_etag": "gitsha1:fad216a85055832609cff11e01e9999a37fce95e",
+   "address": "sha256:d4dda74eee30733deea45a80f00067ba25ebd2dc1e5a5f9fcf20ef5a4e01fe83",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_07_card_topshot.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_07_card_topshot.mp4",
+   "size": 2006774,
+   "address": "sha256:931edc021e676f6f102cae8ecf322d356fe42dcc77cf79760cc75ce2f694b8f6",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_07_card_topshot.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hf_08_badminton.jpg",
+   "size": 112500,
+   "address": "sha256:e624989f9f39afd708b736475c7851dc81e3bddef1c03503cedfd2fbfd781221",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_08_badminton.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_08_badminton.mp4",
+   "size": 3732436,
+   "address": "sha256:2e50c25512d6ee5aa79711f3681aa08587656a5ceb50072fe7be9d6ba6ab22c9",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_08_badminton.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hf_09_kickflip.jpg",
+   "size": 127289,
+   "address": "sha256:ddfeb5e28b2030a42d3fe8e5737c9b594cb728ff258723f85e8133faeac53841",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_09_kickflip.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_09_kickflip.mp4",
+   "size": 2390217,
+   "address": "sha256:24a23c69e7c16ea2841960d934c223ab8e7a3be3122c657027fbb7ccb0ae7d7a",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_09_kickflip.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hf_10_lightning.jpg",
+   "size": 79718,
+   "hub_etag": "gitsha1:036af86726847a582a538f4a7bdec504390836ed",
+   "address": "sha256:81db6571e272d13257162cad4c919942804c370d8ff4a1d367589fd06c950ef7",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_10_lightning.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hf_10_lightning.mp4",
+   "size": 1222414,
+   "address": "sha256:8798c44edb025743d80799933e644d4c7d3b4a473b0894b33e7cef3784574755",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hf_10_lightning.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_01_rowing.jpg",
+   "size": 82902,
+   "hub_etag": "gitsha1:836de21b499236efb7e9df6e5192b9303eeefa1c",
+   "address": "sha256:3e5280c26483773034f3103b24a8eb79b20e9714c5ee8b8c952cbbc5e98de1a6",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_01_rowing.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_01_rowing.mp4",
+   "size": 8258068,
+   "address": "sha256:81e0a214c0c63940e8b08c2278b88d77c549bdf46c833585ff7c2ffe059ad729",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_01_rowing.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_02_pingpong.jpg",
+   "size": 106411,
+   "address": "sha256:af03441e0332dd54f9a79667876fde2cc987b2fb94b4e5bccde254da64804fa8",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_02_pingpong.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_02_pingpong.mp4",
+   "size": 3774767,
+   "address": "sha256:cc427b50f08915f393966acfe3ba28d67ff75a34305243f2b2eae24b09691e1c",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_02_pingpong.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_03_whale_seal.jpg",
+   "size": 64976,
+   "hub_etag": "gitsha1:d8a1c18a00e6d6cf6a21dd0495b60634888d5e28",
+   "address": "sha256:de0e23154530bbee6da7650c7c4ec1684d727ca6aeb930a9dc472e2cefecfdc1",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_03_whale_seal.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_03_whale_seal.mp4",
+   "size": 2343332,
+   "address": "sha256:5f687f511c19f3cce7c7b29b8a99945e59d09d8b233d0b51519ff1fb1581b4c1",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_03_whale_seal.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_04_road_sign.jpg",
+   "size": 110338,
+   "address": "sha256:b1fd788346542d77cb13517f5cad178fc99e737471518f305d9fb703ec31390d",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_04_road_sign.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_04_road_sign.mp4",
+   "size": 6966193,
+   "address": "sha256:c619641065936e5fb66a4654c02a831b7ff49309cbb104474bd9d389536c633f",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_04_road_sign.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_05_port_crane.jpg",
+   "size": 81199,
+   "hub_etag": "gitsha1:6d006ee47be569f5dc91c6f6ab959dfb08b56c6c",
+   "address": "sha256:3a621062f91660e369c00452a037f555aa24038b3685ec3c63645061d6dd4442",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_05_port_crane.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_05_port_crane.mp4",
+   "size": 5076713,
+   "address": "sha256:8f91e08f7caa247569ee74a656d4c8b285339e801d1bcc8540503f91702814b1",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_05_port_crane.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_06_power_meter.jpg",
+   "size": 123090,
+   "address": "sha256:bb94498584040f4faeba5b5edbaaecb4b2fee0aa1cf5582e186f5800283ab63d",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_06_power_meter.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_06_power_meter.mp4",
+   "size": 8594680,
+   "address": "sha256:467bc8a2ce09e428bb54883e3689bf7a098d2bc397356e445d8c103dc46df248",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_06_power_meter.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_07_cnc_mill.jpg",
+   "size": 117197,
+   "address": "sha256:d6576ba8a4ce61c246b6c8d5c84cb37408384451981de0a51e7a68e9ac0383eb",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_07_cnc_mill.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_07_cnc_mill.mp4",
+   "size": 6404144,
+   "address": "sha256:f3e343806f5b158863db26180c833e4caa49b187335d93fbe7118638e77df7f2",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_07_cnc_mill.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_08_airport_taxi.jpg",
+   "size": 77154,
+   "hub_etag": "gitsha1:4bac46ddbbcf450028e6109f3e2e5f78b42c67ed",
+   "address": "sha256:1d0e54177a0d84e3aef32dbcd00865450060722da92b681371589ad420bf9903",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_08_airport_taxi.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_08_airport_taxi.mp4",
+   "size": 3955049,
+   "address": "sha256:240af86fc0cf3a1af5471c5f31feca1e7148cc73331f5c2040115a784b0346b7",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_08_airport_taxi.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_09_shinkansen.jpg",
+   "size": 116957,
+   "address": "sha256:a8dd8bdb2212b279fac06ed76da20e9e2a969477a8e0f4d78d74bb204beecc03",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_09_shinkansen.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_09_shinkansen.mp4",
+   "size": 5835230,
+   "address": "sha256:01755269fecdb67a17bd6f0ef7f787f7a27bf732b7759695b0009f8cae7e4e70",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_09_shinkansen.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/hr_10_cockpit.jpg",
+   "size": 99674,
+   "hub_etag": "gitsha1:9955ea32f573aa325a122a42d32e55abe5658b95",
+   "address": "sha256:512e550f3b79c934de3f2300d76c82b7bede2f8f33188628957a54b4a8af2d53",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_10_cockpit.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/hr_10_cockpit.mp4",
+   "size": 4183075,
+   "address": "sha256:22bd12ca89a1185673925da883409fff277ca2528735b67ab1bc29d31c4de556",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/hr_10_cockpit.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/mg_01_club8_heart3.jpg",
+   "size": 88068,
+   "hub_etag": "gitsha1:568d5bd5bcdfed26fad8935c99862ee64cf4d9f9",
+   "address": "sha256:39b9cfbe2254c2cc1d07f3cbf4dec9d7906c2d46f2bd457a4ab0aac08ef2aa48",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/mg_01_club8_heart3.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/mg_01_club8_heart3.mp4",
+   "size": 1508492,
+   "address": "sha256:c645e695001463c621718fd372b5a5f883c1fd503586e1928f0eab5020573fe6",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/mg_01_club8_heart3.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/mg_02_joker_diamond7.jpg",
+   "size": 96515,
+   "hub_etag": "gitsha1:8692998d57ad896af422e427697e52e203a78983",
+   "address": "sha256:e2586a6bd98861c75529b46a3aa64d6888a2072a2fadfa95b3de554a4b315f81",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/mg_02_joker_diamond7.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/mg_02_joker_diamond7.mp4",
+   "size": 2351637,
+   "address": "sha256:d4c7231eead983ac02dc16225379ddde4ddf646d771e8793cd46e814d92b39bf",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/mg_02_joker_diamond7.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/mg_03_coin_sleeve.jpg",
+   "size": 84077,
+   "hub_etag": "gitsha1:76046a81085f9425a60d8d7376735bc808f8a123",
+   "address": "sha256:08a4f0bf57312faae69a7d87c767bec3011471a114c28a83e6d3bc5f0bff6faf",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/mg_03_coin_sleeve.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/mg_03_coin_sleeve.mp4",
+   "size": 2122259,
+   "address": "sha256:e65c2bea6fc93b788869a8d5689a1547c98483e38e4ed680f04ecc2262bc66b5",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/mg_03_coin_sleeve.mp4"
+  },
+  {
+   "path": "assets/demos/scenes/mg_04_second_deal.jpg",
+   "size": 104380,
+   "address": "sha256:1365e651f7cdd1990397c78bac7d5dbff921afab5c417098ebd0b6a355cd0d38",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/mg_04_second_deal.jpg"
+  },
+  {
+   "path": "assets/demos/scenes/mg_04_second_deal.mp4",
+   "size": 3466234,
+   "address": "sha256:430e9c27a4727e01b6693352cdcf42535340a764e22c8050cd7253c4153d32c4",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/scenes/mg_04_second_deal.mp4"
+  },
+  {
+   "path": "assets/demos/xeev_fixed_skate_4scale.gif",
+   "size": 954341,
+   "address": "sha256:3a0127c7b4ac1b51c9e4788c3eec8d911f5eb036560bc2f765fb6e8d0ef5102c",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/xeev_fixed_skate_4scale.gif"
+  },
+  {
+   "path": "assets/demos/xeevision_4k_highres_10scene.mp4",
+   "size": 92572930,
+   "address": "sha256:b0354603094a31e71f5457ff3e75eb117fc75f5b0cb21b4c3c8116f94afeaf28",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/xeevision_4k_highres_10scene.mp4"
+  },
+  {
+   "path": "assets/demos/xeevision_4k_highres_3scene.mp4",
+   "size": 32052912,
+   "address": "sha256:7fc987f737990d1470e25266faa6272740f2e1c65669a7712ecbc07a07c917e3",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/xeevision_4k_highres_3scene.mp4"
+  },
+  {
+   "path": "assets/demos/xeevision_highfps_10scene.mp4",
+   "size": 33905330,
+   "address": "sha256:4232db7ecec9a4369ef8643b3891db3226f6fbcca40301cb75a8416615f2a748",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/xeevision_highfps_10scene.mp4"
+  },
+  {
+   "path": "assets/demos/xeevision_highfps_3scene.mp4",
+   "size": 11365207,
+   "address": "sha256:2f3e846ece03ca8463bd7f3311c93a185d6b26572a682530eedacbcd09466702",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/xeevision_highfps_3scene.mp4"
+  },
+  {
+   "path": "assets/demos/xeevision_magic_60fps_4scene.mp4",
+   "size": 16433176,
+   "address": "sha256:0adf49a3149d8c49ad522d11bbad3578d96532af39039477faf4972390f69a33",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/demos/xeevision_magic_60fps_4scene.mp4"
+  },
+  {
+   "path": "assets/h200_efficiency_scaling.png",
+   "size": 355971,
+   "address": "sha256:1f8b6e7000f0fca0c42c5f33066449c4b18bf5d5ffe97489cb29f3b30e99fcad",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/h200_efficiency_scaling.png"
+  },
+  {
+   "path": "assets/image_multiscale_observations.png",
+   "size": 1689477,
+   "address": "sha256:2a5042f2b55d389926e023e10fb69713557224b471720aad0364e9cb4418b62d",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/image_multiscale_observations.png"
+  },
+  {
+   "path": "assets/image_scaling_hero_2x3.png",
+   "size": 628916,
+   "address": "sha256:10c0c66798ee745c5d6c075d623ff539770695e5c2fe7d72560798b792164aab",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/image_scaling_hero_2x3.png"
+  },
+  {
+   "path": "assets/primevision_logo_horizontal.png",
+   "size": 26373,
+   "hub_etag": "gitsha1:900cd0d88c6a658780efc03412acdbde5475c637",
+   "address": "sha256:ee34c1f143087194c9fe8c28f62ece68abeb5776430f87223aee2288480f9cf0",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/primevision_logo_horizontal.png"
+  },
+  {
+   "path": "assets/video_scaling_hero.png",
+   "size": 384809,
+   "address": "sha256:e1e871bf57940c0e83d449db28fa8f3d4386511622698da644751a9276b25b9a",
+   "weights": true,
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B/resolve/747d36c451fa2e9ad0ecce6367ae376a08a99f75/assets/video_scaling_hero.png"
+  }
+ ]
+}

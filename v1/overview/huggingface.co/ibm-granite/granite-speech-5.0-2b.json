@@ -4,7 +4,7 @@
   "revision": "ec49ca6b1a5e7e9176127e09cb303ab78cbacdf7",
   "manifest": "blake3:e15211293839c6b99080df9dd0884eedc87a51d8276cac015e0e9eca61296497",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/ibm-granite/granite-speech-5.0-2b",
     "readme": "file:README.md@sha256:bb523b9bf96f87adceae66d75d7a77052e151604425c1de31d016b960b303c13",
@@ -98,11 +98,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 93,
+      "value": 94,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 49254,
+      "value": 59194,
       "source": "api:downloadsAllTime"
     }
   },
@@ -144,14 +144,14 @@
     "children": {
       "value": {
         "Quantized": 11,
-        "Fine tuned": 2
+        "Fine tuned": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "quantized": 11,
-        "finetune": 2
+        "finetune": 3
       },
       "source": "api:childrenModelCount"
     }
@@ -217,9 +217,9 @@
     "value": {
       "count": 5,
       "top": [
+        "SperoAI/open-asr-leaderboard-odesa",
         "ibm-granite/granite-speech-webgpu",
-        "kristunlee/granite-speech-5-0-2b",
-        "12345654321asd/granite-speech-webgpu"
+        "kristunlee/granite-speech-5-0-2b"
       ]
     },
     "source": "api:spaces"

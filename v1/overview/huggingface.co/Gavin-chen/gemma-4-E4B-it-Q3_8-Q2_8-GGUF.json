@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "Gavin-chen/gemma-4-E4B-it-Q3_8-Q2_8-GGUF",
-  "revision": "70fc76756a1efb5645f60eaf1f064bdb2df73439",
-  "manifest": "blake3:ec1ec1870e0abae3550535731fab2b51927215003fc479179a795e2214bdd12a",
+  "revision": "4887e2608db3cdfa8f927173fed01d49ae5b547e",
+  "manifest": "blake3:95e3e5a2abb63d860d672574108b613b07c9961219a63571355718a93259955b",
   "addressed": true,
-  "generated": "2026-12-30",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/Gavin-chen/gemma-4-E4B-it-Q3_8-Q2_8-GGUF",
-    "readme": "file:README.md@sha256:0404f589c1ef3cae6afecb94ad3cd09b74f0310c44a53d179060361bbf1d111d"
+    "readme": "file:README.md@sha256:1aba7268c522cef5ba8d626cf53208a90c35babde5403a8e8c2333232d34b2fe"
   },
   "summary": {
     "value": "Pre-quantized GGUF checkpoints of Gemma 4 E4B Instruct quantized directly from native BF16 (unsloth/gemma-4-E4B-it-GGUF, 14.02 GiB) with Unsloth's importance matrix (imatrixunsloth.gguffile) using our four-tier zero-bias asymmetric mirror-codebook micro-block quantization family (QK = 256, 2x SoA, 2-byte aligned,…",
-    "source": "file:README.md@sha256:0404f589c1ef3cae6afecb94ad3cd09b74f0310c44a53d179060361bbf1d111d"
+    "source": "file:README.md@sha256:1aba7268c522cef5ba8d626cf53208a90c35babde5403a8e8c2333232d34b2fe"
   },
   "glance": {
     "parameters": {
@@ -36,10 +36,10 @@
     },
     "license": {
       "value": {
-        "id": "gemma",
-        "name": "Gemma Terms",
-        "commercial": "conditions",
-        "note": "Prohibited use policy applies"
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
       },
       "source": "api:cardData.license"
     },
@@ -57,15 +57,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-28",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 0,
+      "value": 1,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 999,
+      "value": 1144,
       "source": "api:downloadsAllTime"
     }
   }

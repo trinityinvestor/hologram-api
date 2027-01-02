@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "TenStrip/LTX2.5-10Eros",
-  "revision": "b403ab446a3ff34e67cca05f999c4df2a770b818",
-  "manifest": "blake3:3785bea551e5c9aa705128136836eb92574809a83cb57a44e2d1b2781c77be0c",
+  "revision": "6cdc26930d25f675638d45b773af3f4a98b26819",
+  "manifest": "blake3:0f770baf74a1eaa5c6bf653f3a0edd6d971d4a794d93e02428fde123d5332a40",
   "addressed": true,
-  "generated": "2026-12-28",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/TenStrip/LTX2.5-10Eros",
-    "readme": "file:README.md@sha256:6818d4ca3347d6d318444a085ca550e2da07945fa8cd02c0ff5eb4d11d2de207"
+    "readme": "file:README.md@sha256:2eebb77c1591c89ca6c37f246b2df77649ea52359a8da2c41a2e9e1c2103e586"
   },
   "summary": {
-    "value": "--- license: other licensename: ltx-2.x-community-license-agreement licenselink: https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2x pipelinetag: image-to-video arxiv: 2601.03233 tags: - image-to-video - text-to-video - video-to-video - image-text-to-video - audio-to-video - text-to-audio - video-to-audio -…",
-    "source": "file:README.md@sha256:6818d4ca3347d6d318444a085ca550e2da07945fa8cd02c0ff5eb4d11d2de207"
+    "value": "Right now this is a forward port from Eros 1.5, reweighted to preserve LTX 2.5 improvements- selectively dampening and boosting and freezing elements from the 2.3 model.",
+    "source": "file:README.md@sha256:2eebb77c1591c89ca6c37f246b2df77649ea52359a8da2c41a2e9e1c2103e586"
   },
   "glance": {
     "task": {
@@ -46,15 +46,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-27",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 13,
+      "value": 21,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 19,
+      "value": 929,
       "source": "api:downloadsAllTime"
     }
   }

@@ -4,7 +4,7 @@
   "revision": "1942c4667ec1ac4ba2c64513739f3b99390ab983",
   "manifest": "blake3:9a0f27f20f7da18fb7fc3757025f87319f29359efd042615ecb934daa151b5c2",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/LoyalAI/Loyal-Puli-1.5-30B-GGUF",
     "readme": "file:README.md@sha256:3c1a539b350ddd34bc4097117312b5746fe7d3b4ed767aa484c2f7b0861d1ccb"
@@ -75,12 +75,26 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 10,
+      "value": 31,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 59098,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   }
 }

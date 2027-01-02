@@ -1,0 +1,144 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "local-inference-lab/DeepSeek-V4.1-Flash-1214-BVT4.1-HYB-E4M3-2.54bpw-QAD-FLARE",
+  "revision": "25b4b129dbe8c0ddf2071572c287d279288182df",
+  "manifest": "blake3:7dcb62684da4e5464ce17ca8dc4c4aabaca7233ee6c777ce0dc26111a8da0a3c",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/local-inference-lab/DeepSeek-V4.1-Flash-1214-BVT4.1-HYB-E4M3-2.54bpw-QAD-FLARE",
+    "readme": "file:README.md@sha256:ef0b9ef74fda052f80ed0b61157fb7cf6ae8b6b1ad6f5e44151f3f1f151dd018",
+    "config": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969"
+  },
+  "summary": {
+    "value": "One unified LCM=2 core (356.78 GiB shared canonical expert shards + 3.40 GiB shared tensors + 15.78 GiB per-TP metadata) serves both 1× 96 GB and 2× 96 GB Blackwell rigs with zero weight duplication:",
+    "source": "file:README.md@sha256:ef0b9ef74fda052f80ed0b61157fb7cf6ae8b6b1ad6f5e44151f3f1f151dd018"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "experts": {
+      "value": 384,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "DeepSeek V41",
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek_v41",
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#max_position_embeddings"
+    },
+    "library": {
+      "value": "hyperflare",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-02",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 6,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 5120,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 1,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 129280,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#max_position_embeddings"
+    },
+    "experts": {
+      "value": 384,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 10000,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "bvt",
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "deepseek_v41_vision",
+      "source": "file:config.json@sha256:fbdf32febf0a5f71b2854801f68068114719175492450d449935be14221dc969#vision_config"
+    }
+  }
+}

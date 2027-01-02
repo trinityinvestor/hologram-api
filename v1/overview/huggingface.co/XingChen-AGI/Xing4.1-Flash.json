@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "XingChen-AGI/Xing4.1-Flash",
-  "revision": "f762f663668af3658ad83c40434322b1e126663b",
-  "manifest": "blake3:641487c3c337fe834c84f85cfbca8b98ea67170c1a946f97f0aa944dd52a8020",
+  "revision": "52e468606a97542f6811c282a0d0f72f2fb18c17",
+  "manifest": "blake3:e7e1942b4bc9492a972baa6f8b72d031ee9deb6004c55608ece42930a23ee9a5",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/XingChen-AGI/Xing4.1-Flash",
     "readme": "file:README.md@sha256:a94f0f56166febf329b182b60087efa895a1d424ac6ff925c1965f165ce98d66",
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-31",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 57,
+      "value": 132,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 841,
       "source": "api:downloadsAllTime"
     }
   },
@@ -204,13 +204,13 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Quantized": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "quantized": 5
       },
       "source": "api:childrenModelCount"
     }
@@ -235,9 +235,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 4,
       "top": [
-        "quantid/huggingface-official-benchmark-leaderboards"
+        "VIDraft/AI-Model-Market",
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "rafathasan/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

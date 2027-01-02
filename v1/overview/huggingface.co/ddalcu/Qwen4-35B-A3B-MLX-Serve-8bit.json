@@ -4,7 +4,7 @@
   "revision": "dd863408fa326a58cb2ee17611d85a2a25a81aac",
   "manifest": "blake3:d5dd8b0a6214c9eeb140452e7e3927551b280bc2addb3bb7039b8039ad1550ab",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/ddalcu/Qwen4-35B-A3B-MLX-Serve-8bit",
     "readme": "file:README.md@sha256:089ed3843e7276d55af395365bc2d794d57b14c104a28cefa6fa9d0177f73c29",
@@ -99,7 +99,7 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 13798,
+      "value": 14719,
       "source": "api:downloadsAllTime"
     }
   },
@@ -152,12 +152,14 @@
   "family": {
     "children": {
       "value": {
+        "Adapter": 1,
         "Quantized": 2
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
+        "adapter": 1,
         "quantized": 2
       },
       "source": "api:childrenModelCount"

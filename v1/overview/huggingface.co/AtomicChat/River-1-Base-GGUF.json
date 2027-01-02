@@ -1,0 +1,82 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AtomicChat/River-1-Base-GGUF",
+  "revision": "5ff663a96e5b8597e5dbd810aa9b374e1f34bc6d",
+  "manifest": "blake3:febb7d2f087c7a1423266b472df0b31eae3e8afa0d3170b709f76b2bfac4e5b5",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AtomicChat/River-1-Base-GGUF",
+    "readme": "file:README.md@sha256:b920aeac05031906b98f3f2023b71c33e17642e4a3ff3d59f494f005d9dd107e"
+  },
+  "summary": {
+    "value": "The 2,661,500,656,025 parameters are split across 130 files. The IQ1S label describes the largest group of weights.",
+    "source": "file:README.md@sha256:b920aeac05031906b98f3f2023b71c33e17642e4a3ff3d59f494f005d9dd107e"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2661500656025,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "River1 Component",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "river1-component",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "riverai-org/River-1-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2027-01-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 20,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  }
+}

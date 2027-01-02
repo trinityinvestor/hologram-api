@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
-  "revision": "bc6bd7569a52d571e3c52768f6fbec3998cac6c8",
-  "manifest": "blake3:55fc54e6d0f8f0ce8ba80c17a9be186d8a0b0cf106290ad2c2511d1e61ee861e",
+  "revision": "7daaec2c76c7a1daf4d6fa5e6d47edbac74e434f",
+  "manifest": "blake3:0057757a41ea3c79a5030f289803689e18b52bacae1caf3edab9ce7be5454342",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
-    "readme": "file:README.md@sha256:ce36535c984673f2b82c557f683ba68fb342c249b00073d02403de7fe95a6ce2"
+    "readme": "file:README.md@sha256:2329de5007d927e0a1b317c8eef783df655c498280eeae88ae41c6fc22cb120e"
   },
   "summary": {
-    "value": "On macOS, use shasum -a 256 -c - instead of sha256sum -c -. All five IQ1M files or all six IQ2XXS files must pass.",
-    "source": "file:README.md@sha256:ce36535c984673f2b82c557f683ba68fb342c249b00073d02403de7fe95a6ce2"
+    "value": "Experimental text-only quantization by AtomicChat. Based on Z.ai’s GLM-5.4.",
+    "source": "file:README.md@sha256:2329de5007d927e0a1b317c8eef783df655c498280eeae88ae41c6fc22cb120e"
   },
   "glance": {
     "task": {
@@ -75,15 +75,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 385,
+      "value": 399,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 92947,
+      "value": 110893,
       "source": "api:downloadsAllTime"
     }
   },
@@ -91,8 +91,8 @@
     "value": {
       "count": 2,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "Rights4AI/AI-Model-Market"
+        "Rights4AI/AI-Model-Market",
+        "rafathasan/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
-  "revision": "01ccd4d98e25cc65a0d426b3681e13f513799d05",
-  "manifest": "blake3:4cdf09e4afbca991acf2504b70ea889f40f719b3cb1189fbc69fdc68f041606d",
+  "revision": "def7249c029bea32954093f53ebb5a57584a17af",
+  "manifest": "blake3:822e9e1c603bd21650bcd416b043cbe4c0d624d1cf6f6405ddcc1ba63f868a15",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:f390559aeff3911848ccd57c6fbf5eccce345d7a71f19a1258a1da827971f297"
+    "readme": "file:README.md@sha256:1fb4aa4a03ac80ada2fdce6a9528691d821f7d0c68aa41ed79c0e8394db0c003"
   },
   "summary": {
-    "value": "AD-Q4KM is the one to take on a 24 GB machine. With 32 GB, AD-Q6K is nearly as close to the original as AD-Q80 at 5 GB less; AD-IQ3M is the smallest build here.",
-    "source": "file:README.md@sha256:f390559aeff3911848ccd57c6fbf5eccce345d7a71f19a1258a1da827971f297"
+    "value": "Liquid's refusal behaviour projected out of the original weights, in the second two thirds of the network only. Shipped two ways: six baked GGUF builds, and a 24 MB LoRA adapter for the LFM2.5-24B-A2B quants you already have.",
+    "source": "file:README.md@sha256:1fb4aa4a03ac80ada2fdce6a9528691d821f7d0c68aa41ed79c0e8394db0c003"
   },
   "glance": {
     "task": {
@@ -90,15 +90,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 118,
+      "value": 121,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3552833,
+      "value": 3668701,
       "source": "api:downloadsAllTime"
     }
   },
@@ -118,10 +118,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 4,
       "top": [
         "VIDraft/AI-Model-Market",
-        "Rights4AI/AI-Model-Market"
+        "Rights4AI/AI-Model-Market",
+        "rafathasan/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

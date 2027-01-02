@@ -4,7 +4,7 @@
   "revision": "425a46947aa727bf9234daed0e4b4e8b45267dbf",
   "manifest": "blake3:388655bdb0bbe020ca4c1e57e33ec6f9d38e07c3d588cfbcd7c9791c91be9fb6",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/dots-studio/dots.scribe-mini",
     "readme": "file:README.md@sha256:1665c5b7bed7f15aa162a4d5d7b4955d26ab3ed87cdd6e4527411a3770ab02f8",
@@ -85,11 +85,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 13,
+      "value": 14,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 363,
+      "value": 1110,
       "source": "api:downloadsAllTime"
     }
   },
@@ -97,6 +97,20 @@
     "tied": {
       "value": false,
       "source": "file:config.json@sha256:e181d09fa76bfca869ac24873a8f6b36ec2a7b99c0bee0a1f05090a43c2254d5#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "papers": {

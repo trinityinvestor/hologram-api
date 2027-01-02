@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "FermionResearch/Neutrino-2",
-  "revision": "1c3d929300a9c4629a469b33ca6c247f81939990",
-  "manifest": "blake3:6aaa09a4c60170845b484614a59b8a65d30a2a7724e6be6c5f2f7abf0d11c89e",
+  "revision": "d266059021d323e64486373d1004f7d8c18e845a",
+  "manifest": "blake3:5181a65a6ea770476582ccc134f798ce28efcbaf03f8ec8cf90dbd8dd21a5534",
   "addressed": true,
-  "generated": "2026-12-27",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/FermionResearch/Neutrino-2",
-    "readme": "file:README.md@sha256:f9ebe8ed20f262c84e15966c633ab5ae8741ffb982e2b268e2753575a4cb71e3",
+    "readme": "file:README.md@sha256:f84af9edd7f304223381e3e06778f42419ca23cfc28647f5b8f92f6281a07891",
     "config": "file:config.json@sha256:8bc6694442fbda6f4e33da961aee5f016512979fdf49b50b85d3cec38770ec49"
   },
   "summary": {
     "value": "Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed 10.87× by Fermion Research to 4.80 GB. It keeps 98.8% of the official release's accuracy across nine benchmarks (86.97% vs 88.01%) and matches or beats it on 4 of 9.",
-    "source": "file:README.md@sha256:f9ebe8ed20f262c84e15966c633ab5ae8741ffb982e2b268e2753575a4cb71e3"
+    "source": "file:README.md@sha256:f84af9edd7f304223381e3e06778f42419ca23cfc28647f5b8f92f6281a07891"
   },
   "glance": {
     "task": {
@@ -80,15 +80,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-27",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 571,
+      "value": 1350,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 8989,
+      "value": 22745,
       "source": "api:downloadsAllTime"
     }
   },
@@ -105,16 +105,16 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 2,
-        "Quantized": 7,
+        "Adapter": 3,
+        "Quantized": 13,
         "Fine tuned": 4
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 2,
-        "quantized": 7,
+        "adapter": 3,
+        "quantized": 13,
         "finetune": 4
       },
       "source": "api:childrenModelCount"
@@ -122,7 +122,7 @@
   },
   "spaces": {
     "value": {
-      "count": 3,
+      "count": 6,
       "top": [
         "VIDraft/AI-Model-Market",
         "paulccg/which-gguf",

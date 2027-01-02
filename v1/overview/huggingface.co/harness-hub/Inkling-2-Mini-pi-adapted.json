@@ -4,7 +4,7 @@
   "revision": "4e7750385d9ca0354f6dcdfb0cd58e1ffb30e68c",
   "manifest": "blake3:00e21de737c210a592871f7f6759f7adef128b6f2b5de14f00d9701f9ad802f4",
   "addressed": true,
-  "generated": "2026-12-25",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/harness-hub/Inkling-2-Mini-pi-adapted",
     "readme": "file:README.md@sha256:104abb00e3e6dccc0f02a35569e0121251f2811fc84c24cb9abfcc27fd5e0fb6"
@@ -62,11 +62,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 333,
+      "value": 335,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1814,
+      "value": 1985,
       "source": "api:downloadsAllTime"
     }
   },
@@ -75,7 +75,7 @@
       "value": {
         "Adapter": 3,
         "Merged": 3,
-        "Quantized": 19,
+        "Quantized": 18,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
@@ -84,7 +84,7 @@
       "value": {
         "adapter": 3,
         "merge": 3,
-        "quantized": 19,
+        "quantized": 18,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -98,11 +98,11 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 5,
       "top": [
         "trl-lib/trl-recipes",
-        "akhaliq/inkling-2-mini-pi-adapted",
-        "burtenshaw/harness-adapters-for-all-figures"
+        "burtenshaw/harness-adapters-for-all-figures",
+        "unabridgedsavage/trl-recipes"
       ]
     },
     "source": "api:spaces"

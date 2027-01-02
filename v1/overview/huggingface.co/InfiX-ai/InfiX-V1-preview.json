@@ -1,0 +1,190 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "InfiX-ai/InfiX-V1-preview",
+  "revision": "f6914710a20bd8da433d60efad49eff5e97efff1",
+  "manifest": "blake3:d0301ad8587ed13c3575cb102ed8c94a9c23c6dc74ea2eee2fa6b681b3678f31",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/InfiX-ai/InfiX-V1-preview",
+    "readme": "file:README.md@sha256:760797edbd8d5256338d952654393f8709d75084e8106ccc304e63a369b5cd14",
+    "config": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1"
+  },
+  "summary": {
+    "value": "InfiX-V1-preview is the post-trained preview model of InfiX-V1, built from InfiX-V1-base — a Mixture-of-Experts (MoE) language model with 209B total parameters and 14B activated per token, pre-trained on 13.36T tokens under PACE (Progressive Adaptive Cognitive Expansion).",
+    "source": "file:README.md@sha256:760797edbd8d5256338d952654393f8709d75084e8106ccc304e63a369b5cd14"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 210619581312,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 288,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 13,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Infix V1",
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#model_type"
+    },
+    "architecture_id": {
+      "value": "infix_v1",
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#max_position_embeddings"
+    },
+    "precision": {
+      "value": "UINT8 97%, BF16 3%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "InfiX-ai/InfiX-V1-base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-10",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-11",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 27,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 567,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 42,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 129280,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#max_position_embeddings"
+    },
+    "experts": {
+      "value": 288,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 13,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 10000000.0,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "mxfp4",
+      "source": "file:config.json@sha256:b3b5564386c16418c5764a07eed08a3cbd8d25dbf879af50e2ac489c802c6ef1#quantization_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.41324",
+        "title": "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence",
+        "first_author": "Botao Yang",
+        "authors": 57,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

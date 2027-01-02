@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
-  "revision": "33a70c26c77d6ef798b941fb5cad62de0c2d2533",
-  "manifest": "blake3:635dc341b52f406e1314b420faa9efeca2b55767d0657832e02944e045703367",
+  "revision": "f171f5372c48f0deed2648547380af210588cabd",
+  "manifest": "blake3:de41de0ad39acdaff4aeb7a099789b79d02be1525ba1161cae954f74249dd8c0",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:8c748b9a42c5ebe0b33b11bec4de7abeacfcbf8f6205dae3679427060b4ffa31"
+    "readme": "file:README.md@sha256:f2549a3472e429a555281bc9802e9badd0f2e9c1e5184bda7e3736b7ba435612"
   },
   "summary": {
-    "value": "Qwen-Image 2.1 makes a picture with three parts. Only one of them is changed here.",
-    "source": "file:README.md@sha256:8c748b9a42c5ebe0b33b11bec4de7abeacfcbf8f6205dae3679427060b4ffa31"
+    "value": "Qwen-Image's text encoder, Qwen3-VL-8B-Instruct, with its refusal direction projected out: a drop-in --llm for stable-diffusion.cpp next to our Turbo denoiser GGUFs. Below, exactly which part is uncensored and what that does to the pictures.",
+    "source": "file:README.md@sha256:f2549a3472e429a555281bc9802e9badd0f2e9c1e5184bda7e3736b7ba435612"
   },
   "glance": {
     "task": {
@@ -77,15 +77,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1030,
+      "value": 1041,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1841624,
+      "value": 1892748,
       "source": "api:downloadsAllTime"
     }
   },

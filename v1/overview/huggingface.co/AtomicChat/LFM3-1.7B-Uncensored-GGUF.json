@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "AtomicChat/LFM3-1.7B-Uncensored-GGUF",
-  "revision": "0878f84970b7dcdb78c6ddf6866c8333d48a7c5a",
-  "manifest": "blake3:6bce2bdf68e154f1354616c67eaa594d9ee5aa006fa251b99b41f150e880701a",
+  "revision": "2b4e5809f844817b4c276809fca275893200f1f8",
+  "manifest": "blake3:fe7f529948c1e5c2f76f183a2ce26c7633817d4e7fb2dd05988955e32ff0b0df",
   "addressed": true,
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/AtomicChat/LFM3-1.7B-Uncensored-GGUF",
-    "readme": "file:README.md@sha256:1540b11cf218cc51ee7769bfb885a69da67eb507c00e7040d5945582275c651c"
+    "readme": "file:README.md@sha256:04748a448be836c29dfbce514cf5ea6de7ffeb5077aa7efd5d176a9197ee3dc0"
   },
   "summary": {
     "value": "Safety-ablated GGUF of LiquidAI/LFM3-1.7B. A projected rank-1 LoRA (direction = mean harmful − mean harmless activations, with the harmless component projected out) is baked into the weights at W=2.0, then AD-quantized.",
-    "source": "file:README.md@sha256:1540b11cf218cc51ee7769bfb885a69da67eb507c00e7040d5945582275c651c"
+    "source": "file:README.md@sha256:04748a448be836c29dfbce514cf5ea6de7ffeb5077aa7efd5d176a9197ee3dc0"
   },
   "glance": {
     "task": {
@@ -83,15 +83,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-30",
+      "value": "2027-01-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 435,
+      "value": 438,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 780761,
+      "value": 830857,
       "source": "api:downloadsAllTime"
     }
   },
@@ -113,10 +113,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "MaxLex/lfm3-backend",
-        "packyyy/ltx-uncensored-studio"
+        "packyyy/ltx-uncensored-studio",
+        "HereticEvalBench/heretic-eval-registry"
       ]
     },
     "source": "api:spaces"

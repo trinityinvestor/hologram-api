@@ -1,0 +1,428 @@
+{
+ "name": "XingChen-AGI/Xing4.1-Flash",
+ "substrate": "huggingface.co",
+ "revision": "52e468606a97542f6811c282a0d0f72f2fb18c17",
+ "manifest": "blake3:e7e1942b4bc9492a972baa6f8b72d031ee9deb6004c55608ece42930a23ee9a5",
+ "files": [
+  {
+   "path": ".eval_results/eval_results.yaml",
+   "size": 1905,
+   "hub_etag": "gitsha1:b77fb58763d53404760a48afbec27bd5e377b24e",
+   "address": "sha256:1f3170343efded3bd4a37aeb9e59d9d03b7badb280eebca9c1109208d5201a98",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/.eval_results/eval_results.yaml"
+  },
+  {
+   "path": ".gitattributes",
+   "size": 1519,
+   "hub_etag": "gitsha1:a6344aac8c09253b3b630fb776ae94478aa0275b",
+   "address": "sha256:11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/.gitattributes"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11444,
+   "hub_etag": "gitsha1:f6d5c6bc54fbf5f19a1a79f628336876944380c6",
+   "address": "sha256:b57e12ce9b9129b792539c7b1c259ea1d5c058a63866f16296787a1aaf80e2a6",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/LICENSE"
+  },
+  {
+   "path": "README.md",
+   "size": 24593,
+   "hub_etag": "gitsha1:2a6fa4723034207bdf0a1781092ec4982a9887e3",
+   "address": "sha256:a94f0f56166febf329b182b60087efa895a1d424ac6ff925c1965f165ce98d66",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/README.md"
+  },
+  {
+   "path": "README_ZH.md",
+   "size": 21965,
+   "hub_etag": "gitsha1:66b574a81ae5a5d86f9a62b0d972ccd57a491994",
+   "address": "sha256:1b23d6238c6065e7a68fc1adc98a64f0a5885d5f9b067048590a61729fb32a65",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/README_ZH.md"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 3753,
+   "hub_etag": "gitsha1:0ec53fea65eb59d195d7c73f319b80b1cf4cf73d",
+   "address": "sha256:9dfe2d6edfcf86d379d5763582b52e7d618f6035c2d197b29384274653fe2a22",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/chat_template.jinja"
+  },
+  {
+   "path": "config.json",
+   "size": 2322,
+   "hub_etag": "gitsha1:dab8a72ea4def9fbae7ddd44e1fd29106fb5f118",
+   "address": "sha256:900cad06f42f432bc17d5e97142614920b4ae73e43f0e2393253fe881634af4e",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/config.json"
+  },
+  {
+   "path": "configuration.json",
+   "size": 48,
+   "hub_etag": "gitsha1:f9291c34499303a5103dea21c45e605bb20981bb",
+   "address": "sha256:a78221ae93dd8977b26fcd1d106fa5ad7e7f1fd3a7d93bfd9d6fba5ed00ec4d2",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/configuration.json"
+  },
+  {
+   "path": "configuration_xing4_1_flash.py",
+   "size": 13642,
+   "hub_etag": "gitsha1:60c88ce3f0019d7bc4758a768983f72d596265b7",
+   "address": "sha256:3a1c31a1896c95348e83cc36b4c2c29e04a79fae6f20714e4409f02e322e9fd4",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/configuration_xing4_1_flash.py"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 218,
+   "hub_etag": "gitsha1:712664aa1d82280d3272ed65305b131d447bba03",
+   "address": "sha256:2c311e621580784f0a3c8b7f123677db33e06b249fe07ad1ee3bf0c9f416f87a",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/generation_config.json"
+  },
+  {
+   "path": "model-00001-of-00046.safetensors",
+   "size": 1814060088,
+   "address": "sha256:7774065e8593760b4a830ceee21b1db8724965da2563d24335bdaa882f9155cb",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00001-of-00046.safetensors"
+  },
+  {
+   "path": "model-00002-of-00046.safetensors",
+   "size": 740318120,
+   "address": "sha256:ab5b3e0de19c5d7da15676a929f87b59fe90a9e0a03846728441bfc0727442d6",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00002-of-00046.safetensors"
+  },
+  {
+   "path": "model-00003-of-00046.safetensors",
+   "size": 713577832,
+   "address": "sha256:d2c0686411f95ad88b17d21509167502645071e46fa71d596659126e0c9ba884",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00003-of-00046.safetensors"
+  },
+  {
+   "path": "model-00004-of-00046.safetensors",
+   "size": 13200118312,
+   "address": "sha256:9cd2063cd12e5b76dd68c27bdfa245310ad3754a84b0a1d44a13a137fc10dab3",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00004-of-00046.safetensors"
+  },
+  {
+   "path": "model-00005-of-00046.safetensors",
+   "size": 13200118312,
+   "address": "sha256:4578ac88a9ad783609a3f0934b3e34646c6c7f9ce5f69826ae982fb98e16fa3a",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00005-of-00046.safetensors"
+  },
+  {
+   "path": "model-00006-of-00046.safetensors",
+   "size": 13226858624,
+   "address": "sha256:26aaa065876fc868ec3775cd18f95a46b575f0ae3d23a90e009834740c310d56",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00006-of-00046.safetensors"
+  },
+  {
+   "path": "model-00007-of-00046.safetensors",
+   "size": 13200118312,
+   "address": "sha256:7eee0b6bd03e260391bad63d698361bc6775bcde5a82026bffdf361de15e108b",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00007-of-00046.safetensors"
+  },
+  {
+   "path": "model-00008-of-00046.safetensors",
+   "size": 13200118312,
+   "address": "sha256:3f772db4c5ea5dda60e857499b65c2a32019daab56f844d37fb05f5bd6edc56f",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00008-of-00046.safetensors"
+  },
+  {
+   "path": "model-00009-of-00046.safetensors",
+   "size": 13200118312,
+   "address": "sha256:0e027274637b66796b7adf37c1e340f620893baa82c0669139b878be1866094d",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00009-of-00046.safetensors"
+  },
+  {
+   "path": "model-00010-of-00046.safetensors",
+   "size": 13226858624,
+   "address": "sha256:be2713f56e8ec02b0c024faa8e682cd45a817fc186da2cdd6d01681dde4a719f",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00010-of-00046.safetensors"
+  },
+  {
+   "path": "model-00011-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:0022ebb35abc41ce8cc71166756db837e257f93fe04214549ef4a150c99fd7c6",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00011-of-00046.safetensors"
+  },
+  {
+   "path": "model-00012-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:06a76f2c09cf5af6081086011c4d0d03e13bc3b68435c906131e3d55b942e035",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00012-of-00046.safetensors"
+  },
+  {
+   "path": "model-00013-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:8fccdd5ff49cd476913a5b007b17eb95b870878fa719414e10451090cb4a2770",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00013-of-00046.safetensors"
+  },
+  {
+   "path": "model-00014-of-00046.safetensors",
+   "size": 13226859408,
+   "address": "sha256:837e9c723d8bfd2dfb8aaa3959f8121fde6897d217633138eaec910da05b45f2",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00014-of-00046.safetensors"
+  },
+  {
+   "path": "model-00015-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:7c0aefa4380421e38e820cff6f6dfd764d8f360e22f80ac8ff58a9710bb992d7",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00015-of-00046.safetensors"
+  },
+  {
+   "path": "model-00016-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:7fb8246c9ffe3da0142f375fb13bd4725b79787a560e4e3e3545a191ed2078e3",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00016-of-00046.safetensors"
+  },
+  {
+   "path": "model-00017-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:a962fd76cdba0ba3765a7b10884503eb0c61965d31f8375650601f032afd009e",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00017-of-00046.safetensors"
+  },
+  {
+   "path": "model-00018-of-00046.safetensors",
+   "size": 13226859408,
+   "address": "sha256:cec6398a2ec875701e60e176bd3cc496d0664df025590657dc8ce40f86b6a94b",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00018-of-00046.safetensors"
+  },
+  {
+   "path": "model-00019-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:288861f4a57ce185871c09e113467022897b7ac12aceff42c2b48763d842123b",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00019-of-00046.safetensors"
+  },
+  {
+   "path": "model-00020-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:63c7190231449e4d4b152f3ba00a36240fe90da65695268f74991d01094d1606",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00020-of-00046.safetensors"
+  },
+  {
+   "path": "model-00021-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:b3bc78e8ffafd06ae54d0ead48e82e9b43389df4459220e18c47dee72c0e790c",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00021-of-00046.safetensors"
+  },
+  {
+   "path": "model-00022-of-00046.safetensors",
+   "size": 13226859408,
+   "address": "sha256:d8bf3c2d9e6f78a1646c76cfc78c5412ef12c27a2fc3bfe786e15be8eea3193e",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00022-of-00046.safetensors"
+  },
+  {
+   "path": "model-00023-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:2c402d074d6fe4a3281e86960d9eabe38080c92d7f7993a55fd24420d1f61cd0",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00023-of-00046.safetensors"
+  },
+  {
+   "path": "model-00024-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:40fe66e1ad38b66d5664b5b708f7b00826147db06f9abd53927e425ed88dc2b7",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00024-of-00046.safetensors"
+  },
+  {
+   "path": "model-00025-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:e4357e6e66a8ea5fd0cf0faa4100f78594529246d684ae23868d07ffa760441e",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00025-of-00046.safetensors"
+  },
+  {
+   "path": "model-00026-of-00046.safetensors",
+   "size": 13226859408,
+   "address": "sha256:be768685657c64ce98f7c70bbb054c59134a49e47fce549a0fe89e3b37cbdda2",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00026-of-00046.safetensors"
+  },
+  {
+   "path": "model-00027-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:695d1552f1c7b2cf50d9b783e2b5875c4b72f3076ffae41f731b99b459e16c91",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00027-of-00046.safetensors"
+  },
+  {
+   "path": "model-00028-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:902819d4a61b4b1ac9eae4704ad1f3c962346cb1d2d21103a5b7ba3a2efb7031",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00028-of-00046.safetensors"
+  },
+  {
+   "path": "model-00029-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:112b30ab983bfc5fe75b1495bee998c71e945f49008ea718c07bec81d8342a27",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00029-of-00046.safetensors"
+  },
+  {
+   "path": "model-00030-of-00046.safetensors",
+   "size": 13226859408,
+   "address": "sha256:8a922b9ca3ae5ca383c71b14c51f4b1783d9bef433e19fb9ffeb92e588f6be45",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00030-of-00046.safetensors"
+  },
+  {
+   "path": "model-00031-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:5f30993575e5bc4aa8e0a088ff13672194a1113ff1477e1286a3bccb7bd3e400",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00031-of-00046.safetensors"
+  },
+  {
+   "path": "model-00032-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:07d563d2edf94d76f7d3f4b0f854aa6f02acebe8a435d22d7766377ca15ea213",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00032-of-00046.safetensors"
+  },
+  {
+   "path": "model-00033-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:9083dfd8abd7b1ebea23d733fb45132c1bc3b700820400d02ffa34bdee942bc3",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00033-of-00046.safetensors"
+  },
+  {
+   "path": "model-00034-of-00046.safetensors",
+   "size": 13226859408,
+   "address": "sha256:0722dc67b31e9893b6f58fec965ed2f68c9c0d0744a5409e117191d0c3721998",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00034-of-00046.safetensors"
+  },
+  {
+   "path": "model-00035-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:d36483d10e5c700c988441d9d14407c63800ea4c4bcadb6b9375aa130fcb578f",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00035-of-00046.safetensors"
+  },
+  {
+   "path": "model-00036-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:fb7c9066897a77bf13d236cf0e71d6a1913beb074f2df0c3f13444c4f5b35029",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00036-of-00046.safetensors"
+  },
+  {
+   "path": "model-00037-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:9ea0fe34cafbd8f5d0029261c0935b91efcdb7023a849f1764f6dd970f1a2028",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00037-of-00046.safetensors"
+  },
+  {
+   "path": "model-00038-of-00046.safetensors",
+   "size": 13226859408,
+   "address": "sha256:db4130301f1272d69c055cb34a2df62ba1331a0ac9387bdd04173e58af6b4449",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00038-of-00046.safetensors"
+  },
+  {
+   "path": "model-00039-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:205293db52ba4cabea154ec51be4b88f635aa60050ab02ad111abdf0fc07e543",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00039-of-00046.safetensors"
+  },
+  {
+   "path": "model-00040-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:d1764e400f046dc972206099aec52c67a63454654fbc2f7e3bf88dc443d9a273",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00040-of-00046.safetensors"
+  },
+  {
+   "path": "model-00041-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:17036a0efe51df89f020a369f5aa5e7368575724c99dded0d96e7ea7f2fcb5da",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00041-of-00046.safetensors"
+  },
+  {
+   "path": "model-00042-of-00046.safetensors",
+   "size": 13226859408,
+   "address": "sha256:3d30942c87d12d06ca0970120f949a9b06f6e0053e5df7f96d6604f9bd869946",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00042-of-00046.safetensors"
+  },
+  {
+   "path": "model-00043-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:56696b1544200dd01052932e7b03faa0950c065e2b2b76dfc76649300d08216b",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00043-of-00046.safetensors"
+  },
+  {
+   "path": "model-00044-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:79a5c86fd0b42c2344adf32510fe42609f4ad5f00275e14a7343d67de30986e5",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00044-of-00046.safetensors"
+  },
+  {
+   "path": "model-00045-of-00046.safetensors",
+   "size": 13200119088,
+   "address": "sha256:9c6f9c11fd5f048dd9b78e1c2b81796f48223388e06429c64cc3653ee727673d",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00045-of-00046.safetensors"
+  },
+  {
+   "path": "model-00046-of-00046.safetensors",
+   "size": 14367768296,
+   "address": "sha256:c65412a4b22cfb32a5b601d57ff30745cdb896dae6350af19b24d86ae2b4b86c",
+   "weights": true,
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model-00046-of-00046.safetensors"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 3059238,
+   "hub_etag": "gitsha1:7143c948a42baa110e9bfc9a3d430862f476a031",
+   "address": "sha256:34e5fb1950cb7478f5a629e90aa866df02c70f57624d4f7b1d4bf937f0494a5d",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/model.safetensors.index.json"
+  },
+  {
+   "path": "modeling_xing4_1_flash.py",
+   "size": 40750,
+   "hub_etag": "gitsha1:55d468f4a8640f3c0067335a6c47427fdd4c7916",
+   "address": "sha256:96efd042ea2a2cb8b49dd4a5ab0c93bc132475bcaf74c1086b0dc6aedf0e95ff",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/modeling_xing4_1_flash.py"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 9984175,
+   "hub_etag": "gitsha1:71df6d16c1fd5b286f9bae26561cdbcec11d2dd1",
+   "address": "sha256:a4b8b61f5f914f671e75b3f969f7d8fd8a1b28996e987c6ff4d58aa2b8606fe3",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/tokenizer.json"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 897,
+   "hub_etag": "gitsha1:65c7a6f9378dfd1e7999417d35942b8a6b64ff63",
+   "address": "sha256:d7468d2e8fffcc4e90eba251d35a8af3210789a54f22221cb0b53bc44a3cd94c",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/resolve/52e468606a97542f6811c282a0d0f72f2fb18c17/tokenizer_config.json"
+  }
+ ]
+}

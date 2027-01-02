@@ -1,0 +1,152 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "arcee-ai/Neo-Flash-Base",
+  "revision": "577797b0fe24bd596185f374d58cc0faa6445119",
+  "manifest": "blake3:952f1baafc4a439d02c5af69e7fdf9598231fd863aaab5988f89b9c67f746d8b",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/arcee-ai/Neo-Flash-Base",
+    "readme": "file:README.md@sha256:b0f4b7452a63c9bc88d496690b590d3a6bbff12840dd9c1fc69a4f7d648657a1",
+    "config": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d"
+  },
+  "summary": {
+    "value": "We’re introducing Arcee Neo, our second generation of pretrained language models. Our first two releases are Neo-Flash-Base and Neo-Lite-Base.",
+    "source": "file:README.md@sha256:b0f4b7452a63c9bc88d496690b590d3a6bbff12840dd9c1fc69a4f7d648657a1"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 426064281027,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 576,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#num_experts"
+    },
+    "experts_active": {
+      "value": 4,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Loopedafmoe2",
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#model_type"
+    },
+    "architecture_id": {
+      "value": "loopedafmoe2",
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#model_type"
+    },
+    "context": {
+      "value": 524288,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2027-01-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2027-01-01",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 71,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 48,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2304,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#hidden_size"
+    },
+    "heads": {
+      "value": 48,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 200192,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#vocab_size"
+    },
+    "context": {
+      "value": 524288,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#max_position_embeddings"
+    },
+    "experts": {
+      "value": 576,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#num_experts"
+    },
+    "experts_active": {
+      "value": 4,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:dabe4ef3c5997834fc10395fb2ef6d23c959547eb4fbfe9e143934ae0403e10d#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

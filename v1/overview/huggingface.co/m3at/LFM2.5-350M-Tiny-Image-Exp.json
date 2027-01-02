@@ -1,0 +1,98 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "m3at/LFM2.5-350M-Tiny-Image-Exp",
+  "revision": "c794d947884866a8158233a90cac58cf53b8bdb5",
+  "manifest": "blake3:75ac54eb75087c460539c686e7b834e28a3fe33b1c36ddef5458db6bd337d95d",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/m3at/LFM2.5-350M-Tiny-Image-Exp",
+    "readme": "file:README.md@sha256:396f0dfe9109b938f319c2a89d0931c55028a7a5e5896b1917221eb75a8aed49",
+    "config": "file:config.json@sha256:8cefb8e2fbc511435cecb18866d142058869c56403b16640fee804377e8d5ea2"
+  },
+  "summary": {
+    "value": "A tiny, fast 256×256 text-to-image model built on top of LiquidAI/LFM2.5-350M. It draws an image in 3 passes — about 34 ms from prompt to pixels on the Apple Neural Engine of an M4 Pro (fast enough to redraw on every keystroke) and 11.1 ms on an AMD MI325X.",
+    "source": "file:README.md@sha256:396f0dfe9109b938f319c2a89d0931c55028a7a5e5896b1917221eb75a8aed49"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "LiquidAI/LFM2.5-350M"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-31",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 41,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "FlameF0X/LFM2.5-Tiny-Image-Exp"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

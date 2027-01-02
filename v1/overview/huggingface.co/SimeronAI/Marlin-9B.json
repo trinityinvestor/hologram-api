@@ -1,0 +1,222 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "SimeronAI/Marlin-9B",
+  "revision": "ed86b514b2176f943849787309d6ca13ac25ad09",
+  "manifest": "blake3:d085db588421b6f79b1fb0084daef77f4813cd83df5823e3fa3c0afa49f27c51",
+  "addressed": true,
+  "generated": "2027-01-02",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/SimeronAI/Marlin-9B",
+    "readme": "file:README.md@sha256:d578b0c4d26002777dd0f8bc43018d6ff0d4efbc3e596df947cd992cd9773a60",
+    "config": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a"
+  },
+  "summary": {
+    "value": "Marlin-9B is our 9B silent-reasoning model trained on Qwen/Qwen3.5-9B using the Marlin KV-memory method (arXiv:2612.39723).",
+    "source": "file:README.md@sha256:d578b0c4d26002777dd0f8bc43018d6ff0d4efbc3e596df947cd992cd9773a60"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8953803264,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5 Text",
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5_text",
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-31",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4415,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:1ac64b516174cab2152d3e71563b56ae560221117b7539b4a5078e50fa0ebe7a#tie_word_embeddings"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "Idavidrein/gpqa",
+        "task": "gpqa_diamond",
+        "value": 62.1,
+        "date": "2026-12-29",
+        "verified": false,
+        "source": "https://huggingface.co/SimeronAI/Marlin-9B"
+      },
+      {
+        "dataset": "openai/openai_humaneval",
+        "task": "humaneval",
+        "value": 90.8,
+        "date": "2026-12-29",
+        "verified": false,
+        "source": "https://huggingface.co/SimeronAI/Marlin-9B"
+      },
+      {
+        "dataset": "google/IFEval",
+        "task": "ifeval",
+        "value": 74.9,
+        "date": "2026-12-29",
+        "verified": false,
+        "source": "https://huggingface.co/SimeronAI/Marlin-9B"
+      },
+      {
+        "dataset": "livecodebench/code_generation_lite",
+        "task": "lcb_v6",
+        "value": 26.3,
+        "date": "2026-12-29",
+        "verified": false,
+        "source": "https://huggingface.co/SimeronAI/Marlin-9B"
+      },
+      {
+        "dataset": "HuggingFaceH4/MATH-500",
+        "task": "math_500",
+        "value": 73.4,
+        "date": "2026-12-29",
+        "verified": false,
+        "source": "https://huggingface.co/SimeronAI/Marlin-9B"
+      },
+      {
+        "dataset": "google-research-datasets/mbpp",
+        "task": "mbpp",
+        "value": 82.5,
+        "date": "2026-12-29",
+        "verified": false,
+        "source": "https://huggingface.co/SimeronAI/Marlin-9B"
+      }
+    ],
+    "source": "api:evalResults"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.39723",
+        "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+        "first_author": "Konstantinos Sarantinos",
+        "authors": 2,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

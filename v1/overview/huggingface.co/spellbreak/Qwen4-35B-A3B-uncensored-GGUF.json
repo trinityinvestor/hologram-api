@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
-  "revision": "d6390936efae5ef8ee5be2971acafc7a07239ecb",
-  "manifest": "blake3:0e6f4c93836622cde59c971f3d50e43772a30836602153802a1c47b9668dc73a",
+  "revision": "7be7ab16f7cef94ab8c1f3a97d0dcdf12ca981d6",
+  "manifest": "blake3:e86793620916c329c784716aad0513ab24805edce863451e452bf5806ecbd042",
   "addressed": true,
-  "generated": "2026-12-27",
+  "generated": "2027-01-02",
   "provenance": {
     "api": "https://huggingface.co/api/models/spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
-    "readme": "file:README.md@sha256:9b4e4b33daf2f1874b4d7b73864a6c0370ef3abe9c20134781d89c02277eafc3"
+    "readme": "file:README.md@sha256:48aaad39545e1926a74fa9a22a8137d7788b069575b485e3a60228823b462ae4"
   },
   "summary": {
     "value": "Mainline llama.cpp (b12986, qwen4exp) GGUF quantizations of spellbreak/Qwen4-35B-A3B-uncensored, calibrated with a 200-chunk imatrix (eaddario/imatrix-calibration, PPL 14.77), plus the BF16 vision projector (mmproj-BF16.gguf) and standalone MTP speculative drafters (mtp-.gguf).",
-    "source": "file:README.md@sha256:9b4e4b33daf2f1874b4d7b73864a6c0370ef3abe9c20134781d89c02277eafc3"
+    "source": "file:README.md@sha256:48aaad39545e1926a74fa9a22a8137d7788b069575b485e3a60228823b462ae4"
   },
   "glance": {
     "task": {
@@ -84,15 +84,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-27",
+      "value": "2027-01-01",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 80,
+      "value": 116,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2080212,
+      "value": 3836444,
       "source": "api:downloadsAllTime"
     }
   },
@@ -112,9 +112,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 4,
       "top": [
-        "VIDraft/AI-Model-Market"
+        "VIDraft/AI-Model-Market",
+        "Rights4AI/AI-Model-Market",
+        "rafathasan/AI-Model-Market"
       ]
     },
     "source": "api:spaces"
